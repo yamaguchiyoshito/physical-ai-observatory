@@ -1,0 +1,20 @@
+{
+  "classification": "internal",
+  "confirmation_ref": "fixture:interview-2",
+  "evidence_refs": [
+    {
+      "id": "ent-world-model",
+      "revision": 1
+    }
+  ],
+  "id": "dem-demo-simulation",
+  "observed_on": "2026-12-13",
+  "owner_ref": "fixture:division-b",
+  "problem": "架空の確認済み課題。シミュレーション環境における比較の作業手順を検証する。",
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "confirmed",
+  "title": "架空｜シミュレーション環境の比較",
+  "type": "demand"
+}

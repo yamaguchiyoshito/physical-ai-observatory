@@ -1,0 +1,25 @@
+{
+  "approval_ref": "fixture:approval-2",
+  "classification": "internal",
+  "constraints": [
+    "実機安全確認",
+    "変更来歴の保存"
+  ],
+  "effective_from": "2026-12-13",
+  "effective_until": null,
+  "focus_domains": [
+    "試験効率",
+    "データ来歴"
+  ],
+  "id": "pol-demo-bizdev-priority",
+  "owner_ref": "fixture:board",
+  "policy_kind": "priority",
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 2,
+  "schema_version": "1.0",
+  "source_ref": "fixture:policy-2",
+  "status": "approved",
+  "summary": "架空の方針変更。データ来歴と再現性を追加。",
+  "title": "架空｜検証投資の方針改訂",
+  "type": "policy"
+}

@@ -1,0 +1,25 @@
+{
+  "capital_stage": "startup",
+  "classification": "internal",
+  "confirmation_ref": "fixture:capital-2",
+  "description": "架空の環境利用アクセス記録。資金・経済価値ではない。",
+  "evidence_refs": [
+    {
+      "id": "cap-demo-simulation",
+      "revision": 1
+    }
+  ],
+  "from_type": "relationship",
+  "id": "cvt-demo-simulation",
+  "opportunity_ref": {
+    "id": "opp-demo-simulation",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "acquired",
+  "title": "架空｜架空の関係から検証機会",
+  "to_type": "opportunity",
+  "type": "capital_conversion"
+}

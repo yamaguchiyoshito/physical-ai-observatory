@@ -1,0 +1,118 @@
+{
+  "version": "1.0.0",
+  "checks": {
+    "evidence": "現行の出典・技術仮説・反証への参照があるか",
+    "demand": "対象需要の担当者確認・根拠が記録されているか",
+    "capability": "提供能力の保有・可用性・制約の確認が記録されているか",
+    "sponsor": "事業機会の担当者・確認根拠が記録されているか",
+    "window": "対象期間内に開放条件を確認した窓の記録があるか",
+    "conditions": "事業成立条件の列挙と現行の確認根拠があるか",
+    "validation-plan": "検証計画・比較対象・判定条件・実行承認の記録があるか",
+    "validation-result": "完了した検証結果の記録があるか（成功とは限らない）",
+    "repeatability": "異なる検証環境の完了記録が2種類以上あるか（再現性そのものは要確認）",
+    "ownership": "所有・運営・費用・便益・販売・責任・知財の確認記録があるか",
+    "stakeholders": "6種類の顧客役割の確認記録があるか",
+    "sustaining-capital": "持続資本の獲得・実現の記録があるか（額・価値は別管理）",
+    "decision-record": "有効な承認済み判断の記録があるか（内容・適用は要確認）"
+  },
+  "phases": {
+    "long-term-research": {
+      "objective": "探索の自由と継続可能性を保つ。用途を強制的に絞らない。",
+      "checks": [
+        "evidence"
+      ]
+    },
+    "technology-exploration": {
+      "objective": "技術と事業課題の接続候補を増やす。",
+      "checks": [
+        "evidence"
+      ]
+    },
+    "opportunity-formation": {
+      "objective": "需要・能力・スポンサー・窓の不足条件を確認する。",
+      "checks": [
+        "evidence",
+        "demand",
+        "capability",
+        "sponsor",
+        "conditions",
+        "window",
+        "stakeholders"
+      ]
+    },
+    "validation": {
+      "objective": "実環境の不確実性を減らす。否定的な結果も資産化する。",
+      "checks": [
+        "evidence",
+        "demand",
+        "capability",
+        "sponsor",
+        "validation-plan",
+        "validation-result"
+      ]
+    },
+    "initial-commercialization": {
+      "objective": "経済性、費用負担、運営主体、継続原資を確認する。",
+      "checks": [
+        "evidence",
+        "demand",
+        "capability",
+        "validation-result",
+        "ownership",
+        "stakeholders",
+        "sustaining-capital",
+        "decision-record"
+      ]
+    },
+    "scaling": {
+      "objective": "供給能力・再現性・個別対応費用を確認する。",
+      "checks": [
+        "evidence",
+        "validation-result",
+        "repeatability",
+        "ownership",
+        "sustaining-capital",
+        "decision-record"
+      ]
+    },
+    "handover": {
+      "objective": "移管先の自律的な継続運営と責任を確認する。",
+      "checks": [
+        "evidence",
+        "ownership",
+        "stakeholders",
+        "sustaining-capital",
+        "decision-record"
+      ]
+    },
+    "dormant": {
+      "objective": "再起動条件と待機コストを維持・見直しする。",
+      "checks": [
+        "evidence"
+      ]
+    },
+    "withdrawn": {
+      "objective": "撤退理由、残存責任、資産の再利用をレビューする。",
+      "checks": [
+        "decision-record"
+      ]
+    }
+  },
+  "roles": {
+    "end-user": "誰が実際に利用し、何を負担するか",
+    "economic-buyer": "誰が予算を負担し、どの価値を期待するか",
+    "decision-maker": "誰が採否を決定するか",
+    "gatekeeper": "誰が安全・品質・契約・情報統制を審査するか",
+    "champion": "誰が導入を推進し、どの支援を必要とするか",
+    "beneficiary": "誰が実現便益を受け取るか"
+  },
+  "ownership": {
+    "ownership": "成果物・製品・事業の保有主体",
+    "operation": "継続運営・改善の主体",
+    "funding": "費用負担と予算の主体",
+    "benefit": "経済便益の帰属",
+    "sales": "次の案件への提案・販売主体",
+    "accountability": "安全・品質・リスク・障害時責任",
+    "ip": "知財・データ・成果物の利用権"
+  }
+}

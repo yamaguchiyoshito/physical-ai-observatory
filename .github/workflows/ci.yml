@@ -46,3 +46,9 @@ jobs:
           name: knowledge-experience-private-preview
           path: build/knowledge-experience/
           retention-days: 7
+      - run: python -m observatory.bizdev --demo --as-of 2026-12-13 --previous 2026-12-12 --out build/bizdev-demo
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bizdev-fictional-overlay-preview
+          path: build/bizdev-demo/
+          retention-days: 7

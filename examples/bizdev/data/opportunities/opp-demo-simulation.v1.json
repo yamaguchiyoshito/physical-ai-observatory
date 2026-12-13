@@ -1,0 +1,53 @@
+{
+  "capability_refs": [
+    {
+      "id": "cap-demo-simulation",
+      "revision": 1
+    }
+  ],
+  "classification": "internal",
+  "confirmation_ref": "fixture:opportunity-2",
+  "demand_refs": [
+    {
+      "id": "dem-demo-simulation",
+      "revision": 1
+    }
+  ],
+  "evidence_refs": [
+    {
+      "id": "ent-world-model",
+      "revision": 1
+    },
+    {
+      "id": "pol-demo-bizdev-priority",
+      "revision": 2
+    }
+  ],
+  "exit_options": [
+    "asset",
+    "capability"
+  ],
+  "id": "opp-demo-simulation",
+  "missing_conditions": [
+    {
+      "name": "環境アクセス",
+      "refs": [
+        {
+          "id": "cap-demo-simulation",
+          "revision": 1
+        }
+      ],
+      "state": "met"
+    }
+  ],
+  "next_action": "比較結果の限界を検討し、別環境での再現可能性を確認する。",
+  "owner_ref": "fixture:reviewer-b",
+  "phase": "validation",
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "架空の模擬環境で比較の手順と結果を記録する接続実証。",
+  "status": "confirmed",
+  "title": "架空｜模擬環境の比較検証",
+  "type": "opportunity"
+}

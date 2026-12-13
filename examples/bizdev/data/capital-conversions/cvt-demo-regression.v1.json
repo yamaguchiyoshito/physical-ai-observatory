@@ -1,0 +1,24 @@
+{
+  "capital_stage": "startup",
+  "classification": "internal",
+  "description": "将来の検証アクセスを期待する仮説。取得実績ではない。",
+  "evidence_refs": [
+    {
+      "id": "hyp-202612-business-research",
+      "revision": 1
+    }
+  ],
+  "from_type": "knowledge",
+  "id": "cvt-demo-regression",
+  "opportunity_ref": {
+    "id": "opp-demo-regression",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "expected",
+  "title": "架空｜知識から検証機会の転換案",
+  "to_type": "opportunity",
+  "type": "capital_conversion"
+}

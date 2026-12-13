@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-12-13",
+  "note": "固定デモ用の公開知識版。実データの追加後もこの時点の実証を再現する。",
+  "record_count": 715,
+  "run_ids": [
+    "run-0e1096388d574373a5dc",
+    "run-12453ab8bab861faa745",
+    "run-1d18874413f2e7cf2c52",
+    "run-1ec9c07f1ebd2c0b4b9a",
+    "run-35a3beb615dae6676f87",
+    "run-49441757af7807436d37",
+    "run-4bdb9393ee1944f3f92e",
+    "run-6e4fbe89aa42fc208fd5",
+    "run-857fea4f8f3d5056723b",
+    "run-8dbac0a6c0988d032cd6",
+    "run-d8dfa343ffeb3a1d6f05",
+    "run-ed5e3736dc05d138f268",
+    "run-fdd3eb80946c5cae71ed"
+  ],
+  "snapshot_digest": "0c6aee12c1946c49c7ff1a91d4bfae1d88393f7d5df1478f6b3a288aa1b7a9c0"
+}

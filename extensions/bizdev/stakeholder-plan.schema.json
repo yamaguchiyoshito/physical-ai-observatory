@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "opportunities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "opportunity_ref": {
+            "$ref": "#/$defs/ref"
+          },
+          "as_of": {
+            "type": "string",
+            "format": "date"
+          },
+          "classification": {
+            "enum": [
+              "internal",
+              "restricted"
+            ]
+          },
+          "roles": {
+            "type": "object",
+            "properties": {
+              "end-user": {
+                "$ref": "#/$defs/field"
+              },
+              "economic-buyer": {
+                "$ref": "#/$defs/field"
+              },
+              "decision-maker": {
+                "$ref": "#/$defs/field"
+              },
+              "gatekeeper": {
+                "$ref": "#/$defs/field"
+              },
+              "champion": {
+                "$ref": "#/$defs/field"
+              },
+              "beneficiary": {
+                "$ref": "#/$defs/field"
+              }
+            },
+            "additionalProperties": false
+          },
+          "ownership": {
+            "type": "object",
+            "properties": {
+              "ownership": {
+                "$ref": "#/$defs/field"
+              },
+              "operation": {
+                "$ref": "#/$defs/field"
+              },
+              "funding": {
+                "$ref": "#/$defs/field"
+              },
+              "benefit": {
+                "$ref": "#/$defs/field"
+              },
+              "sales": {
+                "$ref": "#/$defs/field"
+              },
+              "accountability": {
+                "$ref": "#/$defs/field"
+              },
+              "ip": {
+                "$ref": "#/$defs/field"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "opportunity_ref",
+          "as_of",
+          "classification",
+          "roles",
+          "ownership"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 1000
+    }
+  },
+  "required": [
+    "schema_version",
+    "opportunities"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "ref": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)+$",
+          "maxLength": 120
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "id",
+        "revision"
+      ],
+      "additionalProperties": false
+    },
+    "field": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "enum": [
+            "unknown",
+            "proposed",
+            "confirmed"
+          ]
+        },
+        "actor_ref": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "confirmation_ref": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "details": {
+          "type": "string",
+          "maxLength": 16000
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "uniqueItems": true,
+          "maxItems": 50
+        }
+      },
+      "required": [
+        "state",
+        "refs"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

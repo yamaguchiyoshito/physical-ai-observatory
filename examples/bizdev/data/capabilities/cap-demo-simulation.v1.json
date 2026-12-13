@@ -1,0 +1,23 @@
+{
+  "availability": "架空の限定期間で利用可能",
+  "classification": "internal",
+  "confirmation_ref": "fixture:access-2",
+  "constraints": [
+    "実機への接続禁止"
+  ],
+  "description": "架空の利用承認を記録した模擬環境。",
+  "evidence_refs": [
+    {
+      "id": "ent-world-model",
+      "revision": 1
+    }
+  ],
+  "holder_ref": "fixture:lab-b",
+  "id": "cap-demo-simulation",
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "confirmed",
+  "title": "架空｜比較用の模擬環境",
+  "type": "capability"
+}

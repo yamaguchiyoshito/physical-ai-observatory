@@ -1,0 +1,44 @@
+{
+  "opportunities": [
+    {
+      "as_of": "2026-12-13",
+      "classification": "internal",
+      "opportunity_ref": {
+        "id": "opp-demo-simulation",
+        "revision": 1
+      },
+      "ownership": {
+        "operation": {
+          "actor_ref": "fixture:lab-b",
+          "details": "運営主体の候補。",
+          "refs": [
+            {
+              "id": "cap-demo-simulation",
+              "revision": 1
+            }
+          ],
+          "state": "proposed"
+        }
+      },
+      "roles": {
+        "decision-maker": {
+          "actor_ref": "fixture:decision-maker-b",
+          "confirmation_ref": "fixture:decision-2",
+          "details": "架空の模擬環境に限定した判断。",
+          "refs": [
+            {
+              "id": "dec-demo-simulation",
+              "revision": 1
+            }
+          ],
+          "state": "confirmed"
+        },
+        "economic-buyer": {
+          "refs": [],
+          "state": "unknown"
+        }
+      }
+    }
+  ],
+  "schema_version": "1.0"
+}

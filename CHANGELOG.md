@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0 — BizDev Intelligence
+
+- 公開Coreと隔離Overlayの根拠ベースの接続候補、窓・フェーズ・検証・役割・資本・方針レビュー。
+- Portfolioと5種のレビュー資料。入力・設定のdigest、as-of/有効版、記録済み確認と実績の区別。
+- 架空の17 revision・2機会で検証。実組織データの同期・承認・外部配信なし。
+
 ## 0.7.0 — Knowledge Experience
 
 - 静的な10ビュー、横断検索、版指定詳細、根拠・関係・関連レポートへの移動、図解保存。

@@ -1,0 +1,31 @@
+{
+  "classification": "internal",
+  "evidence_refs": [
+    {
+      "id": "ent-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    },
+    {
+      "id": "ent-vla",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202612-business-research",
+      "revision": 1
+    },
+    {
+      "id": "pol-demo-bizdev-priority",
+      "revision": 1
+    }
+  ],
+  "id": "dem-demo-regression",
+  "observed_on": "2026-12-13",
+  "owner_ref": "fixture:division-a",
+  "problem": "架空の事業部で回帰評価負荷が課題になるという仮説。実需要は確認していない。",
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "hypothesis",
+  "title": "架空｜ロボット変更時の回帰評価",
+  "type": "demand"
+}

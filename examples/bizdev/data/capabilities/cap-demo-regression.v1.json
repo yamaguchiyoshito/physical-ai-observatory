@@ -1,0 +1,26 @@
+{
+  "availability": "未確認",
+  "classification": "internal",
+  "constraints": [
+    "機体・評価条件の差を確認"
+  ],
+  "description": "架空の提供候補。VLAの変更履歴と評価条件を管理する。",
+  "evidence_refs": [
+    {
+      "id": "ent-vla",
+      "revision": 1
+    },
+    {
+      "id": "ent-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    }
+  ],
+  "holder_ref": "fixture:qa-group",
+  "id": "cap-demo-regression",
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "candidate",
+  "title": "架空｜回帰評価の共通手順",
+  "type": "capability"
+}

@@ -1,0 +1,21 @@
+{
+  "authorization_ref": "fixture:validation-2",
+  "baseline": "架空の手動比較。",
+  "classification": "internal",
+  "criteria": "手順と評価条件を再現できること。",
+  "environment": "research",
+  "hypothesis_refs": [],
+  "id": "val-demo-simulation",
+  "opportunity_ref": {
+    "id": "opp-demo-simulation",
+    "revision": 1
+  },
+  "plan": "架空の比較手順の試験。",
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "result": "架空の試験記録。判定条件の一部が未達。実際の性能データなし。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "completed",
+  "title": "架空｜比較手順の架空試験",
+  "type": "validation"
+}

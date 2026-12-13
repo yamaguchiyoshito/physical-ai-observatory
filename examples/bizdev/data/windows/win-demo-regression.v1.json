@@ -1,0 +1,51 @@
+{
+  "classification": "internal",
+  "conditions": [
+    {
+      "name": "案件開始時期",
+      "refs": [],
+      "state": "unknown"
+    },
+    {
+      "name": "検証先合意",
+      "refs": [
+        {
+          "id": "dem-demo-regression",
+          "revision": 1
+        }
+      ],
+      "state": "unknown"
+    },
+    {
+      "name": "技術の可能性",
+      "refs": [
+        {
+          "id": "ent-vla",
+          "revision": 1
+        }
+      ],
+      "state": "met"
+    }
+  ],
+  "expected_end": null,
+  "expected_start": null,
+  "id": "win-demo-regression",
+  "next_action": "技術発表を実需要・予算と誤認せず、条件を担当者に確認する。",
+  "observed_on": "2026-12-13",
+  "opportunity_ref": {
+    "id": "opp-demo-regression",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "signals": [
+    {
+      "id": "evt-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    }
+  ],
+  "status": "monitoring",
+  "title": "架空｜刷新・検証の窓",
+  "type": "window"
+}

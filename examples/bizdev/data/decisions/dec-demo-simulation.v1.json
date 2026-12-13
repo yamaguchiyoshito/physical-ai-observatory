@@ -1,0 +1,24 @@
+{
+  "approval_ref": "fixture:decision-2",
+  "classification": "internal",
+  "decider_ref": "fixture:decision-maker-b",
+  "effective_on": "2026-12-13",
+  "id": "dec-demo-simulation",
+  "options": [
+    "模擬環境限定",
+    "実機検証は保留"
+  ],
+  "rationale": "架空の判断記録。安全承認を代替しない。",
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "approved",
+  "subject_refs": [
+    {
+      "id": "opp-demo-simulation",
+      "revision": 1
+    }
+  ],
+  "title": "架空｜模擬環境での検証範囲",
+  "type": "decision"
+}

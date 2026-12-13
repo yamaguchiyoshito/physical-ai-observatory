@@ -15,3 +15,9 @@
 - 人による承認・公開・マージは別工程。GitHubの疎通や権限がない場合は候補を保存できなかった旨を報告し、成功扱いしない。
 
 - Product生成は `config/edition-contracts.json` と `rules/editions.md` に従う。新規Core ingestで見出し・kind・文字数・Fig数を検証する。
+
+## BizDev extension
+- `docs/architecture/bizdev-intelligence.md` を参照。公開CoreとOrganization Overlayを混ぜない。`--demo` の架空データ以外の社内固有情報をこのrepoに投入しない。
+- `observatory.bizdev` の結果は記録状態・接続仮説・レビュー項目であって、需要、協業、承認、予算、窓開放、事業成功の独立した証拠ではない。phaseや承認状態を自動で変更しない。
+
+- BizDevのローカルレビューは `docs/architecture/bizdev-intelligence.md` に従う。社内Overlayの内容・生成資料をこの個人repo、ChatGPTの公開情報調査、CIの成果物に送らない。候補照合と状態の確認は実需・協業・承認の確定ではない。

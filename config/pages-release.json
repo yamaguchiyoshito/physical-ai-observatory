@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "request": "figure-reading-geometry-v1.5-2026-12-13",
+  "request": "evidence-on-demand-v1.6-2026-12-13",
   "include_unapproved": true,
-  "reason": "Owner requested Pages update including visual grammar, visual economy, and Figure Reading Geometry after PR #20–22 quality gates passed; existing public Core scope retained."
+  "reason": "Owner requested Pages update for UI-52–54 after PR #23 quality gates passed; existing public Core scope retained."
 }

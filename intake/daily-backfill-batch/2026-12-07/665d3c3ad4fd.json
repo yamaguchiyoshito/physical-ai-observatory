@@ -1,0 +1,4287 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "665d3c3ad4fd1a377e8eb19cb2f2814ba8345fa2",
+  "period_type": "daily-backfill-batch",
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-07"
+  },
+  "as_of": "2026-12-13",
+  "packets": [
+    {
+      "schema_version": "1.0",
+      "base_commit": "665d3c3ad4fd1a377e8eb19cb2f2814ba8345fa2",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-neso-project",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+          "type": "source",
+          "status": "verified",
+          "url": "https://molinx.com/research/neso/index.html",
+          "source_kind": "primary",
+          "published_on": "2026-12-01",
+          "retrieved_on": "2026-12-13",
+          "publisher": "MolinX Team",
+          "notes": "著者プロジェクトページ、Abstract・Experimental Results・Table 3。arXiv初回投稿日はUTC 12月1日、JSTでは12月2日。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-neso-code",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "Neso official repository",
+          "type": "source",
+          "status": "verified",
+          "url": "https://github.com/molinx-ai/Neso",
+          "source_kind": "primary",
+          "published_on": null,
+          "retrieved_on": "2026-12-13",
+          "publisher": "MolinX Team",
+          "notes": "著者リポジトリのREADME。GPU時間は理論ピーク演算性能による換算。取得時点の内容。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-terrafirma-felicis",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "Breaking Ground",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment",
+          "source_kind": "primary",
+          "published_on": "2026-12-01",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Felicis",
+          "notes": "主導投資家による発表。投資先の実績記述は独立監査値ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-cognex-realsense-8k",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "Cognex Corporation Form 8-K",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/cgnx-20261201.htm",
+          "source_kind": "primary",
+          "published_on": "2026-12-02",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Cognex Corporation",
+          "notes": "SEC掲載の発行体法定開示。Item 8.01で12月1日の完了、Item 7.01で12月2日の広報を区別。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-cognex-realsense-ex99",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "Cognex Completes Acquisition of RealSense",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm",
+          "source_kind": "primary",
+          "published_on": "2026-12-02",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Cognex Corporation",
+          "notes": "Form 8-K Exhibit 99.1、会社発表。戦略的狙いは実績ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-amazon-discovery-labs-loop",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "実験の選択と実行の閉ループ",
+          "type": "claim",
+          "status": "verified",
+          "statement": "AmazonはAIが次の実験を選択し、Lilaのロボット実験設備で実施、その結果を次の実験選択に反映する運用を説明した。",
+          "conditions": "発表された研究工程であり、実験速度・成果の独立比較は未確認。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-amazon-discovery-labs",
+                "revision": 1
+              },
+              "locator": "How Amazon Discovery Labs uses AI to find new materials faster",
+              "support": "実験選択・実行・結果を受けた次の選択を連続させる方式の説明。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-amazon-discovery-labs-cloud",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "企業向け環境の提供計画",
+          "type": "claim",
+          "status": "verified",
+          "statement": "AWSは企業別の研究データを分離する仕組みを設計し、他企業のAWSアカウントでLilaの技術を利用可能にする初期提供を2027年後半に予定している。",
+          "conditions": "提供予定。一般利用可能性、価格、隔離の検証は未確認。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-amazon-discovery-labs",
+                "revision": 1
+              },
+              "locator": "How other companies could benefit",
+              "support": "企業ごとに研究データを分離し、2027年後半の初期提供を計画する記述。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-neso-model",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "閉ループ操作を行うロボット使用エージェント",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Nesoの4Bと27Bは指示・視覚観測・ロボット状態からエンドエフェクタ指令を生成する。",
+          "conditions": "著者によるモデル構成の説明。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-neso-project",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "4B/27Bの閉ループ操作モデル、入力条件と出力指令。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-neso-rl",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "実演なしのシミュレーション事後学習",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Neso-27BはLIBERO-Spatial由来のタスクで専門家実演・外部行動方策なしに強化学習し、段階的カリキュラムと検証可能な進捗を用いる。",
+          "conditions": "事後学習工程の説明。基盤モデルの事前学習まで実演データ不使用とは主張しない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-neso-project",
+                "revision": 1
+              },
+              "locator": "Abstract / Training dynamics",
+              "support": "シミュレーションでの学習、段階的課題、進捗信号。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-neso-compute",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "事後学習計算量の著者換算",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者リポジトリは27Bの事後学習を約1000 H100相当GPU時間と説明する。実機は32基のH20で、理論ピーク演算性能による換算である。",
+          "conditions": "換算GPU時間であり、実際のH100稼働時間、費用、消費電力ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-neso-code",
+                "revision": 1
+              },
+              "locator": "Introduction / Neso-RL",
+              "support": "H100相当GPU時間、32 H20、換算条件の記述。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-neso-distillation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "成功軌跡の再利用",
+          "type": "claim",
+          "status": "verified",
+          "statement": "4Bモデルは27Bの成功軌跡約1.8万件を蒸留し、さらに強化学習で調整された。",
+          "conditions": "著者説明。データ選別と他タスクへの再利用性は別検証。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-neso-code",
+                "revision": 1
+              },
+              "locator": "Models / Neso-RL",
+              "support": "成功軌跡による蒸留と継続強化学習。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-neso-libero",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "LIBERO-Spatial内の成功率",
+          "type": "claim",
+          "status": "verified",
+          "statement": "LIBERO-SpatialでNeso-27Bは事後学習前0.2%、学習後70.6%、学習済みNeso-4Bは71.6%と著者が報告した。",
+          "conditions": "同一名称の評価設定での著者報告。モデルサイズが異なる。実機結果と比較しない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-neso-project",
+                "revision": 1
+              },
+              "locator": "Experimental Results — LIBERO-Spatial",
+              "support": "0.2%、70.6%、71.6%の各モデル・学習段階。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-neso-openarm",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "未学習実機タスクへの転移",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Neso-27BはOpenArmで未知の4タスクを各10試行し、計12/40成功（30%）と報告した。",
+          "conditions": "著者による実機実験。40は試行数でありタスク数ではない。実環境全体の信頼性を示さない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-neso-project",
+                "revision": 1
+              },
+              "locator": "Experimental Results / Table 3",
+              "support": "4タスク、各10回、合計12/40。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-terrafirma-series-b",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "Series B資金調達",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Felicisは2026年12月1日にTerraFirmaの2.9億ドルSeries Bを主導したと公表した。",
+          "conditions": "主導投資家の公表。会社の利益や現場効果を示さない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-terrafirma-felicis",
+                "revision": 1
+              },
+              "locator": "Breaking Ground / 冒頭",
+              "support": "調達額と主導投資家。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-terrafirma-mixed-autonomy",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "建設現場の混合自律運用",
+          "type": "claim",
+          "status": "verified",
+          "statement": "TerraFirmaは既存建機を改造し、Texasの遠隔運用拠点から複数現場を監督、必要に応じて操作者が直接制御する方式を採るとFelicisは説明した。",
+          "conditions": "投資家による運用説明。完全自律、介入率、無人安全性の証明ではない。",
+          "claim_kind": "deployment",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-terrafirma-felicis",
+                "revision": 1
+              },
+              "locator": "Nobody wants to buy a robot / 本文",
+              "support": "既存機械と遠隔監督、判断が必要な場面の介入。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-terrafirma-fleet",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "導入実績の投資家報告",
+          "type": "claim",
+          "status": "verified",
+          "statement": "FelicisはTerraFirmaが3大陸18件超の土工案件に携わり、7月から機体数を倍増して80台にしたと記載した。",
+          "conditions": "投資家報告。保有・稼働・同時稼働台数、現場ごとの採算の独立確認なし。",
+          "claim_kind": "commercial-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-terrafirma-felicis",
+                "revision": 1
+              },
+              "locator": "本文前半",
+              "support": "18件超、3大陸、80台の記述。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-cognex-realsense-closing",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "RealSense取得の完了",
+          "type": "claim",
+          "status": "verified",
+          "statement": "CognexはForm 8-K Item 8.01で2026年12月1日にRealSenseを約5億ドルで取得し、既存現金・投資資産で資金を賄ったと開示した。",
+          "conditions": "購入価格は通常の調整条件付き。公表は12月2日。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-cognex-realsense-8k",
+                "revision": 1
+              },
+              "locator": "Item 8.01",
+              "support": "完了日、約5億ドル、資金源。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-cognex-realsense-scope",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "ロボット知覚への事業拡張",
+          "type": "claim",
+          "status": "verified",
+          "statement": "CognexはRealSenseの3D知覚・深度センサー技術を取得し、既存産業用マシンビジョンからロボット知覚へ事業を拡張する狙いを説明した。",
+          "conditions": "会社の戦略説明。統合製品や相乗効果の実績ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-cognex-realsense-ex99",
+                "revision": 1
+              },
+              "locator": "Exhibit 99.1 / 冒頭",
+              "support": "深度センシングとロボット知覚を対象とした取得の狙い。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-molinx",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "MolinX",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "MolinX",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "Nesoの開発・公開を行う研究チーム。",
+          "identity_uris": [],
+          "categories": [
+            "robot-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-neso-project",
+                "revision": 1
+              },
+              "locator": "著者表記",
+              "support": "MolinX Team"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-neso",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "Neso",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Neso",
+          "entity_type": "model",
+          "aliases": [],
+          "definition": "閉ループのロボット操作を対象とする4B/27Bモデル群。",
+          "identity_uris": [
+            "https://molinx.com/research/neso/index.html"
+          ],
+          "categories": [
+            "robot-use-agent",
+            "reinforcement-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-neso-project",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "モデル群の名称、規模、用途。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-terrafirma",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "TerraFirma",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "TerraFirma",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "既存重機の改造と遠隔監督を用いて土工業務を提供する建設企業。",
+          "identity_uris": [],
+          "categories": [
+            "construction",
+            "robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-terrafirma-felicis",
+                "revision": 1
+              },
+              "locator": "本文",
+              "support": "社名と土工事業の説明。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-cognex",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "Cognex Corporation",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Cognex Corporation",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "産業用マシンビジョン企業。",
+          "identity_uris": [],
+          "categories": [
+            "machine-vision"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-cognex-realsense-8k",
+                "revision": 1
+              },
+              "locator": "Form 8-K / registrant",
+              "support": "法定開示の発行体名。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-realsense",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "RealSense",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "RealSense",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "ロボット知覚用の深度カメラと視覚技術を開発する企業。",
+          "identity_uris": [],
+          "categories": [
+            "depth-sensing",
+            "robotic-perception"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-cognex-realsense-ex99",
+                "revision": 1
+              },
+              "locator": "Exhibit 99.1",
+              "support": "RealSenseの事業領域。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "claim_refs": [
+            {
+              "id": "clm-amazon-discovery-labs-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-amazon-discovery-labs-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-amazon-discovery-labs-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-amazon-discovery-labs-cloud",
+              "revision": 1
+            }
+          ],
+          "classification": "public",
+          "entity_refs": [
+            {
+              "id": "ent-amazon",
+              "revision": 1
+            },
+            {
+              "id": "ent-amazon-discovery-labs",
+              "revision": 1
+            },
+            {
+              "id": "ent-lila-sciences",
+              "revision": 1
+            }
+          ],
+          "event_key": "2026-12-01:amazon-discovery-labs",
+          "event_kind": "announcement",
+          "id": "evt-amazon-discovery-labs",
+          "observed_on": "2026-12-13",
+          "occurred_on": "2026-12-01",
+          "published_on": "2026-12-01",
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "revision": 2,
+          "schema_version": "1.0",
+          "status": "verified",
+          "summary": "Amazonは材料研究を加速するDiscovery Labsを発表し、最大1億米ドルをコミットすると説明した。 Lilaのロボット設備による閉ループ実験と、企業向けAWS環境の提供計画も公表した。",
+          "title": "Amazon Discovery Labs：AIとロボットによる材料研究",
+          "type": "event"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-molinx-neso",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "Neso：実演なしの強化学習によるロボット操作",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-01:molinx-neso",
+          "event_kind": "research",
+          "occurred_on": "2026-12-01",
+          "published_on": "2026-12-01",
+          "observed_on": "2026-12-13",
+          "summary": "MolinXはNesoの学習方式とシミュレーション・実機の評価を公開した。",
+          "claim_refs": [
+            {
+              "id": "clm-neso-model",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-rl",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-compute",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-distillation",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-libero",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-openarm",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-molinx",
+              "revision": 1
+            },
+            {
+              "id": "ent-neso",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-terrafirma-series-b",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "TerraFirma：混合自律型の土工事業とSeries B",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-01:terrafirma-series-b",
+          "event_kind": "funding",
+          "occurred_on": "2026-12-01",
+          "published_on": "2026-12-01",
+          "observed_on": "2026-12-13",
+          "summary": "Felicisが2.9億ドルSeries Bの主導を公表。既存建機と遠隔監督を組み合わせる事業。",
+          "claim_refs": [
+            {
+              "id": "clm-terrafirma-series-b",
+              "revision": 1
+            },
+            {
+              "id": "clm-terrafirma-mixed-autonomy",
+              "revision": 1
+            },
+            {
+              "id": "clm-terrafirma-fleet",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-terrafirma",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-cognex-realsense-acquisition",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "CognexによるRealSense買収完了",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-01:cognex-realsense-acquisition",
+          "event_kind": "acquisition",
+          "occurred_on": "2026-12-01",
+          "published_on": "2026-12-02",
+          "observed_on": "2026-12-13",
+          "summary": "12月1日の取得完了を12月2日付の法定開示で確認。産業用画像処理からロボット知覚への拡張を図る。",
+          "claim_refs": [
+            {
+              "id": "clm-cognex-realsense-closing",
+              "revision": 1
+            },
+            {
+              "id": "clm-cognex-realsense-scope",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-cognex",
+              "revision": 1
+            },
+            {
+              "id": "ent-realsense",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261201-experience-economics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "経験を獲得する工程が独立した投資・開発対象になる",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "Amazonは実験を選択・実行する設備、Nesoは仮想経験の生成と再利用、TerraFirmaは実環境の運用、Cognexは物理状態の知覚に投資する。これらを一つの製品の構成要素と見なすのではなく、Physical AIの経験獲得・制御・評価に必要な別の能力と捉える。",
+          "evidence_refs": [
+            {
+              "id": "evt-amazon-discovery-labs",
+              "revision": 2
+            },
+            {
+              "id": "evt-molinx-neso",
+              "revision": 1
+            },
+            {
+              "id": "evt-terrafirma-series-b",
+              "revision": 1
+            },
+            {
+              "id": "evt-cognex-realsense-acquisition",
+              "revision": 1
+            }
+          ],
+          "limitations": "事象間に協業関係は確認していない。資本投入や研究結果から現場の利益、安全性、技術の優劣は推定しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261201-neso-libero",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "NesoのLIBERO-Spatial評価",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "quantitative",
+          "evidence_type": "measured",
+          "message": "27Bの事後学習前後の変化と、学習済み4Bの成功率を同じ評価名で示す。",
+          "caption": "MolinXの著者報告。4Bと27Bの学習工程は異なる。実機試験はこのグラフに含めない。",
+          "refs": [
+            {
+              "id": "clm-neso-libero",
+              "revision": 1
+            }
+          ],
+          "data": [
+            {
+              "label": "27B 学習前",
+              "value": 0.2
+            },
+            {
+              "label": "27B 学習後",
+              "value": 70.6
+            },
+            {
+              "label": "4B 学習後",
+              "value": 71.6
+            }
+          ],
+          "unit": "%",
+          "evaluation_conditions": "LIBERO-Spatial、著者プロジェクトのExperimental Results。モデル規模と学習段階を区別。独立再現ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261201-experience-loop",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "物理実験の閉ループ",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "実験の結果を次の実験選択に接続する。",
+          "caption": "Amazonの発表をもとにした工程の概念図。実際の内部システム構成や速度を示すものではない。",
+          "refs": [
+            {
+              "id": "clm-amazon-discovery-labs-loop",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "choose",
+              "label": "次の実験を選択",
+              "column": 0,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "run",
+              "label": "ロボット実験",
+              "column": 1,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "result",
+              "label": "結果を観測",
+              "column": 2,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "update",
+              "label": "仮説・条件を更新",
+              "column": 2,
+              "row": 1,
+              "role": "knowledge"
+            }
+          ],
+          "edges": [
+            {
+              "from": "choose",
+              "to": "run",
+              "relation": "command-flow",
+              "label": "実験指示"
+            },
+            {
+              "from": "run",
+              "to": "result",
+              "relation": "physical-effect",
+              "label": "測定"
+            },
+            {
+              "from": "result",
+              "to": "update",
+              "relation": "information-flow",
+              "label": "結果"
+            },
+            {
+              "from": "update",
+              "to": "choose",
+              "relation": "feedback",
+              "label": "次の候補"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261201-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "2026-12-01｜物理世界から経験を得る仕組みの産業化",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-12-01",
+            "end": "2026-12-01"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "12月1日に発表または発生した事象を12月13日に遡及観測した。12月2日付のCognex法定開示は、12月1日の取得完了を示すためこの日に配置する。Nesoのプロジェクト発表日表記は12月1日、論文初回投稿はUTCで1日・JSTで2日。過去の日付で実行した調査ではない。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "Amazon Discovery Labsは、材料開発に最大1億ドルを投じる計画を発表した。冷却材、低炭素燃料等を対象とし、AIが実験条件を選び、Lila Sciencesのロボット設備で試験し、結果を次の探索へ返す。AWSは企業別の研究データを分離した環境の初期提供を2027年後半に予定する。これは研究計画と提供予定であり、材料の商用化や投資全額の実行を示さない。",
+                  "refs": [
+                    {
+                      "id": "clm-amazon-discovery-labs-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amazon-discovery-labs-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amazon-discovery-labs-loop",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amazon-discovery-labs-cloud",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "MolinXのNesoは指示・画像・機体状態を受け、エンドエフェクタ指令を反復生成する。27Bはシミュレーション内で専門家実演なしの強化学習を行い、課題の段階化と途中の達成度を利用する。4Bは27Bの成功軌跡約1.8万件を蒸留して再学習した。著者は27Bの事後学習を約1000 H100相当GPU時間と換算している。これは理論ピーク演算性能での換算で、実際のH100費用ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-neso-model",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-neso-rl",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-neso-compute",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-neso-distillation",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "LIBERO-Spatialにおける27Bの成功率は事後学習前0.2%、後70.6%。4Bは71.6%と著者が報告した。一方、OpenArmの未知4タスクを各10回試した実機実験では27Bが12回成功し、成功率は30%だった。試行数と課題数を区別し、シミュレーションの改善をそのまま実世界での成功率と解釈しない。",
+                  "refs": [
+                    {
+                      "id": "clm-neso-libero",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-neso-openarm",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "TerraFirmaは既存重機の改造と遠隔監督による土工事業を展開し、Felicisが2.9億ドルのSeries B主導を発表した。同投資家は18件超の案件と80台の機体を報告している。現場判断が必要な場合は人間が制御する混合自律方式であり、全台が完全自律稼働していることを意味しない。",
+                  "refs": [
+                    {
+                      "id": "clm-terrafirma-series-b",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-terrafirma-mixed-autonomy",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-terrafirma-fleet",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Cognexは12月1日にRealSenseの買収を約5億ドルで完了したと翌日の法定開示で説明した。産業用マシンビジョンに深度センシングとロボット知覚の技術を加える戦略だが、統合製品の性能や買収の相乗効果は未実証である。",
+                  "refs": [
+                    {
+                      "id": "clm-cognex-realsense-closing",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-cognex-realsense-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "四つの事象が示すのは、Physical AIの技術価値をモデルのサイズや単体精度だけでは説明できないということだ。材料研究では、探索候補の計算が速くても実験設備が律速すれば成果は出ない。ロボット学習では、仮想環境から成功軌跡を生産して別モデルへ移す工程と、実世界の物理差を検証する工程が分かれる。重機では自動化率よりも、人間による判断をどれだけの頻度・時間で必要とするかが運用設計を左右する。深度センサーはその前提となる世界の観測手段である。各社が接続済みという事実ではなく、別々の産業活動から抽出した技術構造である。",
+                  "refs": [
+                    {
+                      "id": "ins-20261201-experience-economics",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "Nesoの事例は特に、学習経験の獲得コストと実機での妥当性を別の変数として扱う必要性を示す。軌跡の蒸留は経験を再利用する手段だが、同じ環境の評価改善が分布外の動作成功を保証するわけではない。従ってモデルの更新を評価する際には、シミュレーション内の成功率と、未知の機体・環境・物体での試験を独立したゲートにする。材料探索でも同様に、仮説・実験・実用条件を分離して管理する方が、どこで知識が失われたかを追跡しやすい。",
+                  "refs": [
+                    {
+                      "id": "clm-neso-distillation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-neso-libero",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-neso-openarm",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amazon-discovery-labs-loop",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "研究結果は著者の自己報告、企業事象は当事者・投資家の公表または法定開示に基づく。比較対象が異なる実験の成功率を同一グラフに載せない。今回の探索は4事象を先行照合した選択的調査で、30検索枠の実行完了や国内外の全件網羅を意味しない。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "Nesoは仮想経験1件あたりの計算・評価コスト、未知環境での試行分母、失敗の復旧率を追う。Amazonは実験の反復単価、実環境適合条件、企業別データの隔離仕様を確認する。TerraFirmaは操作者1人あたりの監督機体数、介入時間、工事品質と原価を分離して比較する。Cognexは深度知覚製品の統合仕様、対応機体、供給と保守の変更を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-neso-compute",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-neso-openarm",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amazon-discovery-labs-cloud",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-terrafirma-mixed-autonomy",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-cognex-realsense-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261201-neso-libero",
+              "revision": 1
+            },
+            {
+              "id": "fig-20261201-experience-loop",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261201-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T17:39:45+09:00",
+          "classification": "public",
+          "title": "2026-12-01｜60秒 Brief：経験の生産と実世界の評価",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-12-01",
+            "end": "2026-12-01"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "Nesoは実演なしのシミュレーション強化学習でLIBERO-Spatial成功率70.6%を報告したが、実機の未知4課題では12/40試行成功。Amazonは最大1億ドルのロボット材料研究、TerraFirmaは2.9億ドルの調達、Cognexは約5億ドルのRealSense買収完了を公表した。",
+                  "refs": [
+                    {
+                      "id": "clm-neso-libero",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-neso-openarm",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amazon-discovery-labs-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-terrafirma-series-b",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-cognex-realsense-closing",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "経験を生む設備、仮想学習、現場介入、知覚装置は別々の投資対象になっている。研究精度と実運用効果を分けて評価する。",
+                  "refs": [
+                    {
+                      "id": "ins-20261201-experience-economics",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "実機の成功率と復旧率、実験コスト、遠隔介入時間を追跡する。",
+                  "refs": [
+                    {
+                      "id": "clm-neso-openarm",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amazon-discovery-labs-loop",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-terrafirma-mixed-autonomy",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "PR #26の構造化候補をmainに再固定。2026-12-13にAmazon、Neso著者ページ・コード、Felicis、SEC 8-K、Cognex発表の検索結果本文を再照合。過去の候補作成時刻を保持。SEC記載の12/1買収完了と12/2広報、Neso初回投稿UTCとJSTを区別。独立再現・全30探索枠の消化・原典全文の直接再取得は未確認。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "665d3c3ad4fd1a377e8eb19cb2f2814ba8345fa2",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-12-02",
+        "end": "2026-12-02"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-stretch-50m-boxes",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Stretch commercial unloading milestone",
+          "type": "source",
+          "status": "verified",
+          "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/",
+          "source_kind": "primary",
+          "published_on": "2026-12-02",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Boston Dynamics",
+          "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-serve-shared-space-model",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Serve Shared-Space Foundation Model announcement",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/index.html",
+          "source_kind": "primary",
+          "published_on": "2026-12-02",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Serve Robotics",
+          "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。 GlobeNewswireに配信された企業自身の発表。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-stretch-50m-boxes-total",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "商用現場の累計荷下ろし実績",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Boston DynamicsはStretchの商用顧客現場で累計5,000万箱超を自動荷下ろししたと公表した。",
+          "conditions": "全顧客現場の累積値。個別機体の能力・稼働率・採算ではない。",
+          "claim_kind": "commercial-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-stretch-50m-boxes",
+                "revision": 1
+              },
+              "locator": "2026-12-02 release, opening",
+              "support": "商用顧客現場で5,000万箱超。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-stretch-50m-boxes-weekly",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "商用現場の週間処理量",
+          "type": "claim",
+          "status": "verified",
+          "statement": "同社は発表時点の顧客現場全体で週約80万ケースを処理すると説明した。",
+          "conditions": "集計期間・設置台数・現場別分布は本文から確定しない。",
+          "claim_kind": "commercial-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-stretch-50m-boxes",
+                "revision": 1
+              },
+              "locator": "release, deployment paragraph",
+              "support": "顧客現場横断の週間処理量。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-serve-shared-space-model-method",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "共有空間での行動モデル",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Serveは歩道や屋内通路の実世界経験から社会的な判断を学ぶエンドツーエンドの自律移動モデルを公表した。",
+          "conditions": "企業発表。全車両への展開完了ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-serve-shared-space-model",
+                "revision": 1
+              },
+              "locator": "model introduction",
+              "support": "歩行者と共有する空間を対象。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-serve-shared-space-model-intervention",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "人的介入の変化",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Serveは初期展開で人的介入が約3分の1減少したと報告した。",
+          "conditions": "企業報告。介入の定義・母集団・期間・事故率は提示された抜粋から未確認。",
+          "claim_kind": "commercial-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-serve-shared-space-model",
+                "revision": 1
+              },
+              "locator": "initial rollout results",
+              "support": "人的介入の減少。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-serve-shared-space-model-speed",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "混雑環境での移動速度",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Serveは初期展開で難しい混雑環境での移動速度が50%超向上したと報告した。",
+          "conditions": "企業報告。混雑環境に限定し、安全性や配達完了率の改善と同一視しない。",
+          "claim_kind": "commercial-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-serve-shared-space-model",
+                "revision": 1
+              },
+              "locator": "initial rollout results",
+              "support": "混雑環境の速度変化。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-serve-shared-space-foundation-model",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Serve Shared-Space Foundation Model",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Serve Shared-Space Foundation Model",
+          "entity_type": "model",
+          "aliases": [],
+          "definition": "歩行者と共有する空間の移動を対象とするServe Roboticsのモデル。",
+          "identity_uris": [
+            "https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/index.html"
+          ],
+          "categories": [
+            "navigation",
+            "physical-ai"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-serve-shared-space-model",
+                "revision": 1
+              },
+              "locator": "model introduction",
+              "support": "名称と用途。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-stretch-50m-boxes",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Stretch：商用現場の累計5,000万箱超",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-02:stretch-50m-boxes",
+          "event_kind": "deployment",
+          "occurred_on": null,
+          "published_on": "2026-12-02",
+          "observed_on": "2026-12-13",
+          "summary": "企業が複数顧客現場の荷下ろし累計と週間処理量を公表した。",
+          "claim_refs": [
+            {
+              "id": "clm-stretch-50m-boxes-total",
+              "revision": 1
+            },
+            {
+              "id": "clm-stretch-50m-boxes-weekly",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-boston-dynamics",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-serve-shared-space-model",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Serve：共有空間基盤モデル",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-02:serve-shared-space-model",
+          "event_kind": "release",
+          "occurred_on": null,
+          "published_on": "2026-12-02",
+          "observed_on": "2026-12-13",
+          "summary": "歩行者と空間を共有する移動用モデルと初期展開の指標を公表した。",
+          "claim_refs": [
+            {
+              "id": "clm-serve-shared-space-model-method",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-intervention",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-speed",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-serve-robotics",
+              "revision": 1
+            },
+            {
+              "id": "ent-serve-shared-space-foundation-model",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261202-generalization-to-operation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "分布外への適応から現場負担の削減へ",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "学習分布の拡張と現場での作業継続性は異なる階層である。実機での分布外評価に加えて介入、復帰、処理量を別々に測り、能力を業務成果に変換する条件を明らかにする。",
+          "evidence_refs": [
+            {
+              "id": "clm-xiaomi-robotics-u1-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-xiaomi-robotics-u1-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-stretch-50m-boxes-total",
+              "revision": 1
+            },
+            {
+              "id": "clm-stretch-50m-boxes-weekly",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-method",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-intervention",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-speed",
+              "revision": 1
+            }
+          ],
+          "limitations": "異なる企業・タスクの指標から共通の成功率や経済効果を推計しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261202-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "2026-12-02｜汎化の研究指標と物流・配送の運用指標を接続する",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-12-02",
+            "end": "2026-12-02"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "Xiaomi Robotics U1はロボット状態を条件とする複数視点の生成・編集モデルである。対象物と機体を維持しながら背景・照明・妨害物を変えた実演をXR-1の事後学習に利用したところ、研究チームの実機評価では5種類の双腕作業で分布外成功率の平均が11.1%から82.2%へ変化した。各シナリオ・方策3試行であり、普遍的な作業成功率ではない。ScanARの13.1倍という速度は512×512画像生成の比較で、ロボットが13.1倍速く動くという意味ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-xiaomi-robotics-u1-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xiaomi-robotics-u1-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xiaomi-robotics-u1-03",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Boston Dynamicsは商用顧客現場のStretchが累計5,000万箱超を荷下ろしし、発表時点で顧客現場全体の週間処理量は約80万ケースと報告した。倉庫ごとの箱の形状・配置、処理量の分布、使用機体数、稼働時間、障害対応工数はこの集計だけでは求められない。",
+                  "refs": [
+                    {
+                      "id": "clm-stretch-50m-boxes-total",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-stretch-50m-boxes-weekly",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Serve Roboticsは歩行者が利用する歩道・通路を対象としたShared-Space Foundation Modelを発表した。初期展開の企業報告では人的介入が約3分の1減少し、難しい混雑環境で速度が50%超向上した。事故率、対象距離、比較母集団、計測期間が不明なため、安全性や採算の改善と読み替えない。",
+                  "refs": [
+                    {
+                      "id": "clm-serve-shared-space-model-method",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-shared-space-model-intervention",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-shared-space-model-speed",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "三つの事例はロボットの汎化と価値の異なる段階を測っている。U1の編集は学習データに含まれる観測条件の分布を操作する。背景を変えてもタスクの物理的意味と行動ラベルが変わらないようにできれば、再収集する必要のある経験を減らせる可能性がある。しかし対象の重量、摩擦、接触条件が変わる場合、画像編集だけで対応できるとは限らない。観測の多様化と物理的な行動の多様化を分ける必要がある。",
+                  "refs": [
+                    {
+                      "id": "clm-xiaomi-robotics-u1-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xiaomi-robotics-u1-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261202-generalization-to-operation",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "物流の荷下ろしでは、学習済みの能力を多数の作業単位へ繰り返し適用できるかが問題になる。自動荷下ろしの箱数を業務上の成果に変換するには、投入された人時、機体の稼働時間、故障や例外、箱の損傷、停止からの復旧を分母と一緒に記録する。累計処理量だけで従来の手作業より生産性が高いとは言えない。倉庫の搬送設備と工程の待ち時間も実際の能力を制限する。",
+                  "refs": [
+                    {
+                      "id": "clm-stretch-50m-boxes-total",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-stretch-50m-boxes-weekly",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261202-generalization-to-operation",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "配送では歩行者との相互作用に応じた経路と速度の選択が必要になる。遠隔支援が減れば監督者が複数台を担当できる可能性がある一方、介入一件が長くなる場合は必要人時が減らない。速度向上も、安全境界や停止の頻度を同一条件で確認して初めて意味を持つ。研究・運用の両面で『成功の回数』だけでなく『失敗から通常状態へ戻るために必要な資源』が重要な設計変数になる。",
+                  "refs": [
+                    {
+                      "id": "clm-serve-shared-space-model-method",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-shared-space-model-intervention",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-shared-space-model-speed",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261202-generalization-to-operation",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "12月2日付の既存U1資料と今回の公式発表2件を再照合した。U1は既存正本と図を再利用した。運用指標を開示した企業の自己報告であり、異なる領域を同じ性能尺度で比較できない。全探索枠の消化と独立評価は未実施。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "次の検証ではU1の評価をシーン・物体・接触条件別に、Stretchを箱の種類・作業時間・例外別に、Serveを走行距離当たり介入回数・介入時間・安全関連停止・復帰時間別に分解する。分母と比較条件を固定して実機能力と業務成果を接続する。",
+                  "refs": [
+                    {
+                      "id": "clm-xiaomi-robotics-u1-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-stretch-50m-boxes-weekly",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-shared-space-model-intervention",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-shared-space-model-speed",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-202612-u1-ood-evaluation",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261202-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "2026-12-02｜60秒 Brief：研究の汎化と現場の継続性",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-12-02",
+            "end": "2026-12-02"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "U1は5双腕作業の分布外評価で11.1%→82.2%を報告。Stretchは商用顧客現場で累計5,000万箱超、Serveは初期展開で人的介入約3分の1減を公表した。",
+                  "refs": [
+                    {
+                      "id": "clm-xiaomi-robotics-u1-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-stretch-50m-boxes-total",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-shared-space-model-intervention",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "研究の成功率と運用の成果は別物。能力の価値は介入・停止・復旧に必要な時間も含めて測る。",
+                  "refs": [
+                    {
+                      "id": "ins-20261202-generalization-to-operation",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "作業時間・距離で正規化した介入、復旧、安全指標を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-stretch-50m-boxes-weekly",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-shared-space-model-intervention",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-shared-space-model-speed",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "PR #24の編集原稿を入力として照合。選択的遡及観測であり、毎日の30探索枠全消化を意味しない。 Stretch、Serveの公式配信本文を確認。U1は版付き既存Claim・Figを利用。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "665d3c3ad4fd1a377e8eb19cb2f2814ba8345fa2",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-12-03",
+        "end": "2026-12-03"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-flexion-fuse",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "FUSE: A New Post-Training Paradigm for Robot Learning",
+          "type": "source",
+          "status": "verified",
+          "url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning",
+          "source_kind": "primary",
+          "published_on": "2026-12-03",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Flexion",
+          "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-sunday-memo-beta",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Bringing Intelligence Home",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.sunday.ai/blog/beta",
+          "source_kind": "primary",
+          "published_on": "2026-12-03",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Sunday Robotics",
+          "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-counterpoint-humanoid-q3-2026",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026",
+          "type": "source",
+          "status": "verified",
+          "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service?cat=top-stories",
+          "source_kind": "primary",
+          "published_on": "2026-12-03",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Counterpoint Research",
+          "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。 調査機関自身の市場推計。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-flexion-fuse-process",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "技能生産の統合工程",
+          "type": "claim",
+          "status": "verified",
+          "statement": "FlexionはFUSEで実環境の取り込み、変種生成、タスク定義、並列強化学習、実機転移、評価を一つの技能生産工程に統合したと説明した。",
+          "conditions": "企業の方式説明。全工程の完全自動化や全機体での適用を保証しない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-flexion-fuse",
+                "revision": 1
+              },
+              "locator": "The Unified Skill Engine",
+              "support": "工程の統合。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-flexion-fuse-experience",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "仮想経験の生成量",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Flexionは1日約300ロボット年相当のシミュレーション内練習を生成すると報告した。",
+          "conditions": "並列シミュレーションの経験時間を年で集計した企業指標。実機稼働年数ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-flexion-fuse",
+                "revision": 1
+              },
+              "locator": "Practice in, skills out",
+              "support": "仮想経験の時間換算。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-flexion-fuse-skills",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "技能生産の内訳",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Flexionは2026年に91件の技能を獲得したと報告し、その内訳を新規51件と別機体への移植40件とした。",
+          "conditions": "企業独自の技能獲得定義。91種類の別タスクと同じ意味ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-flexion-fuse",
+                "revision": 1
+              },
+              "locator": "Figure 6 and accompanying text",
+              "support": "91件の内訳。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-flexion-fuse-intervention",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "少数介入で獲得できた技能",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Flexionは3回以内の技術者介入で学習目標に達した技能の割合がQ1開始分6%、Q4開始分38%と報告した。",
+          "conditions": "企業内部の四半期別コホート比較。技能構成や難易度が同一とは限らない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-flexion-fuse",
+                "revision": 1
+              },
+              "locator": "Less engineering in every skill / Figure 7",
+              "support": "介入3回以内の割合。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-sunday-memo-beta-scope",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "家庭内ベータの範囲",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Sunday Roboticsは2026年秋から選定したベータ参加家庭の実際の住環境でMemoを利用していると12月3日に報告した。",
+          "conditions": "早期利用者のベータ。一般販売、全家庭での安全性・自律性、独立評価ではない。",
+          "claim_kind": "deployment",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-sunday-memo-beta",
+                "revision": 1
+              },
+              "locator": "opening paragraph and note 1",
+              "support": "選定家庭での利用。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-counterpoint-humanoid-q3-shipments",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "ヒューマノイド出荷の推計",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Counterpointは2026年Q3の世界ヒューマノイド出荷が1.6万台超、Q1〜Q3累計が3.8万台超と推計した。",
+          "conditions": "市場調査機関による出荷推計。設置・稼働・売上・安全性とは別。",
+          "claim_kind": "other",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-counterpoint-humanoid-q3-2026",
+                "revision": 1
+              },
+              "locator": "key findings",
+              "support": "Q3及び年初来累計。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-counterpoint-humanoid-q3-shares",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Q3出荷の推計シェア",
+          "type": "claim",
+          "status": "verified",
+          "statement": "同調査でQ3出荷シェアはAGIBOT 28.8%、Unitree 26.1%、UBTECH 19.8%、Booster Robotics 5.3%、Galbot 5.0%とされた。",
+          "conditions": "市場調査の対象期間・定義内の値。個別機体の技術力や売上シェアではない。",
+          "claim_kind": "other",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-counterpoint-humanoid-q3-2026",
+                "revision": 1
+              },
+              "locator": "key findings",
+              "support": "5社の推計出荷シェア。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-flexion",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Flexion",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Flexion",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "ロボット技能の強化学習・転移を開発する企業。",
+          "identity_uris": [
+            "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning"
+          ],
+          "categories": [
+            "robot-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-flexion-fuse",
+                "revision": 1
+              },
+              "locator": "introduction",
+              "support": "FUSEの発表主体。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-flexion-fuse",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "FUSE",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "FUSE",
+          "entity_type": "technology",
+          "aliases": [],
+          "definition": "Flexion Unified Skill Engine。仮想経験から技能を生産する統合事後学習工程。",
+          "identity_uris": [
+            "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning"
+          ],
+          "categories": [
+            "reinforcement-learning",
+            "simulation"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-flexion-fuse",
+                "revision": 1
+              },
+              "locator": "The Unified Skill Engine",
+              "support": "正式名称と工程。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-sunday-robotics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Sunday Robotics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Sunday Robotics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "家庭向けロボットMemoを開発する企業。",
+          "identity_uris": [
+            "https://www.sunday.ai/blog/beta"
+          ],
+          "categories": [
+            "home-robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-sunday-memo-beta",
+                "revision": 1
+              },
+              "locator": "opening",
+              "support": "家庭内ベータの発表主体。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-sunday-memo",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Memo",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Memo",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "Sunday Roboticsの家庭向けロボット。",
+          "identity_uris": [
+            "https://www.sunday.ai/blog/beta"
+          ],
+          "categories": [
+            "home-robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-sunday-memo-beta",
+                "revision": 1
+              },
+              "locator": "opening",
+              "support": "家庭内ベータの対象。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-counterpoint-research",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Counterpoint Research",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Counterpoint Research",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "技術市場の調査・推計を行う調査機関。",
+          "identity_uris": [
+            "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service?cat=top-stories"
+          ],
+          "categories": [
+            "market-research"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-counterpoint-humanoid-q3-2026",
+                "revision": 1
+              },
+              "locator": "research announcement",
+              "support": "調査の発表主体。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-flexion-fuse",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Flexion：技能生産工程FUSE",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-03:flexion-fuse",
+          "event_kind": "release",
+          "occurred_on": null,
+          "published_on": "2026-12-03",
+          "observed_on": "2026-12-13",
+          "summary": "シミュレーション事後学習工程と技能生産・技術者介入の指標を公表した。",
+          "claim_refs": [
+            {
+              "id": "clm-flexion-fuse-process",
+              "revision": 1
+            },
+            {
+              "id": "clm-flexion-fuse-experience",
+              "revision": 1
+            },
+            {
+              "id": "clm-flexion-fuse-skills",
+              "revision": 1
+            },
+            {
+              "id": "clm-flexion-fuse-intervention",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-flexion",
+              "revision": 1
+            },
+            {
+              "id": "ent-flexion-fuse",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-sunday-memo-beta",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Sunday：Memo家庭内ベータ",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-03:sunday-memo-beta",
+          "event_kind": "deployment",
+          "occurred_on": null,
+          "published_on": "2026-12-03",
+          "observed_on": "2026-12-13",
+          "summary": "秋からの選定家庭での利用を報告した。",
+          "claim_refs": [
+            {
+              "id": "clm-sunday-memo-beta-scope",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-sunday-robotics",
+              "revision": 1
+            },
+            {
+              "id": "ent-sunday-memo",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-counterpoint-humanoid-q3-2026",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Counterpoint：2026年Q3ヒューマノイド出荷推計",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-03:counterpoint-humanoid-q3-2026",
+          "event_kind": "announcement",
+          "occurred_on": null,
+          "published_on": "2026-12-03",
+          "observed_on": "2026-12-13",
+          "summary": "世界出荷台数と企業別シェアの推計を公表した。",
+          "claim_refs": [
+            {
+              "id": "clm-counterpoint-humanoid-q3-shipments",
+              "revision": 1
+            },
+            {
+              "id": "clm-counterpoint-humanoid-q3-shares",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-counterpoint-research",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261203-skill-production",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "モデル更新と技能生産を異なる工程として捉える",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "基盤モデルの表現力、技能を再現可能に生成・検証する工程、家庭での運用、供給台数は異なる状態変数である。技能の生産工程が反復可能になれば学習済み資産の再利用を測れるが、顧客環境で成立するかは別の評価が必要。",
+          "evidence_refs": [
+            {
+              "id": "clm-amazon-far-1-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-flexion-fuse-process",
+              "revision": 1
+            },
+            {
+              "id": "clm-flexion-fuse-experience",
+              "revision": 1
+            },
+            {
+              "id": "clm-flexion-fuse-skills",
+              "revision": 1
+            },
+            {
+              "id": "clm-flexion-fuse-intervention",
+              "revision": 1
+            },
+            {
+              "id": "clm-sunday-memo-beta-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-counterpoint-humanoid-q3-shipments",
+              "revision": 1
+            }
+          ],
+          "limitations": "技能数、仮想経験、出荷数は分母が異なる。収益性や家庭での一般化を推定しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261203-fuse-skill-breakdown",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "FUSEの技能獲得件数の内訳",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "quantitative",
+          "evidence_type": "measured",
+          "message": "91件には新規技能と別機体への移植が含まれる。",
+          "caption": "Flexionの2026年自己報告。移植を含む分類であり91種類の新規タスクではない。",
+          "refs": [
+            {
+              "id": "clm-flexion-fuse-skills",
+              "revision": 1
+            }
+          ],
+          "data": [
+            {
+              "label": "新規技能",
+              "value": 51
+            },
+            {
+              "label": "別機体への移植",
+              "value": 40
+            }
+          ],
+          "unit": "件",
+          "evaluation_conditions": "2026年12月3日公表時点。企業の定義。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261203-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "2026-12-03｜汎用モデルと技能生産工程を分けて設計する",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-12-03",
+            "end": "2026-12-03"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "既存のFAR-1はテキスト、画像、深度、セグメンテーション、ロボット行動を扱うany-to-any自己回帰モデルとして公表された。異種の表現を一つのモデルで扱う研究であり、未経験の機体や家庭での安全な実行が成立したという意味ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-amazon-far-1-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amazon-far-1-02",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "FlexionはFUSEとReflect v1.5を公表し、実環境の取り込みから変種生成、学習、実機転移、評価までを統合した技能生産工程を説明した。1日約300ロボット年の仮想練習を生成し、2026年に新規51件、別機体への移植40件の計91件を獲得したという。技術者介入が3回以内の技能割合はQ1開始分6%、Q4開始分38%と報告された。企業独自の定義とコホートに依存する値で、実世界の稼働時間や人時削減率ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-flexion-fuse-process",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-flexion-fuse-experience",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-flexion-fuse-skills",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-flexion-fuse-intervention",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Sunday Roboticsは選定した家庭にMemoを導入するベータを秋から実施したと報告した。一方Counterpoint Researchは2026年Q3の世界ヒューマノイド出荷を1.6万台超、年初来累計3.8万台超と推計し、AGIBOT、Unitree、UBTECHが上位とした。出荷は家庭での自律稼働実績を表すものではない。",
+                  "refs": [
+                    {
+                      "id": "clm-sunday-memo-beta-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-counterpoint-humanoid-q3-shipments",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-counterpoint-humanoid-q3-shares",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "FAR-1とFUSEの違いは、何を再利用可能にしようとしているかにある。前者は複数の情報形式を共通のモデルで処理する。後者は特定作業を実行できる状態まで到達する過程を再現可能にしようとする。後者では作業の目的、初期状態の生成、許容誤差、成功判定器、訓練環境、転移時の接続、評価結果が一つの技能の資産になる。次の類似技能がその資産を利用できれば、試行錯誤の一部を再実行せずに済む可能性がある。",
+                  "refs": [
+                    {
+                      "id": "clm-amazon-far-1-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-flexion-fuse-process",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261203-skill-production",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "技能生産を工場に見立てる場合、出力件数に加えて原料と不良率を測る必要がある。300ロボット年は仮想経験の投入量である。経験の分布が実環境と離れていれば、有効な経験の割合は低くなる。技術者の介入回数は工程の摩擦を示す可能性があるが、一回の介入時間や難易度が揃っていない。新規技能と移植を分離して、実機で必要となった再作業や検証工数を確認することが必要である。",
+                  "refs": [
+                    {
+                      "id": "clm-flexion-fuse-experience",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-flexion-fuse-skills",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-flexion-fuse-intervention",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261203-skill-production",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "家庭は作業対象だけでなく部屋の構造、物品配置、人の習慣が異なるため、試験時に想定しなかった状況を観測する場になる。選定家庭のベータは事業化の重要な検証段階だが、全家庭に対する適用範囲を保証しない。供給量の伸びと、設置後に役立つ技能の増加は別々に追うべきである。出荷から実稼働までに必要な設備、導入、学習、監督、復旧、保守の負担を記録して初めて技術と市場を接続できる。",
+                  "refs": [
+                    {
+                      "id": "clm-sunday-memo-beta-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-counterpoint-humanoid-q3-shipments",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-counterpoint-humanoid-q3-shares",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261203-skill-production",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "FUSEとMemoの企業発表および市場調査機関の推計を検索結果本文で照合し、FAR-1の既存Claimを利用した。実機の技能別分母、ベータ家庭数、出荷定義の詳細、独立検証は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "新規技能と移植を別に集計し、技能獲得までの人時・計算量、実機試験の失敗率、環境変更に要する再作業を測る。家庭ベータの適用範囲、実稼働率、出荷から利用開始までの時間を追跡する。",
+                  "refs": [
+                    {
+                      "id": "clm-flexion-fuse-skills",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-flexion-fuse-intervention",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sunday-memo-beta-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-counterpoint-humanoid-q3-shipments",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261203-fuse-skill-breakdown",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261203-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "2026-12-03｜60秒 Brief：技能を量産する工程",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-12-03",
+            "end": "2026-12-03"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "FlexionはFUSEで仮想経験を1日約300ロボット年生成し、今年の技能獲得91件（新規51、移植40）を報告。Memoは選定家庭でベータ。Q3世界出荷は調査機関推計で1.6万台超。",
+                  "refs": [
+                    {
+                      "id": "clm-flexion-fuse-experience",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-flexion-fuse-skills",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sunday-memo-beta-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-counterpoint-humanoid-q3-shipments",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "基盤モデルの能力、技能の獲得、家庭での適合、出荷を別工程として管理する。",
+                  "refs": [
+                    {
+                      "id": "ins-20261203-skill-production",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "技能あたりの人時と実機再作業、出荷後の稼働を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-flexion-fuse-intervention",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sunday-memo-beta-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-counterpoint-humanoid-q3-shipments",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "PR #24の編集原稿を入力として照合。選択的遡及観測であり、毎日の30探索枠全消化を意味しない。 FUSE公式記事、Sunday公式記事、Counterpointの発表本文を照合。FAR-1既存参照を保持。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "665d3c3ad4fd1a377e8eb19cb2f2814ba8345fa2",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-12-04",
+        "end": "2026-12-04"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-agibot-macao-hengqin",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "AGIBOT Signs Agreements with Macao and Hengqin Authorities",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43",
+          "source_kind": "primary",
+          "published_on": "2026-12-04",
+          "retrieved_on": "2026-12-13",
+          "publisher": "AGIBOT",
+          "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-hengqin-agibot-cooperation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Hengqin and Macao sign cooperation agreements with embodied AI leader AGIBOT",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.hengqin.gov.cn/macao_en/xwbb/content/post_3966133.html",
+          "source_kind": "primary",
+          "published_on": "2026-12-10",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Hengqin government",
+          "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。 後日公表資料。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-agibot-macao-hengqin-agreements",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "地域協力の締結",
+          "type": "claim",
+          "status": "verified",
+          "statement": "AGIBOTはマカオの経済科技発展局と横琴の産業発展局との協力文書締結を12月4日に公表した。",
+          "conditions": "覚書及び枠組み協定。確定発注・売上・稼働効果ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-agibot-macao-hengqin",
+                "revision": 1
+              },
+              "locator": "opening",
+              "support": "二つの協力文書。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-agibot-macao-local-operations",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "地域運用主体の設立計画",
+          "type": "claim",
+          "status": "verified",
+          "statement": "AGIBOTはマカオで展開、システム統合、用途開発、保守、アフターサービスを担う現地運用主体を設ける計画を説明した。",
+          "conditions": "企業計画。法人の稼働開始・契約実績は未確認。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-agibot-macao-hengqin",
+                "revision": 1
+              },
+              "locator": "Expanding AGIBOT's Presence",
+              "support": "現地運用主体の計画。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-agibot-hengqin-company-fleet",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "企業による施設稼働台数の説明",
+          "type": "claim",
+          "status": "verified",
+          "statement": "AGIBOTは12月4日付発表で横琴のChimelong Spaceship Parkについて約500台が稼働中と記載した。",
+          "conditions": "企業報告。対象範囲と稼働の定義は未確認。後日政府資料と単純統合しない。",
+          "claim_kind": "deployment",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-agibot-macao-hengqin",
+                "revision": 1
+              },
+              "locator": "Expanding AGIBOT's Presence",
+              "support": "約500台という企業報告。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-agibot-hengqin-government-fleet",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "政府による施設稼働台数の説明",
+          "type": "claim",
+          "status": "verified",
+          "statement": "横琴政府の12月10日付資料は同施設で300台超が稼働していると記載した。",
+          "conditions": "12月10日の後日資料。企業発表との対象範囲・時点・定義が一致するか未確認。",
+          "claim_kind": "deployment",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-hengqin-agibot-cooperation",
+                "revision": 1
+              },
+              "locator": "paragraph on Chimelong Spaceship Park",
+              "support": "300台超という政府報告。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-agibot-macao-hengqin-cooperation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "AGIBOT：マカオ・横琴の地域協力",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-04:agibot-macao-hengqin-cooperation",
+          "event_kind": "partnership",
+          "occurred_on": "2026-12-04",
+          "published_on": "2026-12-04",
+          "observed_on": "2026-12-13",
+          "summary": "地域のロボット利用、研究・事業開発に関する協力文書を締結。後日の政府資料も別条件の主張として参照する。",
+          "claim_refs": [
+            {
+              "id": "clm-agibot-macao-hengqin-agreements",
+              "revision": 1
+            },
+            {
+              "id": "clm-agibot-macao-local-operations",
+              "revision": 1
+            },
+            {
+              "id": "clm-agibot-hengqin-company-fleet",
+              "revision": 1
+            },
+            {
+              "id": "clm-agibot-hengqin-government-fleet",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-agibot",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261204-regional-deployment",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "機体の供給と地域運用資産を分ける",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "ロボットを持ち込むだけでは継続稼働は成立しない。用途開発、設備接続、監視、保守と復旧を提供する地域運用能力は機体の供給と別の資産になる。",
+          "evidence_refs": [
+            {
+              "id": "clm-agibot-macao-hengqin-agreements",
+              "revision": 1
+            },
+            {
+              "id": "clm-agibot-macao-local-operations",
+              "revision": 1
+            },
+            {
+              "id": "clm-agibot-hengqin-company-fleet",
+              "revision": 1
+            },
+            {
+              "id": "clm-agibot-hengqin-government-fleet",
+              "revision": 1
+            }
+          ],
+          "limitations": "覚書と計画から需要、利益、稼働効果を確定しない。異なる台数記載を統合しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261204-regional-deployment",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "地域で機体を運用するための工程",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "供給から継続運用までには統合・保守の工程が必要となる。",
+          "caption": "企業の運用主体設立計画に基づく概念図。実際の企業内組織・履行状況を示さない。",
+          "refs": [
+            {
+              "id": "clm-agibot-macao-local-operations",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "n0",
+              "label": "機体の供給",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "n1",
+              "label": "現地用途・接続",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "n2",
+              "label": "保守・運用",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "n3",
+              "label": "継続稼働の評価",
+              "column": 3,
+              "row": 0,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "n0",
+              "to": "n1",
+              "relation": "sequence",
+              "label": "工程"
+            },
+            {
+              "from": "n1",
+              "to": "n2",
+              "relation": "sequence",
+              "label": "工程"
+            },
+            {
+              "from": "n2",
+              "to": "n3",
+              "relation": "sequence",
+              "label": "工程"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261204-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "2026-12-04｜機体の供給から地域の導入・保守基盤へ",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-12-04",
+            "end": "2026-12-04"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "AGIBOTは12月4日にマカオと横琴の当局との協力文書締結を公表した。マカオではロボット展開、システム統合、用途開発、保守、アフターサービスを担当する現地運用主体を設ける計画を説明している。これらは協力の枠組みと計画であり、確定発注や生産性向上の実証ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-agibot-macao-hengqin-agreements",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-agibot-macao-local-operations",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "同社の資料はChimelong Spaceship Parkで約500台が稼働中と記述している。一方、12月10日に公表された横琴政府資料は300台超と記載する。後日公表であることを保持し、時点、対象施設、機種、稼働の定義を照合するまで単一値へ統合しない。",
+                  "refs": [
+                    {
+                      "id": "clm-agibot-hengqin-company-fleet",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-agibot-hengqin-government-fleet",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "機体が実際の施設で使われるまでには、施設の地図、作業の割当、複数機体の競合、人との動線、安全上の停止、充電と保守、障害からの復旧が必要になる。個別の施設条件を理解する現地の主体は、メーカーが機体を提供する工程とは異なる責任を担う。アプリケーションの適用範囲が増えるほど、機体の台数だけでなく、用途や設置条件の差を吸収できる運用資産が重要になる。",
+                  "refs": [
+                    {
+                      "id": "clm-agibot-macao-local-operations",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261204-regional-deployment",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "稼働台数の記載が一致しないことは、Physical AIの市場観測で状態の定義が重要であることを示す。出荷済み、設置済み、試験稼働、日常運用、同時稼働などの状態を区別し、対象施設と集計時点を確認する必要がある。供給規模は導入活動の存在を示し得るが、継続的な施設価値や利益の証拠ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-agibot-hengqin-company-fleet",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-agibot-hengqin-government-fleet",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261204-regional-deployment",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "12月4日の企業発表と12月10日の政府資料の本文抜粋を照合した。協定の全条文、施設ごとの稼働時間、保守契約、投資規模は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "現地運用主体の設立・サービス提供開始、対象機体、稼働時間、施設ごとの保守責任・障害対応・導入時の個別開発量を追跡する。台数記載の範囲と定義を別途確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-agibot-macao-local-operations",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-agibot-hengqin-company-fleet",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-agibot-hengqin-government-fleet",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261204-regional-deployment",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261204-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "2026-12-04｜60秒 Brief：地域の運用基盤",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-12-04",
+            "end": "2026-12-04"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "AGIBOTはマカオ・横琴と協力文書を締結し、地域の統合・保守主体を設ける計画を発表。施設稼働台数は企業の約500台と後日政府資料の300台超を区別する。",
+                  "refs": [
+                    {
+                      "id": "clm-agibot-macao-hengqin-agreements",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-agibot-macao-local-operations",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-agibot-hengqin-company-fleet",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-agibot-hengqin-government-fleet",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "供給から継続稼働へ移るには地域の導入・保守能力が必要となる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261204-regional-deployment",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "運用責任、台数の定義、実働時間を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-agibot-macao-local-operations",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-agibot-hengqin-company-fleet",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-agibot-hengqin-government-fleet",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "PR #24の編集原稿を入力として照合。選択的遡及観測であり、毎日の30探索枠全消化を意味しない。 AGIBOT公式及び横琴政府後日資料を照合。差のある台数は統合しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "665d3c3ad4fd1a377e8eb19cb2f2814ba8345fa2",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-12-05",
+        "end": "2026-12-05"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261205-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "2026-12-05｜観測範囲と根拠の不足：展示と継続稼働を区別する",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-12-05",
+            "end": "2026-12-05"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "観測範囲と根拠の不足",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "12月5日を対象に既存の12月研究原稿、ロボティクス・フィジカルAIの当日付研究・企業発表を再探索した。選択的検索で当日を新規の公表日・事象日と確認できる重要な一次資料を得られなかった。12月5日付の論文紹介は複数日の論文をまとめた二次資料であり、当日発表と同一視しない。12月10日付横琴政府資料は展示会の開催期間を12月3〜5日と記述するが、5日固有の新規契約や導入実績を示さない。次は企業・研究機関の事後発表、日付付き公式出展報告、論文初回投稿日、継続的な稼働条件を照合する。新規事象がないことを証明したわけではなく、全検索枠を消化していない。",
+                  "refs": []
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261205-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "2026-12-05｜60秒 Brief：根拠不足",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-12-05",
+            "end": "2026-12-05"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "観測範囲と根拠の不足",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "12月5日の研究・企業発表を選択的に再探索したが、当日固有の重要な一次根拠を確認できなかった。展示会期間や他の日の事象は再登録しない。事後の公式報告と論文初回投稿日を次に確認する。",
+                  "refs": []
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "PR #24の編集原稿を入力として照合。選択的遡及観測であり、毎日の30探索枠全消化を意味しない。 当日付の新規一次資料不足につき限定形式。二次的な論文紹介・展示会期間を新規イベントとしない。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "665d3c3ad4fd1a377e8eb19cb2f2814ba8345fa2",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-12-06",
+        "end": "2026-12-06"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-physics-aware-retargeting-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2612.09601",
+          "source_kind": "primary",
+          "published_on": "2026-12-06",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Huy Quang Dao and Le Chuong Nguyen",
+          "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。 arXiv初回投稿日12月6日。要旨の範囲。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-physics-aware-retargeting-method",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "実機に対応した参照動作と学習環境",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者は関節摩擦・自己衝突を含む対象ロボットモデルで参照動作を変換し、同じ物理効果を含むモデルでInstantTrackを用いて方策を学習する方式を報告した。",
+          "conditions": "研究方法。Unitree G1で評価。任意の機体に対する一般性は未確認。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-physics-aware-retargeting-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "参照動作と学習モデルを実機条件に対応。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-physics-aware-retargeting-collision",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "参照動作の自己貫通率",
+          "type": "claim",
+          "status": "verified",
+          "statement": "同研究で物理考慮型変換により自己貫通する参照フレームの割合が26.9%から0.5%に減ったと報告された。",
+          "conditions": "参照動作フレーム内の著者比較。実機の事故率ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-physics-aware-retargeting-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "自己貫通フレーム率の比較。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-physics-aware-retargeting-survival",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "外乱下のシミュレーション評価",
+          "type": "claim",
+          "status": "verified",
+          "statement": "独立ロボットモデルで外乱を含むsim-to-sim評価において、物理考慮型参照動作の方策は178/180、理想化モデルの参照動作を用いた方策は165/180の生存を報告した。",
+          "conditions": "同じ学習手順の著者評価。実機試験の成功率ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-physics-aware-retargeting-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "独立モデル・外乱下の180試行。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-physics-aware-retargeting-real",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "実機動作と学習時間",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者は1GPUで約15分学習した方策をUnitree G1に適用し、機上処理3.9ms/step、実機で7動作セグメントを実行したと報告した。",
+          "conditions": "著者の実験構成での学習時間・処理時間・動作例。商用稼働や安全認証ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-physics-aware-retargeting-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "15分、3.9ms/step、7セグメント。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-physics-aware-retargeting",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "物理考慮型リターゲティングと短時間動作学習",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-06:physics-aware-retargeting",
+          "event_kind": "research",
+          "occurred_on": null,
+          "published_on": "2026-12-06",
+          "observed_on": "2026-12-13",
+          "summary": "対象機体の物理条件に合わせた参照動作生成と学習・実機評価を報告した。",
+          "claim_refs": [
+            {
+              "id": "clm-physics-aware-retargeting-method",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-collision",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-survival",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-real",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-unitree",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261206-physical-consistency",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "データ変換の物理的妥当性を独立の品質指標にする",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "人間の姿勢を機体へ写す際、幾何的な見た目の一致と物理的な実行可能性を区別し、参照動作に含まれる実行不能な状態を学習前に減らすことが重要になる。",
+          "evidence_refs": [
+            {
+              "id": "clm-physics-aware-retargeting-method",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-collision",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-survival",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-real",
+              "revision": 1
+            }
+          ],
+          "limitations": "一つの機体と動作集合の著者評価に限定。衝突フレーム率を現場事故率と混同しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261206-retargeting-collision",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "参照フレームの自己貫通率",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "quantitative",
+          "evidence_type": "measured",
+          "message": "物理考慮型参照動作で自己貫通フレームが減少した。",
+          "caption": "同一研究内の参照動作の比較。実機安全性の測定ではない。",
+          "refs": [
+            {
+              "id": "clm-physics-aware-retargeting-collision",
+              "revision": 1
+            }
+          ],
+          "data": [
+            {
+              "label": "理想化モデル",
+              "value": 26.9
+            },
+            {
+              "label": "物理考慮型",
+              "value": 0.5
+            }
+          ],
+          "unit": "%",
+          "evaluation_conditions": "著者の対象ロボットモデルによる参照動作の自己貫通フレーム割合。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261206-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "2026-12-06｜人間動作を物理的に実行可能な参照動作へ変換する",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-12-06",
+            "end": "2026-12-06"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "12月6日初回投稿の研究は、人の動作を対象ロボットにリターゲティングする際、関節摩擦と自己衝突を考慮したモデルで参照動作を生成し、同様の物理効果を含む学習環境でInstantTrackを用いる方式を提案した。著者はUnitree G1で検証した。",
+                  "refs": [
+                    {
+                      "id": "clm-physics-aware-retargeting-method",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "自己貫通する参照フレーム率は理想化モデルの26.9%から物理考慮型の0.5%へ減った。外乱を含む独立シミュレーションモデルでの生存評価は178/180対165/180と報告された。自己貫通は参照動作上の指標、生存はシミュレーション試行の結果であり、両者は異なる分母を持つ。",
+                  "refs": [
+                    {
+                      "id": "clm-physics-aware-retargeting-collision",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-physics-aware-retargeting-survival",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "著者は1GPUで約15分学習した方策について、実機上の処理時間3.9ms/stepと7動作セグメントの実行を報告した。任意動作を安全に再現できることや、全用途で15分で学習できることは確認されていない。",
+                  "refs": [
+                    {
+                      "id": "clm-physics-aware-retargeting-real",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "リターゲティングは異なる身体の間で動作を移す変換工程である。人間の骨格をロボットの関節へ対応付けても、関節の可動域、摩擦、機体同士の干渉、重心と支持状態が異なる。見た目の整った参照姿勢でも実際のロボットが追従できなければ、学習器にとって達成不能な目標になる。動作を学習する前のデータ品質が方策の評価と不可分である。",
+                  "refs": [
+                    {
+                      "id": "clm-physics-aware-retargeting-method",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-physics-aware-retargeting-collision",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261206-physical-consistency",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "本研究の特徴は、参照動作の生成側と方策学習側の物理条件を実機に近づけることにある。これは単にシミュレーションを高精度化するという説明より具体的である。参照動作の妥当性、学習環境の物理モデル、転移後の制御処理を別工程として測れば、誤差が生じた箇所を切り分けられる可能性がある。学習時間の短縮は実験の反復を速め得るが、実機試験や評価条件の作成時間を自動的に短縮するとは限らない。",
+                  "refs": [
+                    {
+                      "id": "clm-physics-aware-retargeting-method",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-physics-aware-retargeting-survival",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-physics-aware-retargeting-real",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261206-physical-consistency",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "原論文のarXiv要旨を検索結果で確認した。独立再現・実機の全試行数・長時間の運用・異なる機体への移植は未確認。自己貫通の指標は安全認証ではない。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "機体差、動作の種類、接触・外乱・遅延条件を固定した比較を追加し、参照動作の自己貫通率、シミュレーション失敗率、実機追従誤差、停止・復旧を独立に記録する。学習時間に前処理・評価工数も加える。",
+                  "refs": [
+                    {
+                      "id": "clm-physics-aware-retargeting-method",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-physics-aware-retargeting-collision",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-physics-aware-retargeting-survival",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-physics-aware-retargeting-real",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261206-retargeting-collision",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261206-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "2026-12-06｜60秒 Brief：物理制約を学習前に反映",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-12-06",
+            "end": "2026-12-06"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "物理考慮型リターゲティング研究は参照フレームの自己貫通率26.9%→0.5%、外乱下シミュレーション178/180対165/180を報告。実機G1では7動作セグメントを実行した。",
+                  "refs": [
+                    {
+                      "id": "clm-physics-aware-retargeting-collision",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-physics-aware-retargeting-survival",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-physics-aware-retargeting-real",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "参照動作の物理的妥当性は学習環境と独立に検証すべき品質要素である。",
+                  "refs": [
+                    {
+                      "id": "ins-20261206-physical-consistency",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "未知動作・別機体・実機停止条件で再現性を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-physics-aware-retargeting-method",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-physics-aware-retargeting-survival",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-physics-aware-retargeting-real",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "PR #24の編集原稿を入力として照合。選択的遡及観測であり、毎日の30探索枠全消化を意味しない。 arXiv原論文要旨を照合し、要旨で確認できた条件に限定。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "665d3c3ad4fd1a377e8eb19cb2f2814ba8345fa2",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-12-07",
+        "end": "2026-12-07"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-kawasaki-home-leo-pilot",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "ヘルスケア分野向けソーシャルロボット「Home LEO」が介護施設で実証開始",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.khi.co.jp/pressrelease/detail/20261207_1.html",
+          "source_kind": "primary",
+          "published_on": "2026-12-07",
+          "retrieved_on": "2026-12-13",
+          "publisher": "川崎重工業",
+          "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-we-dream-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2612.10741",
+          "source_kind": "primary",
+          "published_on": "2026-12-07",
+          "retrieved_on": "2026-12-13",
+          "publisher": "WE-Dream authors",
+          "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。 arXiv初回投稿日12月7日、要旨範囲。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-kawasaki-home-leo-pilot-period",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "介護施設での実証開始",
+          "type": "claim",
+          "status": "verified",
+          "statement": "川崎重工は12月7日から11日まで神戸市の介護施設でHome LEOの実証を開始したと発表した。",
+          "conditions": "実証開始時点の発表。終了結果・工数削減効果は未確認。",
+          "claim_kind": "deployment",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kawasaki-home-leo-pilot",
+                "revision": 1
+              },
+              "locator": "本実証の概要",
+              "support": "実証期間と場所。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-kawasaki-home-leo-pilot-scope",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "実証の対象機能",
+          "type": "claim",
+          "status": "verified",
+          "statement": "実証は会話、移動への付き添い、生活記録を対象とし、職員・利用者の現場ニーズを収集する。",
+          "conditions": "発表された検証対象。介護の全面自動化や安全認証ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kawasaki-home-leo-pilot",
+                "revision": 1
+              },
+              "locator": "本実証の概要、実証目的",
+              "support": "会話、付き添い、生活記録。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-kawasaki-home-leo-market-plan",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "市場投入の目標",
+          "type": "claim",
+          "status": "verified",
+          "statement": "川崎重工は実証・改良を重ね、2028年度のHome LEO市場投入を目指すと説明した。",
+          "conditions": "会社の目標であり、発売日・確定販売・導入契約ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kawasaki-home-leo-pilot",
+                "revision": 1
+              },
+              "locator": "製品説明",
+              "support": "市場投入目標年度。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-we-dream-pretraining",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "人の動画による潜在行動事前学習",
+          "type": "claim",
+          "status": "verified",
+          "statement": "WE-Dreamの著者は16B世界行動モデルを最大1万時間の人の一人称動画から潜在行動事前学習すると報告した。",
+          "conditions": "著者研究。動画時間はロボット実機の自律稼働時間ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-we-dream-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "規模と事前学習方式。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-we-dream-benchmark",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "家庭タスクでの比較",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者はUnitree G1の9種類の長時間家庭タスクで、分布内・新規位置/物体/背景・未経験の技能組合せの各条件において最強外部比較方式を42.2、51.7、65.0ポイント上回る成功率差を報告した。",
+          "conditions": "論文著者の室内実機ベンチマーク。各条件のベースラインは同一とは限らず、絶対成功率ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-we-dream-paper",
+                "revision": 1
+              },
+              "locator": "Abstract, ID/L1/L2 benchmark",
+              "support": "3条件の比較差。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-we-dream-routing",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "行動のみの推論方式",
+          "type": "claim",
+          "status": "verified",
+          "statement": "WE-Dreamの著者はrouted attentionによって将来動画を生成せず行動のみを推論し、FP8量子化とリアルタイムチャンク処理でRTX 5090単体約260ms、同条件の共同推論方式比2.9倍の高速化、30Hz連続行動ストリームを報告した。",
+          "conditions": "著者の特定構成の推論評価。260msは制御周期30Hzの逆数と同じ指標ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-we-dream-paper",
+                "revision": 1
+              },
+              "locator": "Abstract, inference",
+              "support": "action-only推論の遅延、比較、出力頻度。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-home-leo",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "Home LEO",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Home LEO",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "川崎重工の高齢者生活支援用ソーシャルロボット。",
+          "identity_uris": [
+            "https://www.khi.co.jp/pressrelease/detail/20261207_1.html"
+          ],
+          "categories": [
+            "healthcare",
+            "service-robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kawasaki-home-leo-pilot",
+                "revision": 1
+              },
+              "locator": "製品説明",
+              "support": "名称・用途。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-we-dream",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "WE-Dream",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "WE-Dream",
+          "entity_type": "model",
+          "aliases": [],
+          "definition": "人の一人称動画から潜在行動を学習する16Bヒューマノイド世界行動モデル。",
+          "identity_uris": [
+            "https://arxiv.org/abs/2612.10741"
+          ],
+          "categories": [
+            "world-action-model",
+            "humanoid"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-we-dream-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "名称とモデル概要。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-kawasaki-home-leo-pilot",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "川崎重工：Home LEO介護施設実証",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-07:kawasaki-home-leo-pilot",
+          "event_kind": "deployment",
+          "occurred_on": "2026-12-07",
+          "published_on": "2026-12-07",
+          "observed_on": "2026-12-13",
+          "summary": "介護施設で機能確認・ニーズ収集の実証を開始すると公表した。",
+          "claim_refs": [
+            {
+              "id": "clm-kawasaki-home-leo-pilot-period",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-pilot-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-market-plan",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-kawasaki-heavy-industries",
+              "revision": 1
+            },
+            {
+              "id": "ent-home-leo",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-we-dream",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "WE-Dream：人の経験から全身行動を学ぶ世界行動モデル",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-07:we-dream",
+          "event_kind": "research",
+          "occurred_on": null,
+          "published_on": "2026-12-07",
+          "observed_on": "2026-12-13",
+          "summary": "潜在行動事前学習、行動推論、9家庭タスクの実機研究評価を報告した。",
+          "claim_refs": [
+            {
+              "id": "clm-we-dream-pretraining",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-benchmark",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-routing",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-we-dream",
+              "revision": 1
+            },
+            {
+              "id": "ent-unitree",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261207-validation-layers",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "物理AIの検証を世界表現・試験環境・業務の三層に分ける",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "モデルが状態・行動を表現する能力、機体・物理環境との接続を再現する試験基盤、現場で人と仕事を分担する運用は異なる検証層である。各層の合否を接続する設計が必要となる。",
+          "evidence_refs": [
+            {
+              "id": "clm-amd-robotec-acquisition-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-amd-robotec-acquisition-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-pretraining",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-benchmark",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-routing",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-pilot-period",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-pilot-scope",
+              "revision": 1
+            }
+          ],
+          "limitations": "各事例に直接の技術・取引関係があるとは主張しない。介護実証の効果は未確認。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261207-validation-layers",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "世界表現・試験・現場検証",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "モデル能力と実環境における業務の成立を別工程で検証する。",
+          "caption": "複数の公開事例を説明する概念図。実際の連携構成や因果関係を示さない。",
+          "refs": [
+            {
+              "id": "clm-we-dream-pretraining",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-benchmark",
+              "revision": 1
+            },
+            {
+              "id": "clm-amd-robotec-acquisition-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-pilot-period",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-pilot-scope",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "n0",
+              "label": "世界・行動の学習",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "n1",
+              "label": "仮想・機器接続試験",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "n2",
+              "label": "実機・業務の検証",
+              "column": 2,
+              "row": 0,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "n0",
+              "to": "n1",
+              "relation": "sequence",
+              "label": "工程"
+            },
+            {
+              "from": "n1",
+              "to": "n2",
+              "relation": "sequence",
+              "label": "工程"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261207-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "2026-12-07｜世界モデル・試験環境・介護実証を異なる検証層として捉える",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-12-07",
+            "end": "2026-12-07"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "AMDはRobotec.aiの買収を発表した。既存正本は、物理シミュレーション、デジタルツイン、Hardware-in-the-loop（実際の制御機器を試験環境に接続する方式）を統合する同社の技術を記録している。買収額や顧客の開発費削減実績は明らかでない。",
+                  "refs": [
+                    {
+                      "id": "clm-amd-robotec-acquisition-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amd-robotec-acquisition-02",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "WE-Dreamの研究は最大1万時間の一人称動画を用いる16B世界行動モデルを提示した。Unitree G1の9家庭タスクで分布内、新規の位置・物体・背景、未経験の技能組合せという条件を設け、各条件の最強外部比較方式をそれぞれ42.2、51.7、65.0ポイント上回る成功率差を報告した。絶対成功率ではなく条件ごとの差である。行動のみの推論は将来動画生成を省き、特定構成で約260msの遅延と30Hzの連続行動出力を報告した。",
+                  "refs": [
+                    {
+                      "id": "clm-we-dream-pretraining",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-we-dream-benchmark",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-we-dream-routing",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "川崎重工は12月7〜11日のHome LEO介護施設実証を開始したと発表した。会話、付き添い、生活記録の機能確認と職員・利用者のニーズ収集を行う。市場投入は2028年度を目指す計画であり、職員負担の削減量や安全性の評価結果は開始発表からは確定しない。",
+                  "refs": [
+                    {
+                      "id": "clm-kawasaki-home-leo-pilot-period",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kawasaki-home-leo-pilot-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kawasaki-home-leo-market-plan",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "世界行動モデルは世界の状態変化と行動を対応付ける学習を行う。WE-Dreamの潜在行動表現は、映像に明示的なロボット関節指令が含まれなくても、状態変化から行動に関連する表現を得ようとする研究である。人とロボットの身体差を越えて経験を利用するには、映像上の動きと機体が出せる制御指令をつなぐことが必要になる。仮想環境と実機で同じ行動が成立するとは限らないため、データ、機体差、接触条件の評価は分けて行う。",
+                  "refs": [
+                    {
+                      "id": "clm-we-dream-pretraining",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-we-dream-benchmark",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261207-validation-layers",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "行動推論の遅延と出力頻度も別の指標である。一回の推論で複数時点の行動を生成して連続実行する場合、出力周波数が高くても推論の時点から実行までに環境が変化することがある。モデル評価に加え、制御器との接続、センサーの時刻、遅延や外乱の試験が必要になる。Hardware-in-the-loopはこのような機器・試験条件の接続を検証する一つの手段であり、AMDの買収は試験環境側の資産に関する観測である。",
+                  "refs": [
+                    {
+                      "id": "clm-we-dream-routing",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amd-robotec-acquisition-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261207-validation-layers",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "介護現場ではタスクが成功したかだけでなく、利用者が望む支援であるか、職員が監督や記録の訂正に割く時間、停止後の対応、プライバシー、運用責任が重要になる。会話や生活記録の自動化によって職員が直接的ケアへ時間を振り向けられるかは、現場で測るべき仮説である。家庭タスクの研究成功率や計算速度を介護の費用削減や安全性へ直接外挿してはいけない。三つの事例はモデル、試験基盤、現場という検証層を考える材料であり、相互の製品連携を示すものではない。",
+                  "refs": [
+                    {
+                      "id": "clm-kawasaki-home-leo-pilot-period",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kawasaki-home-leo-pilot-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-we-dream-benchmark",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amd-robotec-acquisition-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261207-validation-layers",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "AMDは既存正本、WE-DreamはarXiv要旨、Home LEOは企業発表本文抜粋に依拠する。モデル比較の詳細分母・実験再現、施設実証の終了後の結果、実稼働の安全・負担指標は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "世界モデルは学習データの利用条件と実機条件ごとの成功率、試験基盤は遅延・外乱・機器接続と再現性、介護実証は職員の監督・訂正人時、利用者の受容、停止・復旧・記録精度を追う。各層の合否を別々に残す。",
+                  "refs": [
+                    {
+                      "id": "clm-we-dream-pretraining",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-we-dream-benchmark",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-we-dream-routing",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amd-robotec-acquisition-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kawasaki-home-leo-pilot-period",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kawasaki-home-leo-pilot-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261207-validation-layers",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261207-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:23:00+09:00",
+          "classification": "public",
+          "title": "2026-12-07｜60秒 Brief：モデル・試験環境・介護現場",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-12-07",
+            "end": "2026-12-07"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "AMDはRobotec.ai買収を公表。WE-Dreamは人の一人称動画による16B世界行動モデルを9家庭タスクで評価。川崎重工はHome LEOの介護施設実証を開始した。",
+                  "refs": [
+                    {
+                      "id": "clm-amd-robotec-acquisition-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-we-dream-pretraining",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-we-dream-benchmark",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kawasaki-home-leo-pilot-period",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "世界モデルの研究性能、物理試験の再現性、人の仕事の負担削減を別の検証層として扱う。",
+                  "refs": [
+                    {
+                      "id": "ins-20261207-validation-layers",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "モデルの実機条件、試験環境の遅延・外乱、介護実証の職員工数と安全指標を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-we-dream-routing",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-amd-robotec-acquisition-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kawasaki-home-leo-pilot-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "PR #24の編集原稿を入力として照合。選択的遡及観測であり、毎日の30探索枠全消化を意味しない。 AMD既存Claimを再利用。川崎重工公式本文とWE-Dream原論文要旨を照合。"
+    }
+  ],
+  "notes": "DEC-01。PR #26の12/1候補およびPR #24の再調査原稿を正式な日別packetへ変換。検索結果本文・arXiv要旨を再確認し、既存のAmazon、Xiaomi、FAR-1、AMDを再利用。12/5は根拠不足で限定形式。後日資料、事象日と公表日、著者・企業・市場推計、実績と計画を区別。30検索枠全消化、独立再現、承認、公開は未実施。"
+}

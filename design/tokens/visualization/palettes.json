@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "primitive_file": "design/tokens/primitives/color.json",
   "categorical": [
     {
@@ -125,5 +125,58 @@
     "白地の系列色は直接ラベル・形・線種を併用。淡色の文字はink。",
     "警告がある図ではroseを通常カテゴリに使わない。",
     "比較対象にレポート横断の一律固定色を与えない。"
+  ],
+  "atlas_entity_groups": [
+    {
+      "id": "actor",
+      "label": "企業・人物",
+      "types": [
+        "organization",
+        "person"
+      ],
+      "color": "slate",
+      "tint": "pale_slate"
+    },
+    {
+      "id": "concept",
+      "label": "技術・概念",
+      "types": [
+        "technology",
+        "concept"
+      ],
+      "color": "violet",
+      "tint": "pale_violet"
+    },
+    {
+      "id": "artifact",
+      "label": "モデル・製品",
+      "types": [
+        "model",
+        "product"
+      ],
+      "color": "blue",
+      "tint": "pale_blue"
+    },
+    {
+      "id": "resource",
+      "label": "データ・評価・規格",
+      "types": [
+        "dataset",
+        "benchmark",
+        "standard"
+      ],
+      "color": "ochre",
+      "tint": "pale_ochre"
+    },
+    {
+      "id": "application",
+      "label": "産業・用途",
+      "types": [
+        "industry",
+        "use-case"
+      ],
+      "color": "teal",
+      "tint": "pale_teal"
+    }
   ]
 }

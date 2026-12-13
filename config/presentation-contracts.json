@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "scope": "design-target-not-runtime-schema",
   "reader_dimensions": [
     "role",
@@ -86,54 +86,64 @@
     "today": {
       "group": "observe",
       "layout": "explorer",
-      "purpose": "編集面"
+      "purpose": "編集面",
+      "label": "概要"
     },
     "timeline": {
       "group": "observe",
       "layout": "explorer",
-      "purpose": "時系列"
+      "purpose": "時系列",
+      "label": "タイムライン"
     },
     "reports": {
       "group": "read",
       "layout": "explorer",
       "detail_layout": "reader",
-      "purpose": "書架・精読"
+      "purpose": "書架・精読",
+      "label": "レポート"
     },
     "lexicon": {
       "group": "explore",
       "layout": "explorer",
-      "purpose": "辞典"
+      "purpose": "辞典",
+      "label": "用語集"
     },
     "players": {
       "group": "explore",
       "layout": "explorer",
-      "purpose": "名鑑"
+      "purpose": "名鑑",
+      "label": "プレイヤー"
     },
     "atlas": {
       "group": "explore",
       "layout": "canvas",
-      "purpose": "関係探索"
+      "purpose": "関係探索",
+      "label": "知識アトラス"
     },
     "radar": {
       "group": "explore",
       "layout": "comparison",
-      "purpose": "観測分布"
+      "purpose": "観測分布",
+      "label": "観測分布"
     },
     "figures": {
       "group": "explore",
       "layout": "explorer",
-      "purpose": "図版目録"
+      "purpose": "図版目録",
+      "label": "図解ライブラリ"
     },
     "business": {
       "group": "act",
       "layout": "explorer",
       "detail_layout": "reader",
-      "purpose": "機会検討"
+      "purpose": "機会検討",
+      "label": "事業機会"
     },
     "evidence": {
       "group": "act",
       "layout": "explorer",
-      "purpose": "根拠台帳"
+      "purpose": "根拠台帳",
+      "label": "根拠資料"
     }
   },
   "figure_placement": {
@@ -152,5 +162,41 @@
     "時間は設計目安で実測値ではない。",
     "UI表示密度を変えても根拠・状態・注意を消さない。",
     "現行Schemaに存在しないPresentation Manifestを生成しない。"
+  ],
+  "navigation_groups": [
+    {
+      "id": "observe",
+      "label": "観測",
+      "views": [
+        "today",
+        "timeline"
+      ]
+    },
+    {
+      "id": "read",
+      "label": "読む",
+      "views": [
+        "reports"
+      ]
+    },
+    {
+      "id": "explore",
+      "label": "探索",
+      "views": [
+        "lexicon",
+        "players",
+        "atlas",
+        "radar",
+        "figures"
+      ]
+    },
+    {
+      "id": "act",
+      "label": "判断・行動",
+      "views": [
+        "business",
+        "evidence"
+      ]
+    }
   ]
 }

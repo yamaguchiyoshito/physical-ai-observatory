@@ -82,6 +82,40 @@ def main():
                 expect(page.locator('.figure-native').first).to_be_visible()
             page.get_by_role('button',name='← 一覧に戻る',exact=True).click()
             expect(page.locator('#content h1')).to_have_text('レポート')
+        if data['counts'].get('event', 0):
+            page.locator('#nav button[data-view="timeline"]').click()
+            expect(page.locator('.timeline-entry').first).to_be_visible()
+            page.get_by_label('時間軸', exact=True).select_option('observed')
+            expect(page.locator('.timeline-date small').first).to_have_text('観測日')
+            page.get_by_label('時間軸', exact=True).select_option('event')
+            page.get_by_label('並び順', exact=True).select_option('asc')
+        if any(r['id']=='ent-vla' and r['revision']==1 for r in data['records']):
+            page.locator('#nav button[data-view="lexicon"]').click()
+            page.get_by_label('用語・別名を検索').fill('ＶＬＡ')
+            page.get_by_role('button',name='Vision-Language-Action',exact=True).click()
+            page.get_by_role('button',name='関係図で探索').click()
+            expect(page.locator('.atlas-center h2')).to_have_text('Vision-Language-Action')
+            expect(page.get_by_label('中心語彙',exact=True)).to_have_value('ent-vla')
+            if page.locator('.atlas-neighbor button').count():
+                before = page.locator('.atlas-trail button').count()
+                page.locator('.atlas-neighbor button').first.click()
+                expect(page.locator('.atlas-trail button')).to_have_count(min(before + 1, 10))
+                page.locator('.atlas-trail button').nth(min(before + 1, 10) - 2).click()
+                expect(page.locator('.atlas-center h2')).to_have_text('Vision-Language-Action')
+                page.get_by_label('記録方向',exact=True).select_option('in')
+                assert page.locator('.atlas-lane').count() == 1
+        if any(r.get('entity_type') in ('organization','person') for r in data['records']):
+            page.locator('#nav button[data-view="players"]').click()
+            expect(page.locator('.player-entry').first).to_be_visible()
+        if any(r.get('figure_kind')=='quantitative' for r in data['records']):
+            page.locator('#nav button[data-view="figures"]').click()
+            page.get_by_label('図解の種類').select_option('quantitative')
+            page.locator('.figure-entry .explore-title').first.click()
+            expect(page.locator('#detail h2')).to_be_visible()
+            page.locator('#detail summary').filter(has_text='原寸表示').click()
+            expect(page.locator('#detail .figure-native')).to_be_visible()
+            page.locator('#detail summary').filter(has_text='数値・関係').click()
+            expect(page.locator('#detail .figure-data')).to_be_visible()
         for width in (320, 390, 768, 1024, 1440, 1920):
             mobile = browser.new_page(viewport={'width':width,'height':844})
             mobile.on('pageerror',lambda err:errors.append(str(err)))
@@ -102,6 +136,10 @@ def main():
                 r = products[0]
                 mobile.evaluate("(key)=>location.hash='#view=reports&record='+key",r['id']+'.v'+str(r['revision']))
                 expect(mobile.locator('.reader-article h1')).to_be_visible()
+                assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth')
+            for route in ('timeline','lexicon','players','atlas','figures'):
+                mobile.evaluate("(view)=>location.hash='#view='+view",route)
+                expect(mobile.locator('#nav button[data-view="'+route+'"]')).to_have_attribute('aria-current','page')
                 assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth')
             mobile.close()
         if args.approved_site:

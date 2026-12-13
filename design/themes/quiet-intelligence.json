@@ -2,7 +2,7 @@
   "id": "quiet-intelligence",
   "version": "1.0.0",
   "status": "approved-design-foundation",
-  "runtime_status": "reader-migrated",
+  "runtime_status": "exploration-migrated",
   "legacy_runtime_tokens": "design/tokens.json",
   "token_files": [
     "design/tokens/primitives/color.json",
@@ -34,7 +34,7 @@
     "experience_figure_palette": "active",
     "legacy_render": "compatibility",
     "reader": "active",
-    "exploration_layout": "pending",
+    "exploration_layout": "active",
     "decision_layout": "pending",
     "figure_geometry": "pending",
     "accessibility_review": "pending"

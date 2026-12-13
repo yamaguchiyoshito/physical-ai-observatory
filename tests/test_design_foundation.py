@@ -26,7 +26,8 @@ def contrast(a, b):
 def test_design_tokens_and_contrast():
     theme = load(THEME)
     assert theme["status"] == "approved-design-foundation"
-    assert theme["runtime_status"] == "reader-migrated"
+    assert theme["runtime_status"] == "exploration-migrated"
+    assert theme["runtime_coverage"]["exploration_layout"] == "active"
     assert theme["runtime_coverage"]["reader"] == "active"
     colors = load("design/tokens/primitives/color.json")["colors"]
     semantic = load("design/tokens/semantic/colors.json")

@@ -56,3 +56,10 @@ python -m scripts.check_experience_ui --site build/knowledge-experience --chromi
 - design/presentation/figure-placements.json は編集者が指定したexact Product/Figure revisionと節番号/見出しの配置契約。特集4本・6図を照合して配置。未指定Figは巻末へ、順序と根拠を維持する。新規ProductのSchemaは変えない。公開用HTMLへ未承認Productの配置情報を混入させない。
 - Figは拡大・数値/関係一覧・評価条件・根拠・保存を提供。SVG幾何そのものの全面改善は後続。
 - 参照ペインは非モーダル。記事は保持し、Esc/閉じるで戻る。モバイルは画面内ペインで詳細確認できる。公開・データ・定期実行・ホスティングを変更しない。
+
+## Exploration Experience
+- Timeline: 発生日（不明時は発表日）/発表日/観測日を切替。月・種別・局所検索・並び順。各Eventの3時点・関連Entity・Claim数を表示。遡及観測の集中を発生の集中と誤認させない。
+- Lexicon: 正式名・日本語名・別名・定義、名称索引・種類・カテゴリ・局所検索。定義を途中で切らない。Playersは企業・人物の名鑑で、最近の関連Eventと関係を入口にする。件数は能力・評価ではない。
+- Atlas: 既存center=<entity-id>は最新版を解決し、旧版からの探索はexact ID+revisionを保持。最新可視Relationの正確な端点で近傍を取得。中心が主体/対象/自己の関係一覧、関係型・方向の絞り込み。近傍マップは各方向4語彙を名称順で表示し、一覧は8件ずつを初期表示・残りを展開可能。探索履歴は当該閲覧セッション最大10件。矢印は記録主体→対象の向きであり、因果の向きや関係強度を推定しない。
+- Figure Library: 種別/根拠/局所検索、図版のmessage、参照レポート数、原寸・テキストの数値/関係・評価条件・SVG/PNG保存・版付き根拠。縮小サムネイルを精読画面として扱わない。
+- 共通app.jsに可視exact recordの関連索引を保持し、exploration.cssで固有の表示を分離する。外部通信・知識IR・承認境界・既存リンクは不変。Readerとの回帰、5ビュー×6幅のDOMスモークを検証。図版SVGの幾何そのもの、Decision、全面アクセシビリティは後続。

@@ -97,3 +97,7 @@ open build/knowledge-experience/index.html
 ## GitHub Pages（公開版）
 
 [Pages運用手順](docs/operations/github-pages.md)。`Publish Knowledge Experience` はmainの手動実行のみ。既定入力 `include_unapproved` で未承認を含む実データを「公開プレビュー・未承認を含む」と明示して配信する（状態は変更しない）。オフにすると承認済みの参照閉包のみ。架空デモは配信しない。初回のみ Settings → Pages の Source を GitHub Actions に設定してから実行する。
+
+## UI Design Rule
+
+[UI Design Guide（Fig付き）](docs/design-system/ui-design-guide.md) / [AI・実装用規範 UI-01〜30](rules/ui-design.md)。

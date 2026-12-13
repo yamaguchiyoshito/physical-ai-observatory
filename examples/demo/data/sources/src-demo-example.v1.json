@@ -1,0 +1,16 @@
+{
+  "classification": "demo",
+  "id": "src-demo-example",
+  "notes": "テスト専用の架空出典。アクセス不可。",
+  "published_on": "2026-12-01",
+  "publisher": "架空研究所",
+  "recorded_at": "2026-12-01T09:00:00+09:00",
+  "retrieved_on": "2026-12-01",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "架空の研究発表",
+  "type": "source",
+  "url": "https://example.invalid/physical-ai-demo"
+}

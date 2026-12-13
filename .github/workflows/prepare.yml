@@ -1,0 +1,64 @@
+name: Prepare AI production request
+on:
+  workflow_dispatch:
+    inputs:
+      period:
+        description: Pipeline
+        type: choice
+        required: true
+        options: [daily, weekly, monthly, backfill, policy-change, regenerate]
+      start:
+        description: Start (YYYY-MM-DD), optional for daily/weekly/monthly
+        required: false
+      end:
+        description: End (YYYY-MM-DD), optional for daily/weekly/monthly
+        required: false
+      as_of:
+        description: Knowledge cutoff (YYYY-MM-DD), optional for scheduled periods
+        required: false
+  schedule:
+    - cron: '0 0 * * *' # daily 09 JST
+    - cron: '0 7 * * 5' # weekly Friday 16 JST
+    - cron: '30 0 1 * *' # monthly first day 09:30 JST
+permissions:
+  contents: read
+jobs:
+  prepare:
+    if: github.event_name == 'workflow_dispatch' || vars.OBSERVATORY_SCHEDULE_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e .
+      - name: Resolve period and build request
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+          PERIOD: ${{ inputs.period }}
+          START: ${{ inputs.start }}
+          END: ${{ inputs.end }}
+          AS_OF: ${{ inputs.as_of }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT" = schedule ]; then
+            case "$CRON" in
+              '0 0 * * *') PERIOD=daily ;;
+              '0 7 * * 5') PERIOD=weekly ;;
+              '30 0 1 * *') PERIOD=monthly ;;
+              *) exit 1 ;;
+            esac
+          fi
+          if [ -n "$START$END$AS_OF" ]; then
+            [ -n "$START" ] && [ -n "$END" ] && [ -n "$AS_OF" ] || exit 1
+            python -m observatory prepare --period "$PERIOD" --start "$START" --end "$END" --as-of "$AS_OF" --out build/request
+          else
+            python -m scripts.prepare_scheduled --period "$PERIOD" --out build/request
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agent-request
+          path: build/request
+          retention-days: 7

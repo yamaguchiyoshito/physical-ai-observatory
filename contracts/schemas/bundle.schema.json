@@ -1,0 +1,2378 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^run-[a-f0-9]{20}$"
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 240
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^src-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "source"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "candidate",
+                  "verified",
+                  "disputed",
+                  "rejected"
+                ]
+              },
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://",
+                "maxLength": 2048
+              },
+              "source_kind": {
+                "type": "string",
+                "enum": [
+                  "primary",
+                  "secondary"
+                ]
+              },
+              "published_on": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "retrieved_on": {
+                "type": "string",
+                "format": "date"
+              },
+              "publisher": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "notes": {
+                "type": "string",
+                "maxLength": 16000
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "url",
+              "source_kind",
+              "published_on",
+              "retrieved_on",
+              "publisher"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^clm-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "claim"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "draft",
+                  "verified",
+                  "disputed",
+                  "retracted"
+                ]
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/evidence"
+                },
+                "maxItems": 100
+              },
+              "conditions": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "claim_kind": {
+                "type": "string",
+                "enum": [
+                  "research-result",
+                  "announcement",
+                  "plan",
+                  "deployment",
+                  "commercial-result",
+                  "policy",
+                  "other"
+                ]
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "statement",
+              "evidence",
+              "conditions",
+              "claim_kind"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^evt-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "event"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "candidate",
+                  "verified",
+                  "disputed",
+                  "corrected"
+                ]
+              },
+              "event_key": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "event_kind": {
+                "type": "string",
+                "enum": [
+                  "announcement",
+                  "release",
+                  "research",
+                  "funding",
+                  "partnership",
+                  "acquisition",
+                  "deployment",
+                  "policy",
+                  "correction",
+                  "other"
+                ]
+              },
+              "occurred_on": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "published_on": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "observed_on": {
+                "type": "string",
+                "format": "date"
+              },
+              "summary": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "claim_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "entity_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "event_key",
+              "event_kind",
+              "occurred_on",
+              "published_on",
+              "observed_on",
+              "summary",
+              "claim_refs",
+              "entity_refs"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^ent-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "entity"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "candidate",
+                  "verified",
+                  "established",
+                  "deprecated",
+                  "merged",
+                  "disputed",
+                  "rejected"
+                ]
+              },
+              "entity_type": {
+                "type": "string",
+                "enum": [
+                  "organization",
+                  "person",
+                  "technology",
+                  "concept",
+                  "model",
+                  "product",
+                  "dataset",
+                  "benchmark",
+                  "standard",
+                  "industry",
+                  "use-case"
+                ]
+              },
+              "canonical_name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "name_ja": {
+                "type": "string",
+                "maxLength": 240
+              },
+              "aliases": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240
+                },
+                "uniqueItems": true,
+                "maxItems": 100
+              },
+              "definition": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "identity_uris": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https?://",
+                  "maxLength": 2048
+                },
+                "uniqueItems": true,
+                "maxItems": 20
+              },
+              "categories": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240
+                },
+                "uniqueItems": true,
+                "maxItems": 40
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/evidence"
+                },
+                "maxItems": 100
+              },
+              "first_observed_on": {
+                "type": "string",
+                "format": "date"
+              },
+              "last_reviewed_on": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "merged_into": {
+                "$ref": "#/$defs/ref"
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "entity_type",
+              "canonical_name",
+              "aliases",
+              "definition",
+              "identity_uris",
+              "categories",
+              "evidence",
+              "first_observed_on",
+              "last_reviewed_on"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^rel-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "relation"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "candidate",
+                  "verified",
+                  "disputed",
+                  "deprecated"
+                ]
+              },
+              "subject": {
+                "$ref": "#/$defs/ref"
+              },
+              "object": {
+                "$ref": "#/$defs/ref"
+              },
+              "relation_type": {
+                "type": "string",
+                "enum": [
+                  "developed_by",
+                  "employed_by",
+                  "uses",
+                  "based_on",
+                  "evaluated_on",
+                  "competes_with",
+                  "partners_with",
+                  "invested_in",
+                  "acquired",
+                  "supersedes",
+                  "specializes",
+                  "applicable_to",
+                  "related_to"
+                ]
+              },
+              "effective_from": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "effective_until": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/evidence"
+                },
+                "maxItems": 100
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "subject",
+              "object",
+              "relation_type",
+              "effective_from",
+              "effective_until",
+              "evidence"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^can-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "candidate"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "candidate",
+                  "resolved",
+                  "rejected"
+                ]
+              },
+              "raw_term": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "proposed_type": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "context": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "possible_matches": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/evidence"
+                },
+                "maxItems": 100
+              },
+              "resolved_to": {
+                "$ref": "#/$defs/ref"
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "raw_term",
+              "proposed_type",
+              "context",
+              "possible_matches",
+              "evidence"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^ins-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "insight"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "draft",
+                  "reviewed",
+                  "superseded"
+                ]
+              },
+              "interpretation": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "limitations": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "interpretation",
+              "evidence_refs",
+              "limitations"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^hyp-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "hypothesis"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "proposed",
+                  "testing",
+                  "supported",
+                  "refuted",
+                  "dormant"
+                ]
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "support_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "counterevidence_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "test_plan": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "refutation_condition": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "statement",
+              "support_refs",
+              "counterevidence_refs",
+              "test_plan",
+              "refutation_condition"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^fig-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "figure"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "draft",
+                  "reviewed",
+                  "retired"
+                ]
+              },
+              "figure_kind": {
+                "type": "string",
+                "enum": [
+                  "architecture",
+                  "causal",
+                  "comparison",
+                  "timeline",
+                  "landscape",
+                  "quantitative"
+                ]
+              },
+              "evidence_type": {
+                "type": "string",
+                "enum": [
+                  "conceptual",
+                  "measured",
+                  "hypothetical"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "caption": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "nodes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9-]*$",
+                      "maxLength": 32
+                    },
+                    "label": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 44
+                    },
+                    "column": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 3
+                    },
+                    "row": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 3
+                    },
+                    "role": {
+                      "type": "string",
+                      "enum": [
+                        "observation",
+                        "knowledge",
+                        "insight",
+                        "hypothesis",
+                        "opportunity",
+                        "risk"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "label",
+                    "column",
+                    "row",
+                    "role"
+                  ],
+                  "additionalProperties": false
+                },
+                "maxItems": 12
+              },
+              "edges": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "from": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    "to": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    "relation": {
+                      "type": "string",
+                      "enum": [
+                        "information-flow",
+                        "command-flow",
+                        "physical-effect",
+                        "feedback",
+                        "dependency",
+                        "causal",
+                        "correlation",
+                        "sequence",
+                        "association",
+                        "comparison"
+                      ]
+                    },
+                    "label": {
+                      "type": "string",
+                      "maxLength": 24
+                    }
+                  },
+                  "required": [
+                    "from",
+                    "to",
+                    "relation",
+                    "label"
+                  ],
+                  "additionalProperties": false
+                },
+                "maxItems": 24
+              },
+              "data": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 32
+                    },
+                    "value": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1000000000000000.0
+                    }
+                  },
+                  "required": [
+                    "label",
+                    "value"
+                  ],
+                  "additionalProperties": false
+                },
+                "maxItems": 12
+              },
+              "unit": {
+                "type": "string",
+                "maxLength": 32
+              },
+              "evaluation_conditions": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "figure_kind",
+              "evidence_type",
+              "message",
+              "caption",
+              "refs"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^prd-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "product"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "draft",
+                  "approved",
+                  "withdrawn"
+                ]
+              },
+              "profile": {
+                "type": "string",
+                "enum": [
+                  "daily-standard",
+                  "brief",
+                  "academy",
+                  "research",
+                  "executive",
+                  "business",
+                  "champion",
+                  "governance",
+                  "partner",
+                  "decision"
+                ]
+              },
+              "period": {
+                "type": "object",
+                "properties": {
+                  "start": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "end": {
+                    "type": "string",
+                    "format": "date"
+                  }
+                },
+                "required": [
+                  "start",
+                  "end"
+                ],
+                "additionalProperties": false
+              },
+              "manifest_id": {
+                "type": "string",
+                "pattern": "^run-[a-f0-9]{20}$"
+              },
+              "model": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "sections": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "heading": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    "blocks": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "type": "string",
+                            "enum": [
+                              "fact",
+                              "analysis",
+                              "hypothesis",
+                              "action",
+                              "context"
+                            ]
+                          },
+                          "text": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 16000
+                          },
+                          "refs": {
+                            "type": "array",
+                            "items": {
+                              "$ref": "#/$defs/ref"
+                            },
+                            "uniqueItems": true,
+                            "maxItems": 500
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "text",
+                          "refs"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1,
+                      "maxItems": 100
+                    }
+                  },
+                  "required": [
+                    "heading",
+                    "blocks"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1,
+                "maxItems": 30
+              },
+              "figure_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "review_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "profile",
+              "period",
+              "manifest_id",
+              "model",
+              "sections",
+              "figure_refs"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^pol-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "policy"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "proposed",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "policy_kind": {
+                "type": "string",
+                "enum": [
+                  "strategy",
+                  "security",
+                  "evaluation",
+                  "priority",
+                  "publication",
+                  "other"
+                ]
+              },
+              "effective_from": {
+                "type": "string",
+                "format": "date"
+              },
+              "effective_until": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "owner_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "source_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "summary": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "focus_domains": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240
+                },
+                "uniqueItems": true
+              },
+              "constraints": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240
+                },
+                "uniqueItems": true
+              },
+              "approval_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "policy_kind",
+              "effective_from",
+              "effective_until",
+              "owner_ref",
+              "source_ref",
+              "summary",
+              "focus_domains",
+              "constraints"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^dem-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "demand"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "hypothesis",
+                  "confirmed",
+                  "closed"
+                ]
+              },
+              "problem": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "owner_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "observed_on": {
+                "type": "string",
+                "format": "date"
+              },
+              "confirmation_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "problem",
+              "owner_ref",
+              "evidence_refs",
+              "observed_on"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^cap-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "capability"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "candidate",
+                  "confirmed",
+                  "unavailable"
+                ]
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "holder_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "availability": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "constraints": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240
+                }
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "confirmation_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "description",
+              "holder_ref",
+              "availability",
+              "constraints",
+              "evidence_refs"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^opp-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "opportunity"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "hypothesis",
+                  "confirmed",
+                  "active",
+                  "dormant",
+                  "closed"
+                ]
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "phase": {
+                "type": "string",
+                "enum": [
+                  "long-term-research",
+                  "technology-exploration",
+                  "opportunity-formation",
+                  "validation",
+                  "initial-commercialization",
+                  "scaling",
+                  "handover",
+                  "dormant",
+                  "withdrawn"
+                ]
+              },
+              "demand_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "capability_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "missing_conditions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    "state": {
+                      "type": "string",
+                      "enum": [
+                        "unknown",
+                        "unmet",
+                        "met"
+                      ]
+                    },
+                    "refs": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/$defs/ref"
+                      },
+                      "uniqueItems": true,
+                      "maxItems": 500
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "state",
+                    "refs"
+                  ],
+                  "additionalProperties": false
+                },
+                "maxItems": 40
+              },
+              "exit_options": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "asset",
+                    "capability",
+                    "business"
+                  ]
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "next_action": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "owner_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "confirmation_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "statement",
+              "phase",
+              "demand_refs",
+              "capability_refs",
+              "evidence_refs",
+              "missing_conditions",
+              "exit_options",
+              "next_action"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^win-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "window"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "monitoring",
+                  "closed",
+                  "signal",
+                  "open",
+                  "captured",
+                  "dormant"
+                ]
+              },
+              "opportunity_ref": {
+                "$ref": "#/$defs/ref"
+              },
+              "conditions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    "state": {
+                      "type": "string",
+                      "enum": [
+                        "unknown",
+                        "unmet",
+                        "met"
+                      ]
+                    },
+                    "refs": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/$defs/ref"
+                      },
+                      "uniqueItems": true,
+                      "maxItems": 500
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "state",
+                    "refs"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1,
+                "maxItems": 40
+              },
+              "signals": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "observed_on": {
+                "type": "string",
+                "format": "date"
+              },
+              "expected_start": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "expected_end": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "next_action": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "confirmation_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "opportunity_ref",
+              "conditions",
+              "signals",
+              "observed_on",
+              "expected_start",
+              "expected_end",
+              "next_action"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^val-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "validation"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "proposed",
+                  "authorized",
+                  "running",
+                  "completed",
+                  "stopped"
+                ]
+              },
+              "opportunity_ref": {
+                "$ref": "#/$defs/ref"
+              },
+              "hypothesis_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "environment": {
+                "type": "string",
+                "enum": [
+                  "simulation",
+                  "research",
+                  "small-project",
+                  "large-project",
+                  "multi-division",
+                  "partner-led"
+                ]
+              },
+              "plan": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "baseline": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "criteria": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "result": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "authorization_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "opportunity_ref",
+              "hypothesis_refs",
+              "environment",
+              "plan",
+              "baseline",
+              "criteria"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^cvt-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "capital_conversion"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "expected",
+                  "agreed",
+                  "acquired",
+                  "realized",
+                  "revoked"
+                ]
+              },
+              "from_type": {
+                "type": "string",
+                "enum": [
+                  "financial",
+                  "relationship",
+                  "credibility",
+                  "knowledge",
+                  "technical",
+                  "human",
+                  "opportunity"
+                ]
+              },
+              "to_type": {
+                "type": "string",
+                "enum": [
+                  "financial",
+                  "relationship",
+                  "credibility",
+                  "knowledge",
+                  "technical",
+                  "human",
+                  "opportunity"
+                ]
+              },
+              "capital_stage": {
+                "type": "string",
+                "enum": [
+                  "startup",
+                  "sustaining"
+                ]
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "opportunity_ref": {
+                "$ref": "#/$defs/ref"
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "confirmation_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "from_type",
+              "to_type",
+              "capital_stage",
+              "description",
+              "opportunity_ref",
+              "evidence_refs"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^dec-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "decision"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "proposed",
+                  "approved",
+                  "rejected",
+                  "superseded"
+                ]
+              },
+              "subject_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "options": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240
+                },
+                "minItems": 1
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "decider_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "approval_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "effective_on": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "subject_refs",
+              "options",
+              "rationale",
+              "effective_on"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "1.0"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^fdb-[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "maxLength": 120
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "public",
+                  "internal",
+                  "restricted",
+                  "demo"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              },
+              "type": {
+                "const": "feedback"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "received",
+                  "reviewed",
+                  "closed"
+                ]
+              },
+              "subject_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true,
+                "maxItems": 500
+              },
+              "feedback_kind": {
+                "type": "string",
+                "enum": [
+                  "question",
+                  "correction",
+                  "reuse",
+                  "interest",
+                  "validation-result",
+                  "other"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16000
+              },
+              "received_on": {
+                "type": "string",
+                "format": "date"
+              },
+              "permission_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240
+              }
+            },
+            "required": [
+              "schema_version",
+              "id",
+              "revision",
+              "recorded_at",
+              "classification",
+              "title",
+              "type",
+              "status",
+              "subject_refs",
+              "feedback_kind",
+              "message",
+              "received_on",
+              "permission_ref"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "maxItems": 500
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 16000
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "model",
+    "records"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "ref": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)+$",
+          "maxLength": 120
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "id",
+        "revision"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/ref"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "support": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16000
+        }
+      },
+      "required": [
+        "source",
+        "locator",
+        "support"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

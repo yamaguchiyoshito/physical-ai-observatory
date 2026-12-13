@@ -1,0 +1,17 @@
+{
+  "id": "research",
+  "version": "1.0.0",
+  "literacy": "expert",
+  "role": "researcher",
+  "objective": "verify",
+  "time_minutes": 15,
+  "emphasize": [
+    "method",
+    "data",
+    "evaluation",
+    "limitations",
+    "question"
+  ],
+  "industry": "all",
+  "business_phase": "any"
+}

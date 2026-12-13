@@ -1,0 +1,17 @@
+{
+  "id": "business",
+  "version": "1.0.0",
+  "literacy": "intermediate",
+  "role": "decision-maker",
+  "objective": "act",
+  "time_minutes": 10,
+  "emphasize": [
+    "demand",
+    "value",
+    "evidence",
+    "window",
+    "next-validation"
+  ],
+  "industry": "all",
+  "business_phase": "any"
+}

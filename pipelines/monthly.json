@@ -1,0 +1,20 @@
+{
+  "id": "monthly",
+  "version": "1.0.0",
+  "steps": [
+    "lexicon-evolve",
+    "synthesize",
+    "bizdev-portfolio",
+    "figure",
+    "edit",
+    "review"
+  ],
+  "profiles": [
+    "academy",
+    "research",
+    "executive",
+    "business"
+  ],
+  "publication": "candidate-only",
+  "require_manifest": true
+}

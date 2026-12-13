@@ -1,0 +1,15 @@
+{
+  "id": "brief",
+  "version": "1.0.0",
+  "literacy": "mixed",
+  "role": "observer",
+  "objective": "awareness",
+  "time_minutes": 1,
+  "emphasize": [
+    "change",
+    "importance",
+    "evidence"
+  ],
+  "industry": "all",
+  "business_phase": "any"
+}

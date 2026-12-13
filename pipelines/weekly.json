@@ -1,0 +1,20 @@
+{
+  "id": "weekly",
+  "version": "1.0.0",
+  "steps": [
+    "lexicon-enrich",
+    "synthesize",
+    "figure",
+    "edit",
+    "bizdev-formation",
+    "review"
+  ],
+  "profiles": [
+    "brief",
+    "academy",
+    "research",
+    "business"
+  ],
+  "publication": "candidate-only",
+  "require_manifest": true
+}

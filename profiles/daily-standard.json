@@ -1,0 +1,17 @@
+{
+  "id": "daily-standard",
+  "version": "1.0.0",
+  "literacy": "intermediate",
+  "role": "observer",
+  "objective": "awareness",
+  "time_minutes": 8,
+  "emphasize": [
+    "change",
+    "mechanism",
+    "evidence",
+    "limits",
+    "next-watch"
+  ],
+  "industry": "all",
+  "business_phase": "any"
+}

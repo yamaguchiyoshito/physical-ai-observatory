@@ -1,0 +1,16 @@
+{
+  "id": "decision",
+  "version": "1.0.0",
+  "literacy": "mixed",
+  "role": "decision-maker",
+  "objective": "decide",
+  "time_minutes": 5,
+  "emphasize": [
+    "options",
+    "evidence",
+    "risk",
+    "requirements"
+  ],
+  "industry": "all",
+  "business_phase": "any"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "partner",
+  "version": "1.0.0",
+  "literacy": "intermediate",
+  "role": "partner",
+  "objective": "collaborate",
+  "time_minutes": 10,
+  "emphasize": [
+    "capabilities",
+    "mutual-value",
+    "constraints",
+    "questions"
+  ],
+  "industry": "all",
+  "business_phase": "any"
+}

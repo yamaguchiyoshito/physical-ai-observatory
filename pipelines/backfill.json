@@ -1,0 +1,20 @@
+{
+  "id": "backfill",
+  "version": "1.0.0",
+  "steps": [
+    "observe",
+    "verify",
+    "lexicon-discover",
+    "interpret",
+    "synthesize",
+    "figure",
+    "edit",
+    "review"
+  ],
+  "profiles": [
+    "research",
+    "daily-standard"
+  ],
+  "publication": "candidate-only",
+  "require_manifest": true
+}

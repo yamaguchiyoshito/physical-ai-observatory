@@ -1,0 +1,19 @@
+{
+  "id": "regenerate",
+  "version": "1.0.0",
+  "steps": [
+    "impact",
+    "figure",
+    "edit",
+    "review"
+  ],
+  "profiles": [
+    "brief",
+    "research",
+    "academy",
+    "executive",
+    "business"
+  ],
+  "publication": "candidate-only",
+  "require_manifest": true
+}

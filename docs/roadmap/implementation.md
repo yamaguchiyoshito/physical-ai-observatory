@@ -1,0 +1,23 @@
+# Implementation roadmap and acceptance
+
+事業ロードマップ: 最初に社内BizDevの技術探索、説明資料再利用、顧客課題との接続候補の品質を検証する。需要/接点/予算は実際の担当者の合意を得る。事業成果を作る前にCRMの置換をしない。
+
+プロダクトロードマップ: 日次Brief/標準版→語彙一覧→週次Academy/Research→月次Executive/Business→Dossier/Champion Kit。利用者と予算責任者、承認者の異なる評価を得る。
+
+プラットフォームロードマップ:
+| phase | deliverable | acceptance | 状態 |
+|---|---|---|---|
+| 0 | Architecture/ADR/Constitution/Rules/Profiles | 設計入口、責務境界、情報分類、版管理 | MVP配置 |
+| 1 | Record schema/CLI/CI/Figure IR | demoをvalidate/render、異常系test、no-op再投入 | MVP配置 |
+| 2 | GitHub/ChatGPT vertical slice | private repo、CI成功、1回の実データ調査からPR、出典の人レビュー | 要repo/疎通 |
+| 3 | Daily/weekly/monthly | manifestの周期別選択、3サイクルの実行、同一期間の再実行と訂正伝播 | 準備処理のみ |
+| 4 | 2026 backfill | 原文候補を再検証し、月別PR。出典不明は隔離 | 未実施 |
+| 5 | Living Lexicon evolution | 未知語の候補→解決、別名、関係、有効期間、探索候補の反映 | 契約・prompt・候補抽出のみ |
+| 6 | Organization Overlay | 承認済み環境、正本参照、方針変更時の影響試験、漏洩防止 | 契約のみ |
+| 7 | BizDev | Demand/Window/Opportunityを実際の担当者と評価、検証ポートフォリオ | 契約・設計のみ |
+| 8 | Distribution | 承認済み社内サイト/配信、feedback、権限 | 未実施 |
+
+各段階で事業、利用者価値、基盤のボトルネックを分離して評価する。次段階に進める条件を人が判定。収集の自動化より先に出典・品質・安全境界を成立させる。
+
+## 運用KPI
+検証済みClaimの根拠カバレッジ、訂正処理リードタイム、語彙候補の有用率、Fig再利用数、対象者の理解形成、実在する有効接点・検証機会、PoCによる不確実性低減、実現価値、持続資本・事業部自走。初期値は未測定。長期研究を短期売上で評価しない。

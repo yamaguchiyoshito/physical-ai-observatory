@@ -1,0 +1,18 @@
+{
+  "id": "policy-change",
+  "version": "1.0.0",
+  "steps": [
+    "policy-diff",
+    "impact",
+    "bizdev-portfolio",
+    "edit",
+    "review"
+  ],
+  "profiles": [
+    "executive",
+    "business",
+    "decision"
+  ],
+  "publication": "candidate-only",
+  "require_manifest": true
+}

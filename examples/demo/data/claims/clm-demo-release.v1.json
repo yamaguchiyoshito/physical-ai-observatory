@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "demo",
+  "conditions": "説明用のフィクション。実際の性能を示さない。",
+  "evidence": [
+    {
+      "locator": "架空の説明段落",
+      "source": {
+        "id": "src-demo-example",
+        "revision": 1
+      },
+      "support": "架空の操作モデルについての説明。"
+    }
+  ],
+  "id": "clm-demo-release",
+  "recorded_at": "2026-12-01T09:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "デモ用の架空モデルが発表されたという設定。",
+  "status": "verified",
+  "title": "架空モデルの発表",
+  "type": "claim"
+}

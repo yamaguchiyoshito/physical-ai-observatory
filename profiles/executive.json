@@ -1,0 +1,16 @@
+{
+  "id": "executive",
+  "version": "1.0.0",
+  "literacy": "mixed",
+  "role": "economic-buyer",
+  "objective": "decide",
+  "time_minutes": 10,
+  "emphasize": [
+    "alternatives",
+    "risks",
+    "resources",
+    "decision"
+  ],
+  "industry": "all",
+  "business_phase": "any"
+}

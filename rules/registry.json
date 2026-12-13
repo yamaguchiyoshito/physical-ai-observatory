@@ -1,0 +1,105 @@
+{
+  "version": "0.3.0",
+  "rules": [
+    {
+      "id": "security",
+      "version": "1.0.0",
+      "priority": 100,
+      "scope": [
+        "all"
+      ],
+      "severity": "mandatory",
+      "path": "rules/security.md"
+    },
+    {
+      "id": "research",
+      "version": "1.0.0",
+      "priority": 90,
+      "scope": [
+        "all"
+      ],
+      "severity": "mandatory",
+      "path": "rules/research.md"
+    },
+    {
+      "id": "constitution",
+      "version": "1.0.0",
+      "priority": 80,
+      "scope": [
+        "all"
+      ],
+      "severity": "mandatory",
+      "path": "constitution/constitution.md"
+    },
+    {
+      "id": "knowledge",
+      "version": "1.0.0",
+      "priority": 65,
+      "scope": [
+        "all"
+      ],
+      "severity": "mandatory",
+      "path": "rules/knowledge.md"
+    },
+    {
+      "id": "writing",
+      "version": "1.0.0",
+      "priority": 60,
+      "scope": [
+        "all"
+      ],
+      "severity": "recommended",
+      "path": "rules/writing.md"
+    },
+    {
+      "id": "editorial",
+      "version": "1.0.0",
+      "priority": 60,
+      "scope": [
+        "all"
+      ],
+      "severity": "recommended",
+      "path": "rules/editorial.md"
+    },
+    {
+      "id": "figure",
+      "version": "1.0.0",
+      "priority": 60,
+      "scope": [
+        "all"
+      ],
+      "severity": "recommended",
+      "path": "rules/figure.md"
+    },
+    {
+      "id": "brand",
+      "version": "1.0.0",
+      "priority": 55,
+      "scope": [
+        "all"
+      ],
+      "severity": "recommended",
+      "path": "rules/brand.md"
+    },
+    {
+      "id": "design",
+      "version": "1.0.0",
+      "priority": 55,
+      "scope": [
+        "all"
+      ],
+      "severity": "recommended",
+      "path": "rules/design.md"
+    },
+    {
+      "id": "distribution",
+      "version": "1.0.0",
+      "priority": 50,
+      "scope": [
+        "all"
+      ],
+      "severity": "recommended",
+      "path": "rules/distribution.md"
+    }
+  ]
+}

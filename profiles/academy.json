@@ -1,0 +1,16 @@
+{
+  "id": "academy",
+  "version": "1.0.0",
+  "literacy": "beginner",
+  "role": "end-user",
+  "objective": "understand",
+  "time_minutes": 8,
+  "emphasize": [
+    "definition",
+    "example",
+    "figure",
+    "glossary"
+  ],
+  "industry": "all",
+  "business_phase": "any"
+}

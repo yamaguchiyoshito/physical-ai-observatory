@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "Demo One"
+  ],
+  "canonical_name": "Demo-1",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "demo",
+  "definition": "検証データの参照関係を試すための架空モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "架空の説明段落",
+      "source": {
+        "id": "src-demo-example",
+        "revision": 1
+      },
+      "support": "架空の操作モデルについての説明。"
+    }
+  ],
+  "first_observed_on": "2026-12-01",
+  "id": "ent-demo-model",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-01",
+  "recorded_at": "2026-12-01T09:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "架空モデル Demo-1",
+  "type": "entity"
+}

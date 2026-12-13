@@ -1,0 +1,45 @@
+{
+  "classification": "demo",
+  "figure_refs": [
+    {
+      "id": "fig-demo-loop",
+      "revision": 1
+    }
+  ],
+  "id": "prd-demo-brief",
+  "manifest_id": "run-00000000000000000000",
+  "model": "synthetic-fixture",
+  "period": {
+    "end": "2026-12-01",
+    "start": "2026-12-01"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-01T09:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-demo-release",
+              "revision": 1
+            }
+          ],
+          "text": "これは架空のイベントに対する動作確認用の記述です。"
+        },
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "実ニュースではありません。"
+        }
+      ],
+      "heading": "観測"
+    }
+  ],
+  "status": "draft",
+  "title": "デモ：環境を認識し動作するAI",
+  "type": "product"
+}

@@ -1,0 +1,28 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-demo-release",
+      "revision": 1
+    }
+  ],
+  "classification": "demo",
+  "entity_refs": [
+    {
+      "id": "ent-demo-model",
+      "revision": 1
+    }
+  ],
+  "event_key": "demo-model-2026-12-01-release",
+  "event_kind": "release",
+  "id": "evt-demo-release",
+  "observed_on": "2026-12-01",
+  "occurred_on": "2026-12-01",
+  "published_on": "2026-12-01",
+  "recorded_at": "2026-12-01T09:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "架空の技術イベント。",
+  "title": "架空のモデル発表",
+  "type": "event"
+}

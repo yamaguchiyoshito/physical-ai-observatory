@@ -1,0 +1,19 @@
+{
+  "id": "daily",
+  "version": "1.0.0",
+  "steps": [
+    "observe",
+    "verify",
+    "lexicon-discover",
+    "interpret",
+    "figure",
+    "edit",
+    "review"
+  ],
+  "profiles": [
+    "daily-standard",
+    "brief"
+  ],
+  "publication": "candidate-only",
+  "require_manifest": true
+}

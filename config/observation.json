@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "timezone": "Asia/Tokyo",
+  "budget_percent": {
+    "established": 50,
+    "strategy": 30,
+    "exploration": 20
+  },
+  "domains": [
+    "embodied-intelligence",
+    "world-models",
+    "robotics",
+    "data-and-simulation",
+    "safety",
+    "edge-compute",
+    "industrial-adoption",
+    "market-and-policy"
+  ],
+  "schedule_enabled_default": false,
+  "context_limit": 200
+}

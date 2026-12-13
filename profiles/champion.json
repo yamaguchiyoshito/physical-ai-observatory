@@ -1,0 +1,16 @@
+{
+  "id": "champion",
+  "version": "1.0.0",
+  "literacy": "mixed",
+  "role": "champion",
+  "objective": "share",
+  "time_minutes": 5,
+  "emphasize": [
+    "explanation",
+    "figure",
+    "FAQ",
+    "application"
+  ],
+  "industry": "all",
+  "business_phase": "any"
+}

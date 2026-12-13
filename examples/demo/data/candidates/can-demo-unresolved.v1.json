@@ -1,0 +1,15 @@
+{
+  "classification": "demo",
+  "context": "説明用の未確認語彙",
+  "evidence": [],
+  "id": "can-demo-unresolved",
+  "possible_matches": [],
+  "proposed_type": "technology",
+  "raw_term": "Demo Control",
+  "recorded_at": "2026-12-01T09:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "candidate",
+  "title": "新規語彙候補",
+  "type": "candidate"
+}

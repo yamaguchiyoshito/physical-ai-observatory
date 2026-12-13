@@ -1,0 +1,16 @@
+{
+  "id": "governance",
+  "version": "1.0.0",
+  "literacy": "expert",
+  "role": "gatekeeper",
+  "objective": "review",
+  "time_minutes": 10,
+  "emphasize": [
+    "risk",
+    "responsibility",
+    "evidence",
+    "approval"
+  ],
+  "industry": "all",
+  "business_phase": "any"
+}

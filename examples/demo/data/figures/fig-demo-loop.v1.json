@@ -1,0 +1,63 @@
+{
+  "caption": "模式図。実在の研究・製品の構成を表さない。",
+  "classification": "demo",
+  "edges": [
+    {
+      "from": "observe",
+      "label": "入力",
+      "relation": "information-flow",
+      "to": "act"
+    },
+    {
+      "from": "act",
+      "label": "作用",
+      "relation": "physical-effect",
+      "to": "world"
+    },
+    {
+      "from": "world",
+      "label": "再観測",
+      "relation": "feedback",
+      "to": "observe"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-demo-loop",
+  "message": "観測・動作・環境変化の関係を表すデモ図。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "observe",
+      "label": "環境を観測",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "act",
+      "label": "動作を生成",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "world",
+      "label": "環境の変化",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-01T09:00:00+09:00",
+  "refs": [
+    {
+      "id": "clm-demo-release",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "観測から動作への閉ループ",
+  "type": "figure"
+}

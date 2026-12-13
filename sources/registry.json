@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "note": "以下は観測開始候補。公式URL/利用条件/取得可否の確認前は自動収集しない。",
+  "sources": [
+    {
+      "id": "nvidia",
+      "url": "https://developer.nvidia.com/blog/",
+      "status": "candidate",
+      "kind": "official",
+      "enabled": false
+    },
+    {
+      "id": "deepmind",
+      "url": "https://deepmind.google/discover/blog/",
+      "status": "candidate",
+      "kind": "official",
+      "enabled": false
+    },
+    {
+      "id": "physical-intelligence",
+      "url": "https://www.pi.website/",
+      "status": "candidate",
+      "kind": "official",
+      "enabled": false
+    },
+    {
+      "id": "arxiv",
+      "url": "https://arxiv.org/",
+      "status": "candidate",
+      "kind": "research",
+      "enabled": false
+    },
+    {
+      "id": "meti",
+      "url": "https://www.meti.go.jp/",
+      "status": "candidate",
+      "kind": "government",
+      "enabled": false
+    },
+    {
+      "id": "nedo",
+      "url": "https://www.nedo.go.jp/",
+      "status": "candidate",
+      "kind": "government",
+      "enabled": false
+    },
+    {
+      "id": "ifr",
+      "url": "https://ifr.org/",
+      "status": "candidate",
+      "kind": "industry",
+      "enabled": false
+    },
+    {
+      "id": "airoa",
+      "url": "https://airoa.org/",
+      "status": "candidate",
+      "kind": "official",
+      "enabled": false
+    }
+  ]
+}

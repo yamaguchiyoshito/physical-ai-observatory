@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "実証構想。モデル完成、運用中の自律性、効率改善率は未確認。",
+  "evidence": [
+    {
+      "locator": "共同実証の具体的な方式",
+      "source": {
+        "id": "src-tges-macnica-inspection",
+        "revision": 1
+      },
+      "support": "両社は3DレーザースキャンとNVIDIA Omniverseによる仮想環境の構築を想定し、現場データと仮想学習・検証、実機適用を反復する方式を示した。"
+    }
+  ],
+  "id": "clm-tges-macnica-inspection-loop",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "両社は3DレーザースキャンとNVIDIA Omniverseによる仮想環境の構築を想定し、現場データと仮想学習・検証、実機適用を反復する方式を示した。",
+  "status": "verified",
+  "title": "実設備の仮想環境化と実機検証",
+  "type": "claim"
+}

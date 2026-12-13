@@ -1,0 +1,80 @@
+{
+  "caption": "TGES・マクニカの構想。実装済み構成ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "scan",
+      "label": "環境データ",
+      "relation": "information-flow",
+      "to": "sim"
+    },
+    {
+      "from": "sim",
+      "label": "適用",
+      "relation": "sequence",
+      "to": "robot"
+    },
+    {
+      "from": "robot",
+      "label": "試験結果",
+      "relation": "feedback",
+      "to": "review"
+    },
+    {
+      "from": "review",
+      "label": "再検証",
+      "relation": "feedback",
+      "to": "sim"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261105-inspection-loop",
+  "message": "現場条件に基づいて基本動作を段階検証する。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "scan",
+      "label": "設備の計測",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "sim",
+      "label": "仮想環境の検証",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "robot",
+      "label": "実機の基本動作",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "review",
+      "label": "現場要件と評価",
+      "role": "knowledge",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "refs": [
+    {
+      "id": "clm-tges-macnica-inspection-loop",
+      "revision": 1
+    },
+    {
+      "id": "clm-tges-macnica-inspection-scope",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "設備点検の仮想・実機検証ループ",
+  "type": "figure"
+}

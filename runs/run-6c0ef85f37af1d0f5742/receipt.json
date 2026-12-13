@@ -1,0 +1,50 @@
+{
+  "accepted_at": "2026-12-13T18:44:12.754909+09:00",
+  "added": [
+    {
+      "id": "src-mujoco-v400-changelog",
+      "revision": 1
+    },
+    {
+      "id": "clm-mujoco-v400-speculative-contact",
+      "revision": 1
+    },
+    {
+      "id": "clm-mujoco-v400-plasticity",
+      "revision": 1
+    },
+    {
+      "id": "clm-mujoco-v400-python",
+      "revision": 1
+    },
+    {
+      "id": "ent-mujoco",
+      "revision": 1
+    },
+    {
+      "id": "evt-mujoco-v400",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261106-experience-and-physics",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261106-experience-physics",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261106-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261106-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "8aadad41f6fad789300ea3767a80db978e117ffabdafd2f69d159fb7e24cbc6a",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-6c0ef85f37af1d0f5742",
+  "warnings": []
+}

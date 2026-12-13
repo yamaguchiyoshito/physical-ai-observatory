@@ -1,0 +1,85 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261105-brief",
+  "manifest_id": "run-19873a5038af070716b4",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-05",
+    "start": "2026-11-05"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-panasonic-t-rex-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-lerobot-v070-interactive",
+              "revision": 1
+            },
+            {
+              "id": "clm-tges-macnica-inspection-agreement",
+              "revision": 1
+            },
+            {
+              "id": "clm-renesas-rzt2n-integration",
+              "revision": 1
+            }
+          ],
+          "text": "T-Rexは触覚による操作補正、LeRobot 0.7はデータ利用と実行時対話を拡張。TGES・マクニカは設備点検の共同実証、ルネサスは制御・通信・処理を統合するMPUを発表した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261105-control-boundaries",
+              "revision": 1
+            }
+          ],
+          "text": "学習、方策、制御、現場評価の責任を分けることで、開発から業務導入への条件を特定できる。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-lerobot-v070-interactive",
+              "revision": 1
+            },
+            {
+              "id": "clm-renesas-rzt2n-integration",
+              "revision": 1
+            },
+            {
+              "id": "clm-tges-macnica-inspection-scope",
+              "revision": 1
+            }
+          ],
+          "text": "通信遅延、制御周期、安全停止、点検の実証条件を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-05｜60秒 Brief：学習と現場制御の責任分界",
+  "type": "product"
+}

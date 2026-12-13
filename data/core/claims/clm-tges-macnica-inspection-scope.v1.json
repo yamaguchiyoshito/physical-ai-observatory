@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "計画と目標。点検人員の削減実績や安全性の保証ではない。",
+  "evidence": [
+    {
+      "locator": "取り組みの背景／今後の予定",
+      "source": {
+        "id": "src-tges-macnica-inspection",
+        "revision": 1
+      },
+      "support": "基本動作を起点に巡視、情報取得、設備操作へ検証を拡大し、人が異常判断や原因分析を担う運用を目指す。2030年頃の自律点検実現を目標とする。"
+    }
+  ],
+  "id": "clm-tges-macnica-inspection-scope",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "基本動作を起点に巡視、情報取得、設備操作へ検証を拡大し、人が異常判断や原因分析を担う運用を目指す。2030年頃の自律点検実現を目標とする。",
+  "status": "verified",
+  "title": "業務の段階的拡大",
+  "type": "claim"
+}

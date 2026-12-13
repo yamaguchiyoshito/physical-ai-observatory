@@ -1,0 +1,30 @@
+[
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-1-04",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張4"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-u1-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-u1-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-u1-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張3"
+  }
+]

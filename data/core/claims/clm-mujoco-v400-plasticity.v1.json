@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "物理モデルの機能追加。実材料との一致や較正精度は個別に検証する。",
+  "evidence": [
+    {
+      "locator": "Version 4.0.0 / elasto-plasticity",
+      "source": {
+        "id": "src-mujoco-v400-changelog",
+        "revision": 1
+      },
+      "support": "MuJoCo 4.0.0は関節・腱のばねや2D・3Dの変形要素に弾塑性を追加し、塑性変形状態を保持する。"
+    }
+  ],
+  "id": "clm-mujoco-v400-plasticity",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "MuJoCo 4.0.0は関節・腱のばねや2D・3Dの変形要素に弾塑性を追加し、塑性変形状態を保持する。",
+  "status": "verified",
+  "title": "弾塑性変形の状態表現",
+  "type": "claim"
+}

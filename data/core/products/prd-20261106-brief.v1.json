@@ -1,0 +1,81 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261106-brief",
+  "manifest_id": "run-6c0ef85f37af1d0f5742",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-06",
+    "start": "2026-11-06"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-airoa-0-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-airoa-0-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujoco-v400-speculative-contact",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujoco-v400-plasticity",
+              "revision": 1
+            }
+          ],
+          "text": "AIRoA-0は人の操作記録16,151時間から学習し、未学習環境10作業で平均78%を報告。MuJoCo 4.0.0は予測接触と弾塑性変形を追加した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261106-experience-and-physics",
+              "revision": 1
+            }
+          ],
+          "text": "経験の収集条件と仮想物理の条件は別々に管理し、実機への転移で評価する。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-airoa-0-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujoco-v400-python",
+              "revision": 1
+            }
+          ],
+          "text": "機体別の成功率と物理エンジン更新時の回帰評価を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-06｜60秒 Brief：経験データと物理シミュレーション",
+  "type": "product"
+}

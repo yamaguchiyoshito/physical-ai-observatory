@@ -62,6 +62,16 @@
     "title": "Mujin"
   },
   {
+    "aliases": [],
+    "canonical_name": "MuJoCo",
+    "entity_type": "technology",
+    "id": "ent-mujoco",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "MuJoCo"
+  },
+  {
     "aliases": [
       "マルチロボット協調制御"
     ],
@@ -362,6 +372,16 @@
     "title": "Project Genie"
   },
   {
+    "aliases": [],
+    "canonical_name": "Renesas Electronics",
+    "entity_type": "organization",
+    "id": "ent-renesas",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Renesas Electronics"
+  },
+  {
     "aliases": [
       "Ricoh"
     ],
@@ -499,6 +519,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "RZ/T2N",
+    "entity_type": "product",
+    "id": "ent-rzt2n",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RZ/T2N"
+  },
+  {
+    "aliases": [],
     "canonical_name": "ScanAR",
     "entity_type": "technology",
     "id": "ent-scanar",
@@ -610,38 +640,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Tactile feedback"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Telexistence",
-    "entity_type": "organization",
-    "id": "ent-telexistence",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Telexistence"
-  },
-  {
-    "aliases": [
-      "TUM",
-      "ミュンヘン工科大学"
-    ],
-    "canonical_name": "Technical University of Munich",
-    "entity_type": "organization",
-    "id": "ent-tum",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Technical University of Munich"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "TUM RoboGym",
-    "entity_type": "product",
-    "id": "ent-tum-robogym",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "TUM RoboGym"
   }
 ]

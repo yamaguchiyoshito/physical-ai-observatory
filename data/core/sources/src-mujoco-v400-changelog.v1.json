@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-mujoco-v400-changelog",
+  "notes": "公式バージョン別変更履歴の検索取得本文。11月6日リリースは公式GitHubリリース一覧とも一致。直接open失敗。",
+  "published_on": "2026-11-06",
+  "publisher": "MuJoCo project",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Changelog — MuJoCo 4.0.0",
+  "type": "source",
+  "url": "https://mujoco.readthedocs.io/en/4.0.0/changelog.html"
+}

@@ -1,0 +1,21 @@
+{
+  "base_commit": "8f01b4f50295c0bcd7dc69eec77738f3ec70f183",
+  "children": [
+    {
+      "day": "2026-11-05",
+      "packet_digest": "cac45b7adfdf6fe4759a0a860efd9fbf506d50209f30f9640840c6ec7454b3a0",
+      "packet_path": "intake/daily-backfill/2026-11-05/8f01b4f50295.json",
+      "run_id": "run-19873a5038af070716b4"
+    },
+    {
+      "day": "2026-11-06",
+      "packet_digest": "c21e4da3a4143440a1e944416063baea309a1053af08355c3357a45b9905d92d",
+      "packet_path": "intake/daily-backfill/2026-11-06/8f01b4f50295.json",
+      "run_id": "run-6c0ef85f37af1d0f5742"
+    }
+  ],
+  "packet_digest": "33fcbbd0db1a3b423cd3104c5e16b454bf53915d0bf12b2054e3e985a8cb333a",
+  "packet_path": "intake/daily-backfill-batch/2026-11-06/8f01b4f50295.json",
+  "publication": "not-published",
+  "schema_version": "1.0"
+}

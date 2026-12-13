@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "製品仕様。制御周期、消費電力、部品削減額は個別システムで評価する必要がある。",
+  "evidence": [
+    {
+      "locator": "発表の要点／冒頭",
+      "source": {
+        "id": "src-renesas-rzt2n",
+        "revision": 1
+      },
+      "support": "ルネサスは最大4軸のモータ制御、産業用Ethernet、Linuxアプリケーション処理を1チップに統合する64ビットMPU RZ/T2Nを発表した。"
+    }
+  ],
+  "id": "clm-renesas-rzt2n-integration",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "ルネサスは最大4軸のモータ制御、産業用Ethernet、Linuxアプリケーション処理を1チップに統合する64ビットMPU RZ/T2Nを発表した。",
+  "status": "verified",
+  "title": "モータ制御とアプリケーション処理の統合",
+  "type": "claim"
+}

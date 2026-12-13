@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-lerobot-v070",
+  "notes": "プロジェクトチームによる11月5日付記事の検索取得本文。直接open失敗。機能・規模は提供元の説明。",
+  "published_on": "2026-11-05",
+  "publisher": "LeRobot",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "LeRobot v0.7.0: From Terabytes to Prompting Robots",
+  "type": "source",
+  "url": "https://huggingface.co/blog/lerobot/lerobot-release-v070"
+}

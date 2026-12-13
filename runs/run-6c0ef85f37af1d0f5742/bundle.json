@@ -1,0 +1,499 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-12-13遡及調査。既存Claimと一次情報の検索取得本文を照合。直接openの失敗、独立再現・全探索枠未完了を明示。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-mujoco-v400-changelog",
+      "notes": "公式バージョン別変更履歴の検索取得本文。11月6日リリースは公式GitHubリリース一覧とも一致。直接open失敗。",
+      "published_on": "2026-11-06",
+      "publisher": "MuJoCo project",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Changelog — MuJoCo 4.0.0",
+      "type": "source",
+      "url": "https://mujoco.readthedocs.io/en/4.0.0/changelog.html"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "公式変更履歴の機能説明。すべての衝突の回避や実機安全性を保証しない。",
+      "evidence": [
+        {
+          "locator": "Version 4.0.0 / Significant new features / speculative contacts",
+          "source": {
+            "id": "src-mujoco-v400-changelog",
+            "revision": 1
+          },
+          "support": "MuJoCo 4.0.0は高速移動する凸形状が1ステップで薄い障害物を通過する問題への対策として、予測接触を選択可能にした。"
+        }
+      ],
+      "id": "clm-mujoco-v400-speculative-contact",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "MuJoCo 4.0.0は高速移動する凸形状が1ステップで薄い障害物を通過する問題への対策として、予測接触を選択可能にした。",
+      "status": "verified",
+      "title": "高速移動物体の接触表現",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "物理モデルの機能追加。実材料との一致や較正精度は個別に検証する。",
+      "evidence": [
+        {
+          "locator": "Version 4.0.0 / elasto-plasticity",
+          "source": {
+            "id": "src-mujoco-v400-changelog",
+            "revision": 1
+          },
+          "support": "MuJoCo 4.0.0は関節・腱のばねや2D・3Dの変形要素に弾塑性を追加し、塑性変形状態を保持する。"
+        }
+      ],
+      "id": "clm-mujoco-v400-plasticity",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "MuJoCo 4.0.0は関節・腱のばねや2D・3Dの変形要素に弾塑性を追加し、塑性変形状態を保持する。",
+      "status": "verified",
+      "title": "弾塑性変形の状態表現",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "公式変更履歴。既存プロジェクトの互換性や高速化を自動的に保証しない。",
+      "evidence": [
+        {
+          "locator": "Version 4.0.0 / Python distribution",
+          "source": {
+            "id": "src-mujoco-v400-changelog",
+            "revision": 1
+          },
+          "support": "MuJoCo 4.0.0は最小の実行系、Studio・描画系、両方を含む標準パッケージにPython配布を分けた。旧バージョンからの移行では再インストール等の注意が必要と記載した。"
+        }
+      ],
+      "id": "clm-mujoco-v400-python",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "MuJoCo 4.0.0は最小の実行系、Studio・描画系、両方を含む標準パッケージにPython配布を分けた。旧バージョンからの移行では再インストール等の注意が必要と記載した。",
+      "status": "verified",
+      "title": "Python配布構成の分割",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "MuJoCo",
+      "categories": [
+        "physics-simulation",
+        "robot-learning"
+      ],
+      "classification": "public",
+      "definition": "接触・運動・変形等を扱う物理シミュレーションエンジン。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "Version 4.0.0",
+          "source": {
+            "id": "src-mujoco-v400-changelog",
+            "revision": 1
+          },
+          "support": "MuJoCoの名称・技術領域を資料で確認。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-mujoco",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "MuJoCo",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-mujoco-v400-speculative-contact",
+          "revision": 1
+        },
+        {
+          "id": "clm-mujoco-v400-plasticity",
+          "revision": 1
+        },
+        {
+          "id": "clm-mujoco-v400-python",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-mujoco",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-06:mujoco-v400",
+      "event_kind": "release",
+      "id": "evt-mujoco-v400",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-06",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "予測接触、弾塑性変形、Python配布構成の変更を含むリリース。",
+      "title": "MuJoCo 4.0.0：接触・変形の表現と配布構成の更新",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-airoa-0",
+          "revision": 1
+        },
+        {
+          "id": "evt-mujoco-v400",
+          "revision": 1
+        },
+        {
+          "id": "evt-lerobot-v070",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261106-experience-and-physics",
+      "interpretation": "AIRoA-0は実世界の人の操作をロボット学習へ移すためのデータ・学習工程を扱い、MuJoCoの更新は仮想環境における接触・変形を扱う。前者が操作の経験分布、後者が物理条件の表現を変える。両者の変更来歴と実機再評価の必要性を分けて管理することが重要である。",
+      "limitations": "AIRoA-0がMuJoCo 4.0.0やLeRobot 0.7を使ったという主張ではない。各研究・製品の個別性能や統合を実証していない。",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "経験の獲得条件と仮想物理の忠実度を独立して評価する",
+      "type": "insight"
+    },
+    {
+      "caption": "当日の二事象を参照した概念図。既存製品の接続構成ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "human",
+          "label": "経験",
+          "relation": "association",
+          "to": "policy"
+        },
+        {
+          "from": "sim",
+          "label": "物理条件",
+          "relation": "association",
+          "to": "policy"
+        },
+        {
+          "from": "policy",
+          "label": "検証",
+          "relation": "sequence",
+          "to": "real"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261106-experience-physics",
+      "message": "人の操作データと仮想物理の条件を独立に管理し、実機評価で判断する。",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "human",
+          "label": "人の操作記録",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "sim",
+          "label": "仮想物理条件",
+          "role": "knowledge",
+          "row": 2
+        },
+        {
+          "column": 1,
+          "id": "policy",
+          "label": "学習・評価条件",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 2,
+          "id": "real",
+          "label": "実機での再評価",
+          "role": "observation",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "refs": [
+        {
+          "id": "ins-20261106-experience-and-physics",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "実世界の経験と仮想物理の評価境界",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202611-airoa-evaluation",
+          "revision": 1
+        },
+        {
+          "id": "fig-20261106-experience-physics",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261106-daily-standard",
+      "manifest_id": "run-6c0ef85f37af1d0f5742",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-06",
+        "start": "2026-11-06"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11月6日分の再調査では、既存のAIRoA-0の公開発表を再確認し、MuJoCo 4.0.0の公式変更履歴を追加した。論文発表の11月2日とモデル公開の11月6日は別の出来事である。11月5日のLeRobot更新は前日の新規事象として扱い、ここでは関連する技術構造を分析するためにのみ参照する。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-03",
+                  "revision": 1
+                }
+              ],
+              "text": "AIRoAは人が手持ち操作デバイスYUBIで記録した16,151時間のデータを事前学習に使うAIRoA-0を公開した。収集環境と異なる場所で実施した10種類の作業で平均78%の成功率、同じ事後学習データを使った4モデルの最高値は27%と報告した。部品の仕分け、タオル畳みなどの双腕作業や、保有する4種類のロボットでの動作を検証したという。これは提供元の評価であり、同一の条件を越えて成功率を一般化しない。また学習に使った時間はロボットの稼働時間ではなく、人による操作の記録である。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-mujoco-v400-speculative-contact",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v400-plasticity",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v400-python",
+                  "revision": 1
+                }
+              ],
+              "text": "MuJoCo 4.0.0は、速く動く凸形状の物体が1ステップで薄い障害物を通り抜ける問題に対する予測接触機能、ばねや変形要素の弾塑性モデルを追加した。塑性変形を状態として保持するため、荷重を除去しても元の形状に戻らない条件を表すことができる。さらにPython配布を最小実行系、Studio・描画系、標準パッケージに分けた。公式変更履歴には旧配布からの移行時の注意も記されている。接触機能を追加したことは、すべての衝突が仮想環境で正確に再現できることや、現場で安全に動けることを保証しない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-02",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261106-experience-and-physics",
+                  "revision": 1
+                }
+              ],
+              "text": "ロボットを使わず人の操作を記録できることは、学習経験の生産能力をロボットの保有台数から切り離す方向を示す。ただし操作を記録した身体と実行する機体は異なる。センサーの取り付け位置、把持可能な形状、関節の可動域、接触による物体の変形などが変わると、学習した行動をそのまま移すことが難しくなる。人の経験の時間数だけでなく、実行先の機体に移せる行動の割合、変換・追加学習に必要な工数、未知環境での失敗条件を独立に評価する必要がある。AIRoAの実験は、そのうち特定条件での実機評価を提供している。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-mujoco-v400-speculative-contact",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v400-plasticity",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v400-python",
+                  "revision": 1
+                }
+              ],
+              "text": "一方で仮想環境の役割は、学習経験を生産することだけではない。例えば高速で接近する物体への制御指令を試す際に、仮想の接触判定が薄い部品を通過させると、実機では衝突する条件を成功として扱う可能性がある。変形のモデルが異なれば、掴んだ物体が元の形へ戻るか否かという評価条件も変わる。物理エンジンの更新は学習した方策の改善とは別に、評価環境自体の変更である。バージョンを固定し、モデルや計算条件、物理定数、試験ケースを記録して変更の影響を再現する必要がある。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-lerobot-v070-streaming",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261106-experience-and-physics",
+                  "revision": 1
+                }
+              ],
+              "text": "前日のLeRobot更新は大規模データの利用を容易にする開発基盤の観測例となる。しかしデータの入手経路が変わることと、実機での転移性能が改善することは別の因果である。データ来歴、学習済み方策、仮想環境、実機試験を関連付けながらも独立に変更・検証できるようにすることで、失敗時にどの変数を調整すべきかを特定しやすくなる。これら三事象が実際に同じ開発環境で連携しているという主張ではない。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "AIRoAの自己報告とMuJoCoの公式変更履歴を根拠とする選択的調査。提供元の数値を独立再現していない。両者を使った共通の性能比較は行わない。直接openでの再取得が失敗したため、検索取得範囲を越える数値や条件は保留する。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v400-speculative-contact",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v400-python",
+                  "revision": 1
+                }
+              ],
+              "text": "AIRoAでは機体別・作業別の成功試行数と失敗の種類、事後学習の条件、データから動作への変換仕様を確認する。MuJoCoでは旧版・新版の同一モデルで接触イベント、軌道、計算時間を比較し、機能の移行手順と再現条件を記録する。実機で同じ試験を行い、仮想評価と実機評価の差がどの物理条件・観測条件に由来するかを分離する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-06｜人の操作経験と仮想物理を実機評価へつなぐ",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261106-brief",
+      "manifest_id": "run-6c0ef85f37af1d0f5742",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-06",
+        "start": "2026-11-06"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v400-speculative-contact",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v400-plasticity",
+                  "revision": 1
+                }
+              ],
+              "text": "AIRoA-0は人の操作記録16,151時間から学習し、未学習環境10作業で平均78%を報告。MuJoCo 4.0.0は予測接触と弾塑性変形を追加した。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261106-experience-and-physics",
+                  "revision": 1
+                }
+              ],
+              "text": "経験の収集条件と仮想物理の条件は別々に管理し、実機への転移で評価する。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v400-python",
+                  "revision": 1
+                }
+              ],
+              "text": "機体別の成功率と物理エンジン更新時の回帰評価を追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-06｜60秒 Brief：経験データと物理シミュレーション",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-6c0ef85f37af1d0f5742",
+  "schema_version": "1.0"
+}

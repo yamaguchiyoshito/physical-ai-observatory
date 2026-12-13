@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-lerobot-v070-streaming",
+      "revision": 1
+    },
+    {
+      "id": "clm-lerobot-v070-interactive",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-lerobot",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-05:lerobot-v070",
+  "event_kind": "release",
+  "id": "evt-lerobot-v070",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-05",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "学習データの直接利用、ロボット実行時の対話と遠隔推論を拡充した。",
+  "title": "LeRobot v0.7.0：学習データ・実行インターフェースの拡張",
+  "type": "event"
+}

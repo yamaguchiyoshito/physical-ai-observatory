@@ -242,6 +242,50 @@
     "title": "2026-11｜経験の転移・触覚・閉ループ行動"
   },
   {
+    "id": "prd-20261105-brief",
+    "period": {
+      "end": "2026-11-05",
+      "start": "2026-11-05"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-05｜60秒 Brief：学習と現場制御の責任分界"
+  },
+  {
+    "id": "prd-20261105-daily-standard",
+    "period": {
+      "end": "2026-11-05",
+      "start": "2026-11-05"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-05｜学習・触覚・組込み制御と現場検証をつなぐ"
+  },
+  {
+    "id": "prd-20261106-brief",
+    "period": {
+      "end": "2026-11-06",
+      "start": "2026-11-06"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-06｜60秒 Brief：経験データと物理シミュレーション"
+  },
+  {
+    "id": "prd-20261106-daily-standard",
+    "period": {
+      "end": "2026-11-06",
+      "start": "2026-11-06"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-06｜人の操作経験と仮想物理を実機評価へつなぐ"
+  },
+  {
     "id": "prd-20261119-brief",
     "period": {
       "end": "2026-11-19",

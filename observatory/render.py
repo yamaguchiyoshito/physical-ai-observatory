@@ -26,20 +26,28 @@ def text_lines(lines, x, y, *, size=15, color=None, anchor='start', weight='norm
     return f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}" font-weight="{weight}" fill="{color or COL["ink"]}">'+''.join(f'<tspan x="{x}" dy="{0 if i==0 else line}">{h(t)}</tspan>' for i,t in enumerate(lines))+'</text>'
 
 
-def render_figure(r):
+def render_figure(r, *, style=None):
+    # Standalone render retains its legacy palette; Experience supplies tokens.
+    ink = style["ink"] if style else COL["ink"]
+    edge = style["edge"] if style else "#52665e"
+    surface = style["surface"] if style else "white"
+    track = style["track"] if style else "#e7ede9"
+    series = style["bar"] if style else BRAND["secondary"]
+    font = style["font"] if style else FONT
+    roles = style["roles"] if style else SEM
     title=h(r['title']); msg=h(r['message'])
     fg=[]
     # SVG uses an explicit font family; no external images, scripts or fonts.
     if r['figure_kind']=='quantitative':
         width=760; height=92+len(r['data'])*52
         maxv=max(1,max(d['value'] for d in r['data']))
-        fg.append(text_lines([r['unit']],710,35,size=14,anchor='end'))
+        fg.append(text_lines([r['unit']],710,35,size=14,anchor='end',color=ink))
         for i,d in enumerate(r['data']):
             y=54+i*52; bar=350*d['value']/maxv
-            fg.append(text_lines(wrap(d['label'],18),20,y+15,size=13,line=15))
-            fg.append(f'<rect x="285" y="{y}" width="350" height="23" rx="3" fill="#e7ede9"/>')
-            fg.append(f'<rect x="285" y="{y}" width="{bar:.2f}" height="23" rx="3" fill="{BRAND["secondary"]}"/>')
-            fg.append(text_lines([f"{d['value']:,.4g}"],735,y+17,size=14,anchor='end',weight='bold'))
+            fg.append(text_lines(wrap(d['label'],18),20,y+15,size=13,line=15,color=ink))
+            fg.append(f'<rect x="285" y="{y}" width="350" height="23" rx="3" fill="{track}"/>')
+            fg.append(f'<rect x="285" y="{y}" width="{bar:.2f}" height="23" rx="3" fill="{series}"/>')
+            fg.append(text_lines([f"{d['value']:,.4g}"],735,y+17,size=14,anchor='end',weight='bold',color=ink))
     else:
         # Explicit layout cells are semantic coordinates, not hard-coded style.
         # Route edges first so the nodes cover line endpoints.
@@ -47,29 +55,32 @@ def render_figure(r):
         width=max(420,2*margin+(max(n['column'] for n in nodes))*dx+bw)
         height=2*margin+max(n['row'] for n in nodes)*dy+bh+16
         pos={n['id']:(margin+n['column']*dx+bw/2,margin+n['row']*dy+bh/2) for n in nodes}
-        fg.append('<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 z" fill="#52665e"/></marker></defs>')
+        fg.append(f'<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 z" fill="{edge}"/></marker></defs>')
         for ed in r.get('edges',[]):
             ax,ay=pos[ed['from']]; bx,by=pos[ed['to']]; vx,vy=bx-ax,by-ay
             scale=1/max(abs(vx)/(bw/2),abs(vy)/(bh/2))
             x1,y1=ax+vx*scale,ay+vy*scale; x2,y2=bx-vx*scale,by-vy*scale
             dash=' stroke-dasharray="5 4"' if ed['relation'] in {'feedback','correlation','association'} else ''
             arrow='' if ed['relation'] in {'correlation','association','comparison'} else ' marker-end="url(#arrow)"'
-            fg.append(f'<path d="M{x1:.1f} {y1:.1f} L{x2:.1f} {y2:.1f}" fill="none" stroke="#52665e" stroke-width="1.4"{dash}{arrow}/>')
+            fg.append(f'<path d="M{x1:.1f} {y1:.1f} L{x2:.1f} {y2:.1f}" fill="none" stroke="{edge}" stroke-width="1.4"{dash}{arrow}/>')
             label=ed['label'] or ed['relation']
             if label:
                 mx,my=(x1+x2)/2,(y1+y2)/2
                 # Use a real background, not paint-order, which PNG renderers may ignore.
                 lw=max(24,sum(10 if ord(c)>127 else 5.5 for c in label)+10)
-                fg.append(f'<rect x="{mx-lw/2:.1f}" y="{my-9:.1f}" width="{lw:.1f}" height="18" rx="3" fill="white"/>')
-                fg.append(f'<text x="{mx:.1f}" y="{my+4:.1f}" text-anchor="middle" font-size="10" fill="{COL["ink"]}">{h(label)}</text>')
+                fg.append(f'<rect x="{mx-lw/2:.1f}" y="{my-9:.1f}" width="{lw:.1f}" height="18" rx="3" fill="{surface}"/>')
+                fg.append(f'<text x="{mx:.1f}" y="{my+4:.1f}" text-anchor="middle" font-size="10" fill="{ink}">{h(label)}</text>')
         for n in nodes:
-            cx,cy=pos[n['id']]; c=SEM[n['role']]
-            fg.append(f'<rect x="{cx-bw/2}" y="{cy-bh/2}" width="{bw}" height="{bh}" rx="8" fill="{c}" fill-opacity="0.08" stroke="{c}" stroke-width="1.4"/>')
+            cx,cy=pos[n['id']]; c=roles[n['role']]
+            fill = style["tints"][n["role"]] if style else c
+            opacity = "1" if style else "0.08"
+            border = ' stroke-dasharray="5 4"' if style and n["role"] == "hypothesis" else ""
+            fg.append(f'<rect x="{cx-bw/2}" y="{cy-bh/2}" width="{bw}" height="{bh}" rx="8" fill="{fill}" fill-opacity="{opacity}" stroke="{c}" stroke-width="1.4"{border}/>')
             lines=wrap(n['label'],11)
-            fg.append(text_lines(lines,cx,cy-(len(lines)-1)*9+5,size=14,anchor='middle',weight='bold',line=18))
+            fg.append(text_lines(lines,cx,cy-(len(lines)-1)*9+5,size=14,anchor='middle',weight='bold',line=18,color=ink))
     return (f'<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{msg}" '
-            f'viewBox="0 0 {width} {height}" width="{width}" height="{height}" font-family="{FONT}">'
-            f'<title>{title}</title><desc>{msg}</desc><rect width="100%" height="100%" fill="white"/>'
+            f'viewBox="0 0 {width} {height}" width="{width}" height="{height}" font-family="{h(font)}">'
+            f'<title>{title}</title><desc>{msg}</desc><rect width="100%" height="100%" fill="{surface}"/>'
             +''.join(fg)+'</svg>')
 
 

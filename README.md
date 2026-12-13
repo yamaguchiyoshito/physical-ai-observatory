@@ -89,3 +89,7 @@ open build/knowledge-experience/index.html
 ```
 
 `--preview` は未承認の候補を含む私的閲覧専用。`--preview` なしは承認済みレポートと厳密な参照閉包のみ。出力先は新規または空のディレクトリを指定する。GitHub Actions の `knowledge-experience-private-preview` artifact は非公開リポジトリの権限内で閲覧し、Pagesへの公開は行わない。詳細: [Knowledge Experience設計](docs/architecture/knowledge-experience.md)。
+
+## Design System / Quiet Intelligence
+
+[設計規範](docs/design-system/README.md)を参照。Knowledge Experienceは共通トークンによる白・青・紫のシェル、4グループのナビ、最新観測と読者別入口、共通Fig配色へ移行。旧standalone rendererは互換用。精読と個別ビューの全面移行は後続。

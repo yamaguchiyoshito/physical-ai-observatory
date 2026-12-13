@@ -9,4 +9,4 @@ Physical AI Observatory. Observe the world. Reveal its structure. Enable action.
 - UIは静かに、知識は豊かに表現する（One Visual Language）。色を増やすこと自体を目的にしない。
 - 誇張・未来的装飾・煽り・格調高さの演出を避ける。情報が得られないことも正確に伝える。既存ブランドとの公式関係を示唆しない。ロゴは未確定。
 
-新規デザインの規範は `design/themes/quiet-intelligence.json`。現行v0.7の描画は移行PRまで互換維持する。
+新規デザインの規範は `design/themes/quiet-intelligence.json`。Knowledge ExperienceのシェルとFigの配色へ適用。旧standalone rendererは互換維持する。

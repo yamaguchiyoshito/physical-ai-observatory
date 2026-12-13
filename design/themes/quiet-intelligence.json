@@ -2,7 +2,7 @@
   "id": "quiet-intelligence",
   "version": "1.0.0",
   "status": "approved-design-foundation",
-  "runtime_status": "pending-migration",
+  "runtime_status": "shell-migrated",
   "legacy_runtime_tokens": "design/tokens.json",
   "token_files": [
     "design/tokens/primitives/color.json",
@@ -28,5 +28,15 @@
     "UIは静かに、知識は豊かに表現する",
     "UIとFigは同一のprimitiveと視覚文法を共有する",
     "公開境界・知識IR・版を変えない"
-  ]
+  ],
+  "runtime_coverage": {
+    "experience_shell": "active",
+    "experience_figure_palette": "active",
+    "legacy_render": "compatibility",
+    "reader": "pending",
+    "exploration_layout": "pending",
+    "decision_layout": "pending",
+    "figure_geometry": "pending",
+    "accessibility_review": "pending"
+  }
 }

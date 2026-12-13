@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者の方式。計算費用、汎用性、実機評価の全条件は未確認。",
+  "evidence": [
+    {
+      "locator": "Abstract / TRACE",
+      "source": {
+        "id": "src-tutor-ti01",
+        "revision": 1
+      },
+      "support": "TRACEは仮想環境で方策を強化学習しTI-0.1へ蒸留、実機のSonnyで評価し結果を環境の再構成へ戻す。"
+    }
+  ],
+  "id": "clm-tutor-trace-closed-loop",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "TRACEは仮想環境で方策を強化学習しTI-0.1へ蒸留、実機のSonnyで評価し結果を環境の再構成へ戻す。",
+  "status": "verified",
+  "title": "学習・実機検証の反復",
+  "type": "claim"
+}

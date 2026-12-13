@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Ropedia Xperience 2",
+  "categories": [
+    "robot-learning"
+  ],
+  "classification": "public",
+  "definition": "3D環境と人の作業記録を組み合わせるデータ資産。",
+  "entity_type": "dataset",
+  "evidence": [
+    {
+      "locator": "発表概要・要旨",
+      "source": {
+        "id": "src-ropedia-xperience-2",
+        "revision": 1
+      },
+      "support": "3D環境と人の作業記録を組み合わせるデータ資産。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-ropedia-xperience-2",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Ropedia Xperience 2",
+  "type": "entity"
+}

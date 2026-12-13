@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "受注・提供予定。出荷・稼働ではない。",
+  "evidence": [
+    {
+      "locator": "要点",
+      "source": {
+        "id": "src-franka-fr3-duo-gemini",
+        "revision": 1
+      },
+      "support": "FrankaはMobile FR3 Duoの受注開始と2027年半ばの提供予定を示した。"
+    }
+  ],
+  "id": "clm-franka-mobile-fr3-duo-plan",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FrankaはMobile FR3 Duoの受注開始と2027年半ばの提供予定を示した。",
+  "status": "verified",
+  "title": "移動型機体の提供予定",
+  "type": "claim"
+}

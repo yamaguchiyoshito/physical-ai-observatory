@@ -1,0 +1,46 @@
+{
+  "accepted_at": "2026-12-13T18:51:35.170280+09:00",
+  "added": [
+    {
+      "id": "src-path-robotics-series-e",
+      "revision": 1
+    },
+    {
+      "id": "clm-path-robotics-series-e",
+      "revision": 1
+    },
+    {
+      "id": "clm-path-robotics-arr",
+      "revision": 1
+    },
+    {
+      "id": "ent-path-robotics",
+      "revision": 1
+    },
+    {
+      "id": "evt-path-robotics-series-e",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261110-poc-to-operations",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261110-adoption-gates",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261110-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261110-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "a1a0d8957f4bca69ac96972e83f7c0cf26cc999dab5bec8a936963dcc60e5a4e",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-cc7491065229a65dadad",
+  "warnings": []
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "対象業務の検討。省力化・安全性の実証ではない。",
+  "evidence": [
+    {
+      "locator": "今後の展開",
+      "source": {
+        "id": "src-sompo-ntt-care-20261112",
+        "revision": 1
+      },
+      "support": "両社は清掃・洗濯・配膳や片付け・搬送等の間接業務を初期対象として検討する方針を示した。"
+    }
+  ],
+  "id": "clm-sompo-ntt-care-scope",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "両社は清掃・洗濯・配膳や片付け・搬送等の間接業務を初期対象として検討する方針を示した。",
+  "status": "verified",
+  "title": "間接業務を起点とする検討",
+  "type": "claim"
+}

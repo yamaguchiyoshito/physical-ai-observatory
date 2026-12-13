@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "本文11/12、掲載11/18。全作業の対応・成功率は未確認。",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-franka-fr3-duo-gemini",
+        "revision": 1
+      },
+      "support": "FrankaはFR3 DuoがGemini Robotics 2.5の主要学習機体の一つで、多くの方策が追加学習なしで動くと説明した。"
+    }
+  ],
+  "id": "clm-franka-fr3-duo-native",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FrankaはFR3 DuoがGemini Robotics 2.5の主要学習機体の一つで、多くの方策が追加学習なしで動くと説明した。",
+  "status": "verified",
+  "title": "学習機体との適合",
+  "type": "claim"
+}

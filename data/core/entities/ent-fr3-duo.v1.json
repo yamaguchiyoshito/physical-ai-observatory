@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "FR3 Duo",
+  "categories": [
+    "manipulation"
+  ],
+  "classification": "public",
+  "definition": "Frankaの双腕ロボット。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "発表概要・要旨",
+      "source": {
+        "id": "src-franka-fr3-duo-gemini",
+        "revision": 1
+      },
+      "support": "Frankaの双腕ロボット。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-fr3-duo",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "FR3 Duo",
+  "type": "entity"
+}

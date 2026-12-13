@@ -1,0 +1,33 @@
+{
+  "base_commit": "f66a2df9be1acea4fdfc27c379989318a1a80b81",
+  "children": [
+    {
+      "day": "2026-11-09",
+      "packet_digest": "2a66685d20636b43b63c1956ae255208b8acba5c491fc506e19e56131c0a077a",
+      "packet_path": "intake/daily-backfill/2026-11-09/f66a2df9be1a.json",
+      "run_id": "run-85ba7a7b6f401f7f0fbe"
+    },
+    {
+      "day": "2026-11-10",
+      "packet_digest": "4a0f615e8a803a50446b8e538a5994459634115fc4a391344687d3fceb577e91",
+      "packet_path": "intake/daily-backfill/2026-11-10/f66a2df9be1a.json",
+      "run_id": "run-cc7491065229a65dadad"
+    },
+    {
+      "day": "2026-11-11",
+      "packet_digest": "e96ccbfd11d1de29b0f9b9f430d4d9d4f158a9159976b1ad541dfaad2ec5517a",
+      "packet_path": "intake/daily-backfill/2026-11-11/f66a2df9be1a.json",
+      "run_id": "run-87c41799b49df2476ddf"
+    },
+    {
+      "day": "2026-11-12",
+      "packet_digest": "c1bc86903094a0dc687895fd93dba16a49fcbdff97266111ce9487195fa129a0",
+      "packet_path": "intake/daily-backfill/2026-11-12/f66a2df9be1a.json",
+      "run_id": "run-3e1b3f244859c1ff89a9"
+    }
+  ],
+  "packet_digest": "cb1e5771982170452bd5201c03bee57d10e5d8f63f396d298bfb7f41d773038a",
+  "packet_path": "intake/daily-backfill-batch/2026-11-12/f66a2df9be1a.json",
+  "publication": "not-published",
+  "schema_version": "1.0"
+}

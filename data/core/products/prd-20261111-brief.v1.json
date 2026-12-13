@@ -1,0 +1,81 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261111-brief",
+  "manifest_id": "run-87c41799b49df2476ddf",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-11",
+    "start": "2026-11-11"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-ntt-physical-control-adapter-shelf",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujoco-v401-regression",
+              "revision": 1
+            },
+            {
+              "id": "clm-sompo-ntt-care-agreement",
+              "revision": 1
+            }
+          ],
+          "text": "NTTは棚積み73.1%→92.3%を報告。MuJoCo 4.0.1は不具合修正。SOMPO・NTTは11日に介護分野の協定を締結。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261111-prediction-validation",
+              "revision": 1
+            }
+          ],
+          "text": "予測・評価基盤・人と機械の業務境界は別々に検証する。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-ntt-physical-control-adapter-method",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujoco-v401-regression",
+              "revision": 1
+            },
+            {
+              "id": "clm-sompo-ntt-care-scope",
+              "revision": 1
+            }
+          ],
+          "text": "予測誤差・回帰試験・実証範囲を確認する。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-11｜60秒 Brief：実行前予測・仮想物理の回帰・介護の責任分界",
+  "type": "product"
+}

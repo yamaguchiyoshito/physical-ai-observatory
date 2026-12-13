@@ -1,0 +1,757 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "f66a2df9be1acea4fdfc27c379989318a1a80b81",
+  "model": "GPT-6.2",
+  "notes": "2026-12-13遡及観測。一次情報の検索取得本文・公式変更履歴・論文要旨・既存Claimを利用。全文精査・独立再現・全検索枠の消化は未完了。",
+  "period": {
+    "end": "2026-11-11",
+    "start": "2026-11-11"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-ntt-physical-control-adapter-20261111",
+      "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。",
+      "published_on": "2026-11-11",
+      "publisher": "NTT",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "ロボットが「動く前に未来を予測」、失敗を回避するフィジカルAI技術を開発",
+      "type": "source",
+      "url": "https://group.ntt/jp/newsrelease/2026/11/11/261111b.html"
+    },
+    {
+      "classification": "public",
+      "id": "src-mujoco-v401-changelog",
+      "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。",
+      "published_on": "2026-11-11",
+      "publisher": "MuJoCo project",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Changelog — MuJoCo 4.0.1",
+      "type": "source",
+      "url": "https://mujoco.readthedocs.io/en/4.0.1/changelog.html"
+    },
+    {
+      "classification": "public",
+      "id": "src-sompo-ntt-care-20261112",
+      "notes": "11/12公表、11/11締結と明記。",
+      "published_on": "2026-11-12",
+      "publisher": "SOMPOホールディングス・NTT",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "SOMPOホールディングスとNTTがパートナーシップ協定を締結",
+      "type": "source",
+      "url": "https://group.ntt/jp/newsrelease/2026/11/12/261112b.html"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "研究主体の説明。推定精度や安全性の一般保証ではない。",
+      "evidence": [
+        {
+          "locator": "技術のポイント",
+          "source": {
+            "id": "src-ntt-physical-control-adapter-20261111",
+            "revision": 1
+          },
+          "support": "NTTは物体の位置・向き・速度・重量等を推定し、物理法則に従う状態変化を映像生成へ反映するアダプタを発表した。"
+        }
+      ],
+      "id": "clm-ntt-physical-control-adapter-method",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NTTは物体の位置・向き・速度・重量等を推定し、物理法則に従う状態変化を映像生成へ反映するアダプタを発表した。",
+      "status": "verified",
+      "title": "物理量と映像による事前予測",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "特定の自社評価。空港の本番業務ではない。",
+      "evidence": [
+        {
+          "locator": "発表のポイント",
+          "source": {
+            "id": "src-ntt-physical-control-adapter-20261111",
+            "revision": 1
+          },
+          "support": "NTTは小型ロボットの棚積み実験で成功率73.1%から92.3%への改善を報告した。"
+        }
+      ],
+      "id": "clm-ntt-physical-control-adapter-shelf",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NTTは小型ロボットの棚積み実験で成功率73.1%から92.3%への改善を報告した。",
+      "status": "verified",
+      "title": "棚積み作業の比較評価",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "実証計画。稼働実績ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-ntt-physical-control-adapter-20261111",
+            "revision": 1
+          },
+          "support": "NTTは空港手荷物の積込み・積降ろしを想定し、Mujinと社会実証を進める方針を示した。"
+        }
+      ],
+      "id": "clm-ntt-physical-control-adapter-deployment",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NTTは空港手荷物の積込み・積降ろしを想定し、Mujinと社会実証を進める方針を示した。",
+      "status": "verified",
+      "title": "適用領域",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "公式変更履歴。すべてのモデルの性能向上を保証しない。",
+      "evidence": [
+        {
+          "locator": "Version 4.0.1 / Bug fixes",
+          "source": {
+            "id": "src-mujoco-v401-changelog",
+            "revision": 1
+          },
+          "support": "MuJoCo 4.0.1は4.0.0で導入された疎Cholesky分解の不具合と円柱の複数接触に関する不具合を修正した。"
+        }
+      ],
+      "id": "clm-mujoco-v401-regression",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "MuJoCo 4.0.1は4.0.0で導入された疎Cholesky分解の不具合と円柱の複数接触に関する不具合を修正した。",
+      "status": "verified",
+      "title": "物理エンジンの回帰修正",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "協定と公表日。導入実績ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-sompo-ntt-care-20261112",
+            "revision": 1
+          },
+          "support": "SOMPOホールディングスとNTTは11月11日にPhysical AI社会実装に向けた協定を締結したと12日に発表した。"
+        }
+      ],
+      "id": "clm-sompo-ntt-care-agreement",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "SOMPOホールディングスとNTTは11月11日にPhysical AI社会実装に向けた協定を締結したと12日に発表した。",
+      "status": "verified",
+      "title": "介護分野の協定",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "対象業務の検討。省力化・安全性の実証ではない。",
+      "evidence": [
+        {
+          "locator": "今後の展開",
+          "source": {
+            "id": "src-sompo-ntt-care-20261112",
+            "revision": 1
+          },
+          "support": "両社は清掃・洗濯・配膳や片付け・搬送等の間接業務を初期対象として検討する方針を示した。"
+        }
+      ],
+      "id": "clm-sompo-ntt-care-scope",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "両社は清掃・洗濯・配膳や片付け・搬送等の間接業務を初期対象として検討する方針を示した。",
+      "status": "verified",
+      "title": "間接業務を起点とする検討",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "NTT",
+      "categories": [
+        "infrastructure"
+      ],
+      "classification": "public",
+      "definition": "通信・社会インフラ・研究開発の企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表概要・要旨",
+          "source": {
+            "id": "src-ntt-physical-control-adapter-20261111",
+            "revision": 1
+          },
+          "support": "通信・社会インフラ・研究開発の企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ntt",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "NTT",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Physical control adapter (NTT)",
+      "categories": [
+        "world-model"
+      ],
+      "classification": "public",
+      "definition": "物理量を明示的に扱うNTTの映像予測手法。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "発表概要・要旨",
+          "source": {
+            "id": "src-ntt-physical-control-adapter-20261111",
+            "revision": 1
+          },
+          "support": "物理量を明示的に扱うNTTの映像予測手法。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ntt-physical-control-adapter",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Physical control adapter (NTT)",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "SOMPO Holdings",
+      "categories": [
+        "care"
+      ],
+      "classification": "public",
+      "definition": "介護向けPhysical AIの検討をNTTと進める企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表概要・要旨",
+          "source": {
+            "id": "src-sompo-ntt-care-20261112",
+            "revision": 1
+          },
+          "support": "介護向けPhysical AIの検討をNTTと進める企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-sompo-holdings",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "SOMPO Holdings",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-ntt-physical-control-adapter-method",
+          "revision": 1
+        },
+        {
+          "id": "clm-ntt-physical-control-adapter-shelf",
+          "revision": 1
+        },
+        {
+          "id": "clm-ntt-physical-control-adapter-deployment",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-ntt",
+          "revision": 1
+        },
+        {
+          "id": "ent-ntt-physical-control-adapter",
+          "revision": 1
+        },
+        {
+          "id": "ent-mujin",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-11:ntt-physical-control-adapter",
+      "event_kind": "research",
+      "id": "evt-ntt-physical-control-adapter",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-11",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "物理制御アダプタと棚積み評価を公表。",
+      "title": "NTT：物理法則を組み込む実行前の行動評価",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-mujoco-v401-regression",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-mujoco",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-11:mujoco-v401",
+      "event_kind": "release",
+      "id": "evt-mujoco-v401",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-11",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "4.0.0からの回帰修正を含む。",
+      "title": "MuJoCo 4.0.1：物理エンジンの不具合修正",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-sompo-ntt-care-agreement",
+          "revision": 1
+        },
+        {
+          "id": "clm-sompo-ntt-care-scope",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-sompo-holdings",
+          "revision": 1
+        },
+        {
+          "id": "ent-ntt",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-11:sompo-ntt-care-agreement",
+      "event_kind": "partnership",
+      "id": "evt-sompo-ntt-care-agreement",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-11-11",
+      "published_on": "2026-11-12",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "11/11締結、11/12公表。間接業務から検討する。",
+      "title": "SOMPO・NTT：介護向けPhysical AIの協定",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-ntt-physical-control-adapter",
+          "revision": 1
+        },
+        {
+          "id": "evt-mujoco-v401",
+          "revision": 1
+        },
+        {
+          "id": "evt-sompo-ntt-care-agreement",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261111-prediction-validation",
+      "interpretation": "物理予測の妥当性、試験環境の正しさ、利用者と職員の業務上の責任を分けて設計する。",
+      "limitations": "独立した発表を技術・運用上の観点から整理した解釈。相互接続、実績、因果関係を証明しない。",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "実行前予測・評価基盤・業務境界を独立に検証する",
+      "type": "insight"
+    },
+    {
+      "caption": "発表主体による評価。条件外への外挿・独立再現は行わない。",
+      "classification": "public",
+      "data": [
+        {
+          "label": "比較方式",
+          "value": 73.1
+        },
+        {
+          "label": "提案方式",
+          "value": 92.3
+        }
+      ],
+      "evaluation_conditions": "小型ロボットの棚積み。試行分母・全条件は原資料の追加精査対象。",
+      "evidence_type": "measured",
+      "figure_kind": "quantitative",
+      "id": "fig-20261111-ntt-shelf",
+      "message": "NTTの棚積みタスク評価",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "refs": [
+        {
+          "id": "clm-ntt-physical-control-adapter-shelf",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "NTTの棚積みタスク評価",
+      "type": "figure",
+      "unit": "%"
+    },
+    {
+      "caption": "NTTの発表を整理した概念図。内部モデル仕様ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "observe",
+          "label": "推定",
+          "relation": "information-flow",
+          "to": "physics"
+        },
+        {
+          "from": "physics",
+          "label": "運動計算",
+          "relation": "sequence",
+          "to": "predict"
+        },
+        {
+          "from": "predict",
+          "label": "予測",
+          "relation": "information-flow",
+          "to": "select"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261111-action-evaluation",
+      "message": "行動候補を実行前に予測・評価する",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "observe",
+          "label": "物体の観測",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "physics",
+          "label": "物理量・候補行動",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "predict",
+          "label": "将来状態の予測",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "select",
+          "label": "評価・選択",
+          "role": "knowledge",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "refs": [
+        {
+          "id": "clm-ntt-physical-control-adapter-method",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "行動候補を実行前に予測・評価する",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261111-ntt-shelf",
+          "revision": 1
+        },
+        {
+          "id": "fig-20261111-action-evaluation",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261111-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-11",
+        "start": "2026-11-11"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11月11日の技術発表と協定締結を遡及観測した。協定の公表は翌12日。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ntt-physical-control-adapter-method",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ntt-physical-control-adapter-shelf",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ntt-physical-control-adapter-deployment",
+                  "revision": 1
+                }
+              ],
+              "text": "NTTは映像生成モデルへ物理制御アダプタを統合した。物体の位置、向き、速度、重量等の推定と物理法則による計算を使い、候補動作の結果を予測する。小型ロボットの棚積み実験で成功率73.1%から92.3%へ改善したと報告した。空港手荷物への適用はMujinとの実証方針であり、空港現場での実績ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-mujoco-v401-regression",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-sompo-ntt-care-agreement",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-sompo-ntt-care-scope",
+                  "revision": 1
+                }
+              ],
+              "text": "MuJoCo 4.0.1の公式変更履歴は4.0.0の疎Cholesky分解の不具合や円柱の複数接触の問題を修正したと記録する。SOMPOとNTTは11日に介護分野での社会実装に向けた協定を締結し、12日に公表した。掃除・洗濯等の間接業務を起点とする検討であり、介護施設での省力化が実現したわけではない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261111-prediction-validation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ntt-physical-control-adapter-method",
+                  "revision": 1
+                }
+              ],
+              "text": "物理世界で動作する方策では、候補動作の結果を事前に予測することと、予測の正しさを検証することを分ける必要がある。生成映像が自然でも接触後の物体の移動が正しいとは限らない。物理量を明示的に扱えば予測の根拠を確認しやすくなる可能性があるが、推定値の誤差、観測不能な条件、モデル化できない変形は残る。実行前評価を実行中の監視や安全停止の代わりにはできない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-mujoco-v400-speculative-contact",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v401-regression",
+                  "revision": 1
+                }
+              ],
+              "text": "11月6日から11日へのMuJoCo更新は評価基盤の回帰検証を必要にする。エンジンの版だけを変更し同一方策・同一試験を再実行することで、結果の変化を評価環境へ帰属させやすくなる。過去の学習や試験に使用した環境の版・条件を保存し、修正がどの試験に影響するかを追跡する必要がある。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-sompo-ntt-care-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261111-prediction-validation",
+                  "revision": 1
+                }
+              ],
+              "text": "介護では利用者と職員が共存するため、対象業務を限定し、例外時に誰が判断・停止・復旧するかを定義する。間接業務から検討する協定は、モデル性能の評価とは別に業務上の責任境界を決める動きと解釈できる。三事象に直接の技術連携があるとは推定しない。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "自社評価、公式変更履歴、協定発表の観測。試行分母、独立再現、実証効果は未確認。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-ntt-physical-control-adapter-shelf",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v401-regression",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-sompo-ntt-care-scope",
+                  "revision": 1
+                }
+              ],
+              "text": "棚積みの試行分母、予測と実測の差、旧新版エンジンの同一試験の差、介護業務の人時と中止・復旧条件を追う。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-11｜実行前予測・仮想物理の回帰・介護の責任分界",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261111-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-11",
+        "start": "2026-11-11"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ntt-physical-control-adapter-shelf",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v401-regression",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-sompo-ntt-care-agreement",
+                  "revision": 1
+                }
+              ],
+              "text": "NTTは棚積み73.1%→92.3%を報告。MuJoCo 4.0.1は不具合修正。SOMPO・NTTは11日に介護分野の協定を締結。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261111-prediction-validation",
+                  "revision": 1
+                }
+              ],
+              "text": "予測・評価基盤・人と機械の業務境界は別々に検証する。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-ntt-physical-control-adapter-method",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v401-regression",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-sompo-ntt-care-scope",
+                  "revision": 1
+                }
+              ],
+              "text": "予測誤差・回帰試験・実証範囲を確認する。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-11｜60秒 Brief：実行前予測・仮想物理の回帰・介護の責任分界",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

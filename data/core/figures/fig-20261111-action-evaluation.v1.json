@@ -1,0 +1,70 @@
+{
+  "caption": "NTTの発表を整理した概念図。内部モデル仕様ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "observe",
+      "label": "推定",
+      "relation": "information-flow",
+      "to": "physics"
+    },
+    {
+      "from": "physics",
+      "label": "運動計算",
+      "relation": "sequence",
+      "to": "predict"
+    },
+    {
+      "from": "predict",
+      "label": "予測",
+      "relation": "information-flow",
+      "to": "select"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261111-action-evaluation",
+  "message": "行動候補を実行前に予測・評価する",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "observe",
+      "label": "物体の観測",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "physics",
+      "label": "物理量・候補行動",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "predict",
+      "label": "将来状態の予測",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "select",
+      "label": "評価・選択",
+      "role": "knowledge",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "refs": [
+    {
+      "id": "clm-ntt-physical-control-adapter-method",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "行動候補を実行前に予測・評価する",
+  "type": "figure"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "実証計画。稼働実績ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-ntt-physical-control-adapter-20261111",
+        "revision": 1
+      },
+      "support": "NTTは空港手荷物の積込み・積降ろしを想定し、Mujinと社会実証を進める方針を示した。"
+    }
+  ],
+  "id": "clm-ntt-physical-control-adapter-deployment",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NTTは空港手荷物の積込み・積降ろしを想定し、Mujinと社会実証を進める方針を示した。",
+  "status": "verified",
+  "title": "適用領域",
+  "type": "claim"
+}

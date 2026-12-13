@@ -1,0 +1,106 @@
+{
+  "caption": "論文要旨を基にした概念図。配布データの完全性は未確認。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "capture",
+      "label": "空間",
+      "relation": "information-flow",
+      "to": "scene"
+    },
+    {
+      "from": "capture",
+      "label": "行動",
+      "relation": "information-flow",
+      "to": "motion"
+    },
+    {
+      "from": "scene",
+      "label": "環境化",
+      "relation": "sequence",
+      "to": "sim"
+    },
+    {
+      "from": "motion",
+      "label": "移植",
+      "relation": "sequence",
+      "to": "robot"
+    },
+    {
+      "from": "sim",
+      "label": "試行",
+      "relation": "information-flow",
+      "to": "data"
+    },
+    {
+      "from": "robot",
+      "label": "軌道",
+      "relation": "information-flow",
+      "to": "data"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261112-ropedia-reuse",
+  "message": "共同取得した環境と行動の再利用",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "capture",
+      "label": "現場の共同取得",
+      "role": "observation",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "scene",
+      "label": "実寸3D環境",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "motion",
+      "label": "人の作業記録",
+      "role": "knowledge",
+      "row": 2
+    },
+    {
+      "column": 2,
+      "id": "sim",
+      "label": "物理シミュレーション",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "robot",
+      "label": "機体軌道",
+      "role": "knowledge",
+      "row": 2
+    },
+    {
+      "column": 3,
+      "id": "data",
+      "label": "学習資産",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "refs": [
+    {
+      "id": "clm-ropedia-xperience2-dataset",
+      "revision": 1
+    },
+    {
+      "id": "clm-ropedia-xperience2-reuse",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "共同取得した環境と行動の再利用",
+  "type": "figure"
+}

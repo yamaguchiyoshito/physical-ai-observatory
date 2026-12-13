@@ -78,6 +78,30 @@
     "title": "経験の獲得条件と仮想物理の忠実度を独立して評価する"
   },
   {
+    "id": "ins-20261109-validation-loop",
+    "revision": 1,
+    "status": "draft",
+    "title": "方策と評価環境を同時に改善する開発ループ"
+  },
+  {
+    "id": "ins-20261110-poc-to-operations",
+    "revision": 1,
+    "status": "draft",
+    "title": "PoCから反復利用・継続収益へ至る条件を分ける"
+  },
+  {
+    "id": "ins-20261111-prediction-validation",
+    "revision": 1,
+    "status": "draft",
+    "title": "実行前予測・評価基盤・業務境界を独立に検証する"
+  },
+  {
+    "id": "ins-20261112-scaling-constraints",
+    "revision": 1,
+    "status": "draft",
+    "title": "能力の普及を制約するデータ・身体・運用・資本"
+  },
+  {
     "id": "ins-20261119-workflow-closure",
     "revision": 1,
     "status": "draft",

@@ -1,0 +1,74 @@
+{
+  "caption": "意向書の概念図。発注・稼働済み台数を表さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "trial",
+      "label": "検証",
+      "relation": "sequence",
+      "to": "gate"
+    },
+    {
+      "from": "gate",
+      "label": "条件達成",
+      "relation": "dependency",
+      "to": "raas"
+    },
+    {
+      "from": "raas",
+      "label": "段階展開",
+      "relation": "dependency",
+      "to": "scale"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261112-gxo-rollout-gates",
+  "message": "条件付き物流展開の評価ゲート",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "trial",
+      "label": "運用試験",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "gate",
+      "label": "合意KPI",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "raas",
+      "label": "RaaS展開判断",
+      "role": "hypothesis",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "scale",
+      "label": "最大1000台の意向",
+      "role": "hypothesis",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "refs": [
+    {
+      "id": "clm-gxo-apptronik-loi",
+      "revision": 1
+    },
+    {
+      "id": "clm-gxo-apptronik-rollout",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "条件付き物流展開の評価ゲート",
+  "type": "figure"
+}

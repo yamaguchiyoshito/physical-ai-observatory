@@ -1,0 +1,80 @@
+{
+  "caption": "著者報告を整理した概念図。内部実装の仕様ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "data",
+      "label": "計測",
+      "relation": "information-flow",
+      "to": "sim"
+    },
+    {
+      "from": "sim",
+      "label": "仮想試行",
+      "relation": "sequence",
+      "to": "learn"
+    },
+    {
+      "from": "learn",
+      "label": "移植",
+      "relation": "sequence",
+      "to": "real"
+    },
+    {
+      "from": "real",
+      "label": "差を反映",
+      "relation": "feedback",
+      "to": "sim"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261109-trace-loop",
+  "message": "TRACEの実機・仮想環境の反復",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "data",
+      "label": "実機テレメトリ",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "sim",
+      "label": "環境を較正",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "learn",
+      "label": "方策学習",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "real",
+      "label": "実機評価",
+      "role": "observation",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "refs": [
+    {
+      "id": "clm-tutor-trace-reconstruction",
+      "revision": 1
+    },
+    {
+      "id": "clm-tutor-trace-closed-loop",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "TRACEの実機・仮想環境の反復",
+  "type": "figure"
+}

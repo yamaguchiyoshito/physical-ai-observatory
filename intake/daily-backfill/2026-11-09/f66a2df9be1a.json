@@ -1,0 +1,816 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "f66a2df9be1acea4fdfc27c379989318a1a80b81",
+  "model": "GPT-6.2",
+  "notes": "2026-12-13遡及観測。一次情報の検索取得本文・公式変更履歴・論文要旨・既存Claimを利用。全文精査・独立再現・全検索枠の消化は未完了。",
+  "period": {
+    "end": "2026-11-09",
+    "start": "2026-11-09"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-nvidia-corl-20261109",
+      "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。",
+      "published_on": "2026-11-09",
+      "publisher": "NVIDIA",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
+      "type": "source",
+      "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/"
+    },
+    {
+      "classification": "public",
+      "id": "src-tutor-ti01",
+      "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。",
+      "published_on": "2026-11-09",
+      "publisher": "Tutor Intelligence",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "TI-0.1 Technical Report",
+      "type": "source",
+      "url": "https://research.tutorintelligence.com/ti0-1"
+    },
+    {
+      "classification": "public",
+      "id": "src-rlwrld-dexbench-20261109",
+      "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。",
+      "published_on": "2026-11-09",
+      "publisher": "RLWRLD",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "RLWRLD Launches DexBench, Confirms Planned Investment from NVIDIA",
+      "type": "source",
+      "url": "https://www.rlwrld.ai/jp/news/117"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "研究ページの初版日やモデル重み提供日とは異なる。",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-nvidia-corl-20261109",
+            "revision": 1
+          },
+          "support": "NVIDIAは11月9日のCoRL公式ブログでGR00T 2、Isaac Lab 3.0、評価基盤を紹介した。"
+        }
+      ],
+      "id": "clm-groot-2-corl-announcement",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAは11月9日のCoRL公式ブログでGR00T 2、Isaac Lab 3.0、評価基盤を紹介した。",
+      "status": "verified",
+      "title": "CoRL公表日",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "同じ50課題の適応評価。40/50課題で1回以上成功という別指標と試行成功率40%を区別。",
+      "evidence": [
+        {
+          "locator": "World Action Models",
+          "source": {
+            "id": "src-nvidia-corl-20261109",
+            "revision": 1
+          },
+          "support": "NVIDIAは対象機体が未経験の50課題で1実演/課題の成功率71%、5実演で95%と報告した。"
+        }
+      ],
+      "id": "clm-groot-2-one-shot-adaptation",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAは対象機体が未経験の50課題で1実演/課題の成功率71%、5実演で95%と報告した。",
+      "status": "verified",
+      "title": "少数実演による適応",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者報告。任意環境の再構成精度は未確認。",
+      "evidence": [
+        {
+          "locator": "TRACE / Overview",
+          "source": {
+            "id": "src-tutor-ti01",
+            "revision": 1
+          },
+          "support": "TRACEは同期画像・指令・機体状態から仮想環境の外観と物理条件を実演に合わせる。"
+        }
+      ],
+      "id": "clm-tutor-trace-reconstruction",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "TRACEは同期画像・指令・機体状態から仮想環境の外観と物理条件を実演に合わせる。",
+      "status": "verified",
+      "title": "テレメトリによる環境較正",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者の方式。計算費用、汎用性、実機評価の全条件は未確認。",
+      "evidence": [
+        {
+          "locator": "Abstract / TRACE",
+          "source": {
+            "id": "src-tutor-ti01",
+            "revision": 1
+          },
+          "support": "TRACEは仮想環境で方策を強化学習しTI-0.1へ蒸留、実機のSonnyで評価し結果を環境の再構成へ戻す。"
+        }
+      ],
+      "id": "clm-tutor-trace-closed-loop",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "TRACEは仮想環境で方策を強化学習しTI-0.1へ蒸留、実機のSonnyで評価し結果を環境の再構成へ戻す。",
+      "status": "verified",
+      "title": "学習・実機検証の反復",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "シミュレーション評価。15作業の実機達成ではない。",
+      "evidence": [
+        {
+          "locator": "本文冒頭",
+          "source": {
+            "id": "src-rlwrld-dexbench-20261109",
+            "revision": 1
+          },
+          "support": "RLWRLDはIsaac Lab-Arenaに基づく小売・物流・組立・飲食の4環境15タスクのDexBenchを発表した。"
+        }
+      ],
+      "id": "clm-rlwrld-dexbench-scope",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "RLWRLDはIsaac Lab-Arenaに基づく小売・物流・組立・飲食の4環境15タスクのDexBenchを発表した。",
+      "status": "verified",
+      "title": "巧緻操作の評価範囲",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Tutor Intelligence",
+      "categories": [
+        "robot-learning"
+      ],
+      "classification": "public",
+      "definition": "ロボット学習と実機展開を研究する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表概要・要旨",
+          "source": {
+            "id": "src-tutor-ti01",
+            "revision": 1
+          },
+          "support": "ロボット学習と実機展開を研究する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-tutor-intelligence",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Tutor Intelligence",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "TI-0.1",
+      "categories": [
+        "robot-learning"
+      ],
+      "classification": "public",
+      "definition": "TRACEで学習した実機向け視覚運動方策。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "発表概要・要旨",
+          "source": {
+            "id": "src-tutor-ti01",
+            "revision": 1
+          },
+          "support": "TRACEで学習した実機向け視覚運動方策。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ti-01",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "TI-0.1",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "TRACE",
+      "categories": [
+        "sim-to-real"
+      ],
+      "classification": "public",
+      "definition": "実演から仮想環境を較正し実機検証を反復する手法。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "発表概要・要旨",
+          "source": {
+            "id": "src-tutor-ti01",
+            "revision": 1
+          },
+          "support": "実演から仮想環境を較正し実機検証を反復する手法。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-trace-tutor",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "TRACE",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "DexBench",
+      "categories": [
+        "evaluation"
+      ],
+      "classification": "public",
+      "definition": "産業環境での巧緻操作評価。",
+      "entity_type": "benchmark",
+      "evidence": [
+        {
+          "locator": "発表概要・要旨",
+          "source": {
+            "id": "src-rlwrld-dexbench-20261109",
+            "revision": 1
+          },
+          "support": "産業環境での巧緻操作評価。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-dexbench-rlwrld",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "DexBench",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-groot-2-research-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-research-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-research-03",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-research-04",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-corl-announcement",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-one-shot-adaptation",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-groot-2",
+          "revision": 1
+        },
+        {
+          "id": "ent-groot-2-turbo",
+          "revision": 1
+        },
+        {
+          "id": "ent-world-action-model",
+          "revision": 1
+        },
+        {
+          "id": "ent-human-1m",
+          "revision": 1
+        },
+        {
+          "id": "ent-nvidia",
+          "revision": 1
+        },
+        {
+          "id": "ent-groot-n1-7",
+          "revision": 1
+        },
+        {
+          "id": "ent-umi",
+          "revision": 1
+        },
+        {
+          "id": "ent-jetson-thor",
+          "revision": 1
+        },
+        {
+          "id": "ent-world-model",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11:groot-2-research",
+      "event_kind": "research",
+      "id": "evt-groot-2-research",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-09",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 2,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "NVIDIAは2026年11月のGR00T 2研究で、将来の映像とロボットの行動系列を同時に予測するWAM方式を示した。 CoRLの11月9日公式公表を補強。研究ページ自体の初版日・コード公開日は未確定。",
+      "title": "GR00T 2：世界と行動の同時予測",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-tutor-trace-reconstruction",
+          "revision": 1
+        },
+        {
+          "id": "clm-tutor-trace-closed-loop",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-tutor-intelligence",
+          "revision": 1
+        },
+        {
+          "id": "ent-ti-01",
+          "revision": 1
+        },
+        {
+          "id": "ent-trace-tutor",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-09:tutor-ti01",
+      "event_kind": "research",
+      "id": "evt-tutor-ti01",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-09",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "実機テレメトリによる環境較正を発表。",
+      "title": "TI-0.1：仮想学習と実機評価を反復するTRACE",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-rlwrld-dexbench-scope",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-rlwrld",
+          "revision": 1
+        },
+        {
+          "id": "ent-dexbench-rlwrld",
+          "revision": 1
+        },
+        {
+          "id": "ent-isaac-lab-arena",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-09:rlwrld-dexbench",
+      "event_kind": "release",
+      "id": "evt-rlwrld-dexbench",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-09",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "4環境15タスクの評価を公表。",
+      "title": "RLWRLD：巧緻操作の共通評価DexBench",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-groot-2-research",
+          "revision": 2
+        },
+        {
+          "id": "evt-tutor-ti01",
+          "revision": 1
+        },
+        {
+          "id": "evt-rlwrld-dexbench",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261109-validation-loop",
+      "interpretation": "少数実演による適応、仮想環境の較正、共通評価をそれぞれ独立した開発対象とする。",
+      "limitations": "独立した発表を技術・運用上の観点から整理した解釈。相互接続、実績、因果関係を証明しない。",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "方策と評価環境を同時に改善する開発ループ",
+      "type": "insight"
+    },
+    {
+      "caption": "発表主体による評価。条件外への外挿・独立再現は行わない。",
+      "classification": "public",
+      "data": [
+        {
+          "label": "0実演",
+          "value": 40
+        },
+        {
+          "label": "1実演",
+          "value": 71
+        },
+        {
+          "label": "5実演",
+          "value": 95
+        }
+      ],
+      "evaluation_conditions": "対象機体が未経験の同一50タスク。0-shotと追加学習後の成功率。タスク数の割合ではない。",
+      "evidence_type": "measured",
+      "figure_kind": "quantitative",
+      "id": "fig-20261109-groot-adaptation",
+      "message": "GR00T 2の実演追加による適応",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "refs": [
+        {
+          "id": "clm-groot-2-research-03",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-one-shot-adaptation",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "GR00T 2の実演追加による適応",
+      "type": "figure",
+      "unit": "%"
+    },
+    {
+      "caption": "著者報告を整理した概念図。内部実装の仕様ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "data",
+          "label": "計測",
+          "relation": "information-flow",
+          "to": "sim"
+        },
+        {
+          "from": "sim",
+          "label": "仮想試行",
+          "relation": "sequence",
+          "to": "learn"
+        },
+        {
+          "from": "learn",
+          "label": "移植",
+          "relation": "sequence",
+          "to": "real"
+        },
+        {
+          "from": "real",
+          "label": "差を反映",
+          "relation": "feedback",
+          "to": "sim"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261109-trace-loop",
+      "message": "TRACEの実機・仮想環境の反復",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "data",
+          "label": "実機テレメトリ",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "sim",
+          "label": "環境を較正",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "learn",
+          "label": "方策学習",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "real",
+          "label": "実機評価",
+          "role": "observation",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "refs": [
+        {
+          "id": "clm-tutor-trace-reconstruction",
+          "revision": 1
+        },
+        {
+          "id": "clm-tutor-trace-closed-loop",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "TRACEの実機・仮想環境の反復",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261109-groot-adaptation",
+          "revision": 1
+        },
+        {
+          "id": "fig-20261109-trace-loop",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261109-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-09",
+        "start": "2026-11-09"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "CoRLでの公表を遡及観測した。既存GR00T 2のIDを保持し版を追加する。研究ページの初版日と提供日は未確定。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-groot-2-research-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-one-shot-adaptation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-corl-announcement",
+                  "revision": 1
+                }
+              ],
+              "text": "GR00T 2は将来の映像と行動を予測する世界行動モデルである。対象機体が未経験の50課題で、追加実演なし40%、1実演71%、5実演95%の成功率が報告された。50課題中40課題に少なくとも1回成功したという別の指標もある。成功試行の比率と成功を経験した課題の比率を混同しない。11月9日のNVIDIA公式記事で公表日を補強した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-tutor-trace-reconstruction",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-tutor-trace-closed-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-rlwrld-dexbench-scope",
+                  "revision": 1
+                }
+              ],
+              "text": "TutorのTRACEは画像だけでなく同期した実機の指令と状態を利用して仮想環境を較正する。仮想環境で方策を学習し実機用モデルへ移植した後、実機評価を再構成へ還元する。RLWRLDのDexBenchは4産業環境15タスクの巧緻操作評価を提供する。これらは研究・評価基盤の公表であり、商用現場の成果ではない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261109-validation-loop",
+                  "revision": 1
+                }
+              ],
+              "text": "Physical AIでは試験環境自体が開発対象になる。実機の関節や遅延、物体の質量・摩擦・変形が異なると同じ方策でも結果は変わる。方策に不足している実演を集める工程と、仮想環境の誤差を特定するための計測を分けると、変更の効果を評価しやすくなる。少数実演による適応は前者に、TRACEは後者に対応する。DexBenchは評価条件の共通化の方向を示す。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-tutor-trace-closed-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-one-shot-adaptation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-rlwrld-dexbench-scope",
+                  "revision": 1
+                }
+              ],
+              "text": "実環境の失敗を再現できる仮想場面があれば、複数の方策を試してから実機検証へ進むという開発順序を選べる。ただし仮想試験の成功が実機でも成立するかは別の検証問題である。実機と仮想の評価結果を対にして保存し、どの条件で結果が一致し、どの条件で乖離するかを調べる。モデルの更新と評価環境の更新を同時に行うと原因を特定できないため、双方の版と試験シナリオを固定して比較する。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "提供元による発表・技術報告の選択的観測。評価分母、原論文の全条件、独立再現は追加確認する。事象間の連携は主張しない。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-groot-2-one-shot-adaptation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-tutor-trace-closed-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-rlwrld-dexbench-scope",
+                  "revision": 1
+                }
+              ],
+              "text": "追加実演の人時、計算時間、仮想・実機の結果の対応、失敗再現と変更時の回帰試験工数を追う。共通評価の作業と顧客業務の差分を記録する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-09｜方策と試験環境を同時に改善するロボット開発",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261109-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-09",
+        "start": "2026-11-09"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-one-shot-adaptation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-tutor-trace-reconstruction",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-rlwrld-dexbench-scope",
+                  "revision": 1
+                }
+              ],
+              "text": "GR00T 2は同じ50課題で0/1/5実演の成功率40/71/95%。TRACEは実機から仮想環境を較正し、DexBenchは4環境15タスクを評価する。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261109-validation-loop",
+                  "revision": 1
+                }
+              ],
+              "text": "方策と試験環境は独立した開発対象である。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-tutor-trace-closed-loop",
+                  "revision": 1
+                }
+              ],
+              "text": "実演工数と実機・仮想の評価差を追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-09｜60秒 Brief：方策と試験環境を同時に改善するロボット開発",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

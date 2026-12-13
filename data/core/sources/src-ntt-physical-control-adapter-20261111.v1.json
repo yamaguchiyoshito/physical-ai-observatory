@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-ntt-physical-control-adapter-20261111",
+  "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。",
+  "published_on": "2026-11-11",
+  "publisher": "NTT",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "ロボットが「動く前に未来を予測」、失敗を回避するフィジカルAI技術を開発",
+  "type": "source",
+  "url": "https://group.ntt/jp/newsrelease/2026/11/11/261111b.html"
+}

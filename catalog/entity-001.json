@@ -500,6 +500,16 @@
     "title": "David Reger"
   },
   {
+    "aliases": [],
+    "canonical_name": "DexBench",
+    "entity_type": "benchmark",
+    "id": "ent-dexbench-rlwrld",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "DexBench"
+  },
+  {
     "aliases": [
       "巧緻ロボットハンド"
     ],
@@ -622,15 +632,5 @@
     "revision": 1,
     "status": "verified",
     "title": "FAR-1"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "FAR-1 Navigation",
-    "entity_type": "model",
-    "id": "ent-far-1-navigation",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "FAR-1 Navigation"
   }
 ]

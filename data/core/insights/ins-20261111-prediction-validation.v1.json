@@ -1,0 +1,26 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-ntt-physical-control-adapter",
+      "revision": 1
+    },
+    {
+      "id": "evt-mujoco-v401",
+      "revision": 1
+    },
+    {
+      "id": "evt-sompo-ntt-care-agreement",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261111-prediction-validation",
+  "interpretation": "物理予測の妥当性、試験環境の正しさ、利用者と職員の業務上の責任を分けて設計する。",
+  "limitations": "独立した発表を技術・運用上の観点から整理した解釈。相互接続、実績、因果関係を証明しない。",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "実行前予測・評価基盤・業務境界を独立に検証する",
+  "type": "insight"
+}

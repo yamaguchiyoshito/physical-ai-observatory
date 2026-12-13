@@ -1,0 +1,22 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-gemini-robotics-2-5",
+      "revision": 1
+    },
+    {
+      "id": "evt-path-robotics-series-e",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261110-poc-to-operations",
+  "interpretation": "特定作業の能力、工程の成立、継続契約、運用の経済価値は別々の検証段階である。",
+  "limitations": "独立した発表を技術・運用上の観点から整理した解釈。相互接続、実績、因果関係を証明しない。",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "PoCから反復利用・継続収益へ至る条件を分ける",
+  "type": "insight"
+}

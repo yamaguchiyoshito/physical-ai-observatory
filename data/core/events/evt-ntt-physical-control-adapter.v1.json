@@ -1,0 +1,44 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-ntt-physical-control-adapter-method",
+      "revision": 1
+    },
+    {
+      "id": "clm-ntt-physical-control-adapter-shelf",
+      "revision": 1
+    },
+    {
+      "id": "clm-ntt-physical-control-adapter-deployment",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-ntt",
+      "revision": 1
+    },
+    {
+      "id": "ent-ntt-physical-control-adapter",
+      "revision": 1
+    },
+    {
+      "id": "ent-mujin",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-11:ntt-physical-control-adapter",
+  "event_kind": "research",
+  "id": "evt-ntt-physical-control-adapter",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-11",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "物理制御アダプタと棚積み評価を公表。",
+  "title": "NTT：物理法則を組み込む実行前の行動評価",
+  "type": "event"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "意向書。発注、稼働実績ではない。",
+  "evidence": [
+    {
+      "locator": "Under the agreement",
+      "source": {
+        "id": "src-gxo-apptronik-loi",
+        "revision": 1
+      },
+      "support": "GXOとApptronikはApolloの倉庫業務の運用試験を拡大し、2027年から生産性・安全・業務KPIを検証する意向書を公表した。"
+    }
+  ],
+  "id": "clm-gxo-apptronik-loi",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "GXOとApptronikはApolloの倉庫業務の運用試験を拡大し、2027年から生産性・安全・業務KPIを検証する意向書を公表した。",
+  "status": "verified",
+  "title": "物流での運用試験",
+  "type": "claim"
+}

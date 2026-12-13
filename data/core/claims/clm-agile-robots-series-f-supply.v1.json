@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "計画。実支出、量産実績ではない。",
+  "evidence": [
+    {
+      "locator": "発表要点",
+      "source": {
+        "id": "src-agile-robots-series-f",
+        "revision": 1
+      },
+      "support": "Agile Robotsは米国事業、生産能力、新市場の拡大を資金用途として示した。"
+    }
+  ],
+  "id": "clm-agile-robots-series-f-supply",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Agile Robotsは米国事業、生産能力、新市場の拡大を資金用途として示した。",
+  "status": "verified",
+  "title": "供給拡大方針",
+  "type": "claim"
+}

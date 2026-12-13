@@ -1,0 +1,110 @@
+{
+  "accepted_at": "2026-12-13T18:51:37.883596+09:00",
+  "added": [
+    {
+      "id": "src-agile-robots-series-f",
+      "revision": 1
+    },
+    {
+      "id": "src-gxo-apptronik-loi",
+      "revision": 1
+    },
+    {
+      "id": "src-ropedia-xperience-2",
+      "revision": 1
+    },
+    {
+      "id": "src-franka-fr3-duo-gemini",
+      "revision": 1
+    },
+    {
+      "id": "clm-agile-robots-series-f",
+      "revision": 1
+    },
+    {
+      "id": "clm-agile-robots-series-f-supply",
+      "revision": 1
+    },
+    {
+      "id": "clm-gxo-apptronik-loi",
+      "revision": 1
+    },
+    {
+      "id": "clm-gxo-apptronik-rollout",
+      "revision": 1
+    },
+    {
+      "id": "clm-ropedia-xperience2-dataset",
+      "revision": 1
+    },
+    {
+      "id": "clm-ropedia-xperience2-reuse",
+      "revision": 1
+    },
+    {
+      "id": "clm-franka-fr3-duo-native",
+      "revision": 1
+    },
+    {
+      "id": "clm-franka-mobile-fr3-duo-plan",
+      "revision": 1
+    },
+    {
+      "id": "ent-gxo-logistics",
+      "revision": 1
+    },
+    {
+      "id": "ent-ropedia-xperience-2",
+      "revision": 1
+    },
+    {
+      "id": "ent-franka-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-fr3-duo",
+      "revision": 1
+    },
+    {
+      "id": "evt-agile-robots-series-f",
+      "revision": 1
+    },
+    {
+      "id": "evt-gxo-apptronik-loi",
+      "revision": 1
+    },
+    {
+      "id": "evt-ropedia-xperience-2",
+      "revision": 1
+    },
+    {
+      "id": "evt-franka-fr3-duo-gemini",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261112-scaling-constraints",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261112-ropedia-reuse",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261112-gxo-rollout-gates",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261112-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261112-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "6af065a2ea6362bed7eddc59ff3dff64824e481b3d52cb228ad226c1b8d4352d",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-3e1b3f244859c1ff89a9",
+  "warnings": []
+}

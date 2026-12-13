@@ -1,0 +1,433 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-12-13遡及観測。一次情報の検索取得本文・公式変更履歴・論文要旨・既存Claimを利用。全文精査・独立再現・全検索枠の消化は未完了。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-path-robotics-series-e",
+      "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。",
+      "published_on": "2026-11-10",
+      "publisher": "Path Robotics",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Path Robotics Announces $300 Million Series E Financing at $2.45 Billion Valuation",
+      "type": "source",
+      "url": "https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "企業発表。評価額・調達額は売上や利益ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-path-robotics-series-e",
+            "revision": 1
+          },
+          "support": "Path RoboticsはGeorgian主導の3億ドル調達と調達後評価額24.5億ドルを発表した。"
+        }
+      ],
+      "id": "clm-path-robotics-series-e",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Path RoboticsはGeorgian主導の3億ドル調達と調達後評価額24.5億ドルを発表した。",
+      "status": "verified",
+      "title": "Series E調達",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "commercial-result",
+      "classification": "public",
+      "conditions": "会社報告。ARRの絶対額、契約の内訳、利益率・解約率は未確認。",
+      "evidence": [
+        {
+          "locator": "商用展開",
+          "source": {
+            "id": "src-path-robotics-series-e",
+            "revision": 1
+          },
+          "support": "Path Roboticsは18か月間でARRが17倍になったと説明した。"
+        }
+      ],
+      "id": "clm-path-robotics-arr",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Path Roboticsは18か月間でARRが17倍になったと説明した。",
+      "status": "verified",
+      "title": "継続収益の増加",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Path Robotics",
+      "categories": [
+        "manufacturing"
+      ],
+      "classification": "public",
+      "definition": "製造工程向けPhysical AI企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表概要・要旨",
+          "source": {
+            "id": "src-path-robotics-series-e",
+            "revision": 1
+          },
+          "support": "製造工程向けPhysical AI企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-path-robotics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Path Robotics",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-path-robotics-series-e",
+          "revision": 1
+        },
+        {
+          "id": "clm-path-robotics-arr",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-path-robotics",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-10:path-robotics-series-e",
+      "event_kind": "funding",
+      "id": "evt-path-robotics-series-e",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-10",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Series E調達と継続収益の増加を公表。",
+      "title": "Path Robotics：製造用途のPhysical AI拡大に向けた資金調達",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-gemini-robotics-2-5",
+          "revision": 1
+        },
+        {
+          "id": "evt-path-robotics-series-e",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261110-poc-to-operations",
+      "interpretation": "特定作業の能力、工程の成立、継続契約、運用の経済価値は別々の検証段階である。",
+      "limitations": "独立した発表を技術・運用上の観点から整理した解釈。相互接続、実績、因果関係を証明しない。",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "PoCから反復利用・継続収益へ至る条件を分ける",
+      "type": "insight"
+    },
+    {
+      "caption": "二事象を整理した概念図。実際の契約・因果関係は示さない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "task",
+          "label": "品質・安全",
+          "relation": "association",
+          "to": "field"
+        },
+        {
+          "from": "field",
+          "label": "稼働・保守",
+          "relation": "association",
+          "to": "contract"
+        },
+        {
+          "from": "contract",
+          "label": "収益・原価",
+          "relation": "association",
+          "to": "value"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261110-adoption-gates",
+      "message": "工場PoCから運用の経済価値まで",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "task",
+          "label": "作業能力",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "field",
+          "label": "現場工程",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "contract",
+          "label": "継続契約",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 3,
+          "id": "value",
+          "label": "経済価値",
+          "role": "insight",
+          "row": 0
+        }
+      ],
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "refs": [
+        {
+          "id": "ins-20261110-poc-to-operations",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "工場PoCから運用の経済価値まで",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261110-adoption-gates",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261110-daily-standard",
+      "manifest_id": "run-cc7491065229a65dadad",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-10",
+        "start": "2026-11-10"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "既存Gemini Robotics 2.5のClaimを再確認し、Path Roboticsの資金調達を追加した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-2-5-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gemini-robotics-2-5-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gemini-robotics-2-5-03",
+                  "revision": 1
+                }
+              ],
+              "text": "DeepMindはGemini Robotics 2.5を200種類超の課題で評価した。Mercedes-Benzの生産ラインにおけるPoCではApollo 2の部品のピック・梱包作業で96%の成功率を報告した。ロボット固有の敵対的入力を扱う安全性評価も発表した。ただし特定作業のPoCであり、工場全体の自動化率、稼働率、品質保証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-path-robotics-series-e",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-path-robotics-arr",
+                  "revision": 1
+                }
+              ],
+              "text": "Path RoboticsはGeorgian主導の3億ドルのSeries Eを発表し、調達後評価額24.5億ドル、直近18か月のARR17倍を報告した。製造現場への展開を進める企業の報告である。資金調達は投資のための資源を得たことを意味するが、その資金がどのような成果を生んだかは別途観測する必要がある。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261110-poc-to-operations",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gemini-robotics-2-5-02",
+                  "revision": 1
+                }
+              ],
+              "text": "研究で作業に成功することと、その作業を継続的に提供するサービスが成立することは異なる。前者の評価単位は試行や作業であり、後者では工程全体の処理量、稼働時間、保守、契約の継続が必要になる。たとえば失敗が工程停止につながる場合と短時間の人手介入で復帰できる場合では、同じ成功率でも運用上の価値は違う。作業成功率のほかに失敗後の復旧率、介入時間、停止による下流工程への影響を測るべきである。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-path-robotics-arr",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-path-robotics-series-e",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261110-poc-to-operations",
+                  "revision": 1
+                }
+              ],
+              "text": "資本調達と継続収益の増加も別の情報である。ARRの成長倍率だけから市場シェア、利益率、顧客の投資回収を推定できない。導入先が負担する設備接続・業務変更・教育・保守の費用と、提供側の追加拠点展開に伴う原価を分けて把握する。新しい作業への移植が容易になっても、現場の安全確認や試験が毎回必要なら導入工数が残る。方策の汎用化による効果はその工程を含めて検証したい。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "二社の独立した発表。PoCの試行分母、継続収益の絶対額、運用時の費用は未確認。取引関係や成果の因果は推定しない。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-2-5-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-path-robotics-arr",
+                  "revision": 1
+                }
+              ],
+              "text": "同一工程での連続試験、停止・復旧、人の介入、品質、保守原価、契約の継続性を追う。研究PoC、商用稼働、継続契約を混在させない。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-10｜工場PoCから継続利用・経済価値へ",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261110-brief",
+      "manifest_id": "run-cc7491065229a65dadad",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-10",
+        "start": "2026-11-10"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T18:45:57+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-2-5-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gemini-robotics-2-5-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-path-robotics-series-e",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-path-robotics-arr",
+                  "revision": 1
+                }
+              ],
+              "text": "Gemini Robotics 2.5は200種類超を評価し工場PoCで96%を報告。Path Roboticsは3億ドルを調達しARR17倍を報告した。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261110-poc-to-operations",
+                  "revision": 1
+                }
+              ],
+              "text": "技術能力、工程の成立、継続収益は別の評価段階。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-2-5-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-path-robotics-arr",
+                  "revision": 1
+                }
+              ],
+              "text": "連続稼働・復旧・原価を追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-10｜60秒 Brief：工場PoCから継続利用・経済価値へ",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-cc7491065229a65dadad",
+  "schema_version": "1.0"
+}

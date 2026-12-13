@@ -39,6 +39,31 @@
   {
     "claim_refs": [
       {
+        "id": "clm-agile-robots-series-f",
+        "revision": 1
+      },
+      {
+        "id": "clm-agile-robots-series-f-supply",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-agile-robots",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-12:agile-robots-series-f",
+    "id": "evt-agile-robots-series-f",
+    "occurred_on": "2026-11-12",
+    "published_on": null,
+    "revision": 1,
+    "status": "verified",
+    "title": "Agile Robots：Series Fと供給体制拡張方針"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-airoa-0-01",
         "revision": 1
       },
@@ -786,6 +811,35 @@
   {
     "claim_refs": [
       {
+        "id": "clm-franka-fr3-duo-native",
+        "revision": 1
+      },
+      {
+        "id": "clm-franka-mobile-fr3-duo-plan",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-franka-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-fr3-duo",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-12:franka-fr3-duo-gemini",
+    "id": "evt-franka-fr3-duo-gemini",
+    "occurred_on": "2026-11-12",
+    "published_on": "2026-11-18",
+    "revision": 1,
+    "status": "verified",
+    "title": "Franka：FR3 DuoでGemini Robotics 2.5を実行"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-frontia-project-01",
         "revision": 1
       },
@@ -1223,6 +1277,14 @@
       {
         "id": "clm-groot-2-research-04",
         "revision": 1
+      },
+      {
+        "id": "clm-groot-2-corl-announcement",
+        "revision": 1
+      },
+      {
+        "id": "clm-groot-2-one-shot-adaptation",
+        "revision": 1
       }
     ],
     "entity_refs": [
@@ -1266,10 +1328,39 @@
     "event_key": "2026-11:groot-2-research",
     "id": "evt-groot-2-research",
     "occurred_on": null,
-    "published_on": null,
-    "revision": 1,
+    "published_on": "2026-11-09",
+    "revision": 2,
     "status": "verified",
     "title": "GR00T 2：世界と行動の同時予測"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-gxo-apptronik-loi",
+        "revision": 1
+      },
+      {
+        "id": "clm-gxo-apptronik-rollout",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-gxo-logistics",
+        "revision": 1
+      },
+      {
+        "id": "ent-apptronik",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-12:gxo-apptronik-loi",
+    "id": "evt-gxo-apptronik-loi",
+    "occurred_on": null,
+    "published_on": "2026-11-12",
+    "revision": 1,
+    "status": "verified",
+    "title": "GXO・Apptronik：運用試験拡大と条件付きRaaS展開"
   },
   {
     "claim_refs": [
@@ -1769,6 +1860,27 @@
   {
     "claim_refs": [
       {
+        "id": "clm-mujoco-v401-regression",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-mujoco",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-11:mujoco-v401",
+    "id": "evt-mujoco-v401",
+    "occurred_on": null,
+    "published_on": "2026-11-11",
+    "revision": 1,
+    "status": "verified",
+    "title": "MuJoCo 4.0.1：物理エンジンの不具合修正"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-nedo-multimodal-call-01",
         "revision": 1
       }
@@ -1999,6 +2111,43 @@
   {
     "claim_refs": [
       {
+        "id": "clm-ntt-physical-control-adapter-method",
+        "revision": 1
+      },
+      {
+        "id": "clm-ntt-physical-control-adapter-shelf",
+        "revision": 1
+      },
+      {
+        "id": "clm-ntt-physical-control-adapter-deployment",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ntt",
+        "revision": 1
+      },
+      {
+        "id": "ent-ntt-physical-control-adapter",
+        "revision": 1
+      },
+      {
+        "id": "ent-mujin",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-11:ntt-physical-control-adapter",
+    "id": "evt-ntt-physical-control-adapter",
+    "occurred_on": null,
+    "published_on": "2026-11-11",
+    "revision": 1,
+    "status": "verified",
+    "title": "NTT：物理法則を組み込む実行前の行動評価"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-ces-open-models",
         "revision": 1
       },
@@ -2121,206 +2270,5 @@
     "revision": 1,
     "status": "verified",
     "title": "GTC：ロボティクス企業との開発・導入協業"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-nvidia-gtc-models-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-nvidia-gtc-models-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-groot-n1-7",
-        "revision": 1
-      },
-      {
-        "id": "ent-cosmos-3",
-        "revision": 1
-      },
-      {
-        "id": "ent-alpamayo-1-5",
-        "revision": 1
-      },
-      {
-        "id": "ent-nvidia",
-        "revision": 1
-      },
-      {
-        "id": "ent-world-model",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-03-16:nvidia-gtc-models",
-    "id": "evt-nvidia-gtc-models",
-    "occurred_on": "2026-03-16",
-    "published_on": "2026-03-16",
-    "revision": 1,
-    "status": "verified",
-    "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-panasonic-t-rex-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-panasonic-t-rex-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-panasonic-hd",
-        "revision": 1
-      },
-      {
-        "id": "ent-t-rex",
-        "revision": 1
-      },
-      {
-        "id": "ent-tactile-feedback",
-        "revision": 1
-      },
-      {
-        "id": "ent-vla",
-        "revision": 1
-      },
-      {
-        "id": "ent-nvidia",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-11-05:panasonic-t-rex",
-    "id": "evt-panasonic-t-rex",
-    "occurred_on": "2026-11-05",
-    "published_on": "2026-11-05",
-    "revision": 1,
-    "status": "verified",
-    "title": "T-Rex：触覚に即応するロボット操作AI"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-pi-07-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-pi-07-02",
-        "revision": 1
-      },
-      {
-        "id": "clm-pi-07-03",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-pi-0-7",
-        "revision": 1
-      },
-      {
-        "id": "ent-compositional-generalization",
-        "revision": 1
-      },
-      {
-        "id": "ent-visual-subgoal",
-        "revision": 1
-      },
-      {
-        "id": "ent-physical-intelligence",
-        "revision": 1
-      },
-      {
-        "id": "ent-world-model",
-        "revision": 1
-      },
-      {
-        "id": "ent-vla",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-04-16:pi-07",
-    "id": "evt-pi-07",
-    "occurred_on": "2026-04-16",
-    "published_on": "2026-04-16",
-    "revision": 1,
-    "status": "verified",
-    "title": "π0.7：多様な技能の構成的汎化"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-pi-api-beta-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-pi-api-beta-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-pi-api",
-        "revision": 1
-      },
-      {
-        "id": "ent-physical-intelligence",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-10-13:pi-api-beta",
-    "id": "evt-pi-api-beta",
-    "occurred_on": "2026-10-13",
-    "published_on": "2026-10-13",
-    "revision": 1,
-    "status": "verified",
-    "title": "Pi API beta：基盤モデルの学習・推論サービス"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-pi-mem-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-pi-mem-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-physical-intelligence",
-        "revision": 1
-      },
-      {
-        "id": "ent-multi-scale-embodied-memory",
-        "revision": 1
-      },
-      {
-        "id": "ent-pi-0-6",
-        "revision": 1
-      },
-      {
-        "id": "ent-chelsea-finn",
-        "revision": 1
-      },
-      {
-        "id": "ent-vla",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-03-03:pi-mem",
-    "id": "evt-pi-mem",
-    "occurred_on": "2026-03-03",
-    "published_on": "2026-03-03",
-    "revision": 1,
-    "status": "verified",
-    "title": "MEM：ロボットの長期・短期記憶"
   }
 ]

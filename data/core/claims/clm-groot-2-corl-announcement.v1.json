@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "研究ページの初版日やモデル重み提供日とは異なる。",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-nvidia-corl-20261109",
+        "revision": 1
+      },
+      "support": "NVIDIAは11月9日のCoRL公式ブログでGR00T 2、Isaac Lab 3.0、評価基盤を紹介した。"
+    }
+  ],
+  "id": "clm-groot-2-corl-announcement",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAは11月9日のCoRL公式ブログでGR00T 2、Isaac Lab 3.0、評価基盤を紹介した。",
+  "status": "verified",
+  "title": "CoRL公表日",
+  "type": "claim"
+}

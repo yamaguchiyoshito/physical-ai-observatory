@@ -1,0 +1,77 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261109-brief",
+  "manifest_id": "run-85ba7a7b6f401f7f0fbe",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-09",
+    "start": "2026-11-09"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-one-shot-adaptation",
+              "revision": 1
+            },
+            {
+              "id": "clm-tutor-trace-reconstruction",
+              "revision": 1
+            },
+            {
+              "id": "clm-rlwrld-dexbench-scope",
+              "revision": 1
+            }
+          ],
+          "text": "GR00T 2は同じ50課題で0/1/5実演の成功率40/71/95%。TRACEは実機から仮想環境を較正し、DexBenchは4環境15タスクを評価する。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261109-validation-loop",
+              "revision": 1
+            }
+          ],
+          "text": "方策と試験環境は独立した開発対象である。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-tutor-trace-closed-loop",
+              "revision": 1
+            }
+          ],
+          "text": "実演工数と実機・仮想の評価差を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-09｜60秒 Brief：方策と試験環境を同時に改善するロボット開発",
+  "type": "product"
+}

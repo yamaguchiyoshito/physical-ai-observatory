@@ -1,5 +1,15 @@
 [
   {
+    "aliases": [],
+    "canonical_name": "FAR-1 Navigation",
+    "entity_type": "model",
+    "id": "ent-far-1-navigation",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1 Navigation"
+  },
+  {
     "aliases": [
       "Figure AI"
     ],
@@ -54,6 +64,26 @@
     "revision": 1,
     "status": "verified",
     "title": "FoveaWAM"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "FR3 Duo",
+    "entity_type": "product",
+    "id": "ent-fr3-duo",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FR3 Duo"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Franka Robotics",
+    "entity_type": "organization",
+    "id": "ent-franka-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Franka Robotics"
   },
   {
     "aliases": [
@@ -286,6 +316,16 @@
     "revision": 1,
     "status": "verified",
     "title": "Isaac GR00T Reference Humanoid Robot"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "GXO Logistics",
+    "entity_type": "organization",
+    "id": "ent-gxo-logistics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "GXO Logistics"
   },
   {
     "aliases": [
@@ -584,45 +624,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Marco Pavone"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Action0",
-    "entity_type": "model",
-    "id": "ent-memories-action0",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Action0"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Memories.ai",
-    "entity_type": "organization",
-    "id": "ent-memories-ai",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Memories.ai"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Memories Replay",
-    "entity_type": "product",
-    "id": "ent-memories-replay",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Memories Replay"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Mercedes-Benz",
-    "entity_type": "organization",
-    "id": "ent-mercedes-benz",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Mercedes-Benz"
   }
 ]

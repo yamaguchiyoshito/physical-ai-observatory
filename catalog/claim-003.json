@@ -1,5 +1,68 @@
 [
   {
+    "claim_kind": "announcement",
+    "id": "clm-mujoco-v400-python",
+    "revision": 1,
+    "status": "verified",
+    "title": "Python配布構成の分割"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-mujoco-v400-speculative-contact",
+    "revision": 1,
+    "status": "verified",
+    "title": "高速移動物体の接触表現"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-mujoco-v401-regression",
+    "revision": 1,
+    "status": "verified",
+    "title": "物理エンジンの回帰修正"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-nedo-multimodal-call-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル開発事業の公募：主張1"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-nedo-multimodal-selection-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル事業の採択：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-nedo-multimodal-selection-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル事業の採択：主張2"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-neura-tum-robogym-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym開設と4NE1 Gen 4発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-neura-tum-robogym-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym開設と4NE1 Gen 4発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-niantic-vega-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張1"
+  },
+  {
     "claim_kind": "research-result",
     "id": "clm-niantic-vega-02",
     "revision": 1,
@@ -42,6 +105,27 @@
     "title": "NoetraとNVIDIAの計算基盤構築計画：主張2"
   },
   {
+    "claim_kind": "plan",
+    "id": "clm-ntt-physical-control-adapter-deployment",
+    "revision": 1,
+    "status": "verified",
+    "title": "適用領域"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ntt-physical-control-adapter-method",
+    "revision": 1,
+    "status": "verified",
+    "title": "物理量と映像による事前予測"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ntt-physical-control-adapter-shelf",
+    "revision": 1,
+    "status": "verified",
+    "title": "棚積み作業の比較評価"
+  },
+  {
     "claim_kind": "announcement",
     "id": "clm-nvidia-gtc-ecosystem-01",
     "revision": 1,
@@ -82,6 +166,20 @@
     "revision": 1,
     "status": "verified",
     "title": "T-Rex：触覚に即応するロボット操作AI：主張2"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-path-robotics-arr",
+    "revision": 1,
+    "status": "verified",
+    "title": "継続収益の増加"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-path-robotics-series-e",
+    "revision": 1,
+    "status": "verified",
+    "title": "Series E調達"
   },
   {
     "claim_kind": "research-result",
@@ -225,6 +323,13 @@
   },
   {
     "claim_kind": "announcement",
+    "id": "clm-rlwrld-dexbench-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "巧緻操作の評価範囲"
+  },
+  {
+    "claim_kind": "announcement",
     "id": "clm-rlwrld-gtc-taipei-01",
     "revision": 1,
     "status": "verified",
@@ -236,6 +341,20 @@
     "revision": 1,
     "status": "verified",
     "title": "RLDX-1のGTC Taipei展示：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ropedia-xperience2-dataset",
+    "revision": 1,
+    "status": "verified",
+    "title": "環境と人の作業の共同取得"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ropedia-xperience2-reuse",
+    "revision": 1,
+    "status": "verified",
+    "title": "取得データの再利用"
   },
   {
     "claim_kind": "announcement",
@@ -299,124 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Skild AIシリーズC調達額"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-skild-series-c-lead",
-    "revision": 1,
-    "status": "verified",
-    "title": "SoftBankの主導"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-skild-series-c-valuation",
-    "revision": 1,
-    "status": "verified",
-    "title": "Skild AI評価額"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-tges-macnica-inspection-agreement",
-    "revision": 1,
-    "status": "verified",
-    "title": "自律点検への共同実証"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-tges-macnica-inspection-loop",
-    "revision": 1,
-    "status": "verified",
-    "title": "実設備の仮想環境化と実機検証"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-tges-macnica-inspection-scope",
-    "revision": 1,
-    "status": "verified",
-    "title": "業務の段階的拡大"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-ugo-physical-ai-fabric-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "ugo Physical AI Fabricの発表：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-ugo-physical-ai-fabric-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "ugo Physical AI Fabricの発表：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-wall-oss-10-interface",
-    "revision": 1,
-    "status": "verified",
-    "title": "計画・実行と開発者接続"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-wall-oss-10-pretraining",
-    "revision": 1,
-    "status": "verified",
-    "title": "視覚・言語・行動の統一事前学習"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-wall-oss-10-zero-shot",
-    "revision": 1,
-    "status": "verified",
-    "title": "実機タスクのゼロショット評価"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-0-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-0の発表：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-0-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-0の発表：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-xiaomi-robotics-0-posttrain-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-0-posttrain-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-1-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-1-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-1-03",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張3"
   }
 ]

@@ -2,6 +2,232 @@
   {
     "claim_refs": [
       {
+        "id": "clm-nvidia-gtc-models-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-nvidia-gtc-models-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-groot-n1-7",
+        "revision": 1
+      },
+      {
+        "id": "ent-cosmos-3",
+        "revision": 1
+      },
+      {
+        "id": "ent-alpamayo-1-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-model",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-03-16:nvidia-gtc-models",
+    "id": "evt-nvidia-gtc-models",
+    "occurred_on": "2026-03-16",
+    "published_on": "2026-03-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-panasonic-t-rex-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-panasonic-t-rex-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-panasonic-hd",
+        "revision": 1
+      },
+      {
+        "id": "ent-t-rex",
+        "revision": 1
+      },
+      {
+        "id": "ent-tactile-feedback",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-05:panasonic-t-rex",
+    "id": "evt-panasonic-t-rex",
+    "occurred_on": "2026-11-05",
+    "published_on": "2026-11-05",
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Rex：触覚に即応するロボット操作AI"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-path-robotics-series-e",
+        "revision": 1
+      },
+      {
+        "id": "clm-path-robotics-arr",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-path-robotics",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-10:path-robotics-series-e",
+    "id": "evt-path-robotics-series-e",
+    "occurred_on": null,
+    "published_on": "2026-11-10",
+    "revision": 1,
+    "status": "verified",
+    "title": "Path Robotics：製造用途のPhysical AI拡大に向けた資金調達"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-pi-07-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-pi-07-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-pi-07-03",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-pi-0-7",
+        "revision": 1
+      },
+      {
+        "id": "ent-compositional-generalization",
+        "revision": 1
+      },
+      {
+        "id": "ent-visual-subgoal",
+        "revision": 1
+      },
+      {
+        "id": "ent-physical-intelligence",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-model",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-04-16:pi-07",
+    "id": "evt-pi-07",
+    "occurred_on": "2026-04-16",
+    "published_on": "2026-04-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7：多様な技能の構成的汎化"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-pi-api-beta-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-pi-api-beta-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-pi-api",
+        "revision": 1
+      },
+      {
+        "id": "ent-physical-intelligence",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-10-13:pi-api-beta",
+    "id": "evt-pi-api-beta",
+    "occurred_on": "2026-10-13",
+    "published_on": "2026-10-13",
+    "revision": 1,
+    "status": "verified",
+    "title": "Pi API beta：基盤モデルの学習・推論サービス"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-pi-mem-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-pi-mem-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-physical-intelligence",
+        "revision": 1
+      },
+      {
+        "id": "ent-multi-scale-embodied-memory",
+        "revision": 1
+      },
+      {
+        "id": "ent-pi-0-6",
+        "revision": 1
+      },
+      {
+        "id": "ent-chelsea-finn",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-03-03:pi-mem",
+    "id": "evt-pi-mem",
+    "occurred_on": "2026-03-03",
+    "published_on": "2026-03-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "MEM：ロボットの長期・短期記憶"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-pi-rlt-01",
         "revision": 1
       },
@@ -229,6 +455,35 @@
   {
     "claim_refs": [
       {
+        "id": "clm-rlwrld-dexbench-scope",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-rlwrld",
+        "revision": 1
+      },
+      {
+        "id": "ent-dexbench-rlwrld",
+        "revision": 1
+      },
+      {
+        "id": "ent-isaac-lab-arena",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-09:rlwrld-dexbench",
+    "id": "evt-rlwrld-dexbench",
+    "occurred_on": null,
+    "published_on": "2026-11-09",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLWRLD：巧緻操作の共通評価DexBench"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-rlwrld-gtc-taipei-01",
         "revision": 1
       },
@@ -266,6 +521,31 @@
     "revision": 1,
     "status": "verified",
     "title": "RLDX-1のGTC Taipei展示"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-ropedia-xperience2-dataset",
+        "revision": 1
+      },
+      {
+        "id": "clm-ropedia-xperience2-reuse",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ropedia-xperience-2",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-12:ropedia-xperience-2",
+    "id": "evt-ropedia-xperience-2",
+    "occurred_on": null,
+    "published_on": "2026-11-12",
+    "revision": 1,
+    "status": "verified",
+    "title": "Ropedia Xperience 2：環境と行動の共同取得"
   },
   {
     "claim_refs": [
@@ -426,6 +706,35 @@
   {
     "claim_refs": [
       {
+        "id": "clm-sompo-ntt-care-agreement",
+        "revision": 1
+      },
+      {
+        "id": "clm-sompo-ntt-care-scope",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-sompo-holdings",
+        "revision": 1
+      },
+      {
+        "id": "ent-ntt",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-11:sompo-ntt-care-agreement",
+    "id": "evt-sompo-ntt-care-agreement",
+    "occurred_on": "2026-11-11",
+    "published_on": "2026-11-12",
+    "revision": 1,
+    "status": "verified",
+    "title": "SOMPO・NTT：介護向けPhysical AIの協定"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-tges-macnica-inspection-agreement",
         "revision": 1
       },
@@ -455,6 +764,39 @@
     "revision": 1,
     "status": "verified",
     "title": "TGES・マクニカ：設備点検の共同実証"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-tutor-trace-reconstruction",
+        "revision": 1
+      },
+      {
+        "id": "clm-tutor-trace-closed-loop",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-tutor-intelligence",
+        "revision": 1
+      },
+      {
+        "id": "ent-ti-01",
+        "revision": 1
+      },
+      {
+        "id": "ent-trace-tutor",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-09:tutor-ti01",
+    "id": "evt-tutor-ti01",
+    "occurred_on": null,
+    "published_on": "2026-11-09",
+    "revision": 1,
+    "status": "verified",
+    "title": "TI-0.1：仮想学習と実機評価を反復するTRACE"
   },
   {
     "claim_refs": [

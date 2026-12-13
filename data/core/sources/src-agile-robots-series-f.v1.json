@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-agile-robots-series-f",
+  "notes": "ページ表示11/10と本文日付11/12が相違。Reutersの11/12報道も確認。発表本文日付を配置に使用し厳密な公開日を保留。",
+  "published_on": null,
+  "publisher": "Agile Robots",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Physical AI leader Agile Robots raises $500 million Series F at $8.5 billion valuation",
+  "type": "source",
+  "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/"
+}

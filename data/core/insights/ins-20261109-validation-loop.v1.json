@@ -1,0 +1,26 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-groot-2-research",
+      "revision": 2
+    },
+    {
+      "id": "evt-tutor-ti01",
+      "revision": 1
+    },
+    {
+      "id": "evt-rlwrld-dexbench",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261109-validation-loop",
+  "interpretation": "少数実演による適応、仮想環境の較正、共通評価をそれぞれ独立した開発対象とする。",
+  "limitations": "独立した発表を技術・運用上の観点から整理した解釈。相互接続、実績、因果関係を証明しない。",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "方策と評価環境を同時に改善する開発ループ",
+  "type": "insight"
+}

@@ -1,0 +1,36 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-sompo-ntt-care-agreement",
+      "revision": 1
+    },
+    {
+      "id": "clm-sompo-ntt-care-scope",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-sompo-holdings",
+      "revision": 1
+    },
+    {
+      "id": "ent-ntt",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-11:sompo-ntt-care-agreement",
+  "event_kind": "partnership",
+  "id": "evt-sompo-ntt-care-agreement",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-11-11",
+  "published_on": "2026-11-12",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "11/11締結、11/12公表。間接業務から検討する。",
+  "title": "SOMPO・NTT：介護向けPhysical AIの協定",
+  "type": "event"
+}

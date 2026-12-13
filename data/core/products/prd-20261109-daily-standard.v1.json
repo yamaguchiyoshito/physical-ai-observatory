@@ -1,0 +1,140 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261109-groot-adaptation",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261109-trace-loop",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261109-daily-standard",
+  "manifest_id": "run-85ba7a7b6f401f7f0fbe",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-09",
+    "start": "2026-11-09"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "CoRLでの公表を遡及観測した。既存GR00T 2のIDを保持し版を追加する。研究ページの初版日と提供日は未確定。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-groot-2-research-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-one-shot-adaptation",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-corl-announcement",
+              "revision": 1
+            }
+          ],
+          "text": "GR00T 2は将来の映像と行動を予測する世界行動モデルである。対象機体が未経験の50課題で、追加実演なし40%、1実演71%、5実演95%の成功率が報告された。50課題中40課題に少なくとも1回成功したという別の指標もある。成功試行の比率と成功を経験した課題の比率を混同しない。11月9日のNVIDIA公式記事で公表日を補強した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-tutor-trace-reconstruction",
+              "revision": 1
+            },
+            {
+              "id": "clm-tutor-trace-closed-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-rlwrld-dexbench-scope",
+              "revision": 1
+            }
+          ],
+          "text": "TutorのTRACEは画像だけでなく同期した実機の指令と状態を利用して仮想環境を較正する。仮想環境で方策を学習し実機用モデルへ移植した後、実機評価を再構成へ還元する。RLWRLDのDexBenchは4産業環境15タスクの巧緻操作評価を提供する。これらは研究・評価基盤の公表であり、商用現場の成果ではない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261109-validation-loop",
+              "revision": 1
+            }
+          ],
+          "text": "Physical AIでは試験環境自体が開発対象になる。実機の関節や遅延、物体の質量・摩擦・変形が異なると同じ方策でも結果は変わる。方策に不足している実演を集める工程と、仮想環境の誤差を特定するための計測を分けると、変更の効果を評価しやすくなる。少数実演による適応は前者に、TRACEは後者に対応する。DexBenchは評価条件の共通化の方向を示す。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-tutor-trace-closed-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-one-shot-adaptation",
+              "revision": 1
+            },
+            {
+              "id": "clm-rlwrld-dexbench-scope",
+              "revision": 1
+            }
+          ],
+          "text": "実環境の失敗を再現できる仮想場面があれば、複数の方策を試してから実機検証へ進むという開発順序を選べる。ただし仮想試験の成功が実機でも成立するかは別の検証問題である。実機と仮想の評価結果を対にして保存し、どの条件で結果が一致し、どの条件で乖離するかを調べる。モデルの更新と評価環境の更新を同時に行うと原因を特定できないため、双方の版と試験シナリオを固定して比較する。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "提供元による発表・技術報告の選択的観測。評価分母、原論文の全条件、独立再現は追加確認する。事象間の連携は主張しない。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-groot-2-one-shot-adaptation",
+              "revision": 1
+            },
+            {
+              "id": "clm-tutor-trace-closed-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-rlwrld-dexbench-scope",
+              "revision": 1
+            }
+          ],
+          "text": "追加実演の人時、計算時間、仮想・実機の結果の対応、失敗再現と変更時の回帰試験工数を追う。共通評価の作業と顧客業務の差分を記録する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-09｜方策と試験環境を同時に改善するロボット開発",
+  "type": "product"
+}

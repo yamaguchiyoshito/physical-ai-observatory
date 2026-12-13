@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "GXO Logistics",
+  "categories": [
+    "logistics"
+  ],
+  "classification": "public",
+  "definition": "物流センターの運用・物流サービス企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表概要・要旨",
+      "source": {
+        "id": "src-gxo-apptronik-loi",
+        "revision": 1
+      },
+      "support": "物流センターの運用・物流サービス企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-gxo-logistics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "GXO Logistics",
+  "type": "entity"
+}

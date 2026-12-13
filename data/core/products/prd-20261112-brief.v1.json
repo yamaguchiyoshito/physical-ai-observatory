@@ -1,0 +1,81 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261112-brief",
+  "manifest_id": "run-3e1b3f244859c1ff89a9",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-12",
+    "start": "2026-11-12"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-agile-robots-series-f",
+              "revision": 1
+            },
+            {
+              "id": "clm-gxo-apptronik-rollout",
+              "revision": 1
+            },
+            {
+              "id": "clm-ropedia-xperience2-dataset",
+              "revision": 1
+            },
+            {
+              "id": "clm-franka-fr3-duo-native",
+              "revision": 1
+            }
+          ],
+          "text": "Agileは5億ドル調達、GXOは条件付き最大1000台の構想、Ropediaは環境と動作の共同取得、Frankaは学習機体との適合を公表。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261112-scaling-constraints",
+              "revision": 1
+            }
+          ],
+          "text": "データ・機体・運用・資本は異なる制約。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-franka-fr3-duo-native",
+              "revision": 1
+            },
+            {
+              "id": "clm-gxo-apptronik-loi",
+              "revision": 1
+            }
+          ],
+          "text": "適応工数、試験KPI、供給・稼働実績を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-12｜60秒 Brief：能力の普及を制約するデータ・身体・運用・資本",
+  "type": "product"
+}

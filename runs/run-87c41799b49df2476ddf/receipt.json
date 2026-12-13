@@ -1,0 +1,90 @@
+{
+  "accepted_at": "2026-12-13T18:51:36.506457+09:00",
+  "added": [
+    {
+      "id": "src-ntt-physical-control-adapter-20261111",
+      "revision": 1
+    },
+    {
+      "id": "src-mujoco-v401-changelog",
+      "revision": 1
+    },
+    {
+      "id": "src-sompo-ntt-care-20261112",
+      "revision": 1
+    },
+    {
+      "id": "clm-ntt-physical-control-adapter-method",
+      "revision": 1
+    },
+    {
+      "id": "clm-ntt-physical-control-adapter-shelf",
+      "revision": 1
+    },
+    {
+      "id": "clm-ntt-physical-control-adapter-deployment",
+      "revision": 1
+    },
+    {
+      "id": "clm-mujoco-v401-regression",
+      "revision": 1
+    },
+    {
+      "id": "clm-sompo-ntt-care-agreement",
+      "revision": 1
+    },
+    {
+      "id": "clm-sompo-ntt-care-scope",
+      "revision": 1
+    },
+    {
+      "id": "ent-ntt",
+      "revision": 1
+    },
+    {
+      "id": "ent-ntt-physical-control-adapter",
+      "revision": 1
+    },
+    {
+      "id": "ent-sompo-holdings",
+      "revision": 1
+    },
+    {
+      "id": "evt-ntt-physical-control-adapter",
+      "revision": 1
+    },
+    {
+      "id": "evt-mujoco-v401",
+      "revision": 1
+    },
+    {
+      "id": "evt-sompo-ntt-care-agreement",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261111-prediction-validation",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261111-ntt-shelf",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261111-action-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261111-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261111-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "8227d45dd9a91fed599ab31fc6b088f04511f9a63933fd2e3779e87abc01797a",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-87c41799b49df2476ddf",
+  "warnings": []
+}

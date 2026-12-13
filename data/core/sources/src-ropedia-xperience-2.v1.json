@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-ropedia-xperience-2",
+  "notes": "初回UTC 11/12 16:37（JST 11/13）。論文要旨確認。",
+  "published_on": "2026-11-12",
+  "publisher": "Hao Li et al.",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.17060"
+}

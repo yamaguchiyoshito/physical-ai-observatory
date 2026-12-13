@@ -1,6 +1,100 @@
 [
   {
     "aliases": [],
+    "canonical_name": "青木俊介",
+    "entity_type": "person",
+    "id": "ent-shunsuke-aoki",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "青木俊介"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Skild AI",
+    "entity_type": "organization",
+    "id": "ent-skild-ai",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild AI"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Skild Brain",
+    "entity_type": "model",
+    "id": "ent-skild-brain",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild Brain"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "SoftBank",
+    "entity_type": "organization",
+    "id": "ent-softbank",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "SoftBank"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "SOMPO Holdings",
+    "entity_type": "organization",
+    "id": "ent-sompo-holdings",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "SOMPO Holdings"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ソニーグループ",
+    "entity_type": "organization",
+    "id": "ent-sony-group",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ソニーグループ"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "T-Mobile",
+    "entity_type": "organization",
+    "id": "ent-t-mobile",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Mobile"
+  },
+  {
+    "aliases": [
+      "T-Rex"
+    ],
+    "canonical_name": "Tactile-Reactive Dexterous Manipulation",
+    "entity_type": "technology",
+    "id": "ent-t-rex",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Tactile-Reactive Dexterous Manipulation"
+  },
+  {
+    "aliases": [
+      "触覚フィードバック"
+    ],
+    "canonical_name": "Tactile feedback",
+    "entity_type": "technology",
+    "id": "ent-tactile-feedback",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Tactile feedback"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Telexistence",
     "entity_type": "organization",
     "id": "ent-telexistence",
@@ -18,6 +112,26 @@
     "revision": 1,
     "status": "verified",
     "title": "Tokyo Gas Engineering Solutions"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "TI-0.1",
+    "entity_type": "model",
+    "id": "ent-ti-01",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "TI-0.1"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "TRACE",
+    "entity_type": "technology",
+    "id": "ent-trace-tutor",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "TRACE"
   },
   {
     "aliases": [
@@ -41,6 +155,16 @@
     "revision": 1,
     "status": "verified",
     "title": "TUM RoboGym"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Tutor Intelligence",
+    "entity_type": "organization",
+    "id": "ent-tutor-intelligence",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Tutor Intelligence"
   },
   {
     "aliases": [

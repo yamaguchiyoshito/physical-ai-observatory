@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-ropedia-xperience-2",
+      "revision": 1
+    },
+    {
+      "id": "evt-franka-fr3-duo-gemini",
+      "revision": 1
+    },
+    {
+      "id": "evt-gxo-apptronik-loi",
+      "revision": 1
+    },
+    {
+      "id": "evt-agile-robots-series-f",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261112-scaling-constraints",
+  "interpretation": "経験資産、学習機体との適合、業務評価と契約、供給への資本を独立したスケーリング変数として観測する。",
+  "limitations": "独立した発表を技術・運用上の観点から整理した解釈。相互接続、実績、因果関係を証明しない。",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "能力の普及を制約するデータ・身体・運用・資本",
+  "type": "insight"
+}

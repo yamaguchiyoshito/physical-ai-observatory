@@ -9,6 +9,15 @@
     "url": "https://www.agibot.com/news/newsroom/post-130"
   },
   {
+    "id": "src-agile-robots-series-f",
+    "published_on": null,
+    "publisher": "Agile Robots",
+    "revision": 1,
+    "status": "verified",
+    "title": "Physical AI leader Agile Robots raises $500 million Series F at $8.5 billion valuation",
+    "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/"
+  },
+  {
     "id": "src-airoa-0",
     "published_on": "2026-11-06",
     "publisher": "AIRoA",
@@ -171,6 +180,15 @@
     "url": "https://arxiv.org/abs/2611.31705"
   },
   {
+    "id": "src-franka-fr3-duo-gemini",
+    "published_on": "2026-11-18",
+    "publisher": "Franka Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Google DeepMind's Gemini Robotics 2.5 runs natively on Franka FR3 Duo",
+    "url": "https://franka.de/news/google-deepminds-gemini-robotics-2-runs-natively-on-franka-fr3-duo?hs_amp=true"
+  },
+  {
     "id": "src-frontia-project",
     "published_on": null,
     "publisher": "FRONTia / 経済産業省",
@@ -286,6 +304,15 @@
     "status": "verified",
     "title": "GR00T 2：世界と行動の同時予測",
     "url": "https://research.nvidia.com/labs/gear/gr00t-2/"
+  },
+  {
+    "id": "src-gxo-apptronik-loi",
+    "published_on": "2026-11-12",
+    "publisher": "GXO Logistics",
+    "revision": 1,
+    "status": "verified",
+    "title": "GXO and Apptronik Expand Partnership to Scale Humanoid Deployment",
+    "url": "https://investors.gxo.com/news-releases/news-release-details/gxo-and-apptronik-expand-partnership-scale-humanoid-deployment"
   },
   {
     "id": "src-isaac-platform-berlin",
@@ -414,6 +441,15 @@
     "url": "https://mujoco.readthedocs.io/en/4.0.0/changelog.html"
   },
   {
+    "id": "src-mujoco-v401-changelog",
+    "published_on": "2026-11-11",
+    "publisher": "MuJoCo project",
+    "revision": 1,
+    "status": "verified",
+    "title": "Changelog — MuJoCo 4.0.1",
+    "url": "https://mujoco.readthedocs.io/en/4.0.1/changelog.html"
+  },
+  {
     "id": "src-nedo-multimodal-call",
     "published_on": "2026-03-24",
     "publisher": "NEDO",
@@ -468,6 +504,15 @@
     "url": "https://blogs.nvidia.co.jp/blog/japan-government-industrial-leaders-and-nvidia-launch-the-worlds-first-national-ai-infrastructure/?trk=public_post_comment-text"
   },
   {
+    "id": "src-ntt-physical-control-adapter-20261111",
+    "published_on": "2026-11-11",
+    "publisher": "NTT",
+    "revision": 1,
+    "status": "verified",
+    "title": "ロボットが「動く前に未来を予測」、失敗を回避するフィジカルAI技術を開発",
+    "url": "https://group.ntt/jp/newsrelease/2026/11/11/261111b.html"
+  },
+  {
     "id": "src-nvidia-alpamayo-20260105",
     "published_on": "2026-01-05",
     "publisher": "NVIDIA",
@@ -486,57 +531,12 @@
     "url": "https://nvidianews.nvidia.com/news/nvidia-releases-new-physical-ai-models-as-global-partners-unveil-next-generation-robots?linkId=100000401170428"
   },
   {
-    "id": "src-nvidia-gtc-ecosystem",
-    "published_on": "2026-03-16",
+    "id": "src-nvidia-corl-20261109",
+    "published_on": "2026-11-09",
     "publisher": "NVIDIA",
     "revision": 1,
     "status": "verified",
-    "title": "NVIDIA and Global Robotics Leaders Take Physical AI to the Real World",
-    "url": "https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world"
-  },
-  {
-    "id": "src-nvidia-gtc-models",
-    "published_on": "2026-03-16",
-    "publisher": "NVIDIA",
-    "revision": 1,
-    "status": "verified",
-    "title": "NVIDIA Expands Open Model Families to Power the Next Wave of Agentic, Physical and Healthcare AI",
-    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Open-Model-Families-to-Power-the-Next-Wave-of-Agentic-Physical-and-Healthcare-AI/default.aspx"
-  },
-  {
-    "id": "src-openai-prism-20260127",
-    "published_on": "2026-01-27",
-    "publisher": "OpenAI",
-    "revision": 1,
-    "status": "verified",
-    "title": "Introducing Prism",
-    "url": "https://openai.com/index/introducing-prism/"
-  },
-  {
-    "id": "src-panasonic-t-rex",
-    "published_on": "2026-11-05",
-    "publisher": "パナソニック ホールディングス",
-    "revision": 1,
-    "status": "verified",
-    "title": "T-Rex：触覚に即応するロボット操作AI",
-    "url": "https://news.panasonic.com/jp/press/jn261105-1"
-  },
-  {
-    "id": "src-pi-07",
-    "published_on": "2026-04-16",
-    "publisher": "Physical Intelligence",
-    "revision": 1,
-    "status": "verified",
-    "title": "π0.7: a Steerable Model with Emergent Capabilities",
-    "url": "https://www.pi.website/blog/pi07"
-  },
-  {
-    "id": "src-pi-api-beta",
-    "published_on": "2026-10-13",
-    "publisher": "Physical Intelligence",
-    "revision": 1,
-    "status": "verified",
-    "title": "Frontier Models for Every Robot: Announcing our API beta",
-    "url": "https://www.pi.website/blog/api-beta?trk=article-ssr-frontend-pulse_little-text-block"
+    "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
+    "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/"
   }
 ]

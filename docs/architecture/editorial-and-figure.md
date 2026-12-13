@@ -23,3 +23,6 @@ Figure recordはmessage、kind、evidence_type、nodes/edgesまたはdata、capt
 
 ## Brand / design foundation
 Quiet Intelligence（白・青・紫、Figは拡張palette）。正式な規範は [Design System](../design-system/README.md)。旧v0.7 rendererは `design/tokens.json` を互換利用する。移行後は共通primitiveからUI・Figの用途別tokenを解決する。ブランド変更は知識IRや主張を書き換えない。
+
+## Experience Figure Reading Geometry
+Experience側は `observatory/figure_layout.py` と解決済みのgeometry/typography tokenで描画する。ノードのgridは記録のまま、文字に応じ高さを決め、関係線の重なり・ノード横断を避けてルーティングする。解決できない密な図は構成要素と全関係の一覧へフォールバックする。定量図はゼロ基準・直接値ラベルを保持する。旧standalone rendererは互換維持。実ブラウザの文字境界検証・図のキャプチャをCIで行う。

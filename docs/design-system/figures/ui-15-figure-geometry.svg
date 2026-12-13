@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic, sans-serif">
+<title id="title">Figure Reading Geometry</title><desc id="desc">構成要素の役割・名前と関係のラベル・型を区別し、方向と意味を維持する設計模式図。</desc>
+<rect x="0" y="0" width="960" height="440" fill="#FFFFFF"/>
+<text x="32" y="34" font-size="14" font-weight="600" fill="#53617A">PHYSICAL AI OBSERVATORY / UI DESIGN GUIDE</text>
+<text x="32" y="73" font-size="26" font-weight="600" fill="#253047">Fig.15  Figure Reading Geometry</text>
+<line x1="32" y1="90" x2="928" y2="90" stroke="#DCE1EA"/>
+<text x="32" y="128" font-size="19" font-weight="600" fill="#253047">主ラベル、役割、関係型を別々に認識する。</text>
+<rect x="64" y="174" width="208" height="96" rx="6" stroke="#355BB5" stroke-width="1.5" fill="#E9EFFB"/>
+<text x="168" y="206" text-anchor="middle" font-size="14" fill="#53617A">知識</text>
+<text x="168" y="234" text-anchor="middle" font-size="16" font-weight="600" fill="#253047">世界モデル</text>
+<line x1="272" y1="222" x2="432" y2="222" stroke="#53617A" stroke-width="1.5"/>
+<path d="M424 218L432 222L424 226Z" fill="#53617A"/>
+<text x="352" y="176" text-anchor="middle" font-size="16" fill="#253047">学習入力</text>
+<text x="352" y="198" text-anchor="middle" font-size="14" fill="#53617A">情報の流れ</text>
+<rect x="432" y="174" width="208" height="96" rx="6" fill="#E9EFFB" stroke="#355BB5" stroke-width="1.5"/>
+<text x="536" y="206" text-anchor="middle" font-size="14" fill="#53617A">知識</text>
+<text x="536" y="234" text-anchor="middle" font-size="16" font-weight="600" fill="#253047">行動方策</text>
+<line x1="640" y1="222" x2="688" y2="222" stroke="#53617A" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="688" y="174" width="208" height="96" rx="6" fill="#FFFFFF" stroke="#DCE1EA" stroke-width="1.5"/>
+<text x="792" y="207" text-anchor="middle" font-size="14" fill="#53617A">方向を推定しない</text>
+<text x="792" y="235" text-anchor="middle" font-size="16" font-weight="600" fill="#253047">関連・相関</text>
+<text x="64" y="316" font-size="16" fill="#53617A">ノードの幅・内余白・関係線はtokenに従う。線の太さは重要度を意味しない。</text>
+<text x="64" y="346" font-size="16" font-weight="600" fill="#6C559C">解消できない過密配置は、関係を削らず型付き一覧へ。</text>
+<line x1="32" y1="398" x2="928" y2="398" stroke="#DCE1EA"/>
+<text x="32" y="423" font-size="14" fill="#53617A">QUIET INTELLIGENCE  ·  UI-47 / UI-48</text>
+</svg>

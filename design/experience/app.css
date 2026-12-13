@@ -126,7 +126,8 @@ main { padding: 0 var(--space-l) var(--space-xl); min-width: 0; }
 .ref-link:hover { background: var(--ui-background); }
 .ref-link small { margin-top: var(--space-xs); }
 .detail-block img { max-width: 100%; height: auto; display: block; }
-.detail-block figure { margin: 0; border: 1px solid var(--ui-border); padding: var(--space-s); border-radius: var(--radius-small); }
+.detail-block figure { margin:0; min-width:0; max-width:100%; }
+.detail-block figure figcaption { display:grid; gap:var(--space-xs); margin-bottom:var(--space-sm); }
 .detail-block figcaption { font-size: var(--type-caption-size); color: var(--ui-text-secondary); margin-top: var(--space-s); }
 .warn { border-left: 3px solid var(--status-warning-color); padding: var(--space-s) var(--space-sm); background: var(--status-warning-background); color: var(--status-warning-color); font-size: var(--type-caption-size); }
 .graph { background: var(--ui-surface); border: 1px solid var(--ui-border); border-radius: var(--radius-large); padding: var(--space-s); }

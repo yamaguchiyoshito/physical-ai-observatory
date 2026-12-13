@@ -5,6 +5,7 @@ import re
 from math import isfinite
 
 from .store import ROOT, ContractError, read_json
+from .figure_layout import ROLE_LABELS, RELATION_LABELS
 
 THEME = "design/themes/quiet-intelligence.json"
 COLOR = "design/tokens/primitives/color.json"
@@ -130,6 +131,12 @@ def resolve_theme():
         "ink": color(ui["text"]), "edge": color(ui["text_secondary"]),
         "surface": color(ui["surface"]), "track": color("pale_slate"),
         "bar": color(ui["primary"]), "font": _fonts(typography["font_families"]["figure"]),
+        "border": color(ui["border"]),
+        "geometry": {k: float(_number(v, 1)) for k, v in geometry["figure"].items()},
+        "type": {k: {"size_px": float(_number(typography["roles"][k]["size_px"], 14, 96)),
+                     "line_height": float(_number(typography["roles"][k]["line_height"], 1, 3)),
+                     "weight": float(_number(typography["roles"][k]["weight"], 100, 900))}
+                 for k in ("figure_label", "figure_content", "figure_value")},
         "roles": {k: color(v["color"]) for k, v in semantic["knowledge"].items()},
         "tints": {k: color(v["background"]) for k, v in semantic["knowledge"].items()},
     }
@@ -140,5 +147,6 @@ def resolve_theme():
                          "navigation": groups, "atlas_groups": atlas,
                          "reader_defaults": presentation["reader_defaults"],
                          "reader": presentation["reader"],
-                         "ui_components": presentation["ui_components"]},
+                         "ui_components": presentation["ui_components"],
+                         "figure_labels": {"roles": ROLE_LABELS, "relations": RELATION_LABELS}},
     }

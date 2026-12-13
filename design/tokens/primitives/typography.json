@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "font_families": {
     "ui": [
       "system-ui",
@@ -75,6 +75,16 @@
       "size_px": 14,
       "line_height": 1.4,
       "weight": 400
+    },
+    "figure_content": {
+      "size_px": 16,
+      "line_height": 1.5,
+      "weight": 400
+    },
+    "figure_value": {
+      "size_px": 18,
+      "line_height": 1.4,
+      "weight": 600
     }
   },
   "reading": {

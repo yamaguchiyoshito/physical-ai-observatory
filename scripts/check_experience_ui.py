@@ -9,6 +9,36 @@ import re
 from pathlib import Path
 
 
+def check_figure_display(page, scope):
+    from playwright.sync_api import expect
+    display = scope.locator('.figure-display').first
+    frame = display.locator('.figure-native')
+    img = frame.locator('img')
+    expect(frame).to_be_visible()
+    expect(img).to_have_count(1)
+    img.scroll_into_view_if_needed()
+    img.evaluate('(img)=>img.decode()')
+    expect(display).to_have_attribute('data-mode', 'native')
+    natural = img.evaluate('(img)=>img.naturalWidth')
+    assert abs(img.evaluate('(img)=>img.getBoundingClientRect().width')-natural) <= 1.5
+    wide = frame.evaluate('(el)=>el.scrollWidth>el.clientWidth+1')
+    toggle = display.locator('.figure-scale-toggle')
+    if wide:
+        expect(toggle).to_be_visible()
+        expect(toggle).to_have_text('全体表示')
+        expect(frame).to_have_attribute('tabindex','0')
+        toggle.click()
+        expect(display).to_have_attribute('data-mode','fit')
+        expect(toggle).to_have_text('原寸表示')
+        assert frame.evaluate('(el)=>el.scrollWidth<=el.clientWidth+1')
+        toggle.click()
+        expect(display).to_have_attribute('data-mode','native')
+        expect(toggle).to_have_text('全体表示')
+        assert frame.evaluate('(el)=>el.scrollWidth>el.clientWidth+1')
+    else:
+        expect(toggle).not_to_be_visible()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--site', type=Path, required=True)
@@ -141,8 +171,7 @@ def main():
                 expect(page.locator('#detail')).not_to_be_visible()
                 expect(marker).to_be_focused()
             if page.locator('.reader-figure').count():
-                page.locator('.reader-figure summary').filter(has_text='原寸表示').first.click()
-                expect(page.locator('.figure-native').first).to_be_visible()
+                check_figure_display(page,page.locator('.reader-figure').first)
             page.get_by_role('button',name='一覧に戻る',exact=True).click()
             expect(page.locator('#content h1')).to_have_text('レポート')
         if data['counts'].get('event', 0):
@@ -180,8 +209,7 @@ def main():
             page.get_by_label('図解の種類').select_option('quantitative')
             page.locator('.figure-entry .explore-title').first.click()
             expect(page.locator('#detail h2')).to_be_visible()
-            page.locator('#detail summary').filter(has_text='原寸表示').click()
-            expect(page.locator('#detail .figure-native')).to_be_visible()
+            check_figure_display(page,page.locator('#detail'))
             page.locator('#detail summary').filter(has_text='数値・関係').click()
             expect(page.locator('#detail .figure-data')).to_be_visible()
         for width in (320, 390, 768, 1024, 1440, 1920):
@@ -203,11 +231,14 @@ def main():
                 assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth')
             products = [r for r in data['records'] if r['type']=='product']
             if products:
-                r = products[0]
+                r = next((p for p in products if p['figure_refs']), products[0])
                 mobile.evaluate("(key)=>location.hash='#view=reports&record='+key",r['id']+'.v'+str(r['revision']))
                 expect(mobile.locator('.reader-article h1')).to_be_visible()
                 no_diagnostics(mobile)
                 assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth')
+                if mobile.locator('.reader-figure').count():
+                    check_figure_display(mobile,mobile.locator('.reader-figure').first)
+                    assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth')
             for route in ('timeline','lexicon','players','atlas','figures'):
                 mobile.evaluate("(view)=>location.hash='#view='+view",route)
                 expect(mobile.locator('#nav button[data-view="'+route+'"]')).to_have_attribute('aria-current','page')

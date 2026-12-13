@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "ac24617034aae0f8589c5bd1e7de1d9c9959ba76",
+  "period_type": "daily",
+  "period": {
+    "start": "2026-12-12",
+    "end": "2026-12-12"
+  },
+  "as_of": "2026-12-13",
+  "model": "GPT-6.2",
+  "records": [
+    {
+      "schema_version": "1.0",
+      "id": "prd-pilot-20261212-daily-standard",
+      "revision": 1,
+      "recorded_at": "2026-12-13T12:57:58+09:00",
+      "classification": "public",
+      "title": "接続試験・公開不可｜12月12日対象の既報再生 daily-standard",
+      "type": "product",
+      "status": "draft",
+      "profile": "daily-standard",
+      "period": {
+        "start": "2026-12-12",
+        "end": "2026-12-12"
+      },
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "sections": [
+        {
+          "heading": "既報の再利用試験",
+          "blocks": [
+            {
+              "kind": "context",
+              "text": "接続試験専用。12月12日の新着を網羅的に調査した報告ではない。12月11日に既に登録された情報を再利用し、日次の候補提出から監査・図解・知識登録の経路を検証する。",
+              "refs": []
+            },
+            {
+              "kind": "fact",
+              "text": "12月11日の既報：Serve RoboticsとT-Mobileは5G Advanced通信と分散AI計算を組み合わせる複数年の提携を発表した。",
+              "refs": [
+                {
+                  "id": "clm-serve-tmobile-partnership-01",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "12月11日の既報：FAR-1 NavigationはFAR-1を基盤とし、座標、画像、物体、人物追跡、言語指示による5種類の移動タスクを評価した。",
+              "refs": [
+                {
+                  "id": "clm-far-1-navigation-01",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "通信と移動知能は異なる層の技術であり、これらの発表は相互接続の検討材料となるが、組み合わせたシステムの性能が実証されたことを意味しない。",
+              "refs": [
+                {
+                  "id": "clm-serve-tmobile-partnership-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-far-1-navigation-01",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "figure_refs": [
+        {
+          "id": "fig-202612-architecture",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "prd-pilot-20261212-brief",
+      "revision": 1,
+      "recorded_at": "2026-12-13T12:57:58+09:00",
+      "classification": "public",
+      "title": "接続試験・公開不可｜12月12日対象の既報再生 brief",
+      "type": "product",
+      "status": "draft",
+      "profile": "brief",
+      "period": {
+        "start": "2026-12-12",
+        "end": "2026-12-12"
+      },
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "sections": [
+        {
+          "heading": "既報の再利用試験",
+          "blocks": [
+            {
+              "kind": "context",
+              "text": "接続試験専用。12月12日の新着を網羅的に調査した報告ではない。12月11日に既に登録された情報を再利用し、日次の候補提出から監査・図解・知識登録の経路を検証する。",
+              "refs": []
+            },
+            {
+              "kind": "fact",
+              "text": "12月11日の既報：Serve RoboticsとT-Mobileは5G Advanced通信と分散AI計算を組み合わせる複数年の提携を発表した。",
+              "refs": [
+                {
+                  "id": "clm-serve-tmobile-partnership-01",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "12月11日の既報：FAR-1 NavigationはFAR-1を基盤とし、座標、画像、物体、人物追跡、言語指示による5種類の移動タスクを評価した。",
+              "refs": [
+                {
+                  "id": "clm-far-1-navigation-01",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "通信と移動知能は異なる層の技術であり、これらの発表は相互接続の検討材料となるが、組み合わせたシステムの性能が実証されたことを意味しない。",
+              "refs": [
+                {
+                  "id": "clm-serve-tmobile-partnership-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-far-1-navigation-01",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "figure_refs": [
+        {
+          "id": "fig-202612-architecture",
+          "revision": 1
+        }
+      ]
+    }
+  ],
+  "notes": "接続試験用の既報再利用。本番調査の完了を主張しない。draftのまま、mainへマージしない。"
+}

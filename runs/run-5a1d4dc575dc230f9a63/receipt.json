@@ -1,0 +1,18 @@
+{
+  "accepted_at": "2026-12-13T12:58:50.907015+09:00",
+  "added": [
+    {
+      "id": "prd-pilot-20261212-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-pilot-20261212-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "7b4224c9c7f54f55457f63803ec7bb373de8e8b23d5d166c1e7e32638eb230ea",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-5a1d4dc575dc230f9a63",
+  "warnings": []
+}

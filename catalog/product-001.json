@@ -262,5 +262,27 @@
     "revision": 1,
     "status": "draft",
     "title": "2026-12（13日まで）｜学習・世界表現・実行・事業の統合"
+  },
+  {
+    "id": "prd-pilot-20261212-brief",
+    "period": {
+      "end": "2026-12-12",
+      "start": "2026-12-12"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "接続試験・公開不可｜12月12日対象の既報再生 brief"
+  },
+  {
+    "id": "prd-pilot-20261212-daily-standard",
+    "period": {
+      "end": "2026-12-12",
+      "start": "2026-12-12"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "接続試験・公開不可｜12月12日対象の既報再生 daily-standard"
   }
 ]

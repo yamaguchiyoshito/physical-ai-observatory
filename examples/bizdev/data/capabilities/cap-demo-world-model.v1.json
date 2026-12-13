@@ -1,0 +1,22 @@
+{
+  "availability": "未確認",
+  "classification": "internal",
+  "constraints": [
+    "対象タスクの定義が必要"
+  ],
+  "description": "架空の分析担当候補。",
+  "evidence_refs": [
+    {
+      "id": "ent-world-model",
+      "revision": 1
+    }
+  ],
+  "holder_ref": "fixture:research-group",
+  "id": "cap-demo-world-model",
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "candidate",
+  "title": "架空｜世界モデルの調査能力",
+  "type": "capability"
+}

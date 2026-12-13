@@ -1,0 +1,47 @@
+{
+  "classification": "internal",
+  "conditions": [
+    {
+      "name": "環境アクセス",
+      "refs": [
+        {
+          "id": "cap-demo-simulation",
+          "revision": 1
+        }
+      ],
+      "state": "met"
+    },
+    {
+      "name": "課題確認",
+      "refs": [
+        {
+          "id": "dem-demo-simulation",
+          "revision": 1
+        }
+      ],
+      "state": "met"
+    }
+  ],
+  "confirmation_ref": "fixture:window-confirmed-2",
+  "expected_end": "2026-12-20",
+  "expected_start": "2026-12-13",
+  "id": "win-demo-simulation",
+  "next_action": "架空の合意範囲内で比較計画をレビューする。",
+  "observed_on": "2026-12-13",
+  "opportunity_ref": {
+    "id": "opp-demo-simulation",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "signals": [
+    {
+      "id": "cap-demo-simulation",
+      "revision": 1
+    }
+  ],
+  "status": "open",
+  "title": "架空｜限定模擬環境の窓",
+  "type": "window"
+}

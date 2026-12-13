@@ -13,8 +13,8 @@
 | 3 | Daily/weekly/monthly | manifestの周期別選択、3サイクルの実行、同一期間の再実行と訂正伝播 | 3周期の契約・候補PR変換を実装、定期実行の実績確認は別途 |
 | 4 | 2026 backfill | 原文候補を再検証し、月別PR。出典不明は隔離 | 2026年12月13日まで12回main統合済み |
 | 5 | Living Lexicon evolution | 未知語の候補→解決、別名、関係、有効期間、探索候補の反映 | 索引・候補/重複ゲート・検索計画・3周期prepare実装。意味抽出/レビューは次の実行工程 |
-| 6 | Organization Overlay | 承認済み環境、正本参照、方針変更時の影響試験、漏洩防止 | 契約のみ |
-| 7 | BizDev | Demand/Window/Opportunityを実際の担当者と評価、検証ポートフォリオ | 契約・設計のみ |
+| 6 | Organization Overlay | 承認済み環境、正本参照、方針変更時の影響試験、漏洩防止 | 読み取り専用合成・方針差分・架空データで検証。社内実データ連携は未実施 |
+| 7 | BizDev | Demand/Window/Opportunityを実際の担当者と評価、検証ポートフォリオ | 接続仮説・条件/phase/資本レビュー・派生資料実装。実担当者・実案件の検証は未実施 |
 | 8 | Distribution | 承認済み社内サイト/配信、feedback、権限 | 未実施 |
 | 9 | Knowledge Products / Experience | 5読者別編集、横断検索、時系列、関係図、根拠遷移、preview/承認分離 | 5読者別生成、10ビューのオフライン閲覧とCI artifact生成を実装。配信未有効化 |
 

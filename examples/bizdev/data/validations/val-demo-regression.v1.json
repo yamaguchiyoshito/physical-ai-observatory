@@ -1,0 +1,24 @@
+{
+  "baseline": "個別管理の評価工数と原因特定時間。値は未測定。",
+  "classification": "internal",
+  "criteria": "品質を落とさず工数または原因特定時間が改善するか。",
+  "environment": "simulation",
+  "hypothesis_refs": [
+    {
+      "id": "hyp-202612-business-research",
+      "revision": 1
+    }
+  ],
+  "id": "val-demo-regression",
+  "opportunity_ref": {
+    "id": "opp-demo-regression",
+    "revision": 1
+  },
+  "plan": "変更来歴付きの共通契約と個別管理を同一条件で比較する案。",
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "proposed",
+  "title": "架空｜回帰評価の検証案",
+  "type": "validation"
+}

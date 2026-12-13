@@ -1,0 +1,24 @@
+{
+  "capital_stage": "sustaining",
+  "classification": "internal",
+  "description": "持続資本の期待にとどまる。予算額・承認はない。",
+  "evidence_refs": [
+    {
+      "id": "val-demo-simulation",
+      "revision": 1
+    }
+  ],
+  "from_type": "credibility",
+  "id": "cvt-demo-sustaining",
+  "opportunity_ref": {
+    "id": "opp-demo-simulation",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "expected",
+  "title": "架空｜架空の継続原資案",
+  "to_type": "financial",
+  "type": "capital_conversion"
+}

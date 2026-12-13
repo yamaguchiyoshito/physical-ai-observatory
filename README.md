@@ -4,7 +4,7 @@ Observe the world. Reveal its structure. Enable action.
 
 外部技術の観測から知識の形成・認識伝播・事業成立条件の探索までを支援する、Gitベースの知識生産基盤。
 
-**現在の状態: v0.7.0 / Knowledge Experience**。2026年1月〜12月13日の初期知識資産を収録。`examples/demo/` は架空の検証データ。社内機密情報の格納・公開、GitHub Pages配信、CRM連携は未有効化。定期実行の実績は運用記録を参照。
+**現在の状態: v0.8.0 / BizDev Intelligence**。2026年1月〜12月13日の初期知識資産を収録。`examples/demo/` は架空の検証データ。社内機密情報の格納・公開、GitHub Pages配信、CRM連携は未有効化。定期実行の実績は運用記録を参照。
 
 ## まず動かす
 
@@ -89,3 +89,11 @@ open build/knowledge-experience/index.html
 ```
 
 `--preview` は未承認の候補を含む私的閲覧専用。`--preview` なしは承認済みレポートと厳密な参照閉包のみ。出力先は新規または空のディレクトリを指定する。GitHub Actions の `knowledge-experience-private-preview` artifact は非公開リポジトリの権限内で閲覧し、Pagesへの公開は行わない。詳細: [Knowledge Experience設計](docs/architecture/knowledge-experience.md)。
+
+## BizDev Intelligence
+
+```bash
+python -m observatory.bizdev --demo --as-of 2026-12-13 --previous 2026-12-12 --out build/bizdev-demo
+```
+
+架空の組織データだけで、公開知識との接続仮説・窓・フェーズ別レビュー・方針変更・資本転換・役割と責任の確認を生成する。出力は `portfolio.json`、MarkdownのPortfolio/Dossier/Decision Brief/Champion Kit/Governance Brief/Partner Brief。Coreは変更しない。実データはこのrepoとは別の会社承認済み環境のOverlayに限定する。詳細は [BizDev Intelligence](docs/architecture/bizdev-intelligence.md)。

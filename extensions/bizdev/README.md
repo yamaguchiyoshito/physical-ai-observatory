@@ -1,2 +1,10 @@
 # BizDev Intelligence extension
-汎用契約とテンプレートのみ。実在の社内データをここに入れない。`docs/architecture/governance-and-bizdev.md` が設計正本。`contracts/schemas/record.schema.json` のoverlay型と`skills/bizdev-*`を用いる。MVPは候補データの検証・参照・影響分析を支援する。自動接続・内部CRM連携・資本額の集計・承認は未実装。
+
+実装: `python -m observatory.bizdev`。設計は [governance-and-bizdev](../../docs/architecture/governance-and-bizdev.md) と [bizdev-intelligence](../../docs/architecture/bizdev-intelligence.md)。
+
+- `config.json`: フェーズ・確認項目・役割・責任の既定値。会社の実際の評価基準ではない。
+- `stakeholder-plan.schema.json`: 承認済み環境で作成する機会の役割・責任記録の契約。
+- `templates/`: 人やAIが補足する成果物のテンプレート。
+- `examples/bizdev/`: 固定日の架空Overlayによる検証。正本ではない。
+
+この個人リポジトリに実際の組織データを置かない。CLIは読み取り専用レビューを生成するだけで、連絡、予算、決裁、公開、機会の状態変更をしない。Core、定期タスク、Knowledge Experienceとは独立。

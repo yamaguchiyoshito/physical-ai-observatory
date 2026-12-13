@@ -1,0 +1,62 @@
+{
+  "capability_refs": [
+    {
+      "id": "cap-demo-regression",
+      "revision": 1
+    }
+  ],
+  "classification": "internal",
+  "demand_refs": [
+    {
+      "id": "dem-demo-regression",
+      "revision": 1
+    }
+  ],
+  "evidence_refs": [
+    {
+      "id": "hyp-202612-business-research",
+      "revision": 1
+    },
+    {
+      "id": "pol-demo-bizdev-priority",
+      "revision": 1
+    }
+  ],
+  "exit_options": [
+    "asset",
+    "capability",
+    "business"
+  ],
+  "id": "opp-demo-regression",
+  "missing_conditions": [
+    {
+      "name": "顧客課題確認",
+      "refs": [
+        {
+          "id": "dem-demo-regression",
+          "revision": 1
+        }
+      ],
+      "state": "unknown"
+    },
+    {
+      "name": "検証環境確保",
+      "refs": [],
+      "state": "unknown"
+    },
+    {
+      "name": "安全・品質の責任",
+      "refs": [],
+      "state": "unknown"
+    }
+  ],
+  "next_action": "担当者による課題ヒアリング、提供能力の確認と評価条件の整理。",
+  "phase": "opportunity-formation",
+  "recorded_at": "2026-12-13T14:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "公開情報から得た変更来歴の仮説と架空の需要・供給候補の接続。実際の案件ではない。",
+  "status": "hypothesis",
+  "title": "架空｜フィジカルAI回帰評価サービス",
+  "type": "opportunity"
+}

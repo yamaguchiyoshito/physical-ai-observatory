@@ -1,0 +1,23 @@
+{
+  "approval_ref": "fixture:approval-1",
+  "classification": "internal",
+  "constraints": [
+    "実機安全確認"
+  ],
+  "effective_from": "2026-12-01",
+  "effective_until": null,
+  "focus_domains": [
+    "試験効率"
+  ],
+  "id": "pol-demo-bizdev-priority",
+  "owner_ref": "fixture:board",
+  "policy_kind": "priority",
+  "recorded_at": "2026-12-12T09:00:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_ref": "fixture:policy-1",
+  "status": "approved",
+  "summary": "架空の検証投資方針。",
+  "title": "架空｜検証投資の方針",
+  "type": "policy"
+}

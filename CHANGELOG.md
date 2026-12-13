@@ -1,4 +1,10 @@
 # Changelog
+## 0.4.0 — 2026-12-13
+- Living Lexicon: full vocabulary index, period-aware delta, deterministic lookup and evidence-backed candidate proposals.
+- Rotating observation query plan with protected open exploration.
+- Integrate daily/weekly/monthly prepare and semantic duplicate/review gates in ingest.
+- Actual unattended Web research, publication and organization overlay remain disabled.
+
 ## 0.3.0 — 2026-12-13
 - Foundation design, contracts, CLI, demo and CI starter.
 - Actual AI automation, repository creation, organization integration and publication are not activated.

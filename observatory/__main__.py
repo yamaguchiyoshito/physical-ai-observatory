@@ -3,7 +3,9 @@ import argparse
 import json
 import sys
 from pathlib import Path
-from .store import ROOT, CORE, ContractError, read_store, validate_store, impacted
+from datetime import datetime
+from .store import ROOT, CORE, JST, ContractError, read_store, validate_store, impacted, read_json, write_json
+from .lexicon import export_lexicon, propose_mentions, LexiconIndex, ENTITY_TYPES
 from .production import prepare, ingest
 from .render import render
 
@@ -25,6 +27,16 @@ def main(argv=None):
     r=sub.add_parser('render',help='build static site');store_args(r)
     r.add_argument('--out',type=Path,required=True);r.add_argument('--preview',action='store_true');r.add_argument('--png',action='store_true')
     a=sub.add_parser('impact',help='find reverse dependencies');store_args(a);a.add_argument('--id',required=True)
+    l=sub.add_parser('lexicon',help='export complete vocabulary index, period changes and observation plan');store_args(l)
+    for opt in ('start','end','as-of'):l.add_argument('--'+opt,required=True)
+    l.add_argument('--out',type=Path,required=True)
+    q=sub.add_parser('lexicon-resolve',help='propose candidates from evidence-backed lexical mentions');store_args(q)
+    q.add_argument('--mentions',type=Path,required=True);q.add_argument('--as-of',required=True)
+    q.add_argument('--staged-sources',type=Path,help='new verified source records in the same candidate bundle')
+    q.add_argument('--recorded-at',help='timezone-aware timestamp on as-of JST day');q.add_argument('--out',type=Path,required=True)
+    k=sub.add_parser('lexicon-lookup',help='look up existing IDs by name, alias or identity URI');store_args(k)
+    k.add_argument('--term',required=True);k.add_argument('--type',choices=sorted(ENTITY_TYPES));k.add_argument('--uri')
+    k.add_argument('--as-of',required=True)
     args=parser.parse_args(argv)
     try:
         if args.command=='validate':
@@ -38,6 +50,23 @@ def main(argv=None):
         elif args.command=='ingest':
             runs=args.runs or ((ROOT/'runs') if args.mode=='core' else args.store.parent/'runs')
             result=ingest(args.store,args.mode,args.manifest,args.bundle,runs)
+        elif args.command=='lexicon-lookup':
+            if args.mode not in {'core','demo'}:raise ContractError('lexicon lookup requires core or demo mode')
+            records=read_store(args.store);validate_store(records,args.mode)
+            result=LexiconIndex(records,args.as_of).lookup(args.term,args.type,args.uri)
+        elif args.command in {'lexicon','lexicon-resolve'}:
+            if args.out.resolve().is_relative_to(args.store.resolve()):
+                raise ContractError('lexicon output must be outside record store')
+            records=read_store(args.store)
+            if args.command=='lexicon':
+                result=export_lexicon(records,args.mode,args.start,args.end,args.as_of,args.out)
+            else:
+                result=propose_mentions(records,args.mode,read_json(args.mentions),args.as_of,
+                                        args.recorded_at or datetime.now(JST).isoformat(),
+                                        read_json(args.staged_sources) if args.staged_sources else None)
+                write_json(args.out,result)
+                result={'proposals':len(result['proposed_records']),'resolutions':len(result['resolutions']),
+                        'out':str(args.out),'warnings':result['warnings']}
         elif args.command=='render':
             result=render(args.store,args.mode,args.out,preview=args.preview,png=args.png)
         else:

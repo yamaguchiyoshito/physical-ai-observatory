@@ -100,6 +100,16 @@
       ],
       "severity": "recommended",
       "path": "rules/distribution.md"
+    },
+    {
+      "id": "lexicon",
+      "version": "1.0.0",
+      "priority": 65,
+      "scope": [
+        "all"
+      ],
+      "severity": "mandatory",
+      "path": "rules/lexicon.md"
     }
   ]
 }

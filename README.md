@@ -4,7 +4,7 @@ Observe the world. Reveal its structure. Enable action.
 
 外部技術の観測から知識の形成・認識伝播・事業成立条件の探索までを支援する、Gitベースの知識生産基盤。
 
-**現在の状態: v0.3.0 / Foundation MVP**。本番情報は空。`examples/demo/` は架空の検証データ。社内機密情報の格納・公開、AIの無人実行、GitHub Pages配信、CRM連携は未有効化。
+**現在の状態: v0.4.0 / Living Lexicon**。2026年1月〜12月13日の初期知識資産を収録。`examples/demo/` は架空の検証データ。社内機密情報の格納・公開、AIの無人実行、GitHub Pages配信、CRM連携は未有効化。
 
 ## まず動かす
 
@@ -36,10 +36,21 @@ python -m observatory render --out build/site --preview
 
 `prepare` は情報源の候補を提示するだけで、ネットから事実を確認する処理ではない。ChatGPTのWeb調査が必要。`validate` は出典の真偽・研究の再現性・安全性を保証しない。
 
+## Living Lexicon
+
+```bash
+python -m observatory lexicon --start 2026-12-01 --end 2026-12-13 --as-of 2026-12-13 --out build/lexicon
+python -m observatory lexicon-lookup --term 'ＶＬＡ' --type technology --as-of 2026-12-13
+python -m observatory lexicon-resolve --mentions incoming/mentions.json --as-of 2026-12-13 --recorded-at 2026-12-13T12:00:00+09:00 --out build/resolution.json
+```
+
+3行目は`contracts/schemas/lexicon-mentions.schema.json`準拠の根拠付き言及データがある場合の例。新規Sourceを同じbundleに含める場合は `--staged-sources` を使用できる。候補を生成するだけで正本は更新しない。`prepare` は全語彙索引・差分・観測計画も同梱する。Coreは戦略Overlayなしのため初期の検索候補30枠を既知21・探索9に再配分する。自動Web検索や自動公開は有効化しない。
+
 ## 設計書
 
 - [全体設計](docs/architecture/system.md)
 - [知識・語彙設計](docs/architecture/knowledge-and-lexicon.md)
+- [Living Lexicon実装・観測範囲の発展](docs/architecture/living-lexicon.md)
 - [ルール・編集・ブランド・Fig設計](docs/architecture/editorial-and-figure.md)
 - [組織方針・BizDev設計](docs/architecture/governance-and-bizdev.md)
 - [処理・運用設計](docs/architecture/pipeline-and-operations.md)

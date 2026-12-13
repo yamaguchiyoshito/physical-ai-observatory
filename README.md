@@ -100,4 +100,4 @@ open build/knowledge-experience/index.html
 
 ## UI Design Rule
 
-[UI Design Guide（Fig付き）](docs/design-system/ui-design-guide.md) / [AI・実装用規範 UI-01〜30](rules/ui-design.md)。
+[UI Design Guide（Fig付き）](docs/design-system/ui-design-guide.md) / [AI・実装用規範 UI-01〜34](rules/ui-design.md)。

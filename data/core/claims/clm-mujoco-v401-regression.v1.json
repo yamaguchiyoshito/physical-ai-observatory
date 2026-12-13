@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "公式変更履歴。すべてのモデルの性能向上を保証しない。",
+  "evidence": [
+    {
+      "locator": "Version 4.0.1 / Bug fixes",
+      "source": {
+        "id": "src-mujoco-v401-changelog",
+        "revision": 1
+      },
+      "support": "MuJoCo 4.0.1は4.0.0で導入された疎Cholesky分解の不具合と円柱の複数接触に関する不具合を修正した。"
+    }
+  ],
+  "id": "clm-mujoco-v401-regression",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "MuJoCo 4.0.1は4.0.0で導入された疎Cholesky分解の不具合と円柱の複数接触に関する不具合を修正した。",
+  "status": "verified",
+  "title": "物理エンジンの回帰修正",
+  "type": "claim"
+}

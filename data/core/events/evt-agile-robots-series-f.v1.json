@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-agile-robots-series-f",
+      "revision": 1
+    },
+    {
+      "id": "clm-agile-robots-series-f-supply",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-agile-robots",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-12:agile-robots-series-f",
+  "event_kind": "funding",
+  "id": "evt-agile-robots-series-f",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-11-12",
+  "published_on": null,
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "発表本文11/12。ページ表示日11/10との相違を保持。",
+  "title": "Agile Robots：Series Fと供給体制拡張方針",
+  "type": "event"
+}

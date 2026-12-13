@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "協定と公表日。導入実績ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-sompo-ntt-care-20261112",
+        "revision": 1
+      },
+      "support": "SOMPOホールディングスとNTTは11月11日にPhysical AI社会実装に向けた協定を締結したと12日に発表した。"
+    }
+  ],
+  "id": "clm-sompo-ntt-care-agreement",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "SOMPOホールディングスとNTTは11月11日にPhysical AI社会実装に向けた協定を締結したと12日に発表した。",
+  "status": "verified",
+  "title": "介護分野の協定",
+  "type": "claim"
+}

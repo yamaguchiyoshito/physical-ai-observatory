@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "研究主体の説明。推定精度や安全性の一般保証ではない。",
+  "evidence": [
+    {
+      "locator": "技術のポイント",
+      "source": {
+        "id": "src-ntt-physical-control-adapter-20261111",
+        "revision": 1
+      },
+      "support": "NTTは物体の位置・向き・速度・重量等を推定し、物理法則に従う状態変化を映像生成へ反映するアダプタを発表した。"
+    }
+  ],
+  "id": "clm-ntt-physical-control-adapter-method",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NTTは物体の位置・向き・速度・重量等を推定し、物理法則に従う状態変化を映像生成へ反映するアダプタを発表した。",
+  "status": "verified",
+  "title": "物理量と映像による事前予測",
+  "type": "claim"
+}

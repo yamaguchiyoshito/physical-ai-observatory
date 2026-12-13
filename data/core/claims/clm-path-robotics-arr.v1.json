@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "会社報告。ARRの絶対額、契約の内訳、利益率・解約率は未確認。",
+  "evidence": [
+    {
+      "locator": "商用展開",
+      "source": {
+        "id": "src-path-robotics-series-e",
+        "revision": 1
+      },
+      "support": "Path Roboticsは18か月間でARRが17倍になったと説明した。"
+    }
+  ],
+  "id": "clm-path-robotics-arr",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Path Roboticsは18か月間でARRが17倍になったと説明した。",
+  "status": "verified",
+  "title": "継続収益の増加",
+  "type": "claim"
+}

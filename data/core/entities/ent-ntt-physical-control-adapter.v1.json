@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Physical control adapter (NTT)",
+  "categories": [
+    "world-model"
+  ],
+  "classification": "public",
+  "definition": "物理量を明示的に扱うNTTの映像予測手法。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "発表概要・要旨",
+      "source": {
+        "id": "src-ntt-physical-control-adapter-20261111",
+        "revision": 1
+      },
+      "support": "物理量を明示的に扱うNTTの映像予測手法。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-ntt-physical-control-adapter",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Physical control adapter (NTT)",
+  "type": "entity"
+}

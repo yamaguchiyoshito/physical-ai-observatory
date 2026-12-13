@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "同じ50課題の適応評価。40/50課題で1回以上成功という別指標と試行成功率40%を区別。",
+  "evidence": [
+    {
+      "locator": "World Action Models",
+      "source": {
+        "id": "src-nvidia-corl-20261109",
+        "revision": 1
+      },
+      "support": "NVIDIAは対象機体が未経験の50課題で1実演/課題の成功率71%、5実演で95%と報告した。"
+    }
+  ],
+  "id": "clm-groot-2-one-shot-adaptation",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAは対象機体が未経験の50課題で1実演/課題の成功率71%、5実演で95%と報告した。",
+  "status": "verified",
+  "title": "少数実演による適応",
+  "type": "claim"
+}

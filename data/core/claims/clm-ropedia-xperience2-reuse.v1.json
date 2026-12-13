@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "研究提案。実機での改善量や環境の忠実度は未確認。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-ropedia-xperience-2",
+        "revision": 1
+      },
+      "support": "著者は3D環境を物理シミュレーションへ変換し、人の動作をロボット軌道に移し、追加軌跡を生成する方法を提案した。"
+    }
+  ],
+  "id": "clm-ropedia-xperience2-reuse",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者は3D環境を物理シミュレーションへ変換し、人の動作をロボット軌道に移し、追加軌跡を生成する方法を提案した。",
+  "status": "verified",
+  "title": "取得データの再利用",
+  "type": "claim"
+}

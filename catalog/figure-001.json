@@ -108,6 +108,48 @@
     "title": "実世界の経験と仮想物理の評価境界"
   },
   {
+    "id": "fig-20261109-groot-adaptation",
+    "revision": 1,
+    "status": "draft",
+    "title": "GR00T 2の実演追加による適応"
+  },
+  {
+    "id": "fig-20261109-trace-loop",
+    "revision": 1,
+    "status": "draft",
+    "title": "TRACEの実機・仮想環境の反復"
+  },
+  {
+    "id": "fig-20261110-adoption-gates",
+    "revision": 1,
+    "status": "draft",
+    "title": "工場PoCから運用の経済価値まで"
+  },
+  {
+    "id": "fig-20261111-action-evaluation",
+    "revision": 1,
+    "status": "draft",
+    "title": "行動候補を実行前に予測・評価する"
+  },
+  {
+    "id": "fig-20261111-ntt-shelf",
+    "revision": 1,
+    "status": "draft",
+    "title": "NTTの棚積みタスク評価"
+  },
+  {
+    "id": "fig-20261112-gxo-rollout-gates",
+    "revision": 1,
+    "status": "draft",
+    "title": "条件付き物流展開の評価ゲート"
+  },
+  {
+    "id": "fig-20261112-ropedia-reuse",
+    "revision": 1,
+    "status": "draft",
+    "title": "共同取得した環境と行動の再利用"
+  },
+  {
     "id": "fig-20261119-infra-loop",
     "revision": 1,
     "status": "draft",

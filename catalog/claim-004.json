@@ -1,5 +1,152 @@
 [
   {
+    "claim_kind": "announcement",
+    "id": "clm-skild-series-c-lead",
+    "revision": 1,
+    "status": "verified",
+    "title": "SoftBankの主導"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-skild-series-c-valuation",
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild AI評価額"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-sompo-ntt-care-agreement",
+    "revision": 1,
+    "status": "verified",
+    "title": "介護分野の協定"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-sompo-ntt-care-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "間接業務を起点とする検討"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-tges-macnica-inspection-agreement",
+    "revision": 1,
+    "status": "verified",
+    "title": "自律点検への共同実証"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-tges-macnica-inspection-loop",
+    "revision": 1,
+    "status": "verified",
+    "title": "実設備の仮想環境化と実機検証"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-tges-macnica-inspection-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "業務の段階的拡大"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-tutor-trace-closed-loop",
+    "revision": 1,
+    "status": "verified",
+    "title": "学習・実機検証の反復"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-tutor-trace-reconstruction",
+    "revision": 1,
+    "status": "verified",
+    "title": "テレメトリによる環境較正"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ugo-physical-ai-fabric-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabricの発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ugo-physical-ai-fabric-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabricの発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-wall-oss-10-interface",
+    "revision": 1,
+    "status": "verified",
+    "title": "計画・実行と開発者接続"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-wall-oss-10-pretraining",
+    "revision": 1,
+    "status": "verified",
+    "title": "視覚・言語・行動の統一事前学習"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-wall-oss-10-zero-shot",
+    "revision": 1,
+    "status": "verified",
+    "title": "実機タスクのゼロショット評価"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-0-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の発表：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-0-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-xiaomi-robotics-0-posttrain-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-0-posttrain-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-1-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-1-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-1-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張3"
+  },
+  {
     "claim_kind": "research-result",
     "id": "clm-xiaomi-robotics-1-04",
     "revision": 1,

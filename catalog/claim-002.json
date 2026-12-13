@@ -1,5 +1,33 @@
 [
   {
+    "claim_kind": "announcement",
+    "id": "clm-frontia-project-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "FRONTiaプロジェクト名称の公表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-fujitsu-kozuchi-physical-os-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-fujitsu-kozuchi-physical-os-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-fujitsu-kozuchi-physical-os-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張3"
+  },
+  {
     "claim_kind": "plan",
     "id": "clm-fujitsu-kozuchi-physical-os-04",
     "revision": 1,
@@ -140,6 +168,20 @@
     "title": "GPT-5.5の発表：主張2"
   },
   {
+    "claim_kind": "announcement",
+    "id": "clm-groot-2-corl-announcement",
+    "revision": 1,
+    "status": "verified",
+    "title": "CoRL公表日"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-groot-2-one-shot-adaptation",
+    "revision": 1,
+    "status": "verified",
+    "title": "少数実演による適応"
+  },
+  {
     "claim_kind": "research-result",
     "id": "clm-groot-2-research-01",
     "revision": 1,
@@ -166,6 +208,20 @@
     "revision": 1,
     "status": "verified",
     "title": "GR00T 2：世界と行動の同時予測：主張4"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-gxo-apptronik-loi",
+    "revision": 1,
+    "status": "verified",
+    "title": "物流での運用試験"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-gxo-apptronik-rollout",
+    "revision": 1,
+    "status": "verified",
+    "title": "条件付き展開計画"
   },
   {
     "claim_kind": "announcement",
@@ -362,61 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "弾塑性変形の状態表現"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-mujoco-v400-python",
-    "revision": 1,
-    "status": "verified",
-    "title": "Python配布構成の分割"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-mujoco-v400-speculative-contact",
-    "revision": 1,
-    "status": "verified",
-    "title": "高速移動物体の接触表現"
-  },
-  {
-    "claim_kind": "policy",
-    "id": "clm-nedo-multimodal-call-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "国産マルチモーダル基盤モデル開発事業の公募：主張1"
-  },
-  {
-    "claim_kind": "policy",
-    "id": "clm-nedo-multimodal-selection-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "国産マルチモーダル基盤モデル事業の採択：主張1"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-nedo-multimodal-selection-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "国産マルチモーダル基盤モデル事業の採択：主張2"
-  },
-  {
-    "claim_kind": "deployment",
-    "id": "clm-neura-tum-robogym-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "TUM RoboGym開設と4NE1 Gen 4発表：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-neura-tum-robogym-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "TUM RoboGym開設と4NE1 Gen 4発表：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-niantic-vega-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張1"
   }
 ]

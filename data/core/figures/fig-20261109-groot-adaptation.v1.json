@@ -1,0 +1,40 @@
+{
+  "caption": "発表主体による評価。条件外への外挿・独立再現は行わない。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "0実演",
+      "value": 40
+    },
+    {
+      "label": "1実演",
+      "value": 71
+    },
+    {
+      "label": "5実演",
+      "value": 95
+    }
+  ],
+  "evaluation_conditions": "対象機体が未経験の同一50タスク。0-shotと追加学習後の成功率。タスク数の割合ではない。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-20261109-groot-adaptation",
+  "message": "GR00T 2の実演追加による適応",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "refs": [
+    {
+      "id": "clm-groot-2-research-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-one-shot-adaptation",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "GR00T 2の実演追加による適応",
+  "type": "figure",
+  "unit": "%"
+}

@@ -1,0 +1,70 @@
+{
+  "caption": "二事象を整理した概念図。実際の契約・因果関係は示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "task",
+      "label": "品質・安全",
+      "relation": "association",
+      "to": "field"
+    },
+    {
+      "from": "field",
+      "label": "稼働・保守",
+      "relation": "association",
+      "to": "contract"
+    },
+    {
+      "from": "contract",
+      "label": "収益・原価",
+      "relation": "association",
+      "to": "value"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261110-adoption-gates",
+  "message": "工場PoCから運用の経済価値まで",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "task",
+      "label": "作業能力",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "field",
+      "label": "現場工程",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "contract",
+      "label": "継続契約",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "value",
+      "label": "経済価値",
+      "role": "insight",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "refs": [
+    {
+      "id": "ins-20261110-poc-to-operations",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "工場PoCから運用の経済価値まで",
+  "type": "figure"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業発表。評価額・調達額は売上や利益ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-path-robotics-series-e",
+        "revision": 1
+      },
+      "support": "Path RoboticsはGeorgian主導の3億ドル調達と調達後評価額24.5億ドルを発表した。"
+    }
+  ],
+  "id": "clm-path-robotics-series-e",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Path RoboticsはGeorgian主導の3億ドル調達と調達後評価額24.5億ドルを発表した。",
+  "status": "verified",
+  "title": "Series E調達",
+  "type": "claim"
+}

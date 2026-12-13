@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-franka-fr3-duo-gemini",
+  "notes": "掲載日11/18、本文の発表日11/12。",
+  "published_on": "2026-11-18",
+  "publisher": "Franka Robotics",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Google DeepMind's Gemini Robotics 2.5 runs natively on Franka FR3 Duo",
+  "type": "source",
+  "url": "https://franka.de/news/google-deepminds-gemini-robotics-2-runs-natively-on-franka-fr3-duo?hs_amp=true"
+}

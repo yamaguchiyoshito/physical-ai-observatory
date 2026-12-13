@@ -286,6 +286,94 @@
     "title": "2026-11-06｜人の操作経験と仮想物理を実機評価へつなぐ"
   },
   {
+    "id": "prd-20261109-brief",
+    "period": {
+      "end": "2026-11-09",
+      "start": "2026-11-09"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-09｜60秒 Brief：方策と試験環境を同時に改善するロボット開発"
+  },
+  {
+    "id": "prd-20261109-daily-standard",
+    "period": {
+      "end": "2026-11-09",
+      "start": "2026-11-09"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-09｜方策と試験環境を同時に改善するロボット開発"
+  },
+  {
+    "id": "prd-20261110-brief",
+    "period": {
+      "end": "2026-11-10",
+      "start": "2026-11-10"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-10｜60秒 Brief：工場PoCから継続利用・経済価値へ"
+  },
+  {
+    "id": "prd-20261110-daily-standard",
+    "period": {
+      "end": "2026-11-10",
+      "start": "2026-11-10"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-10｜工場PoCから継続利用・経済価値へ"
+  },
+  {
+    "id": "prd-20261111-brief",
+    "period": {
+      "end": "2026-11-11",
+      "start": "2026-11-11"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-11｜60秒 Brief：実行前予測・仮想物理の回帰・介護の責任分界"
+  },
+  {
+    "id": "prd-20261111-daily-standard",
+    "period": {
+      "end": "2026-11-11",
+      "start": "2026-11-11"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-11｜実行前予測・仮想物理の回帰・介護の責任分界"
+  },
+  {
+    "id": "prd-20261112-brief",
+    "period": {
+      "end": "2026-11-12",
+      "start": "2026-11-12"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-12｜60秒 Brief：能力の普及を制約するデータ・身体・運用・資本"
+  },
+  {
+    "id": "prd-20261112-daily-standard",
+    "period": {
+      "end": "2026-11-12",
+      "start": "2026-11-12"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-12｜能力の普及を制約するデータ・身体・運用・資本"
+  },
+  {
     "id": "prd-20261119-brief",
     "period": {
       "end": "2026-11-19",

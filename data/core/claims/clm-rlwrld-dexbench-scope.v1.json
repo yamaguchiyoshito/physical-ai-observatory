@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "シミュレーション評価。15作業の実機達成ではない。",
+  "evidence": [
+    {
+      "locator": "本文冒頭",
+      "source": {
+        "id": "src-rlwrld-dexbench-20261109",
+        "revision": 1
+      },
+      "support": "RLWRLDはIsaac Lab-Arenaに基づく小売・物流・組立・飲食の4環境15タスクのDexBenchを発表した。"
+    }
+  ],
+  "id": "clm-rlwrld-dexbench-scope",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RLWRLDはIsaac Lab-Arenaに基づく小売・物流・組立・飲食の4環境15タスクのDexBenchを発表した。",
+  "status": "verified",
+  "title": "巧緻操作の評価範囲",
+  "type": "claim"
+}

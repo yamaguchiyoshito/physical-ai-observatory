@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "論文要旨。配布ファイル・利用条件・品質の独立確認なし。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-ropedia-xperience-2",
+        "revision": 1
+      },
+      "support": "著者は実寸3Dスキャン1589件、一人称記録4230件・74タスク・131時間のデータ構成を報告した。"
+    }
+  ],
+  "id": "clm-ropedia-xperience2-dataset",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者は実寸3Dスキャン1589件、一人称記録4230件・74タスク・131時間のデータ構成を報告した。",
+  "status": "verified",
+  "title": "環境と人の作業の共同取得",
+  "type": "claim"
+}

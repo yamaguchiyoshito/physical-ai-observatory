@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者報告。任意環境の再構成精度は未確認。",
+  "evidence": [
+    {
+      "locator": "TRACE / Overview",
+      "source": {
+        "id": "src-tutor-ti01",
+        "revision": 1
+      },
+      "support": "TRACEは同期画像・指令・機体状態から仮想環境の外観と物理条件を実演に合わせる。"
+    }
+  ],
+  "id": "clm-tutor-trace-reconstruction",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "TRACEは同期画像・指令・機体状態から仮想環境の外観と物理条件を実演に合わせる。",
+  "status": "verified",
+  "title": "テレメトリによる環境較正",
+  "type": "claim"
+}

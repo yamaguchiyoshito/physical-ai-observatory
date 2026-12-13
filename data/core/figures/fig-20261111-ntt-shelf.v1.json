@@ -1,0 +1,32 @@
+{
+  "caption": "発表主体による評価。条件外への外挿・独立再現は行わない。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "比較方式",
+      "value": 73.1
+    },
+    {
+      "label": "提案方式",
+      "value": 92.3
+    }
+  ],
+  "evaluation_conditions": "小型ロボットの棚積み。試行分母・全条件は原資料の追加精査対象。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-20261111-ntt-shelf",
+  "message": "NTTの棚積みタスク評価",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "refs": [
+    {
+      "id": "clm-ntt-physical-control-adapter-shelf",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "NTTの棚積みタスク評価",
+  "type": "figure",
+  "unit": "%"
+}

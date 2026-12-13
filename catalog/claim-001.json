@@ -22,6 +22,20 @@
   },
   {
     "claim_kind": "announcement",
+    "id": "clm-agile-robots-series-f",
+    "revision": 1,
+    "status": "verified",
+    "title": "Series F調達"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-agile-robots-series-f-supply",
+    "revision": 1,
+    "status": "verified",
+    "title": "供給拡大方針"
+  },
+  {
+    "claim_kind": "announcement",
     "id": "clm-airoa-0-01",
     "revision": 1,
     "status": "verified",
@@ -385,38 +399,24 @@
     "title": "動的操作向けの役割別空間表現"
   },
   {
+    "claim_kind": "announcement",
+    "id": "clm-franka-fr3-duo-native",
+    "revision": 1,
+    "status": "verified",
+    "title": "学習機体との適合"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-franka-mobile-fr3-duo-plan",
+    "revision": 1,
+    "status": "verified",
+    "title": "移動型機体の提供予定"
+  },
+  {
     "claim_kind": "policy",
     "id": "clm-frontia-project-01",
     "revision": 1,
     "status": "verified",
     "title": "FRONTiaプロジェクト名称の公表：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-frontia-project-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "FRONTiaプロジェクト名称の公表：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-fujitsu-kozuchi-physical-os-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-fujitsu-kozuchi-physical-os-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-fujitsu-kozuchi-physical-os-03",
-    "revision": 1,
-    "status": "verified",
-    "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張3"
   }
 ]

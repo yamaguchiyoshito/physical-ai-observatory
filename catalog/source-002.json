@@ -1,5 +1,68 @@
 [
   {
+    "id": "src-nvidia-gtc-ecosystem",
+    "published_on": "2026-03-16",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA and Global Robotics Leaders Take Physical AI to the Real World",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world"
+  },
+  {
+    "id": "src-nvidia-gtc-models",
+    "published_on": "2026-03-16",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA Expands Open Model Families to Power the Next Wave of Agentic, Physical and Healthcare AI",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Open-Model-Families-to-Power-the-Next-Wave-of-Agentic-Physical-and-Healthcare-AI/default.aspx"
+  },
+  {
+    "id": "src-openai-prism-20260127",
+    "published_on": "2026-01-27",
+    "publisher": "OpenAI",
+    "revision": 1,
+    "status": "verified",
+    "title": "Introducing Prism",
+    "url": "https://openai.com/index/introducing-prism/"
+  },
+  {
+    "id": "src-panasonic-t-rex",
+    "published_on": "2026-11-05",
+    "publisher": "パナソニック ホールディングス",
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Rex：触覚に即応するロボット操作AI",
+    "url": "https://news.panasonic.com/jp/press/jn261105-1"
+  },
+  {
+    "id": "src-path-robotics-series-e",
+    "published_on": "2026-11-10",
+    "publisher": "Path Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Path Robotics Announces $300 Million Series E Financing at $2.45 Billion Valuation",
+    "url": "https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian"
+  },
+  {
+    "id": "src-pi-07",
+    "published_on": "2026-04-16",
+    "publisher": "Physical Intelligence",
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7: a Steerable Model with Emergent Capabilities",
+    "url": "https://www.pi.website/blog/pi07"
+  },
+  {
+    "id": "src-pi-api-beta",
+    "published_on": "2026-10-13",
+    "publisher": "Physical Intelligence",
+    "revision": 1,
+    "status": "verified",
+    "title": "Frontier Models for Every Robot: Announcing our API beta",
+    "url": "https://www.pi.website/blog/api-beta?trk=article-ssr-frontend-pulse_little-text-block"
+  },
+  {
     "id": "src-pi-mem",
     "published_on": "2026-03-03",
     "publisher": "Physical Intelligence",
@@ -54,6 +117,15 @@
     "url": "https://www.rlwrld.ai/jp/insight/blog/14"
   },
   {
+    "id": "src-rlwrld-dexbench-20261109",
+    "published_on": "2026-11-09",
+    "publisher": "RLWRLD",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLWRLD Launches DexBench, Confirms Planned Investment from NVIDIA",
+    "url": "https://www.rlwrld.ai/jp/news/117"
+  },
+  {
     "id": "src-rlwrld-gtc-taipei",
     "published_on": "2026-06-19",
     "publisher": "RLWRLD",
@@ -61,6 +133,15 @@
     "status": "verified",
     "title": "RLWRLD Debuts Robotics Foundation Model RLDX-1 at NVIDIA GTC Taipei 2026",
     "url": "https://www.rlwrld.ai/en/news/59"
+  },
+  {
+    "id": "src-ropedia-xperience-2",
+    "published_on": "2026-11-12",
+    "publisher": "Hao Li et al.",
+    "revision": 1,
+    "status": "verified",
+    "title": "Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors",
+    "url": "https://arxiv.org/abs/2611.17060"
   },
   {
     "id": "src-rynnbrain-10",
@@ -90,6 +171,15 @@
     "url": "https://skild.ai/blogs/series-c"
   },
   {
+    "id": "src-sompo-ntt-care-20261112",
+    "published_on": "2026-11-12",
+    "publisher": "SOMPOホールディングス・NTT",
+    "revision": 1,
+    "status": "verified",
+    "title": "SOMPOホールディングスとNTTがパートナーシップ協定を締結",
+    "url": "https://group.ntt/jp/newsrelease/2026/11/12/261112b.html"
+  },
+  {
     "id": "src-tges-macnica-inspection",
     "published_on": "2026-11-05",
     "publisher": "東京ガスエンジニアリングソリューションズ・マクニカ",
@@ -97,6 +187,15 @@
     "status": "verified",
     "title": "マクニカとTGES、フィジカルAIによるプラント・ユーティリティ設備の自律点検の実現に向けた共同実証を開始",
     "url": "https://www.tokyo-gas.co.jp/news/press/20261105-05.html"
+  },
+  {
+    "id": "src-tutor-ti01",
+    "published_on": "2026-11-09",
+    "publisher": "Tutor Intelligence",
+    "revision": 1,
+    "status": "verified",
+    "title": "TI-0.1 Technical Report",
+    "url": "https://research.tutorintelligence.com/ti0-1"
   },
   {
     "id": "src-ugo-physical-ai-fabric",

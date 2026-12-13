@@ -1,0 +1,36 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-gxo-apptronik-loi",
+      "revision": 1
+    },
+    {
+      "id": "clm-gxo-apptronik-rollout",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-gxo-logistics",
+      "revision": 1
+    },
+    {
+      "id": "ent-apptronik",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-12:gxo-apptronik-loi",
+  "event_kind": "partnership",
+  "id": "evt-gxo-apptronik-loi",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-12",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "意向書と最大1000台の条件付き展開構想。",
+  "title": "GXO・Apptronik：運用試験拡大と条件付きRaaS展開",
+  "type": "event"
+}

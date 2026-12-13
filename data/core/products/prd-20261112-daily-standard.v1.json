@@ -1,0 +1,154 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261112-ropedia-reuse",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261112-gxo-rollout-gates",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261112-daily-standard",
+  "manifest_id": "run-3e1b3f244859c1ff89a9",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-12",
+    "start": "2026-11-12"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "Agileのページ表示日と本文、Frankaの掲載日と本文が異なるため両者を保存。Ropediaは11/12 UTC初回投稿、JSTは13日。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-agile-robots-series-f",
+              "revision": 1
+            },
+            {
+              "id": "clm-agile-robots-series-f-supply",
+              "revision": 1
+            }
+          ],
+          "text": "Agile Robotsは本文11月12日付で5億ドルのSeries F、評価額85億ドルを公表。SoftBank主導で米国事業、生産能力、新市場への展開を計画する。ページ上部には11月10日と表示されるため、正確な公開・取引完了日は保留する。資金用途は実支出ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gxo-apptronik-loi",
+              "revision": 1
+            },
+            {
+              "id": "clm-gxo-apptronik-rollout",
+              "revision": 1
+            }
+          ],
+          "text": "GXO・Apptronikは物流業務でApolloの運用試験を広げる意向書を公表した。2027年から合意した生産性、安全、業務KPIを検証し、条件を満たした場合に4年間で最大1000台を世界展開する構想である。初期は2027年後半の北米、RaaSを想定する。最大台数を確定発注や稼働台数とみなさない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-ropedia-xperience2-dataset",
+              "revision": 1
+            },
+            {
+              "id": "clm-ropedia-xperience2-reuse",
+              "revision": 1
+            },
+            {
+              "id": "clm-franka-fr3-duo-native",
+              "revision": 1
+            },
+            {
+              "id": "clm-franka-mobile-fr3-duo-plan",
+              "revision": 1
+            }
+          ],
+          "text": "Ropedia Xperience 2は実寸3Dスキャン1589件と、74タスクの一人称記録4230件・131時間を組み合わせる。環境のシミュレーション化と人間動作の機体軌道への変換を提案する。FrankaはGemini Robotics 2.5の学習にFR3 Duoが使われ、多くの方策が追加学習なしで動くと説明した。Mobile FR3 Duoは2027年半ばの提供予定である。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261112-scaling-constraints",
+              "revision": 1
+            }
+          ],
+          "text": "Physical AIのスケーリングを単一のモデル性能や台数で説明できない。環境と人間行動を対応付けた経験資産、機体との互換性、現場の試験・保守・業務標準、供給能力が異なる制約になる。Ropediaは経験を複数の目的に使い直す方法を提案し、Frankaの発表は学習機体との適合によって追加学習が省ける場合を示す。GXOは現場運用と契約の条件を、Agileは供給に必要な資本を扱う。四事象を同じ成熟段階にまとめない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-ropedia-xperience2-reuse",
+              "revision": 1
+            },
+            {
+              "id": "clm-franka-fr3-duo-native",
+              "revision": 1
+            },
+            {
+              "id": "clm-gxo-apptronik-rollout",
+              "revision": 1
+            }
+          ],
+          "text": "現場の空間形状と動作を記録しておけば、配置や機体を変更した試験の出発点にできる可能性がある。ただし可動範囲、接触位置、視点、物理条件を変換する必要がある。RaaSでの展開では機体価格に加え、稼働・保守・復旧・例外対応の費用を設計する必要がある。運用試験、合意KPI達成、契約、設置、継続稼働を別々に観測し、計画値が実績に置き換わった時点で記録する。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "当事者の公表・論文要旨による選択的調査。配布データ・評価条件・契約詳細は未精査。日付差を残し、後日の資料を当日入手したとみなさない。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-ropedia-xperience2-dataset",
+              "revision": 1
+            },
+            {
+              "id": "clm-franka-fr3-duo-native",
+              "revision": 1
+            },
+            {
+              "id": "clm-gxo-apptronik-rollout",
+              "revision": 1
+            },
+            {
+              "id": "clm-agile-robots-series-f-supply",
+              "revision": 1
+            }
+          ],
+          "text": "環境データの物理精度、利用条件、機体への追加適応工数、RaaS試験KPI、実際の稼働台数・保守負担、生産能力の実績を確認する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-12｜能力の普及を制約するデータ・身体・運用・資本",
+  "type": "product"
+}

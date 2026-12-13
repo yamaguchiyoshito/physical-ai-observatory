@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "条件付き上限であり、確定発注・売上・設置済み台数ではない。",
+  "evidence": [
+    {
+      "locator": "Subject to the success of the deployments",
+      "source": {
+        "id": "src-gxo-apptronik-loi",
+        "revision": 1
+      },
+      "support": "両社は合意KPI達成を条件に今後4年間で最大1000台、2027年後半の北米初期展開、RaaSを想定すると説明した。"
+    }
+  ],
+  "id": "clm-gxo-apptronik-rollout",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "両社は合意KPI達成を条件に今後4年間で最大1000台、2027年後半の北米初期展開、RaaSを想定すると説明した。",
+  "status": "verified",
+  "title": "条件付き展開計画",
+  "type": "claim"
+}

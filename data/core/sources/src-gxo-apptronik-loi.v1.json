@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-gxo-apptronik-loi",
+  "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。",
+  "published_on": "2026-11-12",
+  "publisher": "GXO Logistics",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "GXO and Apptronik Expand Partnership to Scale Humanoid Deployment",
+  "type": "source",
+  "url": "https://investors.gxo.com/news-releases/news-release-details/gxo-and-apptronik-expand-partnership-scale-humanoid-deployment"
+}

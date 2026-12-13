@@ -1,0 +1,90 @@
+{
+  "accepted_at": "2026-12-13T18:51:33.857454+09:00",
+  "added": [
+    {
+      "id": "src-nvidia-corl-20261109",
+      "revision": 1
+    },
+    {
+      "id": "src-tutor-ti01",
+      "revision": 1
+    },
+    {
+      "id": "src-rlwrld-dexbench-20261109",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-corl-announcement",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-one-shot-adaptation",
+      "revision": 1
+    },
+    {
+      "id": "clm-tutor-trace-reconstruction",
+      "revision": 1
+    },
+    {
+      "id": "clm-tutor-trace-closed-loop",
+      "revision": 1
+    },
+    {
+      "id": "clm-rlwrld-dexbench-scope",
+      "revision": 1
+    },
+    {
+      "id": "ent-tutor-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "ent-ti-01",
+      "revision": 1
+    },
+    {
+      "id": "ent-trace-tutor",
+      "revision": 1
+    },
+    {
+      "id": "ent-dexbench-rlwrld",
+      "revision": 1
+    },
+    {
+      "id": "evt-groot-2-research",
+      "revision": 2
+    },
+    {
+      "id": "evt-tutor-ti01",
+      "revision": 1
+    },
+    {
+      "id": "evt-rlwrld-dexbench",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261109-validation-loop",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261109-groot-adaptation",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261109-trace-loop",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261109-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261109-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "4e6b8eebe577633b51a9a53c4db654d6933141dea333ac96f7c45f9857152100",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-85ba7a7b6f401f7f0fbe",
+  "warnings": []
+}

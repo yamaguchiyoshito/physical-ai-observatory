@@ -1,0 +1,128 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261110-adoption-gates",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261110-daily-standard",
+  "manifest_id": "run-cc7491065229a65dadad",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-10",
+    "start": "2026-11-10"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T18:45:57+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "既存Gemini Robotics 2.5のClaimを再確認し、Path Roboticsの資金調達を追加した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gemini-robotics-2-5-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-gemini-robotics-2-5-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-gemini-robotics-2-5-03",
+              "revision": 1
+            }
+          ],
+          "text": "DeepMindはGemini Robotics 2.5を200種類超の課題で評価した。Mercedes-Benzの生産ラインにおけるPoCではApollo 2の部品のピック・梱包作業で96%の成功率を報告した。ロボット固有の敵対的入力を扱う安全性評価も発表した。ただし特定作業のPoCであり、工場全体の自動化率、稼働率、品質保証ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-path-robotics-series-e",
+              "revision": 1
+            },
+            {
+              "id": "clm-path-robotics-arr",
+              "revision": 1
+            }
+          ],
+          "text": "Path RoboticsはGeorgian主導の3億ドルのSeries Eを発表し、調達後評価額24.5億ドル、直近18か月のARR17倍を報告した。製造現場への展開を進める企業の報告である。資金調達は投資のための資源を得たことを意味するが、その資金がどのような成果を生んだかは別途観測する必要がある。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261110-poc-to-operations",
+              "revision": 1
+            },
+            {
+              "id": "clm-gemini-robotics-2-5-02",
+              "revision": 1
+            }
+          ],
+          "text": "研究で作業に成功することと、その作業を継続的に提供するサービスが成立することは異なる。前者の評価単位は試行や作業であり、後者では工程全体の処理量、稼働時間、保守、契約の継続が必要になる。たとえば失敗が工程停止につながる場合と短時間の人手介入で復帰できる場合では、同じ成功率でも運用上の価値は違う。作業成功率のほかに失敗後の復旧率、介入時間、停止による下流工程への影響を測るべきである。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-path-robotics-arr",
+              "revision": 1
+            },
+            {
+              "id": "clm-path-robotics-series-e",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261110-poc-to-operations",
+              "revision": 1
+            }
+          ],
+          "text": "資本調達と継続収益の増加も別の情報である。ARRの成長倍率だけから市場シェア、利益率、顧客の投資回収を推定できない。導入先が負担する設備接続・業務変更・教育・保守の費用と、提供側の追加拠点展開に伴う原価を分けて把握する。新しい作業への移植が容易になっても、現場の安全確認や試験が毎回必要なら導入工数が残る。方策の汎用化による効果はその工程を含めて検証したい。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "二社の独立した発表。PoCの試行分母、継続収益の絶対額、運用時の費用は未確認。取引関係や成果の因果は推定しない。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-gemini-robotics-2-5-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-path-robotics-arr",
+              "revision": 1
+            }
+          ],
+          "text": "同一工程での連続試験、停止・復旧、人の介入、品質、保守原価、契約の継続性を追う。研究PoC、商用稼働、継続契約を混在させない。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-10｜工場PoCから継続利用・経済価値へ",
+  "type": "product"
+}

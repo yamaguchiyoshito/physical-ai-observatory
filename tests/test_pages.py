@@ -77,3 +77,17 @@ def test_pages_hides_internal_views_without_dropping_records(tmp_path):
     assert shown == ["today", "timeline", "reports", "lexicon", "players"]
     assert [g["label"] for g in data["presentation"]["navigation"]] == ["観測", "読む", "探索"]
     assert data["record_count"] == len(read_store(CORE))
+
+
+def test_public_reading_focus_build_identity(tmp_path, monkeypatch):
+    monkeypatch.setenv("GITHUB_SHA", "a" * 40)
+    out = tmp_path / "focus"
+    build_pages(out, png=False, include_unapproved=True)
+    html = (out / "index.html").read_text()
+    data = _payload(out / "index.html")
+    assert data["presentation"]["build_revision"] == "a" * 40
+    assert ".shell.reading-focus" in html
+    assert "readerToolbar" in html and "readerLink" in html
+    assert data["record_count"] == len(read_store(CORE))
+    assert [v["id"] for g in data["presentation"]["navigation"] for v in g["views"]] == [
+        "today", "timeline", "reports", "lexicon", "players"]

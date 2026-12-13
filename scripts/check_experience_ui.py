@@ -62,6 +62,18 @@ def main():
             page.get_by_role('button', name='標準', exact=True).click()
             page.locator('.report-title').first.click()
             expect(page.locator('.reader-article h1')).to_be_visible()
+            expect(page.locator('.reader-toolbar')).to_be_visible()
+            expect(page.locator('.rail')).not_to_be_visible()
+            expect(page.locator('.topbar')).not_to_be_visible()
+            assert page.locator('.reader-article').bounding_box()['width'] <= 704
+            page.get_by_label('章へ移動').select_option('reader-section-0')
+            expect(page.locator('#reader-section-0')).to_be_focused()
+            assert page.locator('#reader-section-0').bounding_box()['y'] >= page.locator('.reader-toolbar').bounding_box()['height'] - 2
+            page.locator('#reader-nav-toggle').click()
+            expect(page.locator('.rail')).to_be_visible()
+            page.locator('#reader-nav-toggle').click()
+            expect(page.locator('.rail')).not_to_be_visible()
+            page.evaluate('window.scrollTo(0,0)')
             expect(page.locator('#detail')).not_to_be_visible()
             assert page.locator('.reader-article').evaluate('(el)=>el.getBoundingClientRect().width') <= 802
             assert page.locator('.reader-paragraph').first.evaluate('(el)=>getComputedStyle(el).fontSize') == '17px'

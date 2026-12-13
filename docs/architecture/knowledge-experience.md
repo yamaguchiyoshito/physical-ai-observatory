@@ -66,3 +66,6 @@ python -m scripts.check_experience_ui --site build/knowledge-experience --chromi
 
 ## Pages distribution
 ユーザーのPages反映依頼により公開版の手動デプロイ経路を追加。承認済み参照閉包と別階層の架空デモのみを出力する。実データのprivate preview、組織Overlay、候補PRは公開しない。公開設定とデプロイ実績は [Pages運用手順](../operations/github-pages.md) を参照。
+
+## Reading Focus / public release
+Overview leads with the latest standard report (fallback: latest collected report); the report list has explicit read links. Product routes default to a dedicated white reading workspace without the normal rail or global search. The sticky toolbar offers list return, opt-in exploration navigation, chapter and evidence jumps; chapter offsets account for the toolbar's actual height. The article DOM is retained while inspecting exact references. Existing five public navigation views, source status, figures and record revisions are unchanged. Build SHA is shown for GitHub-generated HTML. The deployment is requested by a main-only explicit release marker, not arbitrary data changes.

@@ -1,5 +1,8 @@
 name: Publish Knowledge Experience
 on:
+  push:
+    branches: [main]
+    paths: ['config/pages-release.json']
   workflow_dispatch:
     inputs:
       include_unapproved:
@@ -28,7 +31,24 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
       - run: python -m pytest -q
       - run: python -m observatory validate
-      - run: python -m observatory.pages --out build/pages ${{ inputs.include_unapproved && '--include-unapproved' || '' }}
+      - name: Build explicitly requested Pages release
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          MANUAL_INCLUDE_UNAPPROVED: ${{ inputs.include_unapproved }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from observatory.pages import build_pages
+          if os.environ["EVENT_NAME"] == "push":
+              request = json.loads(Path("config/pages-release.json").read_text(encoding="utf-8"))
+              if request.get("version") != "1.0.0" or not isinstance(request.get("include_unapproved"), bool):
+                  raise SystemExit("invalid Pages release request")
+              include = request["include_unapproved"]
+          else:
+              include = os.environ["MANUAL_INCLUDE_UNAPPROVED"].lower() == "true"
+          print(json.dumps(build_pages(Path("build/pages"), include_unapproved=include), ensure_ascii=False))
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

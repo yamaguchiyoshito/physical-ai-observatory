@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "scope": "design-target-not-runtime-schema",
   "reader_dimensions": [
     "role",
@@ -211,7 +211,15 @@
     "report_list_density": [
       "standard",
       "compact"
-    ]
+    ],
+    "focus_mode": {
+      "default": true,
+      "normal_navigation": "explicit-toggle",
+      "toolbar": "sticky",
+      "chapter_navigation": "current-toolbar-offset",
+      "overview": "latest-standard-report-first",
+      "build_id": "github-commit-sha"
+    }
   },
   "exploration": {
     "timeline": {

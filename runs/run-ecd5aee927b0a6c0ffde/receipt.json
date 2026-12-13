@@ -1,0 +1,34 @@
+{
+  "accepted_at": "2026-12-13T19:36:09.321580+09:00",
+  "added": [
+    {
+      "id": "clm-ictu-physical-ai-workshop-20261115",
+      "revision": 1
+    },
+    {
+      "id": "evt-ictu-physical-ai-workshop-20261115",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261115-embodied-engineering-skills",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261115-robotics-learning-loop",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261115-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261115-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "147d9b2955b8d99df42bd98f4201e17cddd8444584a49135f0fa4c565a119a0b",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-ecd5aee927b0a6c0ffde",
+  "warnings": []
+}

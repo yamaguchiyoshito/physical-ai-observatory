@@ -1,5 +1,32 @@
 [
   {
+    "id": "src-memories-replay",
+    "published_on": "2026-12-08",
+    "publisher": "Memories.ai",
+    "revision": 1,
+    "status": "verified",
+    "title": "Memories Replay Labels Robot Training Video at Frontier Accuracy, ~270x Cheaper",
+    "url": "https://www.einpresswire.com/article/961163453/memories-replay-labels-robot-training-video-at-frontier-accuracy-270x-cheaper"
+  },
+  {
+    "id": "src-meti-ai-robotics-meeting-1",
+    "published_on": null,
+    "publisher": "経済産業省",
+    "revision": 1,
+    "status": "verified",
+    "title": "第1回 AIロボティクス戦略検討会議",
+    "url": "https://www.meti.go.jp/shingikai/mono_info_service/ai_robotics_strategy/001.html"
+  },
+  {
+    "id": "src-meti-ai-robotics-strategy",
+    "published_on": null,
+    "publisher": "経済産業省",
+    "revision": 1,
+    "status": "verified",
+    "title": "日本政府のAIロボティクス戦略の決定",
+    "url": "https://www.meti.go.jp/policy/mono_info_service/mono/robot/index.html"
+  },
+  {
     "id": "src-molmoact-2",
     "published_on": "2026-05-05",
     "publisher": "Ai2",
@@ -151,6 +178,15 @@
     "status": "verified",
     "title": "NVIDIA Expands Open Model Families to Power the Next Wave of Agentic, Physical and Healthcare AI",
     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Open-Model-Families-to-Power-the-Next-Wave-of-Agentic-Physical-and-Healthcare-AI/default.aspx"
+  },
+  {
+    "id": "src-nvidia-korea-physical-ai-ecosystem",
+    "published_on": "2026-11-08",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "Korea Advances Physical AI Across Industries With NVIDIA",
+    "url": "https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem/"
   },
   {
     "id": "src-openai-physical-engineering",
@@ -342,6 +378,15 @@
     "url": "https://arxiv.org/abs/2611.26916"
   },
   {
+    "id": "src-robodojo-leaderboard-governance",
+    "published_on": null,
+    "publisher": "RoboDojo",
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboDojo Leaderboard — Robot Manipulation Policy Rankings",
+    "url": "https://robodojo-benchmark.com/leaderboard?bench=sim"
+  },
+  {
     "id": "src-robotera-china-post-test",
     "published_on": "2026-11-26",
     "publisher": "ROBOTERA",
@@ -493,50 +538,5 @@
     "status": "verified",
     "title": "WRD 3.0 Secures Ninth Championship Title, Making WeRide the China Urban Intelligent Driving Competition's Only Nine-Time Champion",
     "url": "https://ir.weride.ai/news-releases/news-release-details/wrd-30-secures-ninth-championship-title-making-weride-china"
-  },
-  {
-    "id": "src-xiaomi-robotics-0",
-    "published_on": "2026-02-12",
-    "publisher": "Xiaomi Robotics",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-0の発表",
-    "url": "https://robotics.xiaomi.com/xiaomi-robotics-0.html"
-  },
-  {
-    "id": "src-xiaomi-robotics-0-posttrain",
-    "published_on": null,
-    "publisher": "Xiaomi Robotics",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi Robotics research index",
-    "url": "https://robotics.xiaomi.com/"
-  },
-  {
-    "id": "src-xiaomi-robotics-1",
-    "published_on": "2026-07-16",
-    "publisher": "Xiaomi Robotics",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-1",
-    "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html"
-  },
-  {
-    "id": "src-xiaomi-robotics-u1",
-    "published_on": "2026-12-02",
-    "publisher": "Xiaomi Robotics",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集",
-    "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
-  },
-  {
-    "id": "src-xnova-genbaken-expo",
-    "published_on": "2026-11-13",
-    "publisher": "XNOVA",
-    "revision": 1,
-    "status": "verified",
-    "title": "XNOVA、建設現場向けロボット基盤「現場犬」の展示と提供体制を公表",
-    "url": "https://prtimes.jp/main/html/rd/p/000000008.000086773.html"
   }
 ]

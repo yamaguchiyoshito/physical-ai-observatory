@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-id-logistics-terra-robotics-202611",
+  "notes": "2026年11月付の公式PDFの検索取得本文（1・2頁）を照合。協業発効日は11/1。直接PDF再取得は失敗したため、公表日の厳密な日付はnull。11/2の報道も確認。",
+  "published_on": null,
+  "publisher": "ID Logistics",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "ID Logistics and Terra Robotics Pave the Way for Humanoid Robotics in Contract Logistics",
+  "type": "source",
+  "url": "https://www.id-logistics.com/media/2026/11/PR-ID-Logistics-Humanoid-Robots-Germany.pdf"
+}

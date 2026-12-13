@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "CLOiD",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "LGが製造作業の学習・実演に用いるロボット。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "発表本文",
+      "source": {
+        "id": "src-nvidia-korea-physical-ai-ecosystem",
+        "revision": 1
+      },
+      "support": "LGが製造作業の学習・実演に用いるロボット。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-lg-cloid",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "CLOiD",
+  "type": "entity"
+}

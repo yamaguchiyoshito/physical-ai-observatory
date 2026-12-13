@@ -1,0 +1,54 @@
+{
+  "accepted_at": "2026-12-13T19:35:58.154246+09:00",
+  "added": [
+    {
+      "id": "src-id-logistics-terra-robotics-202611",
+      "revision": 1
+    },
+    {
+      "id": "clm-id-logistics-terra-effective",
+      "revision": 1
+    },
+    {
+      "id": "clm-id-logistics-terra-sorting-trials",
+      "revision": 1
+    },
+    {
+      "id": "clm-id-logistics-terra-pilot",
+      "revision": 1
+    },
+    {
+      "id": "ent-id-logistics",
+      "revision": 1
+    },
+    {
+      "id": "ent-terra-robotics",
+      "revision": 1
+    },
+    {
+      "id": "evt-id-logistics-terra-partnership",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261101-lab-to-warehouse",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261101-warehouse-pilot-gates",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261101-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261101-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "4e98f5f20bebecc96a2620e1ed69b24f2b585137e8402523a20c460d67fa2bd2",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-ec686f0569a76d51f7e5",
+  "warnings": []
+}

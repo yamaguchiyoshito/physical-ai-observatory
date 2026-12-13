@@ -1,5 +1,115 @@
 [
   {
+    "id": "prd-20261120-brief",
+    "period": {
+      "end": "2026-11-20",
+      "start": "2026-11-20"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-20｜60秒 Brief：実世界の経験を事業・学習・検証の資産に変える"
+  },
+  {
+    "id": "prd-20261120-daily-standard",
+    "period": {
+      "end": "2026-11-20",
+      "start": "2026-11-20"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-20｜実世界の経験を事業・学習・検証の資産に変える"
+  },
+  {
+    "id": "prd-20261122-brief",
+    "period": {
+      "end": "2026-11-22",
+      "start": "2026-11-22"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-22｜60秒 Brief：競技結果と実運用の安全・経済性を切り分ける"
+  },
+  {
+    "id": "prd-20261122-daily-standard",
+    "period": {
+      "end": "2026-11-22",
+      "start": "2026-11-22"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-22｜競技結果と実運用の安全・経済性を切り分ける"
+  },
+  {
+    "id": "prd-20261123-brief",
+    "period": {
+      "end": "2026-11-23",
+      "start": "2026-11-23"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-23｜60秒 Brief：汎用性・計算時間・実機再現性"
+  },
+  {
+    "id": "prd-20261123-daily-standard",
+    "period": {
+      "end": "2026-11-23",
+      "start": "2026-11-23"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-23｜汎用方策を実行可能にする時間制約と機体資産"
+  },
+  {
+    "id": "prd-20261124-brief",
+    "period": {
+      "end": "2026-11-24",
+      "start": "2026-11-24"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-24｜60秒 Brief：複数ロボット協調を物理状態の引き渡しで評価する"
+  },
+  {
+    "id": "prd-20261124-daily-standard",
+    "period": {
+      "end": "2026-11-24",
+      "start": "2026-11-24"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-24｜複数ロボット協調を物理状態の引き渡しで評価する"
+  },
+  {
+    "id": "prd-20261125-brief",
+    "period": {
+      "end": "2026-11-25",
+      "start": "2026-11-25"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-25｜60秒 Brief：技能・検証環境・推論時間を再利用可能な開発資産にする"
+  },
+  {
+    "id": "prd-20261125-daily-standard",
+    "period": {
+      "end": "2026-11-25",
+      "start": "2026-11-25"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-25｜技能・検証環境・推論時間を再利用可能な開発資産にする"
+  },
+  {
     "id": "prd-20261126-brief",
     "period": {
       "end": "2026-11-26",
@@ -20,6 +130,50 @@
     "revision": 1,
     "status": "draft",
     "title": "2026-11-26｜現場の仮想化・オープン制御・群運用の評価境界"
+  },
+  {
+    "id": "prd-20261127-brief",
+    "period": {
+      "end": "2026-11-27",
+      "start": "2026-11-27"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-27｜60秒 Brief：ロボット操作学習データの共有を支える国家標準案"
+  },
+  {
+    "id": "prd-20261127-daily-standard",
+    "period": {
+      "end": "2026-11-27",
+      "start": "2026-11-27"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-27｜ロボット操作学習データの共有を支える国家標準案"
+  },
+  {
+    "id": "prd-20261128-brief",
+    "period": {
+      "end": "2026-11-28",
+      "start": "2026-11-28"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-28｜60秒 Brief：ロボット評価の規則変更と過去結果の再利用を両立する"
+  },
+  {
+    "id": "prd-20261128-daily-standard",
+    "period": {
+      "end": "2026-11-28",
+      "start": "2026-11-28"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-28｜ロボット評価の規則変更と過去結果の再利用を両立する"
   },
   {
     "id": "prd-20261129-brief",

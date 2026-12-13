@@ -1,0 +1,44 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-kats-robot-dataset-consultation",
+      "revision": 1
+    },
+    {
+      "id": "clm-kats-robot-dataset-lifecycle",
+      "revision": 1
+    },
+    {
+      "id": "clm-kats-robot-dataset-synchronization",
+      "revision": 1
+    },
+    {
+      "id": "clm-kats-robot-dataset-standard-roadmap",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-kats",
+      "revision": 1
+    },
+    {
+      "id": "ent-ks-robot-manipulation-learning-dataset-proposal",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-27:kats-robot-manipulation-dataset-ks-proposal",
+  "event_kind": "policy",
+  "id": "evt-kats-robot-manipulation-dataset-ks-proposal",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-11-27",
+  "published_on": "2026-11-27",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "11/27から60日間の意見募集を開始。データ生成工程、時系列対応、保存・メタデータを対象。",
+  "title": "韓国KATS：ロボット操作学習データの国家標準案を公表",
+  "type": "event"
+}

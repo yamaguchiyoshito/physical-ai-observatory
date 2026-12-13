@@ -1,0 +1,22 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-ictu-physical-ai-workshop-20261115",
+      "revision": 1
+    },
+    {
+      "id": "evt-ictu-physical-ai-hub-launch",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261115-embodied-engineering-skills",
+  "interpretation": "実機演習では概念理解に加え、観測・判断・指令・物理動作・再計測の接続と、異常時の原因特定を経験できる。学習成果は参加者数でなく再現・変更・検証能力でも評価すべきである。",
+  "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "センサーから物理動作までの検証を人材育成の単位とする",
+  "type": "insight"
+}

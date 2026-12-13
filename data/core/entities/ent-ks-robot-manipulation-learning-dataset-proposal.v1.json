@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "KS robot manipulation learning dataset proposal",
+  "categories": [
+    "robot-learning"
+  ],
+  "classification": "public",
+  "definition": "ロボット操作学習データの生成・記録・保存・メタデータの共通化を目指す韓国の国家標準案。",
+  "entity_type": "standard",
+  "evidence": [
+    {
+      "locator": "発表本文",
+      "source": {
+        "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+        "revision": 1
+      },
+      "support": "ロボット操作学習データの生成・記録・保存・メタデータの共通化を目指す韓国の国家標準案。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-ks-robot-manipulation-learning-dataset-proposal",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "KS robot manipulation learning dataset proposal",
+  "type": "entity"
+}

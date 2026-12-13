@@ -1,0 +1,28 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-robodojo-agent-rules-20261114",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-robodojo",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-14:robodojo-agent-rules-20261114",
+  "event_kind": "announcement",
+  "id": "evt-robodojo-agent-rules-20261114",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-11-14",
+  "published_on": "2026-11-14",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "規則・課題記述を公開し、旧条件からの差異を表示。",
+  "title": "RoboDojo：Agent Trackの評価条件を標準化",
+  "type": "event"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "格子・計算方法・ハードウェアを同時に変えた個別事例。GPUの単独性能比較、同精度の保証、全解析への一般化ではない。",
+  "evidence": [
+    {
+      "locator": "Samsung / PhysicsNeMo",
+      "source": {
+        "id": "src-nvidia-korea-physical-ai-ecosystem",
+        "revision": 1
+      },
+      "support": "NVIDIAはAIで推定した有効材料特性と粗格子・GPUを組み合わせるSamsungの事例で、32コアCPUの細格子計算約18時間に対しGPU粗格子計算41秒、約1600倍と報告した。"
+    }
+  ],
+  "id": "clm-nvidia-korea-samsung-homogenization",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAはAIで推定した有効材料特性と粗格子・GPUを組み合わせるSamsungの事例で、32コアCPUの細格子計算約18時間に対しGPU粗格子計算41秒、約1600倍と報告した。",
+  "status": "verified",
+  "title": "特定熱・機械解析の計算時間",
+  "type": "claim"
+}

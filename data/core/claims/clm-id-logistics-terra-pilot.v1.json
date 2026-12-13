@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "候補の検討と試験予定。実機の調達・本稼働・導入効果の実績ではない。",
+  "evidence": [
+    {
+      "locator": "2頁のpilot計画",
+      "source": {
+        "id": "src-id-logistics-terra-robotics-202611",
+        "revision": 1
+      },
+      "support": "両社は4〜5の候補業務と技術・運用要件を検討し、6か月以内にドイツのID Logistics拠点で最初の現場試験を行う計画を示した。"
+    }
+  ],
+  "id": "clm-id-logistics-terra-pilot",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "両社は4〜5の候補業務と技術・運用要件を検討し、6か月以内にドイツのID Logistics拠点で最初の現場試験を行う計画を示した。",
+  "status": "verified",
+  "title": "実物流拠点での試験計画",
+  "type": "claim"
+}

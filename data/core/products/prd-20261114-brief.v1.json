@@ -1,0 +1,73 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261114-brief",
+  "manifest_id": "run-b870ad2cdd8ba8568939",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-14",
+    "start": "2026-11-14"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-ictu-physical-ai-hub-launch",
+              "revision": 1
+            },
+            {
+              "id": "clm-robodojo-agent-rules-20261114",
+              "revision": 1
+            }
+          ],
+          "text": "ICTUは研究拠点の開設を事後報告。RoboDojoはAgent Trackの規則・課題記述を公開した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261114-shared-research-infrastructure",
+              "revision": 1
+            }
+          ],
+          "text": "研究環境の共有と評価条件の共有を独立した基盤として整える。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-ictu-physical-ai-hub-launch",
+              "revision": 1
+            },
+            {
+              "id": "clm-robodojo-agent-rules-20261114",
+              "revision": 1
+            }
+          ],
+          "text": "再現資産、規則版、例外を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-14｜60秒 Brief：研究拠点と評価規則をPhysical AIの共有基盤にする",
+  "type": "product"
+}

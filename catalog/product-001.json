@@ -242,6 +242,28 @@
     "title": "2026-11｜経験の転移・触覚・閉ループ行動"
   },
   {
+    "id": "prd-20261101-brief",
+    "period": {
+      "end": "2026-11-01",
+      "start": "2026-11-01"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-01｜60秒 Brief：物流ロボットの共同開発を実業務の評価へつなぐ"
+  },
+  {
+    "id": "prd-20261101-daily-standard",
+    "period": {
+      "end": "2026-11-01",
+      "start": "2026-11-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-01｜物流ロボットの共同開発を実業務の評価へつなぐ"
+  },
+  {
     "id": "prd-20261102-brief",
     "period": {
       "end": "2026-11-02",
@@ -350,6 +372,50 @@
     "revision": 1,
     "status": "draft",
     "title": "2026-11-06｜人の操作経験と仮想物理を実機評価へつなぐ"
+  },
+  {
+    "id": "prd-20261107-brief",
+    "period": {
+      "end": "2026-11-07",
+      "start": "2026-11-07"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-07｜60秒 Brief：観測限定：研究の初出と再掲、教育企画を区別する"
+  },
+  {
+    "id": "prd-20261107-daily-standard",
+    "period": {
+      "end": "2026-11-07",
+      "start": "2026-11-07"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-07｜観測限定：研究の初出と再掲、教育企画を区別する"
+  },
+  {
+    "id": "prd-20261108-brief",
+    "period": {
+      "end": "2026-11-08",
+      "start": "2026-11-08"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-08｜60秒 Brief：産業の物理解析とロボット学習を計算・検証基盤で支える"
+  },
+  {
+    "id": "prd-20261108-daily-standard",
+    "period": {
+      "end": "2026-11-08",
+      "start": "2026-11-08"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-08｜産業の物理解析とロボット学習を計算・検証基盤で支える"
   },
   {
     "id": "prd-20261109-brief",
@@ -462,6 +528,50 @@
     "title": "2026-11-13｜仮想学習・現場適応・実機人材を独立に設計する"
   },
   {
+    "id": "prd-20261114-brief",
+    "period": {
+      "end": "2026-11-14",
+      "start": "2026-11-14"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-14｜60秒 Brief：研究拠点と評価規則をPhysical AIの共有基盤にする"
+  },
+  {
+    "id": "prd-20261114-daily-standard",
+    "period": {
+      "end": "2026-11-14",
+      "start": "2026-11-14"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-14｜研究拠点と評価規則をPhysical AIの共有基盤にする"
+  },
+  {
+    "id": "prd-20261115-brief",
+    "period": {
+      "end": "2026-11-15",
+      "start": "2026-11-15"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-15｜60秒 Brief：実機演習からPhysical AIの実装・検証能力を形成する"
+  },
+  {
+    "id": "prd-20261115-daily-standard",
+    "period": {
+      "end": "2026-11-15",
+      "start": "2026-11-15"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-15｜実機演習からPhysical AIの実装・検証能力を形成する"
+  },
+  {
     "id": "prd-20261116-brief",
     "period": {
       "end": "2026-11-16",
@@ -548,115 +658,5 @@
     "revision": 1,
     "status": "draft",
     "title": "2026-11-19｜仮想世界から業務の閉ループへ：設備・制御・人の結合"
-  },
-  {
-    "id": "prd-20261120-brief",
-    "period": {
-      "end": "2026-11-20",
-      "start": "2026-11-20"
-    },
-    "profile": "brief",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-20｜60秒 Brief：実世界の経験を事業・学習・検証の資産に変える"
-  },
-  {
-    "id": "prd-20261120-daily-standard",
-    "period": {
-      "end": "2026-11-20",
-      "start": "2026-11-20"
-    },
-    "profile": "daily-standard",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-20｜実世界の経験を事業・学習・検証の資産に変える"
-  },
-  {
-    "id": "prd-20261122-brief",
-    "period": {
-      "end": "2026-11-22",
-      "start": "2026-11-22"
-    },
-    "profile": "brief",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-22｜60秒 Brief：競技結果と実運用の安全・経済性を切り分ける"
-  },
-  {
-    "id": "prd-20261122-daily-standard",
-    "period": {
-      "end": "2026-11-22",
-      "start": "2026-11-22"
-    },
-    "profile": "daily-standard",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-22｜競技結果と実運用の安全・経済性を切り分ける"
-  },
-  {
-    "id": "prd-20261123-brief",
-    "period": {
-      "end": "2026-11-23",
-      "start": "2026-11-23"
-    },
-    "profile": "brief",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-23｜60秒 Brief：汎用性・計算時間・実機再現性"
-  },
-  {
-    "id": "prd-20261123-daily-standard",
-    "period": {
-      "end": "2026-11-23",
-      "start": "2026-11-23"
-    },
-    "profile": "daily-standard",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-23｜汎用方策を実行可能にする時間制約と機体資産"
-  },
-  {
-    "id": "prd-20261124-brief",
-    "period": {
-      "end": "2026-11-24",
-      "start": "2026-11-24"
-    },
-    "profile": "brief",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-24｜60秒 Brief：複数ロボット協調を物理状態の引き渡しで評価する"
-  },
-  {
-    "id": "prd-20261124-daily-standard",
-    "period": {
-      "end": "2026-11-24",
-      "start": "2026-11-24"
-    },
-    "profile": "daily-standard",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-24｜複数ロボット協調を物理状態の引き渡しで評価する"
-  },
-  {
-    "id": "prd-20261125-brief",
-    "period": {
-      "end": "2026-11-25",
-      "start": "2026-11-25"
-    },
-    "profile": "brief",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-25｜60秒 Brief：技能・検証環境・推論時間を再利用可能な開発資産にする"
-  },
-  {
-    "id": "prd-20261125-daily-standard",
-    "period": {
-      "end": "2026-11-25",
-      "start": "2026-11-25"
-    },
-    "profile": "daily-standard",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-25｜技能・検証環境・推論時間を再利用可能な開発資産にする"
   }
 ]

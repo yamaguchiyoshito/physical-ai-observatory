@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "政府の計画。制定日・国際採択・実際の採用は未確認。",
+  "evidence": [
+    {
+      "locator": "今後の予定",
+      "source": {
+        "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+        "revision": 1
+      },
+      "support": "国家技術標準院は産業界の意見を反映し2027年上半期のKS制定を目指し、学習データの品質検証・評価に関する標準を2027年初めに開発して国際標準へ提案する計画を示した。"
+    }
+  ],
+  "id": "clm-kats-robot-dataset-standard-roadmap",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "国家技術標準院は産業界の意見を反映し2027年上半期のKS制定を目指し、学習データの品質検証・評価に関する標準を2027年初めに開発して国際標準へ提案する計画を示した。",
+  "status": "verified",
+  "title": "標準の制定・品質評価・国際提案の計画",
+  "type": "claim"
+}

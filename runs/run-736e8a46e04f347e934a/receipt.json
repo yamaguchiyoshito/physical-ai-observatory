@@ -1,0 +1,66 @@
+{
+  "accepted_at": "2026-12-13T19:36:03.690840+09:00",
+  "added": [
+    {
+      "id": "src-nvidia-korea-physical-ai-ecosystem",
+      "revision": 1
+    },
+    {
+      "id": "clm-nvidia-korea-samsung-physics",
+      "revision": 1
+    },
+    {
+      "id": "clm-nvidia-korea-samsung-homogenization",
+      "revision": 1
+    },
+    {
+      "id": "clm-nvidia-korea-lg-cloid-flywheel",
+      "revision": 1
+    },
+    {
+      "id": "clm-nvidia-korea-kakao-l4",
+      "revision": 1
+    },
+    {
+      "id": "ent-samsung-electronics",
+      "revision": 1
+    },
+    {
+      "id": "ent-lg-electronics",
+      "revision": 1
+    },
+    {
+      "id": "ent-kakao-mobility",
+      "revision": 1
+    },
+    {
+      "id": "ent-lg-cloid",
+      "revision": 1
+    },
+    {
+      "id": "evt-nvidia-korea-physical-ai-ecosystem",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261108-physics-and-deployment",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261108-cloid-data-flywheel",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261108-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261108-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "fda5ca6f0e31000a00d4baeedb244d40b8aa1a89c0a74400f112b8b6515c3a21",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-736e8a46e04f347e934a",
+  "warnings": []
+}

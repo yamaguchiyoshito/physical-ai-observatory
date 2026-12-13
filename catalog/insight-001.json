@@ -66,6 +66,12 @@
     "title": "経験の転移・触覚・閉ループ行動"
   },
   {
+    "id": "ins-20261101-lab-to-warehouse",
+    "revision": 1,
+    "status": "draft",
+    "title": "同一機体の技能開発と実拠点での業務適合を分ける"
+  },
+  {
     "id": "ins-20261102-experience-and-supply",
     "revision": 1,
     "status": "draft",
@@ -96,6 +102,12 @@
     "title": "経験の獲得条件と仮想物理の忠実度を独立して評価する"
   },
   {
+    "id": "ins-20261108-physics-and-deployment",
+    "revision": 1,
+    "status": "draft",
+    "title": "物理解析・経験生成・実機評価を別々の計算工程として改善する"
+  },
+  {
     "id": "ins-20261109-validation-loop",
     "revision": 1,
     "status": "draft",
@@ -124,6 +136,18 @@
     "revision": 1,
     "status": "draft",
     "title": "事後学習・現場適応・実装人材という三つの供給能力"
+  },
+  {
+    "id": "ins-20261114-shared-research-infrastructure",
+    "revision": 1,
+    "status": "draft",
+    "title": "研究の普及に必要な共有実験環境と評価規約"
+  },
+  {
+    "id": "ins-20261115-embodied-engineering-skills",
+    "revision": 1,
+    "status": "draft",
+    "title": "センサーから物理動作までの検証を人材育成の単位とする"
   },
   {
     "id": "ins-20261116-facility-orchestration",
@@ -184,6 +208,18 @@
     "revision": 1,
     "status": "draft",
     "title": "仮想導入検証、制御接続、実稼働の評価を分ける"
+  },
+  {
+    "id": "ins-20261127-robot-data-interoperability",
+    "revision": 1,
+    "status": "draft",
+    "title": "学習データを再利用可能な契約として扱う"
+  },
+  {
+    "id": "ins-20261128-evaluation-version-governance",
+    "revision": 1,
+    "status": "draft",
+    "title": "評価規則の変更履歴を性能結果と一緒に保存する"
   },
   {
     "id": "ins-20261129-benchmark-commercial-boundary",

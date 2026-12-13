@@ -1,0 +1,18 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-id-logistics-terra-partnership",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261101-lab-to-warehouse",
+  "interpretation": "同型機体を使った共同開発はプログラムの差分を検証しやすくする一方、現場の荷物分布、周辺設備、作業基準、例外処理を別に検証する必要がある。",
+  "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "同一機体の技能開発と実拠点での業務適合を分ける",
+  "type": "insight"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "標準案・意見募集。最終的なKS制定や国際標準の成立を意味しない。",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+        "revision": 1
+      },
+      "support": "韓国国家技術標準院は11月27日からロボット操作学習用データセットのKS制定案を60日間予告公示し、産業界の意見を募集すると発表した。"
+    }
+  ],
+  "id": "clm-kats-robot-dataset-consultation",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "韓国国家技術標準院は11月27日からロボット操作学習用データセットのKS制定案を60日間予告公示し、産業界の意見を募集すると発表した。",
+  "status": "verified",
+  "title": "ロボット操作学習データセットの国家標準案",
+  "type": "claim"
+}

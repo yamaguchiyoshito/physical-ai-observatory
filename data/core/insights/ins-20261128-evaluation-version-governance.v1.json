@@ -1,0 +1,22 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-robodojo-agent-track-update-20261128",
+      "revision": 1
+    },
+    {
+      "id": "evt-robodojo-agent-rules-20261114",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261128-evaluation-version-governance",
+  "interpretation": "11/14の評価規則明文化と11/28の例外表示は、評価資産の版・実行条件・移行期の扱いが得点の意味を左右することを示す。研究の継続性と比較可能性の両方を維持する設計が必要。",
+  "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "評価規則の変更履歴を性能結果と一緒に保存する",
+  "type": "insight"
+}

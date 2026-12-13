@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Korean Agency for Technology and Standards",
+  "categories": [
+    "standardization"
+  ],
+  "classification": "public",
+  "definition": "韓国の国家標準策定を担う機関。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表本文",
+      "source": {
+        "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+        "revision": 1
+      },
+      "support": "韓国の国家標準策定を担う機関。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-kats",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Korean Agency for Technology and Standards",
+  "type": "entity"
+}

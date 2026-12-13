@@ -90,6 +90,12 @@
     "title": "GR00T 2：対象機体が未経験の50タスク"
   },
   {
+    "id": "fig-20261101-warehouse-pilot-gates",
+    "revision": 1,
+    "status": "draft",
+    "title": "共同開発から現場pilotへ移す検証段階"
+  },
+  {
     "id": "fig-20261102-two-supply-chains",
     "revision": 1,
     "status": "draft",
@@ -130,6 +136,12 @@
     "revision": 1,
     "status": "draft",
     "title": "実世界の経験と仮想物理の評価境界"
+  },
+  {
+    "id": "fig-20261108-cloid-data-flywheel",
+    "revision": 1,
+    "status": "draft",
+    "title": "現場データ・仮想経験・方策学習・実機評価の循環"
   },
   {
     "id": "fig-20261109-groot-adaptation",
@@ -178,6 +190,18 @@
     "revision": 1,
     "status": "draft",
     "title": "学習能力を現場で使うための三つの条件"
+  },
+  {
+    "id": "fig-20261114-evaluation-contract",
+    "revision": 1,
+    "status": "draft",
+    "title": "評価条件を記録して結果の比較可能性を維持する"
+  },
+  {
+    "id": "fig-20261115-robotics-learning-loop",
+    "revision": 1,
+    "status": "draft",
+    "title": "実機演習で確認する観測・制御・再検証のループ"
   },
   {
     "id": "fig-20261116-facility-architecture",
@@ -268,6 +292,18 @@
     "revision": 1,
     "status": "draft",
     "title": "現場の仮想化から業務実績の検証へ"
+  },
+  {
+    "id": "fig-20261127-data-standard-lifecycle",
+    "revision": 1,
+    "status": "draft",
+    "title": "計画・収集・同期・前処理・保存のデータ契約"
+  },
+  {
+    "id": "fig-20261128-evaluation-migration",
+    "revision": 1,
+    "status": "draft",
+    "title": "評価規則の版と例外を分離する結果管理"
   },
   {
     "id": "fig-20261129-validation-boundaries",

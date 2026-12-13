@@ -1,0 +1,38 @@
+{
+  "accepted_at": "2026-12-13T19:36:15.090821+09:00",
+  "added": [
+    {
+      "id": "clm-robodojo-agent-track-update-20261128",
+      "revision": 1
+    },
+    {
+      "id": "clm-robodojo-agent-track-separate-mixed",
+      "revision": 1
+    },
+    {
+      "id": "evt-robodojo-agent-track-update-20261128",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261128-evaluation-version-governance",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261128-evaluation-migration",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261128-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261128-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "6d8a5470aba3e9d3a992166423a09804b8e3c6d4146f867fc3d10a7f76683d95",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-e06d7369e9d3dd295da9",
+  "warnings": []
+}

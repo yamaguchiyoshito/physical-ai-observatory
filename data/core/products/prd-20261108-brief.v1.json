@@ -1,0 +1,85 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261108-brief",
+  "manifest_id": "run-736e8a46e04f347e934a",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-08",
+    "start": "2026-11-08"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-nvidia-korea-samsung-physics",
+              "revision": 1
+            },
+            {
+              "id": "clm-nvidia-korea-samsung-homogenization",
+              "revision": 1
+            },
+            {
+              "id": "clm-nvidia-korea-lg-cloid-flywheel",
+              "revision": 1
+            },
+            {
+              "id": "clm-nvidia-korea-kakao-l4",
+              "revision": 1
+            }
+          ],
+          "text": "NVIDIAは韓国企業との半導体物理解析、LGの工場ロボット学習・実演、Kakao MobilityのL4開発計画を公表。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261108-physics-and-deployment",
+              "revision": 1
+            }
+          ],
+          "text": "物理解析の近似精度、経験生成、実機検証を分ける。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-nvidia-korea-samsung-homogenization",
+              "revision": 1
+            },
+            {
+              "id": "clm-nvidia-korea-lg-cloid-flywheel",
+              "revision": 1
+            },
+            {
+              "id": "clm-nvidia-korea-kakao-l4",
+              "revision": 1
+            }
+          ],
+          "text": "同等条件の解析時間と現場検証を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-08｜60秒 Brief：産業の物理解析とロボット学習を計算・検証基盤で支える",
+  "type": "product"
+}

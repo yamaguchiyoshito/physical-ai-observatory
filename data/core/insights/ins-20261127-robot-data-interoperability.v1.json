@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-kats-robot-manipulation-dataset-ks-proposal",
+      "revision": 1
+    },
+    {
+      "id": "evt-robocap-10k-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-airoa-0",
+      "revision": 1
+    },
+    {
+      "id": "evt-ropedia-xperience-2",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261127-robot-data-interoperability",
+  "interpretation": "身体ごとに異なる観測・状態・行動の記録仕様を共通化する動きは、学習資産の交換と再評価の条件を明示する取り組み。形式の共通化と、身体差・品質・利用条件の解消を区別する。",
+  "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "学習データを再利用可能な契約として扱う",
+  "type": "insight"
+}

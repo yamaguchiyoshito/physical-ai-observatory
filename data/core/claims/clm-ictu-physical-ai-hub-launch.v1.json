@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "開催後の主催者報告。長期的な研究成果、産業導入実績、投資額は未確認。",
+  "evidence": [
+    {
+      "locator": "Highlights / What's next",
+      "source": {
+        "id": "src-ictu-physical-ai-convention-2026",
+        "revision": 1
+      },
+      "support": "主催者は11月14日にベトナムのICTUでQuanSkillと協力するAI Research and Innovation Hubを開設し、研究から実装への移行を扱う討論・講演を開催したと報告した。"
+    }
+  ],
+  "id": "clm-ictu-physical-ai-hub-launch",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "主催者は11月14日にベトナムのICTUでQuanSkillと協力するAI Research and Innovation Hubを開設し、研究から実装への移行を扱う討論・講演を開催したと報告した。",
+  "status": "verified",
+  "title": "研究・産学連携拠点の開設",
+  "type": "claim"
+}

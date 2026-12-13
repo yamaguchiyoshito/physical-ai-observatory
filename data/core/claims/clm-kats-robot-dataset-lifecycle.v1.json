@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "政府発表に記載された案の範囲。最終的な必須フィールド・実装仕様は未確定。",
+  "evidence": [
+    {
+      "locator": "標準案の内容",
+      "source": {
+        "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+        "revision": 1
+      },
+      "support": "案はデータセットの計画、収集、前処理、保存に関する要求と、作業環境・内容・過程の記録構造を定める方向を示す。"
+    }
+  ],
+  "id": "clm-kats-robot-dataset-lifecycle",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "案はデータセットの計画、収集、前処理、保存に関する要求と、作業環境・内容・過程の記録構造を定める方向を示す。",
+  "status": "verified",
+  "title": "生成工程とデータ構造の標準化",
+  "type": "claim"
+}

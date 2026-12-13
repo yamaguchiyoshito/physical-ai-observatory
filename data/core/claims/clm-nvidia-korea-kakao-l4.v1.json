@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "計画。無人運行の実績、認証、商用化の確定日ではない。",
+  "evidence": [
+    {
+      "locator": "Kakao Mobility Collaborates",
+      "source": {
+        "id": "src-nvidia-korea-physical-ai-ecosystem",
+        "revision": 1
+      },
+      "support": "Kakao Mobilityは独自の運転ソフトとNVIDIAの車載計算・安全関連基盤を組み合わせ、Kiaの用途別車両でL4システムを開発する計画を示した。"
+    }
+  ],
+  "id": "clm-nvidia-korea-kakao-l4",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Kakao Mobilityは独自の運転ソフトとNVIDIAの車載計算・安全関連基盤を組み合わせ、Kiaの用途別車両でL4システムを開発する計画を示した。",
+  "status": "verified",
+  "title": "自動運転開発の連携計画",
+  "type": "claim"
+}

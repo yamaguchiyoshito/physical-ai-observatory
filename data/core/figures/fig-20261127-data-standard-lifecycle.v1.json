@@ -1,0 +1,110 @@
+{
+  "caption": "政府発表の概要を基にした概念図。KS案の正式な規格構造や全要求ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "plan",
+      "label": "収集条件",
+      "relation": "dependency",
+      "to": "capture"
+    },
+    {
+      "from": "capture",
+      "label": "時系列",
+      "relation": "information-flow",
+      "to": "sync"
+    },
+    {
+      "from": "sync",
+      "label": "整形",
+      "relation": "sequence",
+      "to": "process"
+    },
+    {
+      "from": "process",
+      "label": "属性",
+      "relation": "information-flow",
+      "to": "meta"
+    },
+    {
+      "from": "meta",
+      "label": "条件確認",
+      "relation": "association",
+      "to": "reuse"
+    },
+    {
+      "from": "process",
+      "label": "データ",
+      "relation": "information-flow",
+      "to": "reuse"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261127-data-standard-lifecycle",
+  "message": "計画・収集・同期・前処理・保存のデータ契約",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "plan",
+      "label": "計測・作業の計画",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "capture",
+      "label": "観測・状態・行動",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "sync",
+      "label": "時間の対応付け",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "process",
+      "label": "前処理・保存",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "meta",
+      "label": "メタデータ・来歴",
+      "role": "knowledge",
+      "row": 2
+    },
+    {
+      "column": 3,
+      "id": "reuse",
+      "label": "学習・評価で再利用",
+      "role": "insight",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "refs": [
+    {
+      "id": "clm-kats-robot-dataset-lifecycle",
+      "revision": 1
+    },
+    {
+      "id": "clm-kats-robot-dataset-synchronization",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261127-robot-data-interoperability",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "計画・収集・同期・前処理・保存のデータ契約",
+  "type": "figure"
+}

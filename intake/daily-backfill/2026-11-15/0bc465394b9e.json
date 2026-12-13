@@ -1,0 +1,361 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "0bc465394b9ee7087286406b280c34b9d9f4d343",
+  "model": "GPT-6.2",
+  "notes": "2026-12-13の選択的遡及調査。公式取得本文・開催後報告・規則変更履歴に基づく。事象日と公表日を区別し、直接再取得失敗を明記。全探索枠、全文精査、独立再現は未完了。11/7は限定形式。",
+  "period": {
+    "end": "2026-11-15",
+    "start": "2026-11-15"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "開催後の主催者記録。教育の到達率、参加人数、実験結果の独立評価ではない。",
+      "evidence": [
+        {
+          "locator": "Highlights / Workshops / Day 02",
+          "source": {
+            "id": "src-ictu-physical-ai-convention-2026",
+            "revision": 1
+          },
+          "support": "主催者は11月15日にICTUで実機ワークショップを開催し、学生が小グループでセンサーを配線し移動ロボットを組み立て、動作をプログラムして試験したと報告した。"
+        }
+      ],
+      "id": "clm-ictu-physical-ai-workshop-20261115",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "主催者は11月15日にICTUで実機ワークショップを開催し、学生が小グループでセンサーを配線し移動ロボットを組み立て、動作をプログラムして試験したと報告した。",
+      "status": "verified",
+      "title": "実機演習の開催",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-ictu-physical-ai-workshop-20261115",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-ictu-thai-nguyen",
+          "revision": 1
+        },
+        {
+          "id": "ent-quanrobotics",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-15:ictu-physical-ai-workshop-20261115",
+      "event_kind": "other",
+      "id": "evt-ictu-physical-ai-workshop-20261115",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-11-15",
+      "published_on": null,
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "前日に開設した研究拠点で実機演習を実施。",
+      "title": "ICTU：Physical AIの実機ハンズオンを開催",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-ictu-physical-ai-workshop-20261115",
+          "revision": 1
+        },
+        {
+          "id": "evt-ictu-physical-ai-hub-launch",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261115-embodied-engineering-skills",
+      "interpretation": "実機演習では概念理解に加え、観測・判断・指令・物理動作・再計測の接続と、異常時の原因特定を経験できる。学習成果は参加者数でなく再現・変更・検証能力でも評価すべきである。",
+      "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "センサーから物理動作までの検証を人材育成の単位とする",
+      "type": "insight"
+    },
+    {
+      "caption": "実機教育の概念図。主催者の具体的カリキュラムや試験手順そのものではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "sensor",
+          "label": "観測",
+          "relation": "information-flow",
+          "to": "program"
+        },
+        {
+          "from": "program",
+          "label": "指令",
+          "relation": "command-flow",
+          "to": "drive"
+        },
+        {
+          "from": "drive",
+          "label": "結果",
+          "relation": "information-flow",
+          "to": "test"
+        },
+        {
+          "from": "test",
+          "label": "原因確認",
+          "relation": "feedback",
+          "to": "fix"
+        },
+        {
+          "from": "fix",
+          "label": "再試験",
+          "relation": "sequence",
+          "to": "sensor"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261115-robotics-learning-loop",
+      "message": "実機演習で確認する観測・制御・再検証のループ",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "sensor",
+          "label": "センサー入力",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "program",
+          "label": "処理・判断",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "drive",
+          "label": "モータの動作",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "test",
+          "label": "結果の確認",
+          "role": "knowledge",
+          "row": 2
+        },
+        {
+          "column": 0,
+          "id": "fix",
+          "label": "配線・設定の修正",
+          "role": "knowledge",
+          "row": 2
+        }
+      ],
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "refs": [
+        {
+          "id": "clm-ictu-physical-ai-workshop-20261115",
+          "revision": 1
+        },
+        {
+          "id": "ins-20261115-embodied-engineering-skills",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "実機演習で確認する観測・制御・再検証のループ",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261115-robotics-learning-loop",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261115-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-15",
+        "start": "2026-11-15"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11/15のICTUワークショップは主催者の開催後記録で確認。11/14の研究拠点開設とは活動の内容を区別し、同じ出典を参照する。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ictu-physical-ai-workshop-20261115",
+                  "revision": 1
+                }
+              ],
+              "text": "ICTUで11月15日にPhysical AI・ロボティクスの実機ワークショップが開催された。主催者は学生が小グループでセンサーを配線し、移動ロボットを組み立て、動作をプログラムして試験する活動を行ったと事後報告する。11月14日の研究拠点開設と討論に続き、参加者が物理的なシステムを構成して実行する教育活動として位置付けられる。開催後の写真や説明から実施は確認できるが、参加者の能力がどの程度向上したか、全チームが同じ課題を達成したかを示す評価は確認できない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261115-embodied-engineering-skills",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ictu-physical-ai-workshop-20261115",
+                  "revision": 1
+                }
+              ],
+              "text": "Physical AIの人材育成では、モデルを呼び出して出力を得る操作だけではなく、観測された信号が実際の物理動作へつながる条件を理解する必要がある。例えば移動ロボットが想定した経路を通らないとき、プログラムの誤り、センサーの取り付けや配線、モータの状態、電源、環境の違いなどを個別に調べることになる。システムを組み立てて結果を観測する演習は、このような原因の切り分けを実際の身体と環境を使って学ぶ機会になり得る。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261115-embodied-engineering-skills",
+                  "revision": 1
+                }
+              ],
+              "text": "演習の成果を評価する際、完成したロボットの台数や参加人数は活動量の指標になるが、実装能力の獲得を直接表さない。試験条件を自分で定め、同じ条件で再実行できること、入力を変更して結果の差を説明できること、失敗時に原因を特定して修正できることなどを別に確認する必要がある。高度な身体知能モデルを使う場合も、機体固有の設定とソフトウェアの変更を分け、仮想環境の結果を実機で検証する能力が必要になる。これは当日のワークショップにおける実測結果ではなく、教育活動を追跡するための評価軸である。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261115-embodied-engineering-skills",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ictu-physical-ai-workshop-20261115",
+                  "revision": 1
+                }
+              ],
+              "text": "11月13日のNTT西日本等による実機教育の計画、14日のICTU研究拠点開設と併せて見ると、Physical AIに必要な人材や開発環境の供給を技術モデルの更新と別に観測する意義がある。人材を増やしたという報告だけでなく、教育で形成された試験コード、データ、実機の設定、失敗の知識が次の研究や開発で再利用できるかを追う。教育を個人の技能獲得だけでなく、共同で開発・検証できる組織的な能力の形成として捉えることが重要である。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "主催者の開催後記録に基づく。演習の詳しい課題、参加人数、学習成果、再利用可能な教材・コードの公開状況は未確認。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-ictu-physical-ai-workshop-20261115",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261115-embodied-engineering-skills",
+                  "revision": 1
+                }
+              ],
+              "text": "使用機体と教材、参加チームの課題、再現手順、失敗からの修正記録、演習後の共同研究・実装への継続性を確認する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-15｜実機演習からPhysical AIの実装・検証能力を形成する",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261115-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-15",
+        "start": "2026-11-15"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ictu-physical-ai-workshop-20261115",
+                  "revision": 1
+                }
+              ],
+              "text": "ICTUは11/15にセンサー配線・移動ロボットの組立・プログラム・試験を行う実機演習を開催したと報告。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261115-embodied-engineering-skills",
+                  "revision": 1
+                }
+              ],
+              "text": "実機での観測・制御・原因特定を学習成果として捉える。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-ictu-physical-ai-workshop-20261115",
+                  "revision": 1
+                }
+              ],
+              "text": "教材・再現手順・演習後の活動を追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-15｜60秒 Brief：実機演習からPhysical AIの実装・検証能力を形成する",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

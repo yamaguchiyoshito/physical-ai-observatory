@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "表示・集計規則の更新。Mixed内の順位と準拠結果の順位を同じ比較条件として扱わない。",
+  "evidence": [
+    {
+      "locator": "News 2026/11/28",
+      "source": {
+        "id": "src-robodojo-leaderboard-governance",
+        "revision": 1
+      },
+      "support": "RoboDojoはSeparate表示のRoboDojo-Agentと、例外付き提出を順位に含めるMixed表示のRoboDojo-Agent*を区別し、アスタリスク結果は完全準拠の公式Agent Track結果ではないと説明した。"
+    }
+  ],
+  "id": "clm-robodojo-agent-track-separate-mixed",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RoboDojoはSeparate表示のRoboDojo-Agentと、例外付き提出を順位に含めるMixed表示のRoboDojo-Agent*を区別し、アスタリスク結果は完全準拠の公式Agent Track結果ではないと説明した。",
+  "status": "verified",
+  "title": "規則準拠結果と移行期結果の表示区分",
+  "type": "claim"
+}

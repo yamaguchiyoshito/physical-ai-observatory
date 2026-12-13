@@ -1,0 +1,106 @@
+{
+  "accepted_at": "2026-12-13T17:55:39.490025+09:00",
+  "added": [
+    {
+      "id": "src-wall-oss-10-announcement",
+      "revision": 1
+    },
+    {
+      "id": "src-arcadian-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-foveawam-paper",
+      "revision": 1
+    },
+    {
+      "id": "clm-wall-oss-10-pretraining",
+      "revision": 1
+    },
+    {
+      "id": "clm-wall-oss-10-zero-shot",
+      "revision": 1
+    },
+    {
+      "id": "clm-wall-oss-10-interface",
+      "revision": 1
+    },
+    {
+      "id": "clm-arcadian-fabrication",
+      "revision": 1
+    },
+    {
+      "id": "clm-arcadian-open-resources",
+      "revision": 1
+    },
+    {
+      "id": "clm-foveawam-representation",
+      "revision": 1
+    },
+    {
+      "id": "clm-foveawam-latency",
+      "revision": 1
+    },
+    {
+      "id": "clm-foveawam-ontimebench",
+      "revision": 1
+    },
+    {
+      "id": "ent-x-square-robot",
+      "revision": 1
+    },
+    {
+      "id": "ent-wall-oss-10",
+      "revision": 1
+    },
+    {
+      "id": "ent-arcadian",
+      "revision": 1
+    },
+    {
+      "id": "ent-foveawam",
+      "revision": 1
+    },
+    {
+      "id": "ent-ontimebench",
+      "revision": 1
+    },
+    {
+      "id": "evt-wall-oss-10-announcement",
+      "revision": 1
+    },
+    {
+      "id": "evt-arcadian-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-foveawam-paper",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261123-executable-generalization",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261123-foveawam-representation",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261123-execution-constraints",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261123-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261123-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "9fa01df9bae6ab3e84ce7509dae54831efc667e2af728fe3c29d8a9bfbeba95a",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-eeb13b33463f3440f734",
+  "warnings": []
+}

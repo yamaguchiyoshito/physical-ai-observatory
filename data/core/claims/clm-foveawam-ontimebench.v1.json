@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者による動的操作の評価。WALL-OSSの実機評価と異なるため横断比較しない。",
+  "evidence": [
+    {
+      "locator": "Abstract — OnTimeBench",
+      "source": {
+        "id": "src-foveawam-paper",
+        "revision": 1
+      },
+      "support": "著者は方策が計算している間もシーンが進むOnTimeBenchで82.1%の成功率を報告した。"
+    }
+  ],
+  "id": "clm-foveawam-ontimebench",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者は方策が計算している間もシーンが進むOnTimeBenchで82.1%の成功率を報告した。",
+  "status": "verified",
+  "title": "計算中も場面が変化する評価",
+  "type": "claim"
+}

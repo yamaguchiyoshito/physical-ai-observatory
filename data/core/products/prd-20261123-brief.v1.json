@@ -1,0 +1,81 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261123-brief",
+  "manifest_id": "run-eeb13b33463f3440f734",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-23",
+    "start": "2026-11-23"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-wall-oss-10-zero-shot",
+              "revision": 1
+            },
+            {
+              "id": "clm-foveawam-ontimebench",
+              "revision": 1
+            },
+            {
+              "id": "clm-arcadian-fabrication",
+              "revision": 1
+            }
+          ],
+          "text": "WALL-OSS-1.0は実機312タスクで55.1%のゼロショット成功率を報告。FoveaWAMは動的操作の計算時間を考慮し、Arcadianは約6800ドルの研究用機体設計を提案した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261123-executable-generalization",
+              "revision": 1
+            }
+          ],
+          "text": "未知課題への適応、動作までの時間、実機評価の再現性は別々の設計変数。成功率だけでは実運用の成立を判断できない。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-wall-oss-10-zero-shot",
+              "revision": 1
+            },
+            {
+              "id": "clm-foveawam-latency",
+              "revision": 1
+            },
+            {
+              "id": "clm-arcadian-open-resources",
+              "revision": 1
+            }
+          ],
+          "text": "個別評価の分母、エンドツーエンド遅延、公開機体の再現条件を追跡する。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-23｜60秒 Brief：汎用性・計算時間・実機再現性",
+  "type": "product"
+}

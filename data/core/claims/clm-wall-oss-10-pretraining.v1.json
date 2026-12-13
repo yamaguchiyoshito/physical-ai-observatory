@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表内容。重みとコードの当日取得可能性を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭のモデル説明",
+      "source": {
+        "id": "src-wall-oss-10-announcement",
+        "revision": 1
+      },
+      "support": "X Square Robotは視覚、言語、行動を統一して事前学習するVLA基盤モデルWALL-OSS-1.0を発表した。"
+    }
+  ],
+  "id": "clm-wall-oss-10-pretraining",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "X Square Robotは視覚、言語、行動を統一して事前学習するVLA基盤モデルWALL-OSS-1.0を発表した。",
+  "status": "verified",
+  "title": "視覚・言語・行動の統一事前学習",
+  "type": "claim"
+}

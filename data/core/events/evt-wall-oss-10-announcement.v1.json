@@ -1,0 +1,40 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-wall-oss-10-pretraining",
+      "revision": 1
+    },
+    {
+      "id": "clm-wall-oss-10-zero-shot",
+      "revision": 1
+    },
+    {
+      "id": "clm-wall-oss-10-interface",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-x-square-robot",
+      "revision": 1
+    },
+    {
+      "id": "ent-wall-oss-10",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-23:wall-oss-10-announcement",
+  "event_kind": "announcement",
+  "id": "evt-wall-oss-10-announcement",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-23",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "X Square RobotがVLA基盤モデルの評価と開発者向け接続手段を公表。",
+  "title": "WALL-OSS-1.0：実機のゼロショット方策と実行インターフェース",
+  "type": "event"
+}

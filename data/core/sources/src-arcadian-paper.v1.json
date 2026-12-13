@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-arcadian-paper",
+  "notes": "arXiv初回UTC 2026-11-23 00:57:53、要旨とメタデータを照合。査読・独立再現・配布物の完全性は未確認。",
+  "published_on": "2026-11-23",
+  "publisher": "Zelin Shen et al.",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.29868"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者の構成と費用の見積。販売価格・運用総費用ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract — fabrication and cost",
+      "source": {
+        "id": "src-arcadian-paper",
+        "revision": 1
+      },
+      "support": "Arcadianの著者は約1mのヒューマノイドに金属埋め込み3D印刷を採用し、約6800米ドルで組み立て可能と報告した。"
+    }
+  ],
+  "id": "clm-arcadian-fabrication",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Arcadianの著者は約1mのヒューマノイドに金属埋め込み3D印刷を採用し、約6800米ドルで組み立て可能と報告した。",
+  "status": "verified",
+  "title": "研究・教育用機体の構造と費用",
+  "type": "claim"
+}

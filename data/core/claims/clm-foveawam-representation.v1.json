@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "研究方法。一般的な障害物回避や実機安全性は別検証。",
+  "evidence": [
+    {
+      "locator": "Abstract — role-aware representation",
+      "source": {
+        "id": "src-foveawam-paper",
+        "revision": 1
+      },
+      "support": "FoveaWAMは対象物の姿勢軌跡、周辺物の疎な3D運動、静止物の現観測を分けて扱う世界行動モデルを提案した。"
+    }
+  ],
+  "id": "clm-foveawam-representation",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FoveaWAMは対象物の姿勢軌跡、周辺物の疎な3D運動、静止物の現観測を分けて扱う世界行動モデルを提案した。",
+  "status": "verified",
+  "title": "動的操作向けの役割別空間表現",
+  "type": "claim"
+}

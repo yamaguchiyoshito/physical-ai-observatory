@@ -1,0 +1,70 @@
+{
+  "caption": "三件の観測から構成した編集上の分類。製品間の連携や性能比較を示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "general",
+      "label": "適応",
+      "relation": "association",
+      "to": "eval"
+    },
+    {
+      "from": "time",
+      "label": "締切",
+      "relation": "association",
+      "to": "eval"
+    },
+    {
+      "from": "physical",
+      "label": "再現",
+      "relation": "association",
+      "to": "eval"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "landscape",
+  "id": "fig-20261123-execution-constraints",
+  "message": "未知課題、時間制約、実機再現性は独立に評価する。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "general",
+      "label": "未知課題への適応",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "time",
+      "label": "計算と制御の時間",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "physical",
+      "label": "実機と評価資産",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "eval",
+      "label": "実行可能な汎用性",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "refs": [
+    {
+      "id": "ins-20261123-executable-generalization",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "汎用能力を実行可能にする三つの条件",
+  "type": "figure"
+}

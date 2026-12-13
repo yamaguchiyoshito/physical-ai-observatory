@@ -1,0 +1,40 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-foveawam-representation",
+      "revision": 1
+    },
+    {
+      "id": "clm-foveawam-latency",
+      "revision": 1
+    },
+    {
+      "id": "clm-foveawam-ontimebench",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-foveawam",
+      "revision": 1
+    },
+    {
+      "id": "ent-ontimebench",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-23:foveawam-paper",
+  "event_kind": "research",
+  "id": "evt-foveawam-paper",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-23",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "著者は対象物と周辺物の予測表現を分離し、計算時間を考慮する評価を提案した。",
+  "title": "FoveaWAM：動的操作の役割別予測と遅延を考慮した評価",
+  "type": "event"
+}

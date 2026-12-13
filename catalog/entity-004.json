@@ -1,5 +1,37 @@
 [
   {
+    "aliases": [
+      "ｕｇｏ株式会社"
+    ],
+    "canonical_name": "ugo",
+    "entity_type": "organization",
+    "id": "ent-ugo",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo Data Factory",
+    "entity_type": "product",
+    "id": "ent-ugo-data-factory",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Data Factory"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo Model Lab",
+    "entity_type": "product",
+    "id": "ent-ugo-model-lab",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Model Lab"
+  },
+  {
     "aliases": [],
     "canonical_name": "ugo Nova",
     "entity_type": "product",
@@ -88,6 +120,16 @@
     "title": "Vision-Language-Action"
   },
   {
+    "aliases": [],
+    "canonical_name": "WALL-OSS-1.0",
+    "entity_type": "model",
+    "id": "ent-wall-oss-10",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "WALL-OSS-1.0"
+  },
+  {
     "aliases": [
       "全身制御"
     ],
@@ -122,6 +164,16 @@
     "revision": 1,
     "status": "verified",
     "title": "World Model"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "X Square Robot",
+    "entity_type": "organization",
+    "id": "ent-x-square-robot",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "X Square Robot"
   },
   {
     "aliases": [],

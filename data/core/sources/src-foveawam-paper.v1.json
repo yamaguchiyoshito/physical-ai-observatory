@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-foveawam-paper",
+  "notes": "arXiv初回UTC 2026-11-23 23:50:53（JST 11/24 08:50:53）。要旨とメタデータを照合。著者の研究報告。",
+  "published_on": "2026-11-23",
+  "publisher": "Jiaqi Yin et al.",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "FoveaWAM: Role-Aware 4D World-Action Modeling for Dynamic Manipulation",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.31705"
+}

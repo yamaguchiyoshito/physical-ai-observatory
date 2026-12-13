@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "WALL-OSS-1.0",
+  "categories": [
+    "vla",
+    "robot-learning"
+  ],
+  "classification": "public",
+  "definition": "視覚・言語・行動を統一事前学習するロボット方策モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "発表概要",
+      "source": {
+        "id": "src-wall-oss-10-announcement",
+        "revision": 1
+      },
+      "support": "WALL-OSS-1.0の名称と対象技術を資料で確認。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-wall-oss-10",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "WALL-OSS-1.0",
+  "type": "entity"
+}

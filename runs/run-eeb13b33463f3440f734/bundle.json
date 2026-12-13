@@ -1,0 +1,955 @@
+{
+  "model": "GPT-6.2",
+  "notes": "11月23日分を再調査。企業配信と原論文要旨・初回UTC日を照合。FoveaWAMはJST24日。直接open失敗、全文・独立再現・全検索枠未完了を記録。レビュー前の候補であり公開しない。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-wall-oss-10-announcement",
+      "notes": "発表主体による配信資料の検索取得本文・見出し。公式ブログも検索取得できたが直接openは失敗。モデル公開時の全情報・独立再現は未確認。",
+      "published_on": "2026-11-23",
+      "publisher": "X Square Robot",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "X Square Robot introduces WALL-OSS-1.0",
+      "type": "source",
+      "url": "https://www.globenewswire.com/fr/news-release/2026/11/23/3408046/0/en/x-square-robot-introduces-wall-oss-1-0-understand-more-act-better-a-native-foundation-model-for-the-physical-world.html"
+    },
+    {
+      "classification": "public",
+      "id": "src-arcadian-paper",
+      "notes": "arXiv初回UTC 2026-11-23 00:57:53、要旨とメタデータを照合。査読・独立再現・配布物の完全性は未確認。",
+      "published_on": "2026-11-23",
+      "publisher": "Zelin Shen et al.",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education",
+      "type": "source",
+      "url": "https://arxiv.org/abs/2611.29868"
+    },
+    {
+      "classification": "public",
+      "id": "src-foveawam-paper",
+      "notes": "arXiv初回UTC 2026-11-23 23:50:53（JST 11/24 08:50:53）。要旨とメタデータを照合。著者の研究報告。",
+      "published_on": "2026-11-23",
+      "publisher": "Jiaqi Yin et al.",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "FoveaWAM: Role-Aware 4D World-Action Modeling for Dynamic Manipulation",
+      "type": "source",
+      "url": "https://arxiv.org/abs/2611.31705"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表内容。重みとコードの当日取得可能性を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭のモデル説明",
+          "source": {
+            "id": "src-wall-oss-10-announcement",
+            "revision": 1
+          },
+          "support": "X Square Robotは視覚、言語、行動を統一して事前学習するVLA基盤モデルWALL-OSS-1.0を発表した。"
+        }
+      ],
+      "id": "clm-wall-oss-10-pretraining",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "X Square Robotは視覚、言語、行動を統一して事前学習するVLA基盤モデルWALL-OSS-1.0を発表した。",
+      "status": "verified",
+      "title": "視覚・言語・行動の統一事前学習",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "企業による評価。各タスクの試行分母・選択条件は全文未確認。実機での長期稼働や安全を保証しない。",
+      "evidence": [
+        {
+          "locator": "副題の評価条件・結果",
+          "source": {
+            "id": "src-wall-oss-10-announcement",
+            "revision": 1
+          },
+          "support": "X Square Robotは個別タスク用の追加学習なしで312の実機タスクに対する55.1%の成功率を報告した。"
+        }
+      ],
+      "id": "clm-wall-oss-10-zero-shot",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "X Square Robotは個別タスク用の追加学習なしで312の実機タスクに対する55.1%の成功率を報告した。",
+      "status": "verified",
+      "title": "実機タスクのゼロショット評価",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表。対応機体・ライセンス・利用条件を確認していない。",
+      "evidence": [
+        {
+          "locator": "副題および発表概要",
+          "source": {
+            "id": "src-wall-oss-10-announcement",
+            "revision": 1
+          },
+          "support": "X Square Robotは計画と実行をつなぐXR Harnessと開発者向けWALL-API-1.0も発表した。"
+        }
+      ],
+      "id": "clm-wall-oss-10-interface",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "X Square Robotは計画と実行をつなぐXR Harnessと開発者向けWALL-API-1.0も発表した。",
+      "status": "verified",
+      "title": "計画・実行と開発者接続",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者の構成と費用の見積。販売価格・運用総費用ではない。",
+      "evidence": [
+        {
+          "locator": "Abstract — fabrication and cost",
+          "source": {
+            "id": "src-arcadian-paper",
+            "revision": 1
+          },
+          "support": "Arcadianの著者は約1mのヒューマノイドに金属埋め込み3D印刷を採用し、約6800米ドルで組み立て可能と報告した。"
+        }
+      ],
+      "id": "clm-arcadian-fabrication",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Arcadianの著者は約1mのヒューマノイドに金属埋め込み3D印刷を採用し、約6800米ドルで組み立て可能と報告した。",
+      "status": "verified",
+      "title": "研究・教育用機体の構造と費用",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "要旨の著者記述。全配布物、耐久性、他研究室での再現性は未検証。",
+      "evidence": [
+        {
+          "locator": "Abstract — resources and tests",
+          "source": {
+            "id": "src-arcadian-paper",
+            "revision": 1
+          },
+          "support": "Arcadianの著者はCAD・部品表・組立資料・学習と展開のコードを公開したと記載し、仮想環境で学習した歩行方策の実機移植、VR遠隔操作による単純な双腕操作を報告した。"
+        }
+      ],
+      "id": "clm-arcadian-open-resources",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Arcadianの著者はCAD・部品表・組立資料・学習と展開のコードを公開したと記載し、仮想環境で学習した歩行方策の実機移植、VR遠隔操作による単純な双腕操作を報告した。",
+      "status": "verified",
+      "title": "研究用機体の再現資産と実機評価",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "研究方法。一般的な障害物回避や実機安全性は別検証。",
+      "evidence": [
+        {
+          "locator": "Abstract — role-aware representation",
+          "source": {
+            "id": "src-foveawam-paper",
+            "revision": 1
+          },
+          "support": "FoveaWAMは対象物の姿勢軌跡、周辺物の疎な3D運動、静止物の現観測を分けて扱う世界行動モデルを提案した。"
+        }
+      ],
+      "id": "clm-foveawam-representation",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "FoveaWAMは対象物の姿勢軌跡、周辺物の疎な3D運動、静止物の現観測を分けて扱う世界行動モデルを提案した。",
+      "status": "verified",
+      "title": "動的操作向けの役割別空間表現",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者報告のモデル処理時間。カメラ、通信、アクチュエータを含むエンドツーエンド遅延ではない。",
+      "evidence": [
+        {
+          "locator": "Abstract — latency",
+          "source": {
+            "id": "src-foveawam-paper",
+            "revision": 1
+          },
+          "support": "FoveaWAMの著者はRTX 5090単体で15.1msの処理時間を報告した。"
+        }
+      ],
+      "id": "clm-foveawam-latency",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "FoveaWAMの著者はRTX 5090単体で15.1msの処理時間を報告した。",
+      "status": "verified",
+      "title": "世界行動モデルの計算時間",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者による動的操作の評価。WALL-OSSの実機評価と異なるため横断比較しない。",
+      "evidence": [
+        {
+          "locator": "Abstract — OnTimeBench",
+          "source": {
+            "id": "src-foveawam-paper",
+            "revision": 1
+          },
+          "support": "著者は方策が計算している間もシーンが進むOnTimeBenchで82.1%の成功率を報告した。"
+        }
+      ],
+      "id": "clm-foveawam-ontimebench",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "著者は方策が計算している間もシーンが進むOnTimeBenchで82.1%の成功率を報告した。",
+      "status": "verified",
+      "title": "計算中も場面が変化する評価",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "X Square Robot",
+      "categories": [
+        "robotics",
+        "physical-ai"
+      ],
+      "classification": "public",
+      "definition": "視覚言語行動モデルとロボット開発技術を発表する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表主体",
+          "source": {
+            "id": "src-wall-oss-10-announcement",
+            "revision": 1
+          },
+          "support": "X Square Robotの名称と対象技術を資料で確認。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-x-square-robot",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "X Square Robot",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "WALL-OSS-1.0",
+      "categories": [
+        "vla",
+        "robot-learning"
+      ],
+      "classification": "public",
+      "definition": "視覚・言語・行動を統一事前学習するロボット方策モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "発表概要",
+          "source": {
+            "id": "src-wall-oss-10-announcement",
+            "revision": 1
+          },
+          "support": "WALL-OSS-1.0の名称と対象技術を資料で確認。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-wall-oss-10",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "WALL-OSS-1.0",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Arcadian",
+      "categories": [
+        "humanoid",
+        "open-hardware"
+      ],
+      "classification": "public",
+      "definition": "研究・教育向けに組立・改造可能なヒューマノイドと開発資産。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-arcadian-paper",
+            "revision": 1
+          },
+          "support": "Arcadianの名称と対象技術を資料で確認。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-arcadian",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Arcadian",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "FoveaWAM",
+      "categories": [
+        "world-action-model",
+        "dynamic-manipulation"
+      ],
+      "classification": "public",
+      "definition": "動的操作で対象と周辺の運動予測表現を分離する世界行動モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-foveawam-paper",
+            "revision": 1
+          },
+          "support": "FoveaWAMの名称と対象技術を資料で確認。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-foveawam",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "FoveaWAM",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "OnTimeBench",
+      "categories": [
+        "evaluation",
+        "dynamic-manipulation"
+      ],
+      "classification": "public",
+      "definition": "方策の計算中にもシーンを進行させる動的操作評価。",
+      "entity_type": "benchmark",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-foveawam-paper",
+            "revision": 1
+          },
+          "support": "OnTimeBenchの名称と対象技術を資料で確認。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ontimebench",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "OnTimeBench",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-wall-oss-10-pretraining",
+          "revision": 1
+        },
+        {
+          "id": "clm-wall-oss-10-zero-shot",
+          "revision": 1
+        },
+        {
+          "id": "clm-wall-oss-10-interface",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-x-square-robot",
+          "revision": 1
+        },
+        {
+          "id": "ent-wall-oss-10",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-23:wall-oss-10-announcement",
+      "event_kind": "announcement",
+      "id": "evt-wall-oss-10-announcement",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-23",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "X Square RobotがVLA基盤モデルの評価と開発者向け接続手段を公表。",
+      "title": "WALL-OSS-1.0：実機のゼロショット方策と実行インターフェース",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-arcadian-fabrication",
+          "revision": 1
+        },
+        {
+          "id": "clm-arcadian-open-resources",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-arcadian",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-23:arcadian-paper",
+      "event_kind": "research",
+      "id": "evt-arcadian-paper",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-23",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "著者は機体設計、組立費の見積、学習と遠隔操作の実機試験を公開論文で報告した。",
+      "title": "Arcadian：研究教育用ヒューマノイドの再現可能な開発資産",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-foveawam-representation",
+          "revision": 1
+        },
+        {
+          "id": "clm-foveawam-latency",
+          "revision": 1
+        },
+        {
+          "id": "clm-foveawam-ontimebench",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-foveawam",
+          "revision": 1
+        },
+        {
+          "id": "ent-ontimebench",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-23:foveawam-paper",
+      "event_kind": "research",
+      "id": "evt-foveawam-paper",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-23",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "著者は対象物と周辺物の予測表現を分離し、計算時間を考慮する評価を提案した。",
+      "title": "FoveaWAM：動的操作の役割別予測と遅延を考慮した評価",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-wall-oss-10-announcement",
+          "revision": 1
+        },
+        {
+          "id": "evt-arcadian-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-foveawam-paper",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261123-executable-generalization",
+      "interpretation": "三事象は、未知作業の適応、世界の変化に間に合う推論、機体と評価資産の再現という異なる開発課題を扱う。モデル単体の成功率では実行可能な汎用性を評価できない。",
+      "limitations": "異なる研究・発表の独立した解釈。各方式が接続済みという事実ではなく、性能値の比較もしない。",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "汎用方策の価値は時間制約と実機再現性に依存する",
+      "type": "insight"
+    },
+    {
+      "caption": "FoveaWAM要旨を基にした説明図。正確なネットワーク構造ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "scene",
+          "label": "高精度",
+          "relation": "information-flow",
+          "to": "target"
+        },
+        {
+          "from": "scene",
+          "label": "疎な表現",
+          "relation": "information-flow",
+          "to": "surround"
+        },
+        {
+          "from": "scene",
+          "label": "現時点",
+          "relation": "information-flow",
+          "to": "static"
+        },
+        {
+          "from": "target",
+          "label": "接触",
+          "relation": "information-flow",
+          "to": "action"
+        },
+        {
+          "from": "surround",
+          "label": "干渉",
+          "relation": "information-flow",
+          "to": "action"
+        },
+        {
+          "from": "static",
+          "label": "背景",
+          "relation": "information-flow",
+          "to": "action"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261123-foveawam-representation",
+      "message": "操作対象と周囲の物体で必要な予測精度を変え、限られた計算時間を配分する。",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "scene",
+          "label": "現在の観測",
+          "role": "observation",
+          "row": 1
+        },
+        {
+          "column": 1,
+          "id": "target",
+          "label": "対象の姿勢軌跡",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "surround",
+          "label": "周囲の疎な運動",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 1,
+          "id": "static",
+          "label": "静止物の現観測",
+          "role": "knowledge",
+          "row": 2
+        },
+        {
+          "column": 2,
+          "id": "action",
+          "label": "動作生成",
+          "role": "knowledge",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "refs": [
+        {
+          "id": "clm-foveawam-representation",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "動的操作に必要な情報の分担",
+      "type": "figure"
+    },
+    {
+      "caption": "三件の観測から構成した編集上の分類。製品間の連携や性能比較を示さない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "general",
+          "label": "適応",
+          "relation": "association",
+          "to": "eval"
+        },
+        {
+          "from": "time",
+          "label": "締切",
+          "relation": "association",
+          "to": "eval"
+        },
+        {
+          "from": "physical",
+          "label": "再現",
+          "relation": "association",
+          "to": "eval"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "landscape",
+      "id": "fig-20261123-execution-constraints",
+      "message": "未知課題、時間制約、実機再現性は独立に評価する。",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "general",
+          "label": "未知課題への適応",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "time",
+          "label": "計算と制御の時間",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "physical",
+          "label": "実機と評価資産",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "eval",
+          "label": "実行可能な汎用性",
+          "role": "insight",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "refs": [
+        {
+          "id": "ins-20261123-executable-generalization",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "汎用能力を実行可能にする三つの条件",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261123-foveawam-representation",
+          "revision": 1
+        },
+        {
+          "id": "fig-20261123-execution-constraints",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261123-daily-standard",
+      "manifest_id": "run-eeb13b33463f3440f734",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-23",
+        "start": "2026-11-23"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11月23日の公表・論文初出を12月13日に遡及して観測した。論文は初回UTC日付を用いる。FoveaWAMはJSTで24日朝の公開に当たるため、24日の独立した新規事象としては重複計上しない。企業資料の検索取得本文と原論文要旨に基づく候補であり、独立した実験再現や全資料の精読は未完了である。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-wall-oss-10-pretraining",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-wall-oss-10-zero-shot",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-wall-oss-10-interface",
+                  "revision": 1
+                }
+              ],
+              "text": "X Square RobotはWALL-OSS-1.0を発表した。画像・言語指示・身体行動を共通の学習対象とするモデルであり、個別の課題向けの追加学習なしで312の実機タスクを評価し、55.1%の成功率を得たと説明する。計画と実行を接続するXR Harness、開発者向けWALL-API-1.0も発表した。ただしタスクごとの試行構成、失敗原因、評価時間、機体差の詳しい条件は未確認である。モデル名にOSSが含まれることだけで、当日の重み・コードの入手可能性や利用許諾を確定しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-arcadian-fabrication",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-arcadian-open-resources",
+                  "revision": 1
+                }
+              ],
+              "text": "Arcadianの著者は研究教育向けに改造・再現しやすい約1mのヒューマノイドを提案した。金属を埋め込んだ3D印刷を利用し、部品構造の変更可能性と強度を両立する設計を目指している。組立費は約6800ドルと報告され、CAD、部品表、組立資料、学習・展開コードの提供を説明している。シミュレーションで学習した歩行方策の実機移植やVRを使った双腕操作を実験したが、あらゆる作業の自律実行や研究室間の再現性が確立したという意味ではない。組立費と保守・安全管理を含む総費用も区別する。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-foveawam-representation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-foveawam-latency",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-foveawam-ontimebench",
+                  "revision": 1
+                }
+              ],
+              "text": "FoveaWAMは、対象が動き続ける操作に対して将来の状態を予測する際の表現を物体の役割に応じて分けた研究である。接触する対象は位置と姿勢を精密に扱い、周囲の物体は疎な3D運動として、静止した環境は現在の観測として扱う。著者はRTX 5090で15.1msの処理時間、計算中にも場面が変化するOnTimeBenchで82.1%の成功率を報告した。これは動的操作の評価結果であり、WALL-OSSの312実機タスクとは評価条件が異なる。15.1msもロボット全体の応答時間ではない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261123-executable-generalization",
+                  "revision": 1
+                }
+              ],
+              "text": "汎用性には少なくとも三種類の制約がある。第一は課題を特別に学習させなくても、どれだけ適切な行動を選べるかという統計的な制約である。第二はその判断が物理世界の変化に間に合うかという時間的な制約、第三は学習・評価で想定した身体と現場の機体がどれだけ対応するかという実装上の制約である。三件はそれぞれ異なる制約に向き合っている。独立した事象の関係を整理した分析であり、モデル間の優劣や統合済みのシステムを表すものではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-foveawam-representation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-foveawam-latency",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-foveawam-ontimebench",
+                  "revision": 1
+                }
+              ],
+              "text": "動的な作業で観測時点から行動までに時間がかかると、計算が正しかったとしても対象物の位置が変わり、実行時点では古い判断になる。そこで推論精度だけでなく、計算中に世界がどれだけ変化するかを試験条件にする必要がある。FoveaWAMは表現すべき対象と精度を選択することで、計算時間を減らす方向を示している。エッジ推論、通信、制御周期、アクチュエータ応答のいずれが律速かは機体ごとに異なるため、モデルの処理時間だけでは設計判断できない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-arcadian-open-resources",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-wall-oss-10-interface",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261123-executable-generalization",
+                  "revision": 1
+                }
+              ],
+              "text": "Arcadianのような組立可能な機体資産が普及すれば、研究室が同じ構成で試験し、差分を明示して改変する条件を整えられる可能性がある。一方で機体や制御部品の変更は評価分布を変えるため、CADやソフトウェアの版と実際の構成、センサーの校正、制御周期、試験シナリオを同時に管理することが重要になる。WALL-OSSのような方策や開発APIを評価する際にも、接続できることと要求性能を達成することを分離して扱う。公開された機体設計と実験記録は、モデル評価を再現可能な開発工程へ変換する補完資産と捉えられる。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "三事象とも著者・企業の報告に依拠する。WALL-OSSの公式ブログ直接取得は失敗した。ArcadianとFoveaWAMは論文要旨を取得したが、本文・全評価条件・公開物の完全性は未検証。30検索枠の全消化や当日の全件網羅を主張しない。異種の成功率を一つのランキングへ変換しない。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-wall-oss-10-zero-shot",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-wall-oss-10-interface",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-foveawam-ontimebench",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-arcadian-fabrication",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-arcadian-open-resources",
+                  "revision": 1
+                }
+              ],
+              "text": "WALL-OSSでは課題の選び方、試行分母、失敗からの復旧、重みとAPIの入手条件を確認する。FoveaWAMではセンサー取得から動作までの遅延分布、対象の速度、接触の失敗条件を計測する。Arcadianでは組立時の作業時間・部品調達、機体の版・校正情報、他研究室での実機再現結果を追う。三条件を独立に記録し、機体またはモデル更新時にどの試験を再実行すべきかを検討する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-23｜汎用方策を実行可能にする時間制約と機体資産",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261123-brief",
+      "manifest_id": "run-eeb13b33463f3440f734",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-23",
+        "start": "2026-11-23"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T17:53:41+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-wall-oss-10-zero-shot",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-foveawam-ontimebench",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-arcadian-fabrication",
+                  "revision": 1
+                }
+              ],
+              "text": "WALL-OSS-1.0は実機312タスクで55.1%のゼロショット成功率を報告。FoveaWAMは動的操作の計算時間を考慮し、Arcadianは約6800ドルの研究用機体設計を提案した。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261123-executable-generalization",
+                  "revision": 1
+                }
+              ],
+              "text": "未知課題への適応、動作までの時間、実機評価の再現性は別々の設計変数。成功率だけでは実運用の成立を判断できない。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-wall-oss-10-zero-shot",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-foveawam-latency",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-arcadian-open-resources",
+                  "revision": 1
+                }
+              ],
+              "text": "個別評価の分母、エンドツーエンド遅延、公開機体の再現条件を追跡する。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-23｜60秒 Brief：汎用性・計算時間・実機再現性",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-eeb13b33463f3440f734",
+  "schema_version": "1.0"
+}

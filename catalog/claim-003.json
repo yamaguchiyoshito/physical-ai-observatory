@@ -1,5 +1,40 @@
 [
   {
+    "claim_kind": "plan",
+    "id": "clm-noetra-nvidia-infrastructure-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "NoetraとNVIDIAの計算基盤構築計画：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-nvidia-gtc-ecosystem-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：ロボティクス企業との開発・導入協業：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-nvidia-gtc-ecosystem-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：ロボティクス企業との開発・導入協業：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-nvidia-gtc-models-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-nvidia-gtc-models-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5：主張2"
+  },
+  {
     "claim_kind": "research-result",
     "id": "clm-panasonic-t-rex-01",
     "revision": 1,
@@ -243,6 +278,27 @@
     "revision": 1,
     "status": "verified",
     "title": "ugo Physical AI Fabricの発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-wall-oss-10-interface",
+    "revision": 1,
+    "status": "verified",
+    "title": "計画・実行と開発者接続"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-wall-oss-10-pretraining",
+    "revision": 1,
+    "status": "verified",
+    "title": "視覚・言語・行動の統一事前学習"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-wall-oss-10-zero-shot",
+    "revision": 1,
+    "status": "verified",
+    "title": "実機タスクのゼロショット評価"
   },
   {
     "claim_kind": "research-result",

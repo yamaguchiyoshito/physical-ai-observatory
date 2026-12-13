@@ -1,6 +1,18 @@
 [
   {
     "aliases": [
+      "Figure AI"
+    ],
+    "canonical_name": "Figure",
+    "entity_type": "organization",
+    "id": "ent-figure-ai",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Figure"
+  },
+  {
+    "aliases": [
       "Figure Index"
     ],
     "canonical_name": "Index",
@@ -32,6 +44,16 @@
     "revision": 1,
     "status": "verified",
     "title": "FLUX-mimic-x"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "FoveaWAM",
+    "entity_type": "model",
+    "id": "ent-foveawam",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FoveaWAM"
   },
   {
     "aliases": [
@@ -602,27 +624,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Mercedes-Benz"
-  },
-  {
-    "aliases": [
-      "METI"
-    ],
-    "canonical_name": "経済産業省",
-    "entity_type": "organization",
-    "id": "ent-meti",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "経済産業省"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Michał Niezgoda",
-    "entity_type": "person",
-    "id": "ent-michal-niezgoda",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Michał Niezgoda"
   }
 ]

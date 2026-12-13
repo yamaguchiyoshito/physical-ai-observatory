@@ -162,7 +162,6 @@
   const months=[...new Set([...events,...products].map(r=>date(r).slice(0,7)).filter(Boolean))].sort().reverse();
   const monthOpts=months.map(pair);
   function monthChart(){const chart=e('div','month-chart');const counts=new Map();for(const r of events){const m=date(r).slice(0,7);if(m)counts.set(m,(counts.get(m)||0)+1);}const known=[...counts.keys()].sort();if(!known.length)return empty('期間内の出来事はありません。');const end=known.at(-1),year=Number(end.slice(0,4)),month=Number(end.slice(5,7));const vals=[];for(let i=11;i>=0;i--){const dt=new Date(Date.UTC(year,month-1-i,1));const k=dt.toISOString().slice(0,7);vals.push([k,counts.get(k)||0]);}const max=Math.max(1,...vals.map(x=>x[1]));for(const [m,v] of vals){const b=button('',()=>{exploreState.timeline.basis='event';goFiltered('timeline',m);},'');b.setAttribute('aria-label',`${m} ${v}件の出来事`);const g=svg('svg',{viewBox:'0 0 30 104',preserveAspectRatio:'none','aria-hidden':'true'});g.append(svg('rect',{x:3,y:0,width:24,height:104,rx:2,fill:'var(--color-pale-slate)'}),svg('rect',{x:3,y:104-104*v/max,width:24,height:104*v/max,rx:2,fill:'var(--ui-primary)'}));b.append(g,e('strong','',v),e('small','',`${Number(m.slice(5))}月`));chart.append(b);}return chart;}
-  function metrics(){return add(e('div','metrics'),[['知識レコード',d.record_count],['語彙',d.counts.entity||0],['出来事',d.counts.event||0],['レポート',d.counts.product||0]].map(([n,v])=>add(e('div','metric'),e('strong','',v.toLocaleString('ja-JP')),e('span','',n))));}
   function today(){
     const latestEvent=events[0];
     const latestReport=products.find(r=>r.profile==='daily-standard')||products[0];
@@ -196,10 +195,9 @@
       e('p','reading-lead-summary',short(describe(latestReport),220)),
       add(e('div','reading-lead-actions'),readerLink(latestReport,'精読する'),button('レポート一覧',()=>go('reports'),'action'))):null;
     if(lead&&latestReport.profile!=='daily-standard')lead.querySelector('.reading-lead-label').textContent='最新の収録レポート';
-    return [heading('概要',descriptions.today),lead,
+    return [heading('概要',descriptions.today),lead||empty('閲覧可能なレポートはありません。'),
             panel('目的に合わせて読む',reading),feature,
-            panel('最近の出来事',events.length>1?add(e('div','rows'),events.slice(1,5).map(r=>row(r))):empty('ほかの出来事はありません。')),
-            panel('観測の記録',metrics(),monthChart(),e('p','notice-text','登録件数の分布。全ニュースの網羅率、市場規模、成長率を示すものではありません。'))];
+            events.length>1?panel('最近の出来事',add(e('div','rows'),events.slice(1,5).map(r=>row(r)))):null];
   }
   function readerLink(r,label='精読する',view='reports'){
     const a=e('a','read-link',label);a.href=route(view,id(r));
@@ -215,7 +213,7 @@
     open.dataset.record=id(r);
     item.append(header,open);
     if(listDensity!=='compact')item.append(e('p','report-excerpt',short(describe(r),180)));
-    item.append(add(e('div','report-actions'),e('small','','図版 '+r.figure_refs.length+'点 · '+r.sections.length+'節'),readerLink(r)));
+    item.append(add(e('div','report-actions'),readerLink(r)));
     return item;
   }
   function reports(){
@@ -243,12 +241,10 @@
   const exploreState={timeline:{query:'',basis:'event',order:'desc'},lexicon:{query:'',letter:''},players:{query:''},figures:{query:''},atlas:{query:'',trail:[],limits:{}}};
   const eventKinds={announcement:'発表',release:'提供開始',research:'研究',funding:'資金調達',partnership:'提携',acquisition:'買収',deployment:'導入',policy:'政策',correction:'訂正',other:'その他'};
   const figureTypeLabels={architecture:'構造',causal:'因果',comparison:'比較',timeline:'時系列',landscape:'ランドスケープ',quantitative:'定量比較'};
-  const eventByEntity=new Map(), relationsByEntity=new Map(), productsByFigure=new Map();
+  const eventByEntity=new Map(), relationsByEntity=new Map();
   function indexAdd(map,k,r){if(!map.has(k))map.set(k,[]);map.get(k).push(r);}
   for(const r of events)for(const x of r.entity_refs)indexAdd(eventByEntity,id(x),r);
   for(const r of relations)for(const k of new Set([id(r.subject),id(r.object)]))indexAdd(relationsByEntity,k,r);
-  for(const r of products)for(const x of r.figure_refs)indexAdd(productsByFigure,id(x),r);
-  function relatedCount(r){return {events:(eventByEntity.get(id(r))||[]).length,relations:(relationsByEntity.get(id(r))||[]).length};}
   const atlasKey=r=>current.get(r.id)&&id(current.get(r.id))===id(r)?r.id:id(r);
   function atlasRecord(k){const r=by.get(k)||current.get(k);return r?.type==='entity'?r:null;}
   function explorerButton(label,fn,cls='explore-link') {return button(label,fn,cls);}
@@ -295,17 +291,18 @@
         for(const r of data){const day=timelineDate(r,basis),m=day.slice(0,7)||'日付未確認';if(m!==month){root.append(e('h2','timeline-month',m));month=m;}
           const dateBox=add(e('div','timeline-date'),e('strong','',day||'不明'),e('small','',timelineBasisLabel(r,basis)));
           const body=e('div','timeline-entry-body');body.append(add(e('div','explore-meta'),e('span','',eventKinds[r.event_kind]||r.event_kind),e('span','',status(r))),explorerButton(title(r),()=>select(r),'explore-title'),e('p','',r.summary));
-          const ds=e('div','explore-meta event-dates');for(const [key,label] of [['occurred_on','発生'],['published_on','発表'],['observed_on','観測']])ds.append(e('span','',label+' '+(r[key]||'未確認')));body.append(ds);
-          const links=e('div','explore-related');for(const x of r.entity_refs.slice(0,4)){const a=by.get(id(x));if(a)links.append(explorerButton(title(a),()=>select(a)));}if(r.entity_refs.length>4)links.append(explorerButton('他 '+(r.entity_refs.length-4)+' 件',()=>select(r)));body.append(links,e('small','','主張 '+r.claim_refs.length+'件'));
+          const primaryDate=basis==='observed'?'observed_on':basis==='published'?'published_on':r.occurred_on?'occurred_on':r.published_on?'published_on':'';
+          const ds=e('div','explore-meta event-dates');for(const [key,label] of [['occurred_on','発生'],['published_on','発表'],['observed_on','観測']])if(key!==primaryDate)ds.append(e('span','',label+' '+(r[key]||'未確認')));body.append(ds);
+          const links=e('div','explore-related');for(const x of r.entity_refs.slice(0,4)){const a=by.get(id(x));if(a)links.append(explorerButton(title(a),()=>select(a)));}if(r.entity_refs.length>4)links.append(explorerButton('他 '+(r.entity_refs.length-4)+' 件',()=>select(r)));if(links.childElementCount)body.append(links);
           root.append(add(e('article','timeline-entry'),dateBox,body));
         }return root;}});
     return [heading('タイムライン','時間軸を切り替え、技術の発展と実際の観測時点を分けて読む。'),e('p','notice-text','遡及登録された出来事は、観測日に集中することがあります。発生日と発表日、観測日を混同しません。'),...out];
   }
   function alphabet(r){const a=norm(title(r)).charAt(0).toUpperCase();return /^[A-Z]$/.test(a)?a:/^[0-9]$/.test(a)?'0–9':'その他';}
-  function entityMeta(r){return add(e('div','explore-meta'),e('span','',entityLabels[r.entity_type]||r.entity_type),e('span','',status(r)),e('span','','v'+r.revision));}
-  function entityLinks(r){const counts=relatedCount(r);const links=e('div','explore-related');if(validViews.has('atlas'))links.append(explorerButton('関係を探索（'+counts.relations+'件）',()=>openAtlas(r)));const recent=(eventByEntity.get(id(r))||[])[0];if(recent)links.append(explorerButton('最近の出来事',()=>go('timeline',id(recent))));links.append(e('span','muted','出来事 '+counts.events+'件'));return links;}
-  function dictionaryEntry(r){const item=e('article','dictionary-entry');const name=explorerButton(title(r),()=>select(r),'explore-title');name.dataset.record=id(r);item.append(entityMeta(r),name);if(r.name_ja&&r.name_ja!==title(r))item.append(e('p','dictionary-name-ja',r.name_ja));if(r.aliases.length)item.append(e('p','explore-meta','別名：'+r.aliases.join(' / ')));item.append(e('p','dictionary-definition',r.definition));if(r.categories.length)item.append(e('p','explore-meta','分類：'+r.categories.join(' / ')));item.append(entityLinks(r));return item;}
-  function playerEntry(r){const item=e('article','player-entry');const icon=e('span','player-monogram',Array.from(title(r).trim())[0]||'?');icon.setAttribute('aria-hidden','true');const name=explorerButton(title(r),()=>select(r),'explore-title');name.dataset.record=id(r);const header=add(e('div','player-heading'),icon,add(e('div',''),entityMeta(r),name));item.append(header);if(r.name_ja&&r.name_ja!==title(r))item.append(e('p','dictionary-name-ja',r.name_ja));item.append(e('p','',r.definition));if(r.aliases.length)item.append(e('p','explore-meta','別名：'+r.aliases.join(' / ')));const recent=(eventByEntity.get(id(r))||[])[0];if(recent)item.append(add(e('div','player-recent'),e('small','','最近の関連観測 · '+(date(recent)||'日付未確認')),explorerButton(title(recent),()=>go('timeline',id(recent)))));item.append(entityLinks(r));return item;}
+  function entityMeta(r){return add(e('div','explore-meta'),e('span','',entityLabels[r.entity_type]||r.entity_type),e('span','',status(r)));}
+  function entityLinks(r,{showRecent=true}={}){const links=e('div','explore-related');if(validViews.has('atlas'))links.append(explorerButton('関係を探索',()=>openAtlas(r)));const recent=(eventByEntity.get(id(r))||[])[0];if(showRecent&&recent)links.append(explorerButton('最近の出来事',()=>go('timeline',id(recent))));return links.childElementCount?links:null;}
+  function dictionaryEntry(r){const item=e('article','dictionary-entry');const name=explorerButton(title(r),()=>select(r),'explore-title');name.dataset.record=id(r);item.append(entityMeta(r),name);if(r.name_ja&&r.name_ja!==title(r))item.append(e('p','dictionary-name-ja',r.name_ja));if(r.aliases.length)item.append(e('p','explore-meta','別名：'+r.aliases.join(' / ')));item.append(e('p','dictionary-definition',r.definition));if(r.categories.length)item.append(e('p','explore-meta','分類：'+r.categories.join(' / ')));add(item,entityLinks(r));return item;}
+  function playerEntry(r){const item=e('article','player-entry');const name=explorerButton(title(r),()=>select(r),'explore-title');name.dataset.record=id(r);item.append(entityMeta(r),name);if(r.name_ja&&r.name_ja!==title(r))item.append(e('p','dictionary-name-ja',r.name_ja));item.append(e('p','',r.definition));if(r.aliases.length)item.append(e('p','explore-meta','別名：'+r.aliases.join(' / ')));const recent=(eventByEntity.get(id(r))||[])[0];if(recent)item.append(add(e('div','player-recent'),e('small','','最近の関連観測 · '+(date(recent)||'日付未確認')),explorerButton(title(recent),()=>go('timeline',id(recent)))));add(item,entityLinks(r,{showRecent:false}));return item;}
   function lexicon(players=false){
     const st=players?exploreState.players:exploreState.lexicon;
     const all=entities.filter(r=>!players||['organization','person'].includes(r.entity_type));
@@ -316,7 +313,7 @@
       controls:(draw)=>[choice('語彙の種類',[['','すべて'],...types],filter.a,v=>{filter.a=v;draw();}),choice('技術カテゴリ',[['','すべて'],...cats],filter.b,v=>{filter.b=v;draw();}),...(!players?[choice('名称索引',[['','すべて'],...letters.map(pair)],st.letter,v=>{st.letter=v;draw();})]:[])],
       list:()=>all.filter(r=>matchTerms(r,st.query)&&(!filter.a||r.entity_type===filter.a)&&(!filter.b||r.categories.includes(filter.b))&&(players||!st.letter||alphabet(r)===st.letter)).sort((a,b)=>title(a).localeCompare(title(b),'ja')),
       reset:()=>{if(!players)st.letter='';},render:data=>{const root=e('div',players?'player-directory':'dictionary-list');for(const r of data)root.append(players?playerEntry(r):dictionaryEntry(r));return root;}});
-    return [heading(players?'プレイヤー':'用語集',players?'企業・研究機関・人物の記録を起点に、関係と出来事を辿る。':'正式名、別名、日本語名、定義を手掛かりに知識を探索する。'),e('p','notice-text',players?'件数はこのスナップショットの関連記録数。能力・影響力・市場シェアを示しません。':'定義と関連は記録の版に基づきます。初回観測日は概念の誕生日ではありません。'),...out];
+    return [heading(players?'プレイヤー':'用語集',players?'企業・研究機関・人物の記録を起点に、関係と出来事を辿る。':'正式名、別名、日本語名、定義を手掛かりに知識を探索する。'),players?null:e('p','notice-text','定義と関連は記録の版に基づきます。初回観測日は概念の誕生日ではありません。'),...out];
   }
   function relationDirection(r,k){const from=id(r.subject)===k,to=id(r.object)===k;return from&&to?'self':from?'out':'in';}
   function atlas(){
@@ -390,7 +387,7 @@
     const ev=[...new Set(all.map(r=>r.evidence_type))].sort().map(k=>[k,figureKinds[k]||k]);
     const out=collection({settings:st,searchLabel:'図解を検索',size:12,
       controls:draw=>[choice('図解の種類',[['','すべて'],...kinds],filter.a,v=>{filter.a=v;draw();}),choice('根拠の種類',[['','すべて'],...ev],filter.b,v=>{filter.b=v;draw();})],
-      list:()=>all.filter(r=>matchTerms(r,st.query)&&(!filter.a||r.figure_kind===filter.a)&&(!filter.b||r.evidence_type===filter.b)).sort(sortRecent),render:data=>{const root=e('div','figure-catalog');for(const r of data){const item=e('article','card figure-entry');const img=figImage(r);const open=explorerButton(r.title,()=>select(r),'explore-title');open.dataset.record=id(r);if(img)item.append(add(e('figure','figure-thumbnail'),img));item.append(add(e('div','explore-meta'),e('span','',figureTypeLabels[r.figure_kind]||r.figure_kind),e('span','',figureKinds[r.evidence_type]||r.evidence_type),e('span','',status(r))),open,e('p','',r.message),e('small','','根拠 '+r.refs.length+'件 · 参照レポート '+(productsByFigure.get(id(r))||[]).length+'本'));root.append(item);}return root;}});
+      list:()=>all.filter(r=>matchTerms(r,st.query)&&(!filter.a||r.figure_kind===filter.a)&&(!filter.b||r.evidence_type===filter.b)).sort(sortRecent),render:data=>{const root=e('div','figure-catalog');for(const r of data){const item=e('article','card figure-entry');const img=figImage(r);const open=explorerButton(r.title,()=>select(r),'explore-title');open.dataset.record=id(r);if(img)item.append(add(e('figure','figure-thumbnail'),img));item.append(add(e('div','explore-meta'),e('span','',figureTypeLabels[r.figure_kind]||r.figure_kind),e('span','',figureKinds[r.evidence_type]||r.evidence_type),e('span','',status(r))),open,e('p','',r.message));root.append(item);}return root;}});
     return [heading('図解ライブラリ','図の種類・根拠・内容から図版を探し、原寸・出典・再利用形式を確認する。'),...out];
   }
   function radar(){const cats=new Map();for(const r of entities)for(const c of new Set(r.categories||[]))cats.set(c,(cats.get(c)||0)+1);const vals=[...cats].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));const max=Math.max(1,...vals.map(x=>x[1]));const bar=e('div','bars');for(const [name,count] of vals){const x=e('div','bar-row');const g=svg('svg',{viewBox:'0 0 100 14',preserveAspectRatio:'none','aria-hidden':'true'});g.append(svg('rect',{width:100,height:14,rx:2,fill:'var(--color-pale-slate)'}),svg('rect',{width:count/max*100,height:14,rx:2,fill:'var(--ui-primary)'}));x.append(button(name,()=>{goFiltered('lexicon','',name);},''),g,e('strong','',count));bar.append(x);}return [heading('観測分布',descriptions.radar),panel('技術カテゴリ別 Entity 数',vals.length?bar:empty(),e('p','notice-text','多重分類のため合計は全語彙数と一致しません。未収録の技術を低評価とは扱いません。')),panel('出来事の分布',monthChart())];}
@@ -425,15 +422,15 @@
     controls.append(e('span','eyebrow',profiles[r.profile]||r.profile));
     const header=e('header','reader-header');
     const h=e('h1','reader-title',title(r));h.id='reader-title';
-    const chars=r.sections.reduce((sum,s)=>sum+s.blocks.reduce((n,b)=>n+Array.from(b.text).length,0),0);
     const defaults=d.presentation.reader_defaults[r.profile];
     let budget='';
     if(defaults?.time_minutes_min)budget=defaults.time_minutes_min+'分以上';
     else if(Array.isArray(defaults?.time_minutes))budget=defaults.time_minutes.join('〜')+'分';
     else if(defaults?.time_minutes)budget=defaults.time_minutes+'分';
-    const metadata=[r.period.start+' 〜 '+r.period.end,status(r),chars.toLocaleString('ja-JP')+'字'];
+    const metadata=[r.period.start+' 〜 '+r.period.end,status(r)];
     if(budget)metadata.push('設計上の読了目安 '+budget);
     header.append(controls,h,add(e('div','reader-meta'),metadata.map(t=>e('span','',t))));
+    if(d.preview)header.append(e('p','notice-text',document.querySelector('.mode-label').textContent));
     if(d.stale.includes(id(r)))header.append(e('p','warn','参照先に新しい版があります。内容の再評価が必要です。'));
     if(current.get(r.id)?.revision!==r.revision)header.append(e('p','warn','このレポートは旧版です。参照時点を保持しています。'));
     article.append(header);
@@ -443,7 +440,7 @@
       if(!by.has(k))return null;
       if(!numbers.has(k))numbers.set(k,numbers.size+1);
       const b=button('['+numbers.get(k)+']',()=>select(by.get(k)),'citation-marker');
-      b.setAttribute('aria-label','参照 '+numbers.get(k)+'：'+title(by.get(k))+'（'+k+'）');
+      b.setAttribute('aria-label','参照 '+numbers.get(k)+'：'+title(by.get(k))+'（第'+by.get(k).revision+'版）');
       b.title=title(by.get(k));return b;
     }
     function citations(xs){
@@ -519,7 +516,7 @@
     for(const [k,num] of numbers){
       const ref=by.get(k);if(!ref)continue;
       const li=e('li','');li.value=num;
-      li.append(button(title(ref),()=>select(ref),'reference-title'),e('small','',k+' · '+status(ref)));numbered.append(li);
+      li.append(button(title(ref),()=>select(ref),'reference-title'),e('small','','第'+ref.revision+'版 · '+status(ref)));numbered.append(li);
     }
     evidence.append(numbers.size?numbered:e('p','muted','直接参照なし'));
     const sourceIds=ancestry(id(r)).filter(k=>by.get(k)?.type==='source');
@@ -556,7 +553,6 @@
   function readerToolbar(r){
     const bar=e('div','reader-toolbar');bar.setAttribute('role','region');bar.setAttribute('aria-label','精読ツール');
     const back=button('← 一覧に戻る',closeReader,'reader-back');
-    const mode=e('span','reader-mode-text','精読');
     const nav=button('探索メニュー',()=>{readerNavigation=!readerNavigation;syncReaderNavigation();if(readerNavigation&&window.innerWidth<=860)setMenu(true);else if(!readerNavigation)setMenu(false);},'reader-tool');
     nav.id='reader-nav-toggle';nav.setAttribute('aria-controls','nav');nav.setAttribute('aria-expanded',String(readerNavigation));
     const chapters=e('select','reader-chapter-select');chapters.setAttribute('aria-label','章へ移動');
@@ -566,7 +562,7 @@
     for(const [key,label] of choices){const o=e('option','',label);o.value=key;chapters.append(o);}
     chapters.addEventListener('change',()=>{if(chapters.value)readerJump(chapters.value);chapters.value='';});
     const refs=button('根拠資料',()=>readerJump('reader-evidence'),'reader-tool');
-    bar.append(add(e('div','reader-toolbar-start'),back,mode,nav),add(e('div','reader-toolbar-tools'),chapters,refs));return bar;
+    bar.append(add(e('div','reader-toolbar-start'),back,nav),add(e('div','reader-toolbar-tools'),chapters,refs));return bar;
   }
   function renderContent(){
     const root=$('content'),product=readerProduct();
@@ -574,10 +570,15 @@
     root.replaceChildren(...(product?[readerToolbar(product),readerView(product)]:renderers[state.view]().filter(Boolean)));
     syncReaderNavigation();
     const build=d.presentation.build_revision;
-    root.append(e('footer','footer','Physical AI Observatory · Gitの版付き知識から生成'+(build?' · build '+build.slice(0,12):'')));
+    if(build||d.as_of){
+      const diagnostics=add(e('details','site-diagnostics'),e('summary','','技術情報'),
+        d.as_of?e('p','','記録基準日：'+d.as_of):null,
+        build?e('p','','配信build ID：'+build):null);
+      root.append(add(e('footer','footer'),diagnostics));
+    }
     $('breadcrumb').textContent=(viewLabels.get(state.view)||'概要')+(product?' / 精読':'');
   }
-  function refLink(r){return add(button('',()=>select(r),'ref-link'),e('span','',title(r)),e('small','',`${id(r)} · ${status(r)}`));}
+  function refLink(r){return add(button('',()=>select(r),'ref-link'),e('span','',title(r)),e('small','','第'+r.revision+'版 · '+status(r)));}
   function refsBlock(name,refs){const arr=[...new Set(refs)].map(k=>by.get(k)).filter(Boolean);return arr.length?block(name,add(e('div','ref-list'),arr.map(refLink))):null;}
   function block(name,...nodes){return add(e('section','detail-block'),e('h3','',name),nodes);}
   const paragraph=(s)=>e('p','',s||'未確認');
@@ -592,11 +593,14 @@
     const native=e('details','reader-disclosure');native.append(e('summary','','原寸表示'));const frame=e('div','figure-native');frame.tabIndex=0;frame.setAttribute('role','region');frame.setAttribute('aria-label','図版の原寸表示');frame.append(figImage(r));native.append(frame);
     return block('図解',fig,r.evaluation_conditions?paragraph('評価条件：'+r.evaluation_conditions):null,links,native,figureText(r));
   }
-  function renderDetail(){const root=$('detail');const product=readerProduct();const r=by.get(product?state.inspect:state.record);const workspace=root.parentElement;workspace.classList.toggle('reader-open',!!product);workspace.classList.toggle('reader-inspecting',!!product&&!!r);root.replaceChildren();root.hidden=!r;if(!r)return;const close=button('×',()=>product?closeInspector():go(state.view,'',state.center),'');close.setAttribute('aria-label','詳細を閉じる');root.append(add(e('div','detail-top'),e('span','eyebrow',typeLabels[r.type]),close));const b=e('div','detail-body');b.append(add(e('div','detail-title'),e('div','eyebrow',id(r)),e('h2','',title(r)),tags(status(r),r.entity_type?entityLabels[r.entity_type]:r.profile?profiles[r.profile]:null),e('small','',`記録時刻 ${r.recorded_at}`)));if(d.stale.includes(id(r)))b.append(e('p','warn','参照先に新しい版があります。内容を再評価してください。'));if(current.get(r.id)&&current.get(r.id).revision!==r.revision)b.append(e('p','warn','この記録は旧版です。参照時点を保持しています。'));switch(r.type){case 'entity':b.append(block('定義',paragraph(r.definition),r.name_ja?paragraph(r.name_ja):null,tags(...(r.aliases||[])),tags(...(r.categories||[])),validViews.has('atlas')?validViews.has('atlas')?button('関係図で探索',()=>openAtlas(r)):null:null),block('識別情報',...(r.identity_uris||[]).map(u=>external(u,u)),paragraph(`初回観測: ${r.first_observed_on} / 最終確認: ${r.last_reviewed_on||'未確認'}`)));break;case 'product':b.append(block('対象期間',paragraph(`${r.period.start} 〜 ${r.period.end}`),paragraph(`生成モデル: ${r.model} / ${r.manifest_id}`)));for(const s of r.sections){const body=block(s.heading);for(const item of s.blocks){body.append(e('div',`kind ${item.kind}`,{fact:'事実',analysis:'考察',hypothesis:'仮説',action:'行動案',context:'背景'}[item.kind]||item.kind),paragraph(item.text));if(item.refs.length)body.append(add(e('div','ref-list'),item.refs.map(x=>by.get(id(x))).filter(Boolean).map(refLink)));}b.append(body);}for(const f of r.figure_refs){const fr=by.get(id(f));if(fr)b.append(figureBlock(fr));}break;case 'event':b.append(block('出来事',paragraph(r.summary),paragraph(`発生日: ${r.occurred_on||'未確認'} / 発表日: ${r.published_on||'未確認'} / 観測日: ${r.observed_on}`),tags(r.event_kind)));break;case 'claim':b.append(block('主張',paragraph(r.statement)),block('評価・確認条件',paragraph(r.conditions),tags(r.claim_kind)));break;case 'source':b.append(block('情報源',external(r.url,r.url),paragraph(`${r.publisher} / ${r.source_kind} / 発表日 ${r.published_on||'未確認'} / 取得日 ${r.retrieved_on}`),r.notes?paragraph(r.notes):null));break;case 'relation':b.append(block('関係',paragraph(`${relLabels[r.relation_type]||r.relation_type} (${r.relation_type})`),refLink(by.get(id(r.subject))),e('small','','→'),refLink(by.get(id(r.object))),paragraph(`有効期間: ${r.effective_from||'未確認'} 〜 ${r.effective_until||'未確認'}`)));break;case 'hypothesis':b.append(block('仮説',paragraph(r.statement)),block('検証方法',paragraph(r.test_plan)),block('反証条件',paragraph(r.refutation_condition)));{const a=refsBlock('支持する根拠',r.support_refs.map(id)),c=refsBlock('反証する根拠',r.counterevidence_refs.map(id));if(a)b.append(a);if(c)b.append(c);}break;case 'insight':b.append(block('解釈',paragraph(r.interpretation)),block('限界',paragraph(r.limitations)));break;case 'figure':b.append(figureBlock(r));break;case 'candidate':b.append(block('未確定語彙',paragraph(r.raw_term),paragraph(r.context),paragraph(r.proposed_type)));break;default:break;}
-    b.append(...evidenceBlocks(r));const directBlock=refsBlock('直接参照',direct.get(id(r))||[]);if(directBlock)b.append(directBlock);const sources=ancestry(id(r)).filter(k=>by.get(k)?.type==='source');const src=refsBlock('根拠資料（参照を遡る）',sources);if(src)b.append(src);const backlinks=refsBlock('この版を参照する知識',(reverse.get(id(r))||[]).map(id));if(backlinks)b.append(backlinks);if(r.type==='entity'){const es=eventByEntity.get(id(r))||[];const recent=refsBlock('関連する出来事',es.map(id));if(recent)b.append(recent);const claims=new Set(es.flatMap(x=>x.claim_refs.map(id)));const linked=products.filter(p=>(direct.get(id(p))||[]).some(k=>claims.has(k)));const lr=refsBlock('関連レポート（同じ主張を参照）',linked.map(id));if(lr)b.append(lr);}const revisions=refsBlock('他の版',d.records.filter(x=>x.id===r.id&&x.revision!==r.revision).map(id));if(revisions)b.append(revisions);root.append(b);root.scrollTop=0;
+  function renderDetail(){const root=$('detail');const product=readerProduct();const r=by.get(product?state.inspect:state.record);const workspace=root.parentElement;workspace.classList.toggle('reader-open',!!product);workspace.classList.toggle('reader-inspecting',!!product&&!!r);root.replaceChildren();root.hidden=!r;if(!r)return;const close=button('×',()=>product?closeInspector():go(state.view,'',state.center),'');close.setAttribute('aria-label','詳細を閉じる');root.append(add(e('div','detail-top'),e('span','eyebrow',typeLabels[r.type]),close));const b=e('div','detail-body');b.append(add(e('div','detail-title'),e('h2','',title(r)),tags(status(r),r.entity_type?entityLabels[r.entity_type]:r.profile?profiles[r.profile]:null)));if(d.stale.includes(id(r)))b.append(e('p','warn','参照先に新しい版があります。内容を再評価してください。'));if(current.get(r.id)&&current.get(r.id).revision!==r.revision)b.append(e('p','warn','この記録は旧版です。参照時点を保持しています。'));switch(r.type){case 'entity':b.append(block('定義',paragraph(r.definition),r.name_ja?paragraph(r.name_ja):null,tags(...(r.aliases||[])),tags(...(r.categories||[])),validViews.has('atlas')?validViews.has('atlas')?button('関係図で探索',()=>openAtlas(r)):null:null),block('識別情報',...(r.identity_uris||[]).map(u=>external(u,u)),paragraph(`初回観測: ${r.first_observed_on} / 最終確認: ${r.last_reviewed_on||'未確認'}`)));break;case 'product':b.append(block('対象期間',paragraph(`${r.period.start} 〜 ${r.period.end}`)));for(const s of r.sections){const body=block(s.heading);for(const item of s.blocks){body.append(e('div',`kind ${item.kind}`,{fact:'事実',analysis:'考察',hypothesis:'仮説',action:'行動案',context:'背景'}[item.kind]||item.kind),paragraph(item.text));if(item.refs.length)body.append(add(e('div','ref-list'),item.refs.map(x=>by.get(id(x))).filter(Boolean).map(refLink)));}b.append(body);}for(const f of r.figure_refs){const fr=by.get(id(f));if(fr)b.append(figureBlock(fr));}break;case 'event':b.append(block('出来事',paragraph(r.summary),paragraph(`発生日: ${r.occurred_on||'未確認'} / 発表日: ${r.published_on||'未確認'} / 観測日: ${r.observed_on}`),tags(r.event_kind)));break;case 'claim':b.append(block('主張',paragraph(r.statement)),block('評価・確認条件',paragraph(r.conditions),tags(r.claim_kind)));break;case 'source':b.append(block('情報源',external(r.url,r.url),paragraph(`${r.publisher} / ${r.source_kind} / 発表日 ${r.published_on||'未確認'} / 取得日 ${r.retrieved_on}`),r.notes?paragraph(r.notes):null));break;case 'relation':b.append(block('関係',paragraph(`${relLabels[r.relation_type]||r.relation_type} (${r.relation_type})`),refLink(by.get(id(r.subject))),e('small','','→'),refLink(by.get(id(r.object))),paragraph(`有効期間: ${r.effective_from||'未確認'} 〜 ${r.effective_until||'未確認'}`)));break;case 'hypothesis':b.append(block('仮説',paragraph(r.statement)),block('検証方法',paragraph(r.test_plan)),block('反証条件',paragraph(r.refutation_condition)));{const a=refsBlock('支持する根拠',r.support_refs.map(id)),c=refsBlock('反証する根拠',r.counterevidence_refs.map(id));if(a)b.append(a);if(c)b.append(c);}break;case 'insight':b.append(block('解釈',paragraph(r.interpretation)),block('限界',paragraph(r.limitations)));break;case 'figure':b.append(figureBlock(r));break;case 'candidate':b.append(block('未確定語彙',paragraph(r.raw_term),paragraph(r.context),paragraph(r.proposed_type)));break;default:break;}
+    b.append(...evidenceBlocks(r));const directBlock=refsBlock('直接参照',direct.get(id(r))||[]);if(directBlock)b.append(directBlock);const sources=ancestry(id(r)).filter(k=>by.get(k)?.type==='source');const src=refsBlock('根拠資料（参照を遡る）',sources);if(src)b.append(src);const backlinks=refsBlock('この版を参照する知識',(reverse.get(id(r))||[]).map(id));if(backlinks)b.append(backlinks);if(r.type==='entity'){const es=eventByEntity.get(id(r))||[];const recent=refsBlock('関連する出来事',es.map(id));if(recent)b.append(recent);const claims=new Set(es.flatMap(x=>x.claim_refs.map(id)));const linked=products.filter(p=>(direct.get(id(p))||[]).some(k=>claims.has(k)));const lr=refsBlock('関連レポート（同じ主張を参照）',linked.map(id));if(lr)b.append(lr);}const revisions=refsBlock('他の版',d.records.filter(x=>x.id===r.id&&x.revision!==r.revision).map(id));if(revisions)b.append(revisions);
+    const audit=add(e('details','reader-disclosure detail-audit'),e('summary','','記録の版・技術情報'),e('p','','第'+r.revision+'版'),e('p','',id(r)),e('p','','記録時刻：'+r.recorded_at));
+    if(r.type==='product')audit.append(e('p','','生成モデル：'+r.model),e('p','','Manifest：'+r.manifest_id));
+    b.append(audit);root.append(b);root.scrollTop=0;
   }
   function render(){nav();renderContent();renderDetail();}
-  $('snapshot').textContent=(d.as_of?'記録基準日 '+d.as_of+' · '+d.record_count+'件':'閲覧可能な知識なし')+(d.presentation.build_revision?' · build '+d.presentation.build_revision.slice(0,8):'');
+  $('snapshot').textContent=d.as_of?'記録基準日 '+d.as_of:'閲覧可能な知識なし';
   $('nav-toggle').addEventListener('click',()=>setMenu($('nav').dataset.open!=='true'));
   function clearSearch(){
     query='';$('search').value='';

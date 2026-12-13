@@ -69,3 +69,6 @@ python -m scripts.check_experience_ui --site build/knowledge-experience --chromi
 
 ## Reading Focus / public release
 Overview leads with the latest standard report (fallback: latest collected report); the report list has explicit read links. Product routes default to a dedicated white reading workspace without the normal rail or global search. The sticky toolbar offers list return, opt-in exploration navigation, chapter and evidence jumps; chapter offsets account for the toolbar's actual height. The article DOM is retained while inspecting exact references. Existing five public navigation views, source status, figures and record revisions are unchanged. Build SHA is shown for GitHub-generated HTML. The deployment is requested by a main-only explicit release marker, not arbitrary data changes.
+
+## Relevance-first UI / v1.1
+UI-31〜34の実装第一段階。概要から資産件数・観測分布を除去し、分布は専用の観測分布ビューに保持する。タイムラインの選択中の日付の再掲と主張件数、レポート行の図版・節数、精読の文字数、用語・プレイヤー一覧の内部版番号・関連件数、プレイヤーの装飾文字と重複導線、図版目録の根拠・参照レポート件数を通常表示から除く。検索・絞り込み結果件数、対象期間、レビュー状態、日付の種別、根拠と条件は維持。参照リンクはexact revisionを保持し、版番号は人間向けに「第n版」と示す。詳細ペインの内部IDと記録時刻は閉じた技術情報、生成モデル・Manifestは記事の監査情報（またはProductの詳細ペイン）に置く。配信build IDは画面末尾の「技術情報」で完全なSHAを確認できる。精読でもプレビュー範囲の注意を明示する。知識IR・payload・配信契約は変更しない。

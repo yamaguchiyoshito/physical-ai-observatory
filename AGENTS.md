@@ -20,3 +20,8 @@
 - 新規UI・Fig・レポートの設計は `design/themes/quiet-intelligence.json`、`config/presentation-contracts.json`、`docs/design-system/README.md` および registry 内の brand/design/color/visualization/typography/layout/ux/accessibility/writing/figure/editions に従う。
 - UIは白・青・紫、Fig/可視化は共通primitiveの拡張paletteを利用可能。見た目の変更で知識・状態・根拠を変えない。
 - Design Foundation規格は有効。Knowledge Experienceのshell/figure palette/Reader/Explorationは移行済み。旧standalone rendererおよび既存recordは互換維持する。個別ビューを順次移行する。
+
+## UI変更の受入
+- UIを設計・変更する前に `rules/ui-design.md` と `docs/design-system/ui-design-guide.md` を読む。rule ID・目的・Before/After・検証した画面幅と操作・残課題をPRに記録する。新しい具体値はtoken/presentation contractを正本にし、知識/承認/公開範囲を独断で変更しない。
+
+- ユーザーの現在の目的に必要な情報だけをUIへ載せる（UI-31〜34）。新規/残存項目は必要性を確認し、開発・監査用情報を通常UIから分離する。レビューでは除去・統合・必要時開示の結果も記録する。

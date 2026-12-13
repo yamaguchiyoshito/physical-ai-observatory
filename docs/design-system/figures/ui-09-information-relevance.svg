@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="544" viewBox="0 0 960 544" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic, sans-serif">
+<title id="title">情報の必要性と表示先</title><desc id="desc">ユーザーの目的に応じ、情報を通常表示、必要時表示、技術情報、非表示の四つに分類する。重要な根拠と不確実性は省略しない。</desc>
+<rect x="0" y="0" width="960" height="544" fill="#FFFFFF"/>
+<text x="32" y="34" font-size="14" fill="#53617A" font-weight="600">PHYSICAL AI OBSERVATORY / UI DESIGN GUIDE</text>
+<text x="32" y="73" font-size="26" fill="#253047" font-weight="600">Fig.09  Relevance before visibility</text>
+<line x1="32" y1="90" x2="928" y2="90" stroke="#DCE1EA"/>
+<rect x="32" y="110" width="896" height="64" rx="6" fill="#E9EFFB"/>
+<text x="52" y="138" font-size="20" fill="#253047" font-weight="600">この情報は、ユーザーの現在の目的達成に必要か？</text>
+<text x="52" y="159" font-size="16" fill="#53617A">省略したときに失われる理解・判断・操作を確認する。</text>
+<line x1="480" y1="174" x2="480" y2="190" stroke="#53617A" stroke-width="1.5"/>
+<line x1="256" y1="190" x2="704" y2="190" stroke="#53617A" stroke-width="1.5"/>
+<line x1="256" y1="190" x2="256" y2="208" stroke="#53617A" stroke-width="1.5"/>
+<line x1="704" y1="190" x2="704" y2="208" stroke="#53617A" stroke-width="1.5"/>
+<rect x="32" y="208" width="436" height="106" rx="6" fill="#FFFFFF" stroke="#DCE1EA"/>
+<rect x="32" y="208" width="4" height="106" rx="2" fill="#355BB5"/>
+<text x="52" y="236" font-size="16" fill="#355BB5" font-weight="600">PRIMARY — 通常表示</text>
+<text x="52" y="264" font-size="20" fill="#253047" font-weight="600">いま必要な情報</text>
+<text x="52" y="291" font-size="16" fill="#53617A">本文・主要操作・重要な状態と条件</text>
+<rect x="492" y="208" width="436" height="106" rx="6" fill="#FFFFFF" stroke="#DCE1EA"/>
+<rect x="492" y="208" width="4" height="106" rx="2" fill="#6C559C"/>
+<text x="512" y="236" font-size="16" fill="#6C559C" font-weight="600">ON_DEMAND — 必要時表示</text>
+<text x="512" y="264" font-size="20" fill="#253047" font-weight="600">必要なときに詳しく</text>
+<text x="512" y="291" font-size="16" fill="#53617A">出典の詳細・原寸図・参照版</text>
+<rect x="32" y="330" width="436" height="106" rx="6" fill="#F7F8FC" stroke="#DCE1EA"/>
+<text x="52" y="358" font-size="16" fill="#53617A" font-weight="600">DIAGNOSTIC — 通常UIから分離</text>
+<text x="52" y="386" font-size="20" fill="#253047" font-weight="600">開発・運用・監査のための情報</text>
+<text x="52" y="413" font-size="16" fill="#53617A">build ID・Manifest・内部ID</text>
+<rect x="492" y="330" width="436" height="106" rx="6" fill="#F7F8FC" stroke="#DCE1EA"/>
+<text x="512" y="358" font-size="16" fill="#53617A" font-weight="600">OMIT — UIに設けない</text>
+<text x="512" y="386" font-size="20" fill="#253047" font-weight="600">目的を説明できない情報</text>
+<text x="512" y="413" font-size="16" fill="#53617A">無関係な件数・重複説明・装飾</text>
+<text x="32" y="470" font-size="17" fill="#253047" font-weight="600">重要な条件・未承認・不確実性を隠して、誤解を生じさせない。</text>
+<line x1="32" y1="501" x2="928" y2="501" stroke="#DCE1EA"/>
+<text x="32" y="526" font-size="14" fill="#53617A">QUIET INTELLIGENCE  ·  ONE VISUAL LANGUAGE</text>
+</svg>

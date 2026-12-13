@@ -1,0 +1,139 @@
+# Knowledge Experience — UI Design Guide v1.1
+
+**Quiet Intelligence / One Visual Language**
+静かな操作UI、豊かな知識表現。専門誌のように読め、辞典のように調べられ、アトラスのように関係を辿れる。
+
+- 規範の正本: [UI Design Rule（UI-01〜34）](../../rules/ui-design.md)
+- 共通値: [Design System](README.md) / [Presentation Contract](../../config/presentation-contracts.json)
+- 対象: 2026-12-13時点のGlobal Shell・Reading Focus・Explorationと今後のビュー。参照commit: `dd71cc8f6d9a`。
+- 以下のFigは設計を説明する模式図。スクリーンショットや実測のUX評価ではない。数値はTokenの現在値を説明しており、変更時はTokenを優先する。
+
+## 0. 情報を載せる条件 — Relevance before visibility
+**表示できる情報と、表示すべき情報は異なる。** 開発者の都合ではなく、ユーザーが今行っている理解・探索・検証・判断に必要かどうかで決める。
+
+![Fig.09 情報の表示先を選ぶ](figures/ui-09-information-relevance.svg)
+
+| 表示区分 | 具体例 |
+|---|---|
+| PRIMARY — 常時表示 | 記事タイトル、本文、必要な操作、重要な状態・条件 |
+| ON_DEMAND — 必要時表示 | 根拠の詳細、正式な版、原寸図、追加の比較条件 |
+| DIAGNOSTIC — 通常UIから分離 | Git SHA、build ID、Manifest、生成モデル、内部ID、運用ログ |
+| OMIT — 表示しない | 意味を持たない件数、重複見出し、内部事情の説明、装飾的な操作 |
+
+同じ項目でも目的により表示区分は変わる。例えば検索結果件数は絞り込みの結果を理解するために有用だが、知識資産の総数を記事の本文やトップ画面に常設する必要はない。未承認・重要な不確実性・条件・出典を隠して誤解を生むことは許容しない。必要時開示は根拠への到達を守るための手段であって、すべての不要情報を折り畳みに入れるという意味ではない。
+
+実装レビューで「この項目を消すとユーザーの目的達成が何によって阻害されるか」を問う。具体的な答えがなければ表示しない。UI-31〜34。
+
+## 1. 認知目的から設計する
+画面の統一は画面を同じ形にすることではない。読者が何を認知するかを決め、それに最適な表示密度・情報構造・操作を選ぶ。Overviewは最新標準版（なければ最新収録レポート）を入口にする。資産件数は観測範囲を理解する目的に必要な場合のみ表示し、重要度や市場成長の代理指標にしない。
+
+![Fig.01 認知目的と画面の対応](figures/ui-01-cognitive-purpose.svg)
+
+| 認知目的 | 対応するUI | 読者の到達状態 |
+|---|---|---|
+| 把握 | 概要・Brief・Timeline | 何が変わったか分かる |
+| 理解 | Academy・Reader・辞典 | 仕組みを説明できる |
+| 探索 | 用語集・Players・Atlas | 関係と次の調査対象が分かる |
+| 検証 | Research・根拠・図版 | 条件と出典を照合できる |
+| 判断 | Executive・Business | 選択肢と検証条件が分かる |
+
+公開Pagesのナビは概要・タイムライン・レポート・用語集・プレイヤーの5ビュー。全10ビューを提供する構成は別の閲覧構成。公開状態は[配信規則](../operations/github-pages.md)を参照。UI-01〜04、08、25。
+
+## 2. UIとFigの色彩体系
+白/ニュートラルを面の主体とし、青は操作・選択、紫は考察・探究の手掛かりとする。UIの色は少なく、Figは情報の分類に必要な拡張色を使う。
+
+![Fig.02 UIとFigの共通色彩](figures/ui-02-color-language.svg)
+
+| 役割 | 代表値 | 用途 |
+|---|---|---|
+| Paper / Mist | `#FFFFFF` / `#F7F8FC` | 紙面・背景 |
+| Ink / Secondary Ink | `#253047` / `#53617A` | 本文・補足 |
+| Clarity Blue | `#355BB5` | 操作・リンク・選択 |
+| Inquiry Violet | `#6C559C` | 考察・探究 |
+| Boundary / Control | `#DCE1EA` / `#7D899E` | 区切り・操作境界 |
+
+85/10/5の色面積比は目安。図版の拡張8系列は分類・比較に使用し、紫=仮説といったsemanticの意味をカテゴリ配色へ持ち込まない。状態色・警告色は機能上の必要がある場面だけ。詳細: [Color](../../rules/color.md) / [Visualization](../../rules/visualization.md)。UI-10〜12。
+
+## 3. 画面の構造と精読モード
+閲覧領域を認知目的に合わせて選ぶ。Explorerは一覧・検索・短い詳細、Readerは連続する長文、Comparisonは同じ条件の比較、Canvasは関係構造を扱う。比較やCanvasを狭いカードに入れない。
+
+![Fig.03 4レイアウトの責務](figures/ui-03-layout-patterns.svg)
+
+Readerは独立した画面として、初期状態で左ナビと通常検索を隠す。本文中央、上部に戻る・探索メニュー・章移動・根拠のツールバー。明示操作で探索ナビを表示できる。
+
+![Fig.04 精読モードと根拠確認](figures/ui-04-reading-focus.svg)
+
+根拠を開く操作は画面遷移ではなく非モーダルInspector。本文のDOM、読んでいた位置、戻り先を保持する。固定ツールバーを越えて章の見出しへ移動する。UI-05〜09、18〜19。
+
+## 4. 文字組・余白・画面密度
+本文はreading_body（17px／1.8）、最大704px。全角35〜42字を目安とし、本文の意味を変えず読みやすい行を構成する。日常的な小文字は12px以上。
+
+![Fig.05 TypographyとSpacing](figures/ui-05-type-space.svg)
+
+| 役割 | 文字サイズ / 行高 | ウェイト |
+|---|---|---|
+| display | 40px / 1.2 | 600 |
+| page_title | 32px / 1.35 | 600 |
+| article_title | 28px / 1.45 | 600 |
+| section | 22px / 1.45 | 600 |
+| subheading | 18px / 1.5 | 600 |
+| reading_body | 17px / 1.8 | 400 |
+| ui_body | 14px / 1.6 | 400 |
+| caption | 12px / 1.6 | 400 |
+| figure_label | 14px / 1.4 | 400 |
+
+余白は4 / 8 / 12 / 16 / 24 / 32 / 48 / 64pxの意味的なスケール。カードや見出しの前後に場当たり的な余白を置かない。密度の変更は一覧の要約量・行間隔に作用し、精読本文の可読性、版、状態、参照を変えない。UI-09、12〜15。
+
+## 5. 操作・コンポーネント・状態
+選ぶための一覧、読むための本文、確かめるための根拠を分離する。主要操作は動詞で示す。状態の文字ラベルを保持し、同種の操作は同じ位置・表現で提供する。
+
+![Fig.06 レポート行と状態の設計](figures/ui-06-components.svg)
+
+| コンポーネント | 役割 / 受入条件 |
+|---|---|
+| Nav item / Breadcrumb | 現在地、利用可能なビュー、選択状態 |
+| Primary action / Text link | 主要操作、共有可能な遷移、明確な動詞 |
+| Filter / Search | ラベル、条件、件数、解除、no-match |
+| Report row | Profile・期間・状態・タイトル・精読リンク、要約は密度依存 |
+| Reader toolbar | 戻る・探索メニュー・章移動・根拠、折返し・フォーカス |
+| Citation / Inspector | 版付き参照、本文を保持、閉じる/フォーカス復帰 |
+| Empty / Warning | 何が起きたか・理由/次の操作、状態の区別 |
+| Figure frame | 図種・根拠・caption・原寸・テキスト表現・保存 |
+
+状態はUIのために作り替えない。未承認のレポートを表示しても承認済みに見せない。UI-16〜20、26。
+
+## 6. 本文・Fig・根拠を一つの読解単位にする
+図は装飾ではなく認識を補助する資産。1図1メッセージ。Fig番号とタイトル、根拠種別、条件を伝え、必要なとき原寸・テキスト・根拠に戻る。章との対応は明示的な版付き配置のみ。対応が未指定なら巻末に置く。
+
+![Fig.07 本文とFigure・根拠の接続](figures/ui-07-figure-evidence.svg)
+
+UIとFigの共通視覚文法は、型、色、線、余白の使い方を統一すること。図の意味とデータはFigure IRが正本。実測値と概念図・仮説を区別する。Atlasは正確な端点・記録方向、Timelineは時点の種類を明示する。UI-21〜25。
+
+## 7. 品質と変更レビュー
+Design Systemは好みの表明だけでなく、実装判断・レビュー・回帰の共通基準である。規範値と実測結果を区別する。
+
+![Fig.08 品質ゲート](figures/ui-08-quality-gate.svg)
+
+| 確認領域 | 具体的な確認 |
+|---|---|
+| Tokens | 色、文字、余白、角丸の役割解決。未定義の個別値を増やさない |
+| Contrast | 通常文字4.5:1、大きな文字3:1、必要な非テキスト境界3:1を基準に適用条件を確認 |
+| Responsive | 320 / 390 / 768 / 1024 / 1440 / 1920px。不要なページ横スクロールを抑え、図表は局所スクロール |
+| Interaction | キーボード、章ジャンプ、閉じる、戻る、条件解除、フォーカス復帰 |
+| Figure | 表示時ラベル・条件・数値・線の意味、原寸/一覧、色覚・グレースケール |
+| Knowledge | exact revision、未承認、参照閉包、可視範囲、CSP |
+| Release | CI、配信commit、artifact、公開デプロイ、実URLのbuild ID |
+
+### UI変更PRの記載テンプレート
+- 対象: View・Component・Rule ID
+- 認知上の課題と改善理由
+- 追加・残存項目の必要性、除去/統合/必要時開示へ移した項目（UI-31〜34）
+- Before / After（同じデータ・同じ画面幅）
+- 実際に検証した画面幅・操作・結果
+- 未検証項目・例外理由・代替策
+- 正本や公開範囲への影響、配信の有無
+
+再現の入口: `python -m pytest -q`、`python -m observatory experience --preview --out build/ui-review`、`python -m scripts.check_experience_ui --site build/ui-review --chromium /path/to/chromium`（PlaywrightとChromiumが必要）。自動チェックをWCAG全面適合、読解効率や認知負荷改善の実測と混同しない。UI-26〜30。
+
+## 8. 現行実装との距離
+Global Shell、Reader/Reading Focus、Explorationの基本構造は実装済み。Decisionの個別ビュー、Fig幾何の全面改善、全ブラウザ/色覚/読み上げ/利用者評価は残課題。既存の個別寸法・重複CSSは本規範に沿って次の改修で整理する。規範と説明Figの追加はサイトのHTML/CSSやレコードを変更・再配信するものではない。

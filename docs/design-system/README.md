@@ -1,7 +1,7 @@
 # Knowledge Experience Design System v1.0
 **Quiet Intelligence — One Visual Language.** UIは静かに、知識は豊かに表現する。
 
-状態: 設計規範採用済み / Global Shell・Reader移行。2026-12-13。ExperienceのshellとFig配色を共通tokenから生成する。Readerの精読レイアウト・根拠導線・明示的Fig配置を実装。旧standalone renderer・個別ビュー・Fig幾何は全面移行前。
+状態: 設計規範採用済み / Global Shell・Reader・Exploration・Reading Focus移行。2026-12-13。ExperienceのshellとFig配色を共通tokenから生成する。Readerの精読レイアウト・根拠導線・明示的Fig配置を実装。旧standalone renderer・Decisionビュー・Fig幾何は全面移行前。
 
 ## 正本と責務
 | 領域 | Rule | 値・契約 |
@@ -37,3 +37,8 @@ registryのルールとthemeが指すファイルはprepareでManifestのconfig_
 
 ## Exploration実装（2026-12-13）
 タイムライン、辞典、名鑑、知識アトラス、図版目録に固有の表示を実装。局所検索と分類、時点切替、関係方向・版、近傍マップ、原寸と根拠。共通トークンと既存の知識境界を保持する。DecisionとFig幾何の全面改修は後続。
+
+## UI Design Guide / v1.1
+[図解付きUI Design Guide](ui-design-guide.md) を人間向けの設計・レビュー入口とする。正式な [UI Design Rule](../../rules/ui-design.md) は34のID付き規範、既存の専門ルールと共通tokensを統合する。Figは説明用SVGであり、個別のデータレポートや実画面キャプチャではない。
+
+最優先の表示原則は **Relevance before visibility**（UI-31〜34）。常時表示・必要時表示・技術情報・非表示を分ける。不要な情報の折り畳み保存をUIの目的にしない。

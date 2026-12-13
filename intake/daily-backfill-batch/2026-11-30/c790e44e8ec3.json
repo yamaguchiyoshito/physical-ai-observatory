@@ -1,0 +1,5022 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "c790e44e8ec35796b5c10bfa71c9f8b0cd17c827",
+  "period_type": "daily-backfill-batch",
+  "period": {
+    "start": "2026-11-20",
+    "end": "2026-11-30"
+  },
+  "as_of": "2026-12-13",
+  "packets": [
+    {
+      "schema_version": "1.0",
+      "base_commit": "c790e44e8ec35796b5c10bfa71c9f8b0cd17c827",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-20",
+        "end": "2026-11-20"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-weride-q3-2026",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "WeRide Inc. Announces Unaudited Financial Results for the Third Quarter of 2026",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.sec.gov/Archives/edgar/data/1867729/000110465926130438/tm2630019d1_ex99-1.htm",
+          "publisher": "WeRide Inc.",
+          "source_kind": "primary",
+          "published_on": "2026-11-20",
+          "retrieved_on": "2026-12-13",
+          "notes": "SEC掲載の発行体資料。11月20日付。9月30日終了の3か月間の未監査連結結果。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-robocap-10k-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2611.26916",
+          "publisher": "Kheri Hughes et al.",
+          "source_kind": "primary",
+          "published_on": "2026-11-20",
+          "retrieved_on": "2026-12-13",
+          "notes": "arXivの初回UTCメタデータ・要旨を検索取得。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-robocap-10k-dataset",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "RoboCap-10k dataset card",
+          "type": "source",
+          "status": "verified",
+          "url": "https://huggingface.co/datasets/groundedsi/RoboCap-10k",
+          "publisher": "Grounded Superintelligence",
+          "source_kind": "primary",
+          "published_on": null,
+          "retrieved_on": "2026-12-13",
+          "notes": "2026-12-13時点のデータカード。配布開始日は確定しない。ファイル未取得、アクセス申請が必要。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-weride-q3-2026-revenue",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "未監査四半期売上と粗利率",
+          "type": "claim",
+          "status": "verified",
+          "statement": "WeRideは2026年Q3の売上3億2150万元、前年同期比88.0%増、粗利率43.0%を報告した。海外売上は1億4690万元で全体の45.7%だった。",
+          "conditions": "9月30日終了四半期の未監査連結値。売上は現金収入・営業利益ではなく、43%は全社粗利率。",
+          "claim_kind": "commercial-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-weride-q3-2026",
+                "revision": 1
+              },
+              "locator": "Operational and Financial Highlights",
+              "support": "WeRideは2026年Q3の売上3億2150万元、前年同期比88.0%増、粗利率43.0%を報告した。海外売上は1億4690万元で全体の45.7%だった。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-weride-q3-2026-robotaxi",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "RobotaxiとAI Infrastructureの収益",
+          "type": "claim",
+          "status": "verified",
+          "statement": "WeRideはRobotaxi売上1億元超と、AI Infrastructure事業の売上が前年同期の約2倍になったことを報告した。AI Infrastructureは運用で得たデータ処理能力を事前学習データ、事後学習環境、検証サービスに展開すると説明した。",
+          "conditions": "発行体の未監査四半期報告。部門単体の利益・稼働率・検証サービスの品質とは区別。",
+          "claim_kind": "commercial-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-weride-q3-2026",
+                "revision": 1
+              },
+              "locator": "Operational and Financial Highlights",
+              "support": "WeRideはRobotaxi売上1億元超と、AI Infrastructure事業の売上が前年同期の約2倍になったことを報告した。AI Infrastructureは運用で得たデータ処理能力を事前学習データ、事後学習環境、検証サービスに展開すると説明した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-robocap-10k-scale",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "職業作業の一人称データ規模",
+          "type": "claim",
+          "status": "verified",
+          "statement": "RoboCap-10kの著者は11か国における職業作業約1万時間、18作業群・200作業タイプ・2000作業を収録したと報告した。",
+          "conditions": "論文要旨の著者報告。労働現場全体を代表するとは限らない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robocap-10k-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "RoboCap-10kの著者は11か国における職業作業約1万時間、18作業群・200作業タイプ・2000作業を収録したと報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-robocap-10k-metric",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "カメラ・IMUと3Dラベル",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者は6台の同期カメラと2つのIMUを搭載した頭部装置を用い、頭部軌跡・手の3D姿勢、作業と下位作業の言語ラベルを生成する。",
+          "conditions": "3D姿勢は推定値。遮蔽・接触の誤差を含み、触覚・力は記録されない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robocap-10k-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "著者は6台の同期カメラと2つのIMUを搭載した頭部装置を用い、頭部軌跡・手の3D姿勢、作業と下位作業の言語ラベルを生成する。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-robocap-10k-distribution",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "配布形式と取得条件",
+          "type": "claim",
+          "status": "verified",
+          "statement": "データカードは10,008時間・1,378,462エピソード、約127TB、412シャードと記載する。CC BY 4.0の表示があり、ファイル取得にはアクセス承認を要する。",
+          "conditions": "調査時点のカード。全ファイル未取得。公開開始時点の数値、ラベル品質、権利処理の独立監査ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robocap-10k-dataset",
+                "revision": 1
+              },
+              "locator": "Overview / Data access / License",
+              "support": "データカードは10,008時間・1,378,462エピソード、約127TB、412シャードと記載する。CC BY 4.0の表示があり、ファイル取得にはアクセス承認を要する。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-robocap-10k-limitations",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "データの選別と制約",
+          "type": "claim",
+          "status": "verified",
+          "statement": "データカードは両手作業・計測品質を選別条件とし、一部国への偏り、遮蔽時の手姿勢誤差、力・触覚の欠如、人体とロボットの形状差を限界として明示する。",
+          "conditions": "提供者の記述。収集同意・匿名化の独立監査は行っていない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robocap-10k-dataset",
+                "revision": 1
+              },
+              "locator": "Limitations",
+              "support": "データカードは両手作業・計測品質を選別条件とし、一部国への偏り、遮蔽時の手姿勢誤差、力・触覚の欠如、人体とロボットの形状差を限界として明示する。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-weride",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "WeRide",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "WeRide",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "自動運転サービスとPhysical AIデータ基盤事業を提供する企業。",
+          "identity_uris": [],
+          "categories": [
+            "autonomous-driving"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-weride-q3-2026",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "自動運転サービスとPhysical AIデータ基盤事業を提供する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-robocap-10k",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "RoboCap-10k",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "RoboCap-10k",
+          "entity_type": "dataset",
+          "aliases": [],
+          "definition": "同期した一人称映像、3D姿勢推定、言語注釈を含む職業作業データセット。",
+          "identity_uris": [],
+          "categories": [
+            "robot-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robocap-10k-paper",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "同期した一人称映像、3D姿勢推定、言語注釈を含む職業作業データセット。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-weride-q3-2026",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "WeRide：2026年Q3の運用・データ事業収益",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-20:weride-q3-2026",
+          "event_kind": "announcement",
+          "published_on": "2026-11-20",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "11/20に未監査四半期決算を公表。Robotaxiとデータ基盤事業の成長を説明。",
+          "claim_refs": [
+            {
+              "id": "clm-weride-q3-2026-revenue",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-q3-2026-robotaxi",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-weride",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-robocap-10k-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "RoboCap-10k：職業作業を計測可能な学習資産へ変換する",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-20:robocap-10k-paper",
+          "event_kind": "research",
+          "published_on": "2026-11-20",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "約1万時間の一人称作業データと3D計測を報告。",
+          "claim_refs": [
+            {
+              "id": "clm-robocap-10k-scale",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-metric",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-distribution",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-limitations",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-robocap-10k",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261120-experience-assets",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "物理世界の運用データを再利用可能な学習資産へ変える",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "WeRideの運用とデータサービス事業、RoboCapの職業作業データは、実世界の観測を評価・学習に再利用する資産へ変換する異なる方法を示す。データ収集、計測品質、利用条件、収益は別の観測対象。",
+          "evidence_refs": [
+            {
+              "id": "evt-weride-q3-2026",
+              "revision": 1
+            },
+            {
+              "id": "evt-robocap-10k-paper",
+              "revision": 1
+            }
+          ],
+          "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261120-experience-asset-pipeline",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "物理経験の観測から学習・検証資産へ",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "物理経験の観測から学習・検証資産へ",
+          "caption": "独立した事象を関連付けた概念図。二社の連携や特定データ利用を意味しない。",
+          "refs": [
+            {
+              "id": "ins-20261120-experience-assets",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-q3-2026-robotaxi",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-metric",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-distribution",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "work",
+              "label": "実世界の作業",
+              "column": 0,
+              "row": 1,
+              "role": "observation"
+            },
+            {
+              "id": "capture",
+              "label": "同期計測・較正",
+              "column": 1,
+              "row": 1,
+              "role": "knowledge"
+            },
+            {
+              "id": "data",
+              "label": "データ・環境資産",
+              "column": 2,
+              "row": 1,
+              "role": "knowledge"
+            },
+            {
+              "id": "learn",
+              "label": "学習・事後学習",
+              "column": 3,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "test",
+              "label": "検証・再評価",
+              "column": 3,
+              "row": 2,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "work",
+              "to": "capture",
+              "relation": "information-flow",
+              "label": "観測"
+            },
+            {
+              "from": "capture",
+              "to": "data",
+              "relation": "sequence",
+              "label": "整形"
+            },
+            {
+              "from": "data",
+              "to": "learn",
+              "relation": "information-flow",
+              "label": "経験"
+            },
+            {
+              "from": "data",
+              "to": "test",
+              "relation": "information-flow",
+              "label": "試験条件"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261120-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-20｜実世界の経験を事業・学習・検証の資産に変える",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-20",
+            "end": "2026-11-20"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/20の企業決算と原論文初出を12/13に再調査。決算の対象期間は9月末までのQ3、RoboCapの詳細は調査時点のデータカードに基づく。配布開始日や全ファイルの確認は未完了。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "WeRideは11月20日、9月末終了四半期の未監査連結決算を発表した。売上は3億2150万元、前年同期比88.0%増、粗利率は43.0%。海外売上は1億4690万元で総売上の45.7%に当たる。Robotaxi売上は1億元を超えた。また、長年の自動運転運用で構築したデータ処理能力をPhysical AI向けの事前学習、事後学習環境、検証へ展開するAI Infrastructure事業の売上が前年同期の約2倍になったと報告している。連結の粗利率をRobotaxi単体の利益率とみなさず、個別サービスの採算や運行件数は別途確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-weride-q3-2026-revenue",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-q3-2026-robotaxi",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "RoboCap-10kの論文は、11か国の職業作業約1万時間を収録した一人称データセットを報告した。6台の同期カメラと2つのIMUを持つ頭部装置で画像と動きを収集し、3Dの頭部軌跡・手の姿勢、作業レベルと細分化された言語注釈を得る。調査時点のカードには10,008時間、約138万エピソード、412シャード・約127TBと記載される。CC BY 4.0と表示されているが、実データ取得はアクセス承認を要する。配布開始日、実ファイルの全件、権利処理の独立監査は未確認である。",
+                  "refs": [
+                    {
+                      "id": "clm-robocap-10k-scale",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robocap-10k-metric",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robocap-10k-distribution",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "同データカードは両手作業かつ計測品質を満たす記録を採用するため、片手作業、強い遮蔽、低照度などが過少になり得ると説明する。手の姿勢は推定値で、接触力・触覚を直接計測していない。職業作業の記録が多いことは、そのままロボットが遂行可能な作業の数を表すわけではない。",
+                  "refs": [
+                    {
+                      "id": "clm-robocap-10k-limitations",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "物理世界で活動する企業には、サービスを提供する工程と、その活動から次の開発へ使える経験を得る工程がある。前者は稼働・顧客への提供・費用負担、後者は観測、ラベル、試験環境、学習資産の品質によって制約される。WeRideの報告は運用から得たデータ処理能力を別の顧客価値へ展開する動きを示す。RoboCapは人間の作業自体を計測可能な経験として整備する。両者は同じ会社や同じ用途の事例ではないが、経験を再利用するために必要な変換工程を独立して観測する材料になる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261120-experience-assets",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-q3-2026-robotaxi",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robocap-10k-metric",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "大量の職業映像から学習用の資産を形成するには、画像の取得だけでは足りない。記録時刻の同期、姿勢の較正、行動区間の抽出、対象物との相対位置、ラベルの品質、利用可能な範囲を管理する必要がある。次に人間の身体から機体へ行動を変換するため、関節制約や把持器、観測視点の違いを扱う必要がある。作業の構成比が実際の顧客業務の分布と異なれば、データ量の増加が評価結果に直結しない場合がある。有効データ量を時間・作業・難易度・機体への変換可能性で分け、失敗しやすい条件を別に観測することが重要である。",
+                  "refs": [
+                    {
+                      "id": "clm-robocap-10k-scale",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robocap-10k-metric",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robocap-10k-limitations",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "データ事業の経済価値を理解するには、収集費用、整形・保存・転送費用、アクセス権の管理、モデル学習、実機検証にかかる費用を分解する。約127TBの資産を保有することと、ある開発者が必要な作業を抽出して再現可能な試験を行えることは異なる。データの購入者または利用者が実機の追加試行をどの程度減らせるか、その効果を確認するための評価が重要になる。一方、運用サービスの売上成長だけからデータ資産の利益率や独立した競争優位は確定できない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261120-experience-assets",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-q3-2026-revenue",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-q3-2026-robotaxi",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robocap-10k-distribution",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "未監査決算、著者論文、データカードの選択的観測。データの全量、独立評価、利用権・経済性の詳細、実機への転移性能は未検証。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "WeRideは事業別の収益・原価と運行量を、RoboCapは作業分布、計測誤差、利用可能なシャード、機体への変換工数、学習後の実機評価を追う。データ量と収益を直接の因果として扱わない。",
+                  "refs": [
+                    {
+                      "id": "clm-weride-q3-2026-revenue",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-q3-2026-robotaxi",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robocap-10k-metric",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robocap-10k-distribution",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robocap-10k-limitations",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261120-experience-asset-pipeline",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261120-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-20｜60秒 Brief：実世界の経験を事業・学習・検証の資産に変える",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-20",
+            "end": "2026-11-20"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "WeRideはQ3売上3億2150万元、Robotaxi売上1億元超を報告。RoboCap-10kは約1万時間の職業作業を3D計測付きデータとして報告した。",
+                  "refs": [
+                    {
+                      "id": "clm-weride-q3-2026-revenue",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-q3-2026-robotaxi",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robocap-10k-scale",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "運用で生じる経験と再利用可能な学習資産を分ける。",
+                  "refs": [
+                    {
+                      "id": "ins-20261120-experience-assets",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "事業別採算、データ品質、実機転移を確認。",
+                  "refs": [
+                    {
+                      "id": "clm-weride-q3-2026-robotaxi",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robocap-10k-distribution",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robocap-10k-limitations",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13選択的遡及調査。企業・法定発表の取得本文、原論文要旨または著者要旨転載と既存Claimに基づく。直接取得の失敗と取得時点を記録。全文精査・独立再現・全探索枠の消化は未実施。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "c790e44e8ec35796b5c10bfa71c9f8b0cd17c827",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-22",
+        "end": "2026-11-22"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-weride-wrd3-competition",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "WRD 3.0 Secures Ninth Championship Title, Making WeRide the China Urban Intelligent Driving Competition's Only Nine-Time Champion",
+          "type": "source",
+          "status": "verified",
+          "url": "https://ir.weride.ai/news-releases/news-release-details/wrd-30-secures-ninth-championship-title-making-weride-china",
+          "publisher": "WeRide Inc.",
+          "source_kind": "primary",
+          "published_on": "2026-11-22",
+          "retrieved_on": "2026-12-13",
+          "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-weride-wrd3-competition-win",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "競技結果の公表",
+          "type": "claim",
+          "status": "verified",
+          "statement": "WeRideは中国都市智能運転競技の南昌ラウンドでWRD 3.0を搭載したAION i60が優勝し、参加者中唯一介入なしの結果だったと公表した。",
+          "conditions": "競技条件での企業報告。通常の道路利用全体の無介入率・事故率やL4運行性能ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-weride-wrd3-competition",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "WeRideは中国都市智能運転競技の南昌ラウンドでWRD 3.0を搭載したAION i60が優勝し、参加者中唯一介入なしの結果だったと公表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-weride-wrd3-adas",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "量産車の運転支援システム",
+          "type": "claim",
+          "status": "verified",
+          "statement": "WRD 3.0は一段階のend-to-end ADASとして説明され、同システム搭載のGAC Trumpchi YUE7も同ラウンドで2位と報告された。",
+          "conditions": "競技の会社報告。ADASと無人自動運転を区別。主催者評価の独立確認なし。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-weride-wrd3-competition",
+                "revision": 1
+              },
+              "locator": "冒頭／preliminary round",
+              "support": "WRD 3.0は一段階のend-to-end ADASとして説明され、同システム搭載のGAC Trumpchi YUE7も同ラウンドで2位と報告された。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-weride-wrd-3-0",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "WRD 3.0",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "WRD 3.0",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "WeRideの量産車向けend-to-end運転支援システム。",
+          "identity_uris": [],
+          "categories": [
+            "driver-assistance"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-weride-wrd3-competition",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "WeRideの量産車向けend-to-end運転支援システム。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-weride-wrd3-competition",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "WeRide：運転支援の競技評価",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-22:weride-wrd3-competition",
+          "event_kind": "other",
+          "published_on": "2026-11-22",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "南昌ラウンドの競技結果を企業が公表。",
+          "claim_refs": [
+            {
+              "id": "clm-weride-wrd3-competition-win",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-wrd3-adas",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-weride",
+              "revision": 1
+            },
+            {
+              "id": "ent-weride-wrd-3-0",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261122-evaluation-boundaries",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "競技成績・安全性・商用運行を別々に評価する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "競技での介入なしは所定条件での結果。11/20のRobotaxi売上は別の事業指標であり、ADAS競技結果とL4サービスの安全性や利益率を直接結び付けない。",
+          "evidence_refs": [
+            {
+              "id": "evt-weride-wrd3-competition",
+              "revision": 1
+            },
+            {
+              "id": "evt-weride-q3-2026",
+              "revision": 1
+            }
+          ],
+          "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261122-assessment-scopes",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "運転支援の競技評価と運用評価の境界",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "運転支援の競技評価と運用評価の境界",
+          "caption": "編集上の分類。競技結果が安全を証明する図ではない。",
+          "refs": [
+            {
+              "id": "ins-20261122-evaluation-boundaries",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "bench",
+              "label": "競技条件",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "road",
+              "label": "実環境の利用条件",
+              "column": 0,
+              "row": 2,
+              "role": "observation"
+            },
+            {
+              "id": "metric",
+              "label": "課題成功・介入",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "safety",
+              "label": "安全・責任・復旧",
+              "column": 1,
+              "row": 2,
+              "role": "knowledge"
+            },
+            {
+              "id": "judge",
+              "label": "適用範囲を判断",
+              "column": 2,
+              "row": 1,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "bench",
+              "to": "metric",
+              "relation": "information-flow",
+              "label": "測定"
+            },
+            {
+              "from": "road",
+              "to": "safety",
+              "relation": "information-flow",
+              "label": "測定"
+            },
+            {
+              "from": "metric",
+              "to": "judge",
+              "relation": "association",
+              "label": "限定結果"
+            },
+            {
+              "from": "safety",
+              "to": "judge",
+              "relation": "association",
+              "label": "運用条件"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261122-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-22｜競技結果と実運用の安全・経済性を切り分ける",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-22"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "週末の11/22に企業発表で確認した独立事象を収録する。11/20の決算は先行日の知識として参照し、再計上しない。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "WeRideは中国都市智能運転競技の南昌ラウンドで、WRD 3.0を搭載したAION i60が優勝し、参加車両の中で唯一の介入なしの結果を得たと報告した。同じ運転支援技術を用いたGAC Trumpchi YUE7が2位となったことも説明する。WRD 3.0は発表で一段階のend-to-end ADASと位置付けられる。これは特定競技の会社報告であり、運転者の監督が不要になったことや、一般道路の安全性が証明されたことを意味しない。",
+                  "refs": [
+                    {
+                      "id": "clm-weride-wrd3-competition-win",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-wrd3-adas",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "競技評価の意味は、何を事前に定義した課題とし、何を成功として判定したかに依存する。例えば参加車がすべて同じコースを走る場合、環境をそろえて比較できる利点がある。一方、実際の道路利用では天候、交通密度、センサーの劣化、工事、予期しない交通参加者が異なる条件を作る。競技における一度の介入なしという観測を、実運用の介入率ゼロや事故率ゼロへ変換することはできない。評価条件の記録と、対象外となる利用条件の明示が必要になる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261122-evaluation-boundaries",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-wrd3-competition-win",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "運転支援システムでは運転者の監督や介入の責任が重要であり、無人運行サービスでは別のシステム・規制・運用体制が必要になる。11月20日のWeRide決算にあるRobotaxi売上は商用サービスの事業規模を観測する情報であり、22日の競技は量産車向け運転支援の能力を観測する情報である。企業に共通するデータや開発能力が存在し得ても、競技成績がRobotaxi売上を生んだという因果を示す資料ではない。評価時の介入の定義、実運用の稼働条件、保守・遠隔支援の費用を区別することで、両種のニュースを同じ事業観測へ接続できる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261122-evaluation-boundaries",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-wrd3-adas",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-q3-2026-robotaxi",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "Physical AI一般にも同じ考え方を適用できる。標準環境のベンチマークは、方策の更新前後の差を調べるために有用であるが、運用対象の環境分布を表現しているかという別の評価が残る。成功率を高めるための学習と、未知の状況で安全に中止・復旧するための制御を別の開発対象として扱う。業務の中で失敗の影響が大きい場合は、平均的な成功率だけではなく、低頻度で発生する失敗や人の監督に必要な負担も評価する必要がある。",
+                  "refs": [
+                    {
+                      "id": "ins-20261122-evaluation-boundaries",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "競技結果は発表主体の公表。主催者の最終スコア、審査プロトコル、介入の定義、一般道路の安全・運行統計は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "競技のコース・採点・介入の定義を確認し、量産車での監督要件、実環境の走行距離別介入、停止・復旧、顧客への運行サービス指標を独立に追跡する。",
+                  "refs": [
+                    {
+                      "id": "clm-weride-wrd3-competition-win",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-wrd3-adas",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-q3-2026-robotaxi",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261122-assessment-scopes",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261122-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-22｜60秒 Brief：競技結果と実運用の安全・経済性を切り分ける",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-22",
+            "end": "2026-11-22"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "WeRideはWRD 3.0搭載車の南昌競技優勝と介入なしを報告した。",
+                  "refs": [
+                    {
+                      "id": "clm-weride-wrd3-competition-win",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "競技条件での成功を道路全般の安全性やL4サービス実績に外挿しない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261122-evaluation-boundaries",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "競技条件と実運用の介入指標を分けて確認。",
+                  "refs": [
+                    {
+                      "id": "clm-weride-wrd3-competition-win",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-weride-wrd3-adas",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13選択的遡及調査。企業・法定発表の取得本文、原論文要旨または著者要旨転載と既存Claimに基づく。直接取得の失敗と取得時点を記録。全文精査・独立再現・全探索枠の消化は未実施。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "c790e44e8ec35796b5c10bfa71c9f8b0cd17c827",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-24",
+        "end": "2026-11-24"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-deconav-act-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2611.32683",
+          "publisher": "Yunzi Wu et al.",
+          "source_kind": "primary",
+          "published_on": "2026-11-24",
+          "retrieved_on": "2026-12-13",
+          "notes": "原arXiv直接open失敗。11/24付メタデータと著者要旨の転載 https://arcxiv.org/abs/2611.32683 を確認。全文未精査。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-deconav-act-task-scope",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "共同物理状態の評価",
+          "type": "claim",
+          "status": "verified",
+          "statement": "DeCoNav-Actは共有物理シミュレーション上の複数ロボット移動操作を対象とし、同種350、異種150の計500タスクを用意し、共同参照実行で確認したと著者は報告した。",
+          "conditions": "著者要旨。実機試験ではない。タスク・参照実行のファイル未検証。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-deconav-act-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "DeCoNav-Actは共有物理シミュレーション上の複数ロボット移動操作を対象とし、同種350、異種150の計500タスクを用意し、共同参照実行で確認したと著者は報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-deconav-act-handoff-metrics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "物理的な引き渡しの指標",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者は並行分担と物理的依存を区別し、全体成功、経路効率、引き渡しの到達・成功、検証済みの引き渡し前状態からの診断を測る評価を提案した。",
+          "conditions": "シミュレーションのベンチマーク設計。実運用・安全評価とは異なる。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-deconav-act-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "著者は並行分担と物理的依存を区別し、全体成功、経路効率、引き渡しの到達・成功、検証済みの引き渡し前状態からの診断を測る評価を提案した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-deconav-act-evaluation-gap",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "条件成立と引き渡し成功の隔たり",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者要旨によればGPT-5.6-lunaを使った検証では評価対象方式がタスクを完了せず、物理依存への到達は最大8.8%。GPT-6.1-solを使うCoMoMaでは条件成立26.5%、成功4.1%と報告した。",
+          "conditions": "著者の特定モデル・評価条件での数値。後二者の集計分母・成功定義は全文精査対象。一般的な全モデルの能力や実機性能ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-deconav-act-paper",
+                "revision": 1
+              },
+              "locator": "Abstract / evaluation",
+              "support": "著者要旨によればGPT-5.6-lunaを使った検証では評価対象方式がタスクを完了せず、物理依存への到達は最大8.8%。GPT-6.1-solを使うCoMoMaでは条件成立26.5%、成功4.1%と報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-deconav-act",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "DeCoNav-Act",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "DeCoNav-Act",
+          "entity_type": "benchmark",
+          "aliases": [],
+          "definition": "共有物理世界での複数ロボットの物理的依存と引き渡しを評価するベンチマーク。",
+          "identity_uris": [],
+          "categories": [
+            "multi-robot-coordination"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-deconav-act-paper",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "共有物理世界での複数ロボットの物理的依存と引き渡しを評価するベンチマーク。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-deconav-act-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "DeCoNav-Act：複数ロボットの物理依存と引き渡しの評価",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-24:deconav-act-paper",
+          "event_kind": "research",
+          "published_on": "2026-11-24",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "500タスクと状態引き渡しの評価法を提案。",
+          "claim_refs": [
+            {
+              "id": "clm-deconav-act-task-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-deconav-act-handoff-metrics",
+              "revision": 1
+            },
+            {
+              "id": "clm-deconav-act-evaluation-gap",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-deconav-act",
+              "revision": 1
+            },
+            {
+              "id": "ent-multi-robot-coordination",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261124-physical-handoff",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "協調制御をタスク順序から物理状態の契約へ拡張する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "ロボットが順番どおりの操作を終えたことと、後続のロボットが利用できる物理状態を生成したことは異なる。施設統合では状態の確認、引き渡し、例外処理を明示した評価が必要。",
+          "evidence_refs": [
+            {
+              "id": "evt-deconav-act-paper",
+              "revision": 1
+            },
+            {
+              "id": "evt-iris-ntt-west-multi-robot",
+              "revision": 1
+            }
+          ],
+          "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261124-handoff-contract",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "引き渡し条件を実行結果として検証する",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "引き渡し条件を実行結果として検証する",
+          "caption": "著者の評価課題を基にした概念図。制御システムの実装仕様ではない。",
+          "refs": [
+            {
+              "id": "clm-deconav-act-handoff-metrics",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261124-physical-handoff",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "a",
+              "label": "先行機体の作業",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "state",
+              "label": "物理状態を観測",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "gate",
+              "label": "引き渡し条件の確認",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "b",
+              "label": "後続機体の作業",
+              "column": 3,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "retry",
+              "label": "再計画・人の確認",
+              "column": 2,
+              "row": 2,
+              "role": "risk"
+            }
+          ],
+          "edges": [
+            {
+              "from": "a",
+              "to": "state",
+              "relation": "physical-effect",
+              "label": "状態変化"
+            },
+            {
+              "from": "state",
+              "to": "gate",
+              "relation": "information-flow",
+              "label": "観測"
+            },
+            {
+              "from": "gate",
+              "to": "b",
+              "relation": "dependency",
+              "label": "条件成立"
+            },
+            {
+              "from": "gate",
+              "to": "retry",
+              "relation": "association",
+              "label": "条件未達"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261124-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-24｜複数ロボット協調を物理状態の引き渡しで評価する",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-24",
+            "end": "2026-11-24"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/24 UTCのDeCoNav-Act論文の初出を遡及観測。原arXivへの直接取得は失敗し、メタデータと著者要旨の転載を照合した。11/16の異種ロボット連携実証は先行日の根拠として参照する。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "DeCoNav-Actは複数ロボットが同じ物理シミュレーションで移動・操作する500タスクを構成する。350は同種機体、150は異種機体による作業で、各タスクを共同の参照実行によって確認したと著者は報告する。作業の並行分担に加え、一方の機体が他方の作業に必要な物理条件を成立させる依存関係を扱う点が特徴である。全体の成功率だけでなく経路効率、引き渡し条件への到達、引き渡しの成功、条件成立直前の状態からの診断を提案している。",
+                  "refs": [
+                    {
+                      "id": "clm-deconav-act-task-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-deconav-act-handoff-metrics",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "著者要旨では、GPT-5.6-lunaを用いた評価対象方式はタスクを完了できず、物理依存への到達は最大8.8%だった。GPT-6.1-solを使ったCoMoMaでは条件成立26.5%、成功4.1%と報告される。これは指定されたモデル、方式、シミュレーションの評価であり、実際の機体の能力や他のモデルの一般性能を意味しない。全文の評価表を未確認のため、成功の定義と集計分母を確定値として追加しない。",
+                  "refs": [
+                    {
+                      "id": "clm-deconav-act-evaluation-gap",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "複数機体の協調を考えるとき、作業指示の順序が正しいことと、後続の機体にとって使える物理状態が実際に生成されたことは異なる。例えば先行機体が物品の移動を完了しても、置かれた位置や姿勢、周囲の障害物、後続機体の到達範囲が要件を満たさなければ、その後の作業は成立しない。業務システムが「前工程完了」という状態だけを共有すると、物理条件の不足を後続機体が実行しようとした時点で初めて発見することになる。物理状態の検査と作業完了の通知を分離し、次工程に必要な条件を観測可能な契約として定義する必要がある。",
+                  "refs": [
+                    {
+                      "id": "ins-20261124-physical-handoff",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-deconav-act-handoff-metrics",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "この問題は11月16日のアイリス・NTT西日本の異種機体連携にも関連する。施設の管理基盤が複数機体へ指示を分配できることは統合の一段階だが、作業結果の物理的妥当性や、例外発生時の責任分担がすべて成立したとは限らない。機体のAPI、施設側の状態、作業終了の条件を記録し、結果が次の作業の開始条件に適合するかを検証する。失敗したときには、先行機体の再実行、別機体への割当、人間による確認などを高水準の運用設計で定義する。ベンチマークと共同実証の数値を比較するのではなく、共有世界の状態を管理する設計課題として接続する。",
+                  "refs": [
+                    {
+                      "id": "ins-20261124-physical-handoff",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-deconav-act-handoff-metrics",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "評価を分解することで改善対象も明確になる。先行機体が必要な条件に到達しないなら、作業計画や局所制御を改善する余地がある。状態が正しく成立していても後続が作業できないなら、状態伝達、認識、機体の適合が問題になり得る。両方が成立しても全体の処理量が不足する場合は、共有空間での競合や待ち時間が原因になり得る。このように全体成功率だけでなく段階ごとの条件成立を観測することで、回帰評価に必要な試験やデータを特定しやすくなる。",
+                  "refs": [
+                    {
+                      "id": "clm-deconav-act-task-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-deconav-act-handoff-metrics",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-deconav-act-evaluation-gap",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261124-physical-handoff",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "原論文の全文未精査。著者要旨で確認できる特定シミュレーション評価に限定し、機体構成や分母を外挿しない。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "物理依存の定義、同種・異種の評価内訳、条件成立から実行までの成功と待ち、失敗時の復旧工数を確認。実機の安全と施設接続は別に検証する。",
+                  "refs": [
+                    {
+                      "id": "clm-deconav-act-task-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-deconav-act-handoff-metrics",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-deconav-act-evaluation-gap",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261124-handoff-contract",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261124-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-24｜60秒 Brief：複数ロボット協調を物理状態の引き渡しで評価する",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-24",
+            "end": "2026-11-24"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "DeCoNav-Actは同種350・異種150の500タスクで物理状態の引き渡しを評価する。",
+                  "refs": [
+                    {
+                      "id": "clm-deconav-act-task-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-deconav-act-handoff-metrics",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "指示完了と後続が使える物理状態の成立を分ける。",
+                  "refs": [
+                    {
+                      "id": "ins-20261124-physical-handoff",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "引き渡し前後の状態・失敗・復旧を測る。",
+                  "refs": [
+                    {
+                      "id": "clm-deconav-act-handoff-metrics",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-deconav-act-evaluation-gap",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13選択的遡及調査。企業・法定発表の取得本文、原論文要旨または著者要旨転載と既存Claimに基づく。直接取得の失敗と取得時点を記録。全文精査・独立再現・全探索枠の消化は未実施。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "c790e44e8ec35796b5c10bfa71c9f8b0cd17c827",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-25",
+        "end": "2026-11-25"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-xpeng-turing-physical-ai",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "XPENG Unveils Turing Physical AI Architecture, and Debuts Advanced General-Purpose Humanoid Robot IRON",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+          "publisher": "XPENG",
+          "source_kind": "primary",
+          "published_on": "2026-11-25",
+          "retrieved_on": "2026-12-13",
+          "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-regharness-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2611.33739",
+          "publisher": "Shengming Liu et al.",
+          "source_kind": "primary",
+          "published_on": "2026-11-25",
+          "retrieved_on": "2026-12-13",
+          "notes": "直接open失敗。著者要旨の転載 https://arcxiv.org/abs/2611.33739 で11/25のメタデータと評価を照合。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-robouniverse-10k-release",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "Einsia AI Open-Source RoboUniverse-10K, the First 10K-Scale RL Environment Suite for Agential Robotics",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.prnewswire.com/news-releases/einsia-ai-open-source-robouniverse-10k-the-first-10k-scale-rl-environment-suite-for-agential-robotics-302950545.html",
+          "publisher": "Einsia AI",
+          "source_kind": "primary",
+          "published_on": "2026-11-25",
+          "retrieved_on": "2026-12-13",
+          "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-sensenova-roborsi-full-release",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "SenseNova-RoboRSI-27B Full Release Outscores GPT-6-Astra, Pushing the Limits of a 27B Model with Recursive Self-Improvement",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138",
+          "publisher": "SenseTime",
+          "source_kind": "primary",
+          "published_on": "2026-11-25",
+          "retrieved_on": "2026-12-13",
+          "notes": "本文表示11/25、URLの日付部分11/26。本文表示日を採用し相違を保持。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-fluent-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2611.33722",
+          "publisher": "Minseok Seo et al.",
+          "source_kind": "primary",
+          "published_on": "2026-11-25",
+          "retrieved_on": "2026-12-13",
+          "notes": "直接open失敗。著者要旨・初回投稿日を https://borowiecki.dev/abs/2611.33722 で確認。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-dexlink-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2611.34936",
+          "publisher": "Meenal Parakh et al.",
+          "source_kind": "primary",
+          "published_on": "2026-11-25",
+          "retrieved_on": "2026-12-13",
+          "notes": "直接open失敗。著者要旨・日付を https://arcxiv.org/abs/2611.34936 で確認。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-xpeng-turing-architecture",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "車両・ロボットの統合アーキテクチャ",
+          "type": "claim",
+          "status": "verified",
+          "statement": "XPENGは車両と人型ロボットの認識・リアルタイム判断・実行を統合するTuring Physical AI Architecture（VLA 3.0）をAI Dayで発表した。",
+          "conditions": "会社の発表。車両・ロボットで同一方策が動くことを実証した値ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-xpeng-turing-physical-ai",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "XPENGは車両と人型ロボットの認識・リアルタイム判断・実行を統合するTuring Physical AI Architecture（VLA 3.0）をAI Dayで発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-xpeng-iron-rollout",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "IRONとRobotaxiの計画",
+          "type": "claim",
+          "status": "verified",
+          "statement": "XPENGはIRONを公表し、店舗支援の訓練を2027年Q1、一般公開をQ2目標とした。専用Robotaxi YOYO-01は2027年の公開を予定した。",
+          "conditions": "訓練・提供の計画。稼働・量産・安全性の実績ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-xpeng-turing-physical-ai",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "XPENGはIRONを公表し、店舗支援の訓練を2027年Q1、一般公開をQ2目標とした。専用Robotaxi YOYO-01は2027年の公開を予定した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-regharness-governance",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "実行中の採否と技能更新を分離する",
+          "type": "claim",
+          "status": "verified",
+          "statement": "RegHarnessは実行ステップをリセットと既採用ステップの再実行により評価し、検証器と長期監査器で採否を決定する。別のコーディングエージェントが失敗ログから技能改訂を作り、明示的な有効化まで適用しない。",
+          "conditions": "著者のシミュレーション手法。現実の物理動作が常に巻き戻せるという主張ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-regharness-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "RegHarnessは実行ステップをリセットと既採用ステップの再実行により評価し、検証器と長期監査器で採否を決定する。別のコーディングエージェントが失敗ログから技能改訂を作り、明示的な有効化まで適用しない。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-regharness-libero-pro",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "対にしたLIBERO-PRO評価",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者は同じ180試行の対比較でRegHarness158/180成功、RATs71/180成功を報告した。技能改訂のみ135、実行時統制のみ105と報告した。",
+          "conditions": "著者の特定シミュレーション・モデル条件。独立再現・実機安全性の保証ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-regharness-paper",
+                "revision": 1
+              },
+              "locator": "Abstract / ablation",
+              "support": "著者は同じ180試行の対比較でRegHarness158/180成功、RATs71/180成功を報告した。技能改訂のみ135、実行時統制のみ105と報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-robouniverse-10k-scope",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "物理環境の生成と検証",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Einsia AIは10,807の物理シミュレーション環境と500課題の評価セットを公表した。動画から場面・制御器・成功判定を生成し、独立したQAで確認する工程を説明した。",
+          "conditions": "企業配信。全ファイル、ライセンス、各環境の物理忠実度の独立確認は未実施。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robouniverse-10k-release",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "Einsia AIは10,807の物理シミュレーション環境と500課題の評価セットを公表した。動画から場面・制御器・成功判定を生成し、独立したQAで確認する工程を説明した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-robouniverse-10k-sft",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "事後学習による評価改善",
+          "type": "claim",
+          "status": "verified",
+          "statement": "提供者はRoboUniverse-VerifiedにおいてQwen3.6-35B-A3BをSFTした際の成功率が0.8%から21.2%へ改善したと報告した。",
+          "conditions": "同じ評価内のSFT結果。強化学習の効果、実機全般の性能ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robouniverse-10k-release",
+                "revision": 1
+              },
+              "locator": "Figure 1説明",
+              "support": "提供者はRoboUniverse-VerifiedにおいてQwen3.6-35B-A3BをSFTした際の成功率が0.8%から21.2%へ改善したと報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-sensenova-roborsi-routing",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "VLAとコード制御の選択",
+          "type": "claim",
+          "status": "verified",
+          "statement": "SenseTimeはRoboRSI-27BのFull ReleaseがVLAの利用とコードによる制御を選び、実行結果を用いて戦略を調整する方式を採ると説明した。",
+          "conditions": "開発元の説明。コード実行の安全性や自律改善の一般保証ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-sensenova-roborsi-full-release",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "SenseTimeはRoboRSI-27BのFull ReleaseがVLAの利用とコードによる制御を選び、実行結果を用いて戦略を調整する方式を採ると説明した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-sensenova-roborsi-real",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "シミュレーション学習から実機への転移",
+          "type": "claim",
+          "status": "verified",
+          "statement": "同社はシミュレーションで学習した同じ重みによりPiper Xの積み木9/10、Piperの物体移動6/10を達成したと報告した。",
+          "conditions": "異なる機体と作業の各10試行。合算して一般成功率にしない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-sensenova-roborsi-full-release",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "同社はシミュレーションで学習した同じ重みによりPiper Xの積み木9/10、Piperの物体移動6/10を達成したと報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-fluent-early-exit",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "反復モデルの早期出力の学習",
+          "type": "claim",
+          "status": "verified",
+          "statement": "FLUENTは初期モデルの最終反復予測を早期反復へ蒸留し、最終予測を固定教師へ近づけつつ計算費用と誤差の均衡で終了を選ぶ方式を提案した。",
+          "conditions": "著者の方法。全モデルで遅延削減や性能改善が成立するとは限らない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-fluent-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "FLUENTは初期モデルの最終反復予測を早期反復へ蒸留し、最終予測を固定教師へ近づけつつ計算費用と誤差の均衡で終了を選ぶ方式を提案した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-fluent-robot-time",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "実機での成功率と所要時間",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者は実機の特定評価で成功率62.3%から74.6%、成功した試行の平均所要時間69秒から31秒と報告した。",
+          "conditions": "成功試行だけの時間平均。全試行平均、失敗復旧を含む期待時間、制御周期とは異なる。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-fluent-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "著者は実機の特定評価で成功率62.3%から74.6%、成功した試行の平均所要時間69秒から31秒と報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-dexlink-template-transfer",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "接触テンプレートの移植",
+          "type": "claim",
+          "status": "verified",
+          "statement": "DexLinkは手と物体の相対関係を保つ疎な接触テンプレートを目標物へ変換し、参照軌跡を生成して残差強化学習で閉ループ方策へ改善する方式を提案した。",
+          "conditions": "著者要旨。個別実機評価の全条件と転移範囲は未精査。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-dexlink-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "DexLinkは手と物体の相対関係を保つ疎な接触テンプレートを目標物へ変換し、参照軌跡を生成して残差強化学習で閉ループ方策へ改善する方式を提案した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-xpeng-turing-architecture",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "Turing Physical AI Architecture",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Turing Physical AI Architecture",
+          "entity_type": "technology",
+          "aliases": [],
+          "definition": "XPENGが車両とロボット向けに提示した認識・判断・実行の統合構想。",
+          "identity_uris": [],
+          "categories": [
+            "physical-ai"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-xpeng-turing-physical-ai",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "XPENGが車両とロボット向けに提示した認識・判断・実行の統合構想。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-xpeng-iron",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "IRON",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "IRON",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "XPENGがAI Dayで発表した人型ロボット。",
+          "identity_uris": [],
+          "categories": [
+            "humanoid"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-xpeng-turing-physical-ai",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "XPENGがAI Dayで発表した人型ロボット。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-regharness",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "RegHarness",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "RegHarness",
+          "entity_type": "technology",
+          "aliases": [],
+          "definition": "Code-as-Policyの実行ステップと技能更新を統制する研究用ハーネス。",
+          "identity_uris": [],
+          "categories": [
+            "agentic-robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-regharness-paper",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "Code-as-Policyの実行ステップと技能更新を統制する研究用ハーネス。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-robouniverse-10k",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "RoboUniverse-10K",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "RoboUniverse-10K",
+          "entity_type": "dataset",
+          "aliases": [],
+          "definition": "物理シミュレーション課題と検証器を含む学習環境資産。",
+          "identity_uris": [],
+          "categories": [
+            "simulation"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robouniverse-10k-release",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "物理シミュレーション課題と検証器を含む学習環境資産。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-sensenova-roborsi-27b",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "SenseNova-RoboRSI-27B",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "SenseNova-RoboRSI-27B",
+          "entity_type": "model",
+          "aliases": [],
+          "definition": "VLAとコード制御を利用する身体知能モデル。",
+          "identity_uris": [],
+          "categories": [
+            "robot-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-sensenova-roborsi-full-release",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "VLAとコード制御を利用する身体知能モデル。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-fluent-looped-models",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "FLUENT",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "FLUENT",
+          "entity_type": "technology",
+          "aliases": [],
+          "definition": "反復モデルの早期予測を改善し終了深度を制御する学習手法。",
+          "identity_uris": [],
+          "categories": [
+            "inference"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-fluent-paper",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "反復モデルの早期予測を改善し終了深度を制御する学習手法。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-dexlink",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "DexLink",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "DexLink",
+          "entity_type": "technology",
+          "aliases": [],
+          "definition": "手と物体の接触テンプレートから巧緻操作方策を生成する方式。",
+          "identity_uris": [],
+          "categories": [
+            "dexterous-manipulation"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-dexlink-paper",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "手と物体の接触テンプレートから巧緻操作方策を生成する方式。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-xpeng-turing-physical-ai",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "XPENG：車両と人型機体の共通Physical AI構想",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-25:xpeng-turing-physical-ai",
+          "event_kind": "announcement",
+          "published_on": "2026-11-25",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "Turingアーキテクチャ・IRON・Robotaxi計画を発表。",
+          "claim_refs": [
+            {
+              "id": "clm-xpeng-turing-architecture",
+              "revision": 1
+            },
+            {
+              "id": "clm-xpeng-iron-rollout",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-xpeng",
+              "revision": 1
+            },
+            {
+              "id": "ent-xpeng-turing-architecture",
+              "revision": 1
+            },
+            {
+              "id": "ent-xpeng-iron",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-regharness-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "RegHarness：実行・技能改訂の統制",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-25:regharness-paper",
+          "event_kind": "research",
+          "published_on": "2026-11-25",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "Code-as-Policyの二層統制とシミュレーション評価を報告。",
+          "claim_refs": [
+            {
+              "id": "clm-regharness-governance",
+              "revision": 1
+            },
+            {
+              "id": "clm-regharness-libero-pro",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-regharness",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-robouniverse-10k-release",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "RoboUniverse-10K：仮想環境と検証器の生産",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-25:robouniverse-10k-release",
+          "event_kind": "release",
+          "published_on": "2026-11-25",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "物理環境・評価セットとSFT評価を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-robouniverse-10k-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-robouniverse-10k-sft",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-robouniverse-10k",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-sensenova-roborsi-full-release",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "SenseNova-RoboRSI-27B：VLAとコード制御の選択",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-25:sensenova-roborsi-full-release",
+          "event_kind": "release",
+          "published_on": "2026-11-25",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "仮想学習済みモデルの実機評価を報告。",
+          "claim_refs": [
+            {
+              "id": "clm-sensenova-roborsi-routing",
+              "revision": 1
+            },
+            {
+              "id": "clm-sensenova-roborsi-real",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-sensenova-roborsi-27b",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-fluent-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "FLUENT：反復推論の早期出力学習",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-25:fluent-paper",
+          "event_kind": "research",
+          "published_on": "2026-11-25",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "実機の成功率と成功試行の時間を報告。",
+          "claim_refs": [
+            {
+              "id": "clm-fluent-early-exit",
+              "revision": 1
+            },
+            {
+              "id": "clm-fluent-robot-time",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-fluent-looped-models",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-dexlink-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "DexLink：接触テンプレートから巧緻操作を生成",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-25:dexlink-paper",
+          "event_kind": "research",
+          "published_on": "2026-11-25",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "テンプレート移植・残差強化学習による閉ループ方策。",
+          "claim_refs": [
+            {
+              "id": "clm-dexlink-template-transfer",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-dexlink",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261125-execution-development-architecture",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "実行時の意思決定と開発時の知識更新を分離する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "車両・機体の共通化、仮想環境生産、コード・技能の検証、計算深度の選択、接触テンプレートの再利用は異なる開発・実行上の改善対象。学習環境、技能版、実行時制御、評価、変更権限を分けて観測する。",
+          "evidence_refs": [
+            {
+              "id": "evt-xpeng-turing-physical-ai",
+              "revision": 1
+            },
+            {
+              "id": "evt-regharness-paper",
+              "revision": 1
+            },
+            {
+              "id": "evt-robouniverse-10k-release",
+              "revision": 1
+            },
+            {
+              "id": "evt-sensenova-roborsi-full-release",
+              "revision": 1
+            },
+            {
+              "id": "evt-fluent-paper",
+              "revision": 1
+            },
+            {
+              "id": "evt-dexlink-paper",
+              "revision": 1
+            }
+          ],
+          "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261125-regharness-trials",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "RegHarness：LIBERO-PROの統制・技能改訂別の成功数",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "quantitative",
+          "evidence_type": "measured",
+          "message": "RegHarness：LIBERO-PROの統制・技能改訂別の成功数",
+          "caption": "著者・企業報告。比較条件を限定し、独立再現や一般性能を意味しない。",
+          "refs": [
+            {
+              "id": "clm-regharness-libero-pro",
+              "revision": 1
+            }
+          ],
+          "data": [
+            {
+              "label": "RATs",
+              "value": 71
+            },
+            {
+              "label": "実行統制のみ",
+              "value": 105
+            },
+            {
+              "label": "技能改訂のみ",
+              "value": 135
+            },
+            {
+              "label": "両方",
+              "value": 158
+            }
+          ],
+          "unit": "成功/180試行",
+          "evaluation_conditions": "著者の対にした180試行と2×2 ablation。実機評価ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261125-verified-skill-lifecycle",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "実行時検証と技能改訂の責任分界",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "実行時検証と技能改訂の責任分界",
+          "caption": "研究を関連付けた開発上の概念図。現実の動作をリセット・巻き戻せることを意味しない。",
+          "refs": [
+            {
+              "id": "clm-regharness-governance",
+              "revision": 1
+            },
+            {
+              "id": "clm-robouniverse-10k-scope",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261125-execution-development-architecture",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "scene",
+              "label": "環境・評価条件",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "policy",
+              "label": "候補技能・指令",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "check",
+              "label": "検証・採否",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "run",
+              "label": "許可された実行",
+              "column": 3,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "logs",
+              "label": "結果・失敗履歴",
+              "column": 3,
+              "row": 2,
+              "role": "observation"
+            },
+            {
+              "id": "rev",
+              "label": "改訂・評価・承認",
+              "column": 1,
+              "row": 2,
+              "role": "knowledge"
+            }
+          ],
+          "edges": [
+            {
+              "from": "scene",
+              "to": "policy",
+              "relation": "information-flow",
+              "label": "条件"
+            },
+            {
+              "from": "policy",
+              "to": "check",
+              "relation": "sequence",
+              "label": "候補"
+            },
+            {
+              "from": "check",
+              "to": "run",
+              "relation": "dependency",
+              "label": "採用"
+            },
+            {
+              "from": "run",
+              "to": "logs",
+              "relation": "information-flow",
+              "label": "記録"
+            },
+            {
+              "from": "logs",
+              "to": "rev",
+              "relation": "feedback",
+              "label": "失敗"
+            },
+            {
+              "from": "rev",
+              "to": "policy",
+              "relation": "dependency",
+              "label": "明示的反映"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261125-fluent-success",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "FLUENT：実機成功率の比較",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "quantitative",
+          "evidence_type": "measured",
+          "message": "FLUENT：実機成功率の比較",
+          "caption": "著者・企業報告。比較条件を限定し、独立再現や一般性能を意味しない。",
+          "refs": [
+            {
+              "id": "clm-fluent-robot-time",
+              "revision": 1
+            }
+          ],
+          "data": [
+            {
+              "label": "比較条件",
+              "value": 62.3
+            },
+            {
+              "label": "FLUENT",
+              "value": 74.6
+            }
+          ],
+          "unit": "%",
+          "evaluation_conditions": "著者の同研究内実機評価。成功試行の所要時間とは別指標。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261125-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-25｜技能・検証環境・推論時間を再利用可能な開発資産にする",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-25",
+            "end": "2026-11-25"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/25の6事象を観測。3論文は原arXiv直接取得失敗のため著者要旨の転載を照合した。SenseTimeの本文日付とURLの日付差を保存し、11/26への重複登録を避ける。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "XPENGは車両と人型ロボットの認識・判断・実行を接続するTuring Physical AI Architecture（VLA 3.0）とIRONを公表した。IRONは2027年Q1に店舗支援の訓練、Q2の一般公開を目標とし、専用Robotaxi YOYO-01も2027年の公開予定とした。共通構想と、機体ごとの実行能力・商用稼働は別の情報である。",
+                  "refs": [
+                    {
+                      "id": "clm-xpeng-turing-architecture",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xpeng-iron-rollout",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "RegHarnessは実行中のステップの採否と、実行履歴を利用した技能改訂を分ける研究である。シミュレーションでの評価と再実行を利用し、改訂技能を明示的に有効化するまで適用しない。著者はLIBERO-PROの対にした180試行で基準71成功、実行統制のみ105、技能改訂のみ135、両方を組み合わせ158成功と報告した。仮想環境でのリセットと実世界での動作の可逆性を混同しない。",
+                  "refs": [
+                    {
+                      "id": "clm-regharness-governance",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-regharness-libero-pro",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "RoboUniverse-10Kは10,807の物理環境と500課題の評価セットを公表した。動画をもとに仮想場面、制御器、検証器を生成し、別のQA工程で環境の妥当性を確認する構想である。提供者は同評価におけるSFTで0.8%から21.2%への改善を報告した。これは強化学習による効果ではない。SenseTimeのRoboRSI-27BはVLAとコード制御を選択し、同じ仮想学習済み重みでPiper Xの積み木9/10、Piperの物体移動6/10を報告した。異なる実機と課題を合算しない。",
+                  "refs": [
+                    {
+                      "id": "clm-robouniverse-10k-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robouniverse-10k-sft",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sensenova-roborsi-routing",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sensenova-roborsi-real",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "FLUENTは反復モデルの早期予測を学習し、適切な反復数を選ぶ研究である。著者は実機試験で成功率62.3%から74.6%、成功した試行の平均所要時間69秒から31秒への変化を報告した。DexLinkは疎な手・物体の接触テンプレートを目標物へ変換し、残差強化学習によって閉ループ方策にする方法を提案した。",
+                  "refs": [
+                    {
+                      "id": "clm-fluent-early-exit",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fluent-robot-time",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-dexlink-template-transfer",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "これらの研究を、単純に大きなモデルが小さなモデルに勝つという図式で捉えるべきではない。RoboRSIは出力の方式を選択し、RegHarnessは提案された行動や技能変更がどの条件で採用されるかを管理する。RoboUniverseは試験環境と成功判定を生産する工程を開発対象にし、DexLinkは身体・物体間の関係を再利用する。FLUENTは同じモデルの計算時間と実行可能性を扱う。学習済み方策を更新すること、実行時に方策を選択すること、評価環境を更新することは、変更による影響が異なるため独立に管理する必要がある。",
+                  "refs": [
+                    {
+                      "id": "ins-20261125-execution-development-architecture",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-regharness-governance",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robouniverse-10k-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sensenova-roborsi-routing",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-dexlink-template-transfer",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "RegHarnessの比較では実行時統制と技能改訂の効果を分解して評価している点が重要である。現場で失敗したときに、すぐに本番の技能を書き換えるのではなく、失敗を再現できる環境と試験を構成し、改訂の候補を評価してから反映する設計が考えられる。シミュレーション内のリセットは現実の動作を元に戻せることを意味しないため、実機では動作前の確認、停止、復旧、安全責任が別の要件となる。仮想環境を生成する場合も、生成した成功判定が実際の業務要件に一致するかを独立に検証する必要がある。",
+                  "refs": [
+                    {
+                      "id": "clm-regharness-governance",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-regharness-libero-pro",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robouniverse-10k-scope",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "推論時間の短縮も、単純なモデル応答時間では評価できない。FLUENTの69秒から31秒は成功した試行の所要時間であり、失敗による復旧時間を含む全試行の平均ではない。運用上は成功・失敗・再試行・停止にかかる時間を計測し、方策が実際の世界の変化に間に合うかを判断する。接触テンプレートの再利用も、機体や物体を変更したときに再評価すべき条件を明示して初めて開発工数の削減につながり得る。複数機体の共通アーキテクチャを設計するなら、機体アダプタ、技能仕様、評価条件、変更の承認境界を対応付けることが重要である。",
+                  "refs": [
+                    {
+                      "id": "clm-fluent-robot-time",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-dexlink-template-transfer",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xpeng-turing-architecture",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261125-execution-development-architecture",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "企業発表と著者要旨に基づく選択的観測。論文全文・独立再現・配布物・製品提供実績は未確認。異なる評価の成功率や時間を横断ランキングにしない。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "生成環境の検証通過率、技能変更の回帰試験、実機の停止・復旧、計算時間の分布、成功・失敗を含む作業時間、機体別の技能移植工数を測る。",
+                  "refs": [
+                    {
+                      "id": "clm-regharness-governance",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-regharness-libero-pro",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robouniverse-10k-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sensenova-roborsi-real",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fluent-robot-time",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-dexlink-template-transfer",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xpeng-iron-rollout",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261125-regharness-trials",
+              "revision": 1
+            },
+            {
+              "id": "fig-20261125-verified-skill-lifecycle",
+              "revision": 1
+            },
+            {
+              "id": "fig-20261125-fluent-success",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261125-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-25｜60秒 Brief：技能・検証環境・推論時間を再利用可能な開発資産にする",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-25",
+            "end": "2026-11-25"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "RegHarnessは180試行で158成功、RoboUniverseは10,807環境を報告。RoboRSI・FLUENT・DexLinkは実行方式や計算時間・接触を扱い、XPENGは共通Physical AI構想を発表。",
+                  "refs": [
+                    {
+                      "id": "clm-regharness-libero-pro",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robouniverse-10k-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sensenova-roborsi-routing",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fluent-robot-time",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-dexlink-template-transfer",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xpeng-turing-architecture",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "技能更新、実行時選択、評価環境、時間制約を別々に管理する。",
+                  "refs": [
+                    {
+                      "id": "ins-20261125-execution-development-architecture",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "回帰評価、復旧、実機時間と移植工数を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-regharness-governance",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fluent-robot-time",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-dexlink-template-transfer",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13選択的遡及調査。企業・法定発表の取得本文、原論文要旨または著者要旨転載と既存Claimに基づく。直接取得の失敗と取得時点を記録。全文精査・独立再現・全探索枠の消化は未実施。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "c790e44e8ec35796b5c10bfa71c9f8b0cd17c827",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-26",
+        "end": "2026-11-26"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-hololab-robot-simulation-kit",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "ホロラボ、「ロボットシミュレーション スターターキット」を提供開始",
+          "type": "source",
+          "status": "verified",
+          "url": "https://prtimes.jp/main/html/rd/p/000000161.000023638.html",
+          "publisher": "ホロラボ",
+          "source_kind": "primary",
+          "published_on": "2026-11-26",
+          "retrieved_on": "2026-12-13",
+          "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-kawasaki-beckhoff-mou",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "Open control technologies for next-generation robot systems",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.beckhoff.com/cs-cz/company/news/open-control-technologies-for-next-generation-robot-systems.html",
+          "publisher": "Beckhoff Automation",
+          "source_kind": "primary",
+          "published_on": "2026-11-26",
+          "retrieved_on": "2026-12-13",
+          "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-robotera-china-post-test",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "ROBOTERA Puts 45 Humanoid Robots into Large-Scale Fleet Operations at China Post",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.newswire.ca/news-releases/robotera-puts-45-humanoid-robots-into-large-scale-fleet-operations-at-china-post-880551690.html",
+          "publisher": "ROBOTERA",
+          "source_kind": "primary",
+          "published_on": "2026-11-26",
+          "retrieved_on": "2026-12-13",
+          "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-hololab-simulation-scan",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "現場の外観と衝突形状の変換",
+          "type": "claim",
+          "status": "verified",
+          "statement": "ホロラボはスキャンした現場から3D Gaussian Splattingと衝突判定用メッシュを作り、NVIDIA Isaac Simへ取り込むサービスを開始した。",
+          "conditions": "提供開始の発表。スキャン精度、物理条件、現場の安全性は個別評価。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-hololab-robot-simulation-kit",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "ホロラボはスキャンした現場から3D Gaussian Splattingと衝突判定用メッシュを作り、NVIDIA Isaac Simへ取り込むサービスを開始した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-hololab-simulation-kit-process",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "内製化・実機検証計画の提供",
+          "type": "claim",
+          "status": "verified",
+          "statement": "同キットは1日のハンズオン、1か月の確認会、開始から約3か月を目安とする実機検証計画を提供すると説明する。Unitree G1・Go2、Boston Dynamics Spotを対象とする。",
+          "conditions": "標準日程の案。実測された導入期間、実機購入の削減額ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-hololab-robot-simulation-kit",
+                "revision": 1
+              },
+              "locator": "提供概要",
+              "support": "同キットは1日のハンズオン、1か月の確認会、開始から約3か月を目安とする実機検証計画を提供すると説明する。Unitree G1・Go2、Boston Dynamics Spotを対象とする。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-kawasaki-beckhoff-open-control",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "オープン制御に関する共同検討",
+          "type": "claim",
+          "status": "verified",
+          "statement": "川崎重工とBeckhoffはSPS 2026で産業ロボットのオープン制御に関するMOUを締結し、EtherCAT、PCベース制御・TwinCATの適用とSIerを含む支援を検討すると発表した。",
+          "conditions": "MOU・検討。対応済み製品、認証、性能改善ではない。発表11/26、署名の正確な暦日は未確認。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kawasaki-beckhoff-mou",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "川崎重工とBeckhoffはSPS 2026で産業ロボットのオープン制御に関するMOUを締結し、EtherCAT、PCベース制御・TwinCATの適用とSIerを含む支援を検討すると発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-robotera-china-post-fleet",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "郵便拠点での試験配置",
+          "type": "claim",
+          "status": "verified",
+          "statement": "ROBOTERAは4月に中国郵政杭州拠点で荷物投入の試験を始め、11月26日時点で45台を配置したと発表した。",
+          "conditions": "試験運用の企業報告。商用導入完了、全台同時稼働、完全自律を示さない。",
+          "claim_kind": "deployment",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robotera-china-post-test",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "ROBOTERAは4月に中国郵政杭州拠点で荷物投入の試験を始め、11月26日時点で45台を配置したと発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-robotera-china-post-throughput",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "特定試験時間の処理能力",
+          "type": "claim",
+          "status": "verified",
+          "statement": "企業は荷物投入処理が初期毎時500〜600件から特定試験時の約1200件へ改善し、作業精度90%超になったと報告した。",
+          "conditions": "条件・集計対象・試験時間が限定される。単体処理量、全日平均、収益性、介入負担は不明。",
+          "claim_kind": "commercial-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robotera-china-post-test",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "企業は荷物投入処理が初期毎時500〜600件から特定試験時の約1200件へ改善し、作業精度90%超になったと報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-hololab",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "HoloLab",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "HoloLab",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "3Dデータを利用した実環境の仮想化・ロボット導入支援企業。",
+          "identity_uris": [],
+          "categories": [
+            "system-integration"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-hololab-robot-simulation-kit",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "3Dデータを利用した実環境の仮想化・ロボット導入支援企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-kawasaki-heavy-industries",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "Kawasaki Heavy Industries",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Kawasaki Heavy Industries",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "産業用ロボット等を開発する川崎重工業。",
+          "identity_uris": [],
+          "categories": [
+            "robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kawasaki-beckhoff-mou",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "産業用ロボット等を開発する川崎重工業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-beckhoff-automation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "Beckhoff Automation",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Beckhoff Automation",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "PCベース制御・産業通信を提供する企業。",
+          "identity_uris": [],
+          "categories": [
+            "control"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kawasaki-beckhoff-mou",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "PCベース制御・産業通信を提供する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-robotera",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "ROBOTERA",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "ROBOTERA",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "人型ロボットの開発・物流等への適用を進める企業。",
+          "identity_uris": [],
+          "categories": [
+            "robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robotera-china-post-test",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "人型ロボットの開発・物流等への適用を進める企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-hololab-robot-simulation-kit",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "ホロラボ：現場スキャンによる導入前仮想検証",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-26:hololab-robot-simulation-kit",
+          "event_kind": "release",
+          "published_on": "2026-11-26",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "現場の外観と衝突形状を分離した導入支援キットを提供。",
+          "claim_refs": [
+            {
+              "id": "clm-hololab-simulation-scan",
+              "revision": 1
+            },
+            {
+              "id": "clm-hololab-simulation-kit-process",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-hololab",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-kawasaki-beckhoff-mou",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "川崎重工・Beckhoff：オープン制御の共同検討",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-26:kawasaki-beckhoff-mou",
+          "event_kind": "partnership",
+          "published_on": "2026-11-26",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "産業ロボット制御・SIer支援を対象とするMOUを公表。",
+          "claim_refs": [
+            {
+              "id": "clm-kawasaki-beckhoff-open-control",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-kawasaki-heavy-industries",
+              "revision": 1
+            },
+            {
+              "id": "ent-beckhoff-automation",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-robotera-china-post-test",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "ROBOTERA：中国郵政の複数人型ロボット試験",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-26:robotera-china-post-test",
+          "event_kind": "deployment",
+          "published_on": "2026-11-26",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "45台の試験配置と特定試験時間の処理量を報告。",
+          "claim_refs": [
+            {
+              "id": "clm-robotera-china-post-fleet",
+              "revision": 1
+            },
+            {
+              "id": "clm-robotera-china-post-throughput",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-robotera",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261126-sim-to-operation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "仮想導入検証、制御接続、実稼働の評価を分ける",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "導入前の環境再現、産業制御の共通接続、物流現場での複数機体による処理は異なる責任領域。機体の能力だけでなく現場検証・接続・運用の各条件を記録する。",
+          "evidence_refs": [
+            {
+              "id": "evt-hololab-robot-simulation-kit",
+              "revision": 1
+            },
+            {
+              "id": "evt-kawasaki-beckhoff-mou",
+              "revision": 1
+            },
+            {
+              "id": "evt-robotera-china-post-test",
+              "revision": 1
+            }
+          ],
+          "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261126-integration-gates",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "現場の仮想化から業務実績の検証へ",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "現場の仮想化から業務実績の検証へ",
+          "caption": "三社の独立した発表から整理した導入評価の概念図。製品間の連携を示さない。",
+          "refs": [
+            {
+              "id": "ins-20261126-sim-to-operation",
+              "revision": 1
+            },
+            {
+              "id": "clm-hololab-simulation-scan",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-beckhoff-open-control",
+              "revision": 1
+            },
+            {
+              "id": "clm-robotera-china-post-fleet",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "scan",
+              "label": "現場スキャン",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "sim",
+              "label": "外観・衝突形状",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "ctrl",
+              "label": "機体・設備の接続",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "field",
+              "label": "実機試験・業務運用",
+              "column": 3,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "metrics",
+              "label": "処理量・停止・品質",
+              "column": 3,
+              "row": 2,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "scan",
+              "to": "sim",
+              "relation": "information-flow",
+              "label": "再構成"
+            },
+            {
+              "from": "sim",
+              "to": "ctrl",
+              "relation": "association",
+              "label": "試験条件"
+            },
+            {
+              "from": "ctrl",
+              "to": "field",
+              "relation": "dependency",
+              "label": "接続検証"
+            },
+            {
+              "from": "field",
+              "to": "metrics",
+              "relation": "information-flow",
+              "label": "実績"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261126-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-26｜現場の仮想化・オープン制御・群運用の評価境界",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-26",
+            "end": "2026-11-26"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/26の企業発表3件を観測。MOUの正確な署名日は未確認、ROBOTERAの試験開始は4月であり11/26は進捗の公表日である。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "ホロラボは実機購入前に自社現場でロボットの動きを試せるシミュレーション支援を提供開始した。現場のスキャンデータから見た目を表す3DGSと物理衝突判定のメッシュを別々に作り、Isaac Simに取り込む。1日のハンズオンと1か月の確認会、開始から約3か月を目安とする実機検証計画を説明する。これは支援の標準日程であり、実測された導入期間や実機の動作保証ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-hololab-simulation-scan",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-hololab-simulation-kit-process",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "川崎重工とBeckhoffは産業用ロボットのオープン制御に関するMOUを発表した。EtherCAT、PCベース制御・TwinCATの適用可能性、SIerを含む教育・支援の検討を行う。通信や制御環境の統合は検討対象であり、対応製品の提供完了や認証取得ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-kawasaki-beckhoff-open-control",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "ROBOTERAは中国郵政の杭州拠点で4月から荷物投入作業を試験し、11月26日時点で45台を配置したと発表した。初期の毎時500〜600件から特定試験時間の約1200件へ処理量が増え、作業精度90%超と報告する。対象工程全体なのか個別機体なのかを資料範囲を越えて推定せず、全日平均、45台すべての同時稼働、無人化、収益性とは区別する。",
+                  "refs": [
+                    {
+                      "id": "clm-robotera-china-post-fleet",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robotera-china-post-throughput",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "現場を仮想化する工程では、見た目の再現とロボットが移動・接触できる形状の再現を分ける必要がある。3DGSが写真のような外観を生成しても、衝突判定や階段の寸法、床の摩擦、障害物の位置が正確であるとは限らない。見た目の資産と物理評価の資産をそれぞれ版管理し、どの条件で実機評価と結果が一致するかを確認する。導入前に仮想試験を行うことの価値は、実機を使う前に失敗条件を発見できる場合に成立する。",
+                  "refs": [
+                    {
+                      "id": "clm-hololab-simulation-scan",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-hololab-simulation-kit-process",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261126-sim-to-operation",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "オープン制御の共同検討は、上位のAI開発環境と実際の機械制御を接続する補完資産を整える動きとして捉えられる。インターフェースを共通化しても機体固有の制御周期、動作制約、安全停止、復旧の責任はなくならない。SIerは、接続仕様が変わったときの検証項目、現場設備との接続、担当者が障害を特定する方法を含めて設計する必要がある。特定通信規約を採用したことだけから性能や安全性を推定しない。",
+                  "refs": [
+                    {
+                      "id": "clm-kawasaki-beckhoff-open-control",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261126-sim-to-operation",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "物流の複数ロボット運用では、作業を行える機体数が増えれば処理量が比例して増えるとは限らない。荷物の供給と排出、共有作業領域の競合、例外品の処理、設備停止、保守、オペレーターによる介入が律速する可能性がある。ROBOTERAの特定試験時間の処理量は改善を観測する材料だが、業務全体の持続的な成果を判断するには観測対象・時間・品目構成を一定にした比較が必要である。仮想試験、制御接続、実運用で得た指標を関連付け、導入時に発見された失敗条件を次の検証環境へ還元する工程が重要になる。",
+                  "refs": [
+                    {
+                      "id": "clm-robotera-china-post-fleet",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robotera-china-post-throughput",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261126-sim-to-operation",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "提供者・企業配信に基づく。スキャン精度、MOU後の製品化、試験時の集計条件、費用・安全性・全稼働実績は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "仮想・実機の通過条件の一致、制御接続の再利用率、試験配置と稼働台数、同一時間・品目条件での処理量、例外処理人時、保守費用を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-hololab-simulation-scan",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-hololab-simulation-kit-process",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kawasaki-beckhoff-open-control",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robotera-china-post-fleet",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robotera-china-post-throughput",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261126-integration-gates",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261126-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-26｜60秒 Brief：現場の仮想化・オープン制御・群運用の評価境界",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-26",
+            "end": "2026-11-26"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "ホロラボは現場スキャンによる仮想検証支援、川崎重工・Beckhoffは制御連携MOU、ROBOTERAは中国郵政45台の試験配置を公表。",
+                  "refs": [
+                    {
+                      "id": "clm-hololab-simulation-scan",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kawasaki-beckhoff-open-control",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robotera-china-post-fleet",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "導入前評価、実機接続、持続的な群運用を分ける。",
+                  "refs": [
+                    {
+                      "id": "ins-20261126-sim-to-operation",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "評価差、接続、処理量と介入を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-hololab-simulation-kit-process",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kawasaki-beckhoff-open-control",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robotera-china-post-throughput",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13選択的遡及調査。企業・法定発表の取得本文、原論文要旨または著者要旨転載と既存Claimに基づく。直接取得の失敗と取得時点を記録。全文精査・独立再現・全探索枠の消化は未実施。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "c790e44e8ec35796b5c10bfa71c9f8b0cd17c827",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-29",
+        "end": "2026-11-29"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-ff-omnimind-robocoliseum",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "FF EAI Robotics Ecosystem (FFR) Announces FF OmniMind Ranks No. 1 Overall in RoboColiseum Season II",
+          "type": "source",
+          "status": "verified",
+          "url": "https://investors.ff.com/news-releases/news-release-details/ff-eai-robotics-ecosystem-announces-ff-omnimind-ranks-no-1-overall-robocoliseum/",
+          "publisher": "FF EAI Robotics Ecosystem",
+          "source_kind": "primary",
+          "published_on": "2026-11-29",
+          "retrieved_on": "2026-12-13",
+          "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-ff-omnimind-robocoliseum-result",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "評価結果の企業報告",
+          "type": "claim",
+          "status": "verified",
+          "statement": "FFはOmniMindがRoboColiseum Season IIの4トラック50課題950シナリオで総合首位になったと公表した。",
+          "conditions": "企業発表。主催者スコア・集計条件・実機と仮想の範囲を独立照合していない。一般的な全モデルの優位を意味しない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ff-omnimind-robocoliseum",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "FFはOmniMindがRoboColiseum Season IIの4トラック50課題950シナリオで総合首位になったと公表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-ff-omnimind-hybrid-plan",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "専門モデルと汎用モデルの組合せ",
+          "type": "claim",
+          "status": "verified",
+          "statement": "FFは専門モデルと汎用大規模モデルを組み合わせる構想を示し、12月2日に公立学区向けロボット納入・連携行事を予定すると説明した。",
+          "conditions": "構想と予定。実際の納入、教育成果、契約・稼働実績は未確認。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ff-omnimind-robocoliseum",
+                "revision": 1
+              },
+              "locator": "発表の要点",
+              "support": "FFは専門モデルと汎用大規模モデルを組み合わせる構想を示し、12月2日に公立学区向けロボット納入・連携行事を予定すると説明した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-ff-eai-robotics-ecosystem",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "FF EAI Robotics Ecosystem",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "FF EAI Robotics Ecosystem",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "Physical AI・ロボット関連事業を公表する企業。",
+          "identity_uris": [],
+          "categories": [
+            "robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ff-omnimind-robocoliseum",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "Physical AI・ロボット関連事業を公表する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-ff-omnimind",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "FF OmniMind",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "FF OmniMind",
+          "entity_type": "model",
+          "aliases": [],
+          "definition": "FFがPhysical AI Brainと呼ぶロボット向け知能システム。",
+          "identity_uris": [],
+          "categories": [
+            "physical-ai"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ff-omnimind-robocoliseum",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "FFがPhysical AI Brainと呼ぶロボット向け知能システム。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-robocoliseum",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "RoboColiseum",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "RoboColiseum",
+          "entity_type": "benchmark",
+          "aliases": [],
+          "definition": "複数トラックのロボット課題を扱う評価。",
+          "identity_uris": [],
+          "categories": [
+            "evaluation"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ff-omnimind-robocoliseum",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "複数トラックのロボット課題を扱う評価。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-ff-omnimind-robocoliseum",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "FF OmniMind：ベンチマーク評価結果と提供計画",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-29:ff-omnimind-robocoliseum",
+          "event_kind": "announcement",
+          "published_on": "2026-11-29",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "企業が評価結果と学区向け納入行事予定を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-ff-omnimind-robocoliseum-result",
+              "revision": 1
+            },
+            {
+              "id": "clm-ff-omnimind-hybrid-plan",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-ff-eai-robotics-ecosystem",
+              "revision": 1
+            },
+            {
+              "id": "ent-ff-omnimind",
+              "revision": 1
+            },
+            {
+              "id": "ent-robocoliseum",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261129-benchmark-commercial-boundary",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "ベンチマークの順位と顧客業務の成立を区別する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "評価の集計結果は指定された課題集合での能力を観測する情報。顧客環境の用途、責任分界、教育・業務効果とは異なる。企業による納入予定を独立した実績として扱わない。",
+          "evidence_refs": [
+            {
+              "id": "evt-ff-omnimind-robocoliseum",
+              "revision": 1
+            }
+          ],
+          "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261129-validation-boundaries",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "評価結果から顧客利用を検証する段階",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "評価結果から顧客利用を検証する段階",
+          "caption": "編集上の検証段階。FFの実際の導入完了や事業成果を示さない。",
+          "refs": [
+            {
+              "id": "ins-20261129-benchmark-commercial-boundary",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "bench",
+              "label": "評価課題・採点",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "task",
+              "label": "顧客の利用条件",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "trial",
+              "label": "現地の試験",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "value",
+              "label": "継続利用・成果",
+              "column": 3,
+              "row": 0,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "bench",
+              "to": "task",
+              "relation": "association",
+              "label": "適用範囲"
+            },
+            {
+              "from": "task",
+              "to": "trial",
+              "relation": "dependency",
+              "label": "条件設定"
+            },
+            {
+              "from": "trial",
+              "to": "value",
+              "relation": "dependency",
+              "label": "運用確認"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261129-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-29｜ベンチマークの集計結果を顧客業務の成果と混同しない",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-11-29"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/29のFFの投資家向け発表を確認。競技主催者の独立した結果は未取得。12月2日の予定は11月の実績としない。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "FF EAI Robotics EcosystemはOmniMindがRoboColiseum Season IIにおいて総合首位を獲得したと発表した。発表は4トラック、50課題、950シナリオの評価を説明する。また専門モデルと汎用大規模モデルを組み合わせる構想を示し、12月2日に公立学区向けロボット納入と連携に関する行事を予定すると説明した。企業側の順位報告と導入予定であり、主催者による結果の確認や教育現場の成果の評価を実施したものではない。",
+                  "refs": [
+                    {
+                      "id": "clm-ff-omnimind-robocoliseum-result",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ff-omnimind-hybrid-plan",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "ロボットの評価で総合得点を作ると、個々の能力を一定の重みで集約した結果が得られる。しかし、ある顧客の業務にとって重要な能力の組合せとベンチマークの重みが一致するとは限らない。例えば巧緻操作、移動、指示理解、エラー復旧が異なる条件で評価される場合、総合順位から特定用途の動作の成功率を直接読み取ることはできない。試験の制約、集計の方法、評価対象モデルのインターフェースや計算資源を確認し、顧客が必要とする課題を評価集合へ対応付ける必要がある。",
+                  "refs": [
+                    {
+                      "id": "ins-20261129-benchmark-commercial-boundary",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ff-omnimind-robocoliseum-result",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "専門モデルと汎用モデルの組合せは、用途ごとに得意な認識・推論・制御を選ぶ構成の可能性を持つ。一方、システム全体としてはモデルを切り替える条件、結果が競合したときの判断、許容遅延、障害時の停止と復旧を検証する必要がある。各モデルが個別の評価で優れていても、連携時の誤差や待ち時間が大きければ業務の成功条件を満たさないことがあり得る。システム評価と個別モデル評価を分けることが重要である。",
+                  "refs": [
+                    {
+                      "id": "clm-ff-omnimind-hybrid-plan",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261129-benchmark-commercial-boundary",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "納入や提携の告知は顧客との接点が生じたことを示す材料であるが、実際にどのような用途で利用されるか、必要な運用者や教育の条件、継続利用の有無は別の事象として追うべきである。特に教育用途では利用者の年齢・環境に応じた監督、利用可能な機能の範囲、個人情報・安全の取扱い、故障時の対応が必要な検証項目となる。評価結果が示す技術的能力と、利用環境で要求される安全・責任・成果を同じ数値にまとめない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261129-benchmark-commercial-boundary",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ff-omnimind-hybrid-plan",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "企業発表の範囲。主催者の評価表、分母・得点の算出、モデル構成、納入完了、教育現場での継続利用は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "主催者の評価プロトコル、課題別成績、モデル・システムの評価条件、納入後の利用範囲・監督・保守・教育上の成果を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-ff-omnimind-robocoliseum-result",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ff-omnimind-hybrid-plan",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261129-validation-boundaries",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261129-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-29｜60秒 Brief：ベンチマークの集計結果を顧客業務の成果と混同しない",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-29",
+            "end": "2026-11-29"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "FFはOmniMindのRoboColiseum総合首位と12月2日の納入行事予定を公表。",
+                  "refs": [
+                    {
+                      "id": "clm-ff-omnimind-robocoliseum-result",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ff-omnimind-hybrid-plan",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "評価順位は顧客環境での業務成立を証明しない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261129-benchmark-commercial-boundary",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "主催者評価と納入・利用実績を別々に確認。",
+                  "refs": [
+                    {
+                      "id": "clm-ff-omnimind-robocoliseum-result",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ff-omnimind-hybrid-plan",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13選択的遡及調査。企業・法定発表の取得本文、原論文要旨または著者要旨転載と既存Claimに基づく。直接取得の失敗と取得時点を記録。全文精査・独立再現・全探索枠の消化は未実施。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "c790e44e8ec35796b5c10bfa71c9f8b0cd17c827",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-30",
+        "end": "2026-11-30"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-gigaworld-policy-06-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2611.40739",
+          "publisher": "Angyuan Ma et al.",
+          "source_kind": "primary",
+          "published_on": "2026-11-30",
+          "retrieved_on": "2026-12-13",
+          "notes": "arXivの初回投稿日と著者要旨を検索取得。評価表全文は未精査。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-forcesteed-leivor-release",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "多様なロボットを、ひとつの開発環境へ。Forcesteed-LEIVORの製品版提供を開始",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.forcesteed.com/news/leivor-release/",
+          "publisher": "Forcesteed Robotics",
+          "source_kind": "primary",
+          "published_on": "2026-11-30",
+          "retrieved_on": "2026-12-13",
+          "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-vstone-airzero-release",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "ヴイストン製品新着情報：AirZero販売開始",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.vstone.co.jp/",
+          "publisher": "ヴイストン",
+          "source_kind": "primary",
+          "published_on": "2026-11-30",
+          "retrieved_on": "2026-12-13",
+          "notes": "製品新着一覧の11/30発売告知を確認。個別製品仕様は別途精査。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-gigaworld-policy-06-action-representation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "人とロボットの行動表現の共通化",
+          "type": "claim",
+          "status": "verified",
+          "statement": "GigaWorld-Policy-0.6は人の腕と手の動きをロボット互換の行動空間へ表現し、人間の一人称動画と実機実演で動画変化と行動を共同学習する方式を提案した。",
+          "conditions": "著者要旨。使用データ量・機体別の変換誤差、公開物を全文で精査していない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-gigaworld-policy-06-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "GigaWorld-Policy-0.6は人の腕と手の動きをロボット互換の行動空間へ表現し、人間の一人称動画と実機実演で動画変化と行動を共同学習する方式を提案した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-gigaworld-policy-06-temporal-compression",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "時間圧縮による方策学習",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者は動作と映像の時刻対応を保ちながら時間方向に間引いた教師信号で学習し、腕・手の協調動作を高速化する方法を報告した。",
+          "conditions": "研究手法。速度向上の量、成功率、接触安全性、評価分母は本文の追加精査対象。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-gigaworld-policy-06-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "著者は動作と映像の時刻対応を保ちながら時間方向に間引いた教師信号で学習し、腕・手の協調動作を高速化する方法を報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-forcesteed-leivor-unified-dev",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "ロボット開発の統合環境",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Forcesteed Roboticsは11月30日にLEIVOR製品版の提供を開始し、教示・学習・推論・シミュレーション・実機制御を共通の開発環境で扱うと説明した。",
+          "conditions": "製品発表。開発工数削減や全機能の実機検証の実績ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-forcesteed-leivor-release",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "Forcesteed Roboticsは11月30日にLEIVOR製品版の提供を開始し、教示・学習・推論・シミュレーション・実機制御を共通の開発環境で扱うと説明した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-forcesteed-leivor-adapters",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "機種固有接続の分離",
+          "type": "claim",
+          "status": "verified",
+          "statement": "同社は作業プログラムを共通化しAdapterで機種別の接続を担い、33メーカー等の425機種に対応すると発表した。試験提供中・実機検証未実施の機種も含む。",
+          "conditions": "2026/11/30の企業発表値。425機種の実機動作・商用導入を意味しない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-forcesteed-leivor-release",
+                "revision": 1
+              },
+              "locator": "多機種対応／注記",
+              "support": "同社は作業プログラムを共通化しAdapterで機種別の接続を担い、33メーカー等の425機種に対応すると発表した。試験提供中・実機検証未実施の機種も含む。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-vstone-airzero-sale",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "移動型双腕ロボットの販売開始",
+          "type": "claim",
+          "status": "verified",
+          "statement": "ヴイストンは11月30日にPhysical AI対応の台車移動型双腕ロボットAirZeroの販売開始を公式製品新着一覧で告知した。",
+          "conditions": "販売開始の確認。詳しい機体仕様、出荷・業務性能・稼働実績は未確認。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-vstone-airzero-release",
+                "revision": 1
+              },
+              "locator": "製品新着情報一覧",
+              "support": "ヴイストンは11月30日にPhysical AI対応の台車移動型双腕ロボットAirZeroの販売開始を公式製品新着一覧で告知した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-gigaworld-policy-0-6",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "GigaWorld-Policy-0.6",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "GigaWorld-Policy-0.6",
+          "entity_type": "model",
+          "aliases": [],
+          "definition": "人間動画とロボット実演の共通行動表現・時間圧縮を用いる世界行動モデル。",
+          "identity_uris": [],
+          "categories": [
+            "world-action-model"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-gigaworld-policy-06-paper",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "人間動画とロボット実演の共通行動表現・時間圧縮を用いる世界行動モデル。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-forcesteed-leivor",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "Forcesteed-LEIVOR",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Forcesteed-LEIVOR",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "ロボット学習・推論・制御・シミュレーションの統合開発環境。",
+          "identity_uris": [],
+          "categories": [
+            "system-integration"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-forcesteed-leivor-release",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "ロボット学習・推論・制御・シミュレーションの統合開発環境。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-forcesteed-robotics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "Forcesteed Robotics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Forcesteed Robotics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "ロボットSIer向け開発環境を提供する企業。",
+          "identity_uris": [],
+          "categories": [
+            "system-integration"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-forcesteed-leivor-release",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "ロボットSIer向け開発環境を提供する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-airzero",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "AirZero",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "AirZero",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "ヴイストンのPhysical AI対応台車移動型双腕ロボット。",
+          "identity_uris": [],
+          "categories": [
+            "robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-vstone-airzero-release",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "ヴイストンのPhysical AI対応台車移動型双腕ロボット。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-vstone",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "Vstone",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Vstone",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "ロボット機体・開発基盤を提供するヴイストン株式会社。",
+          "identity_uris": [],
+          "categories": [
+            "robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-vstone-airzero-release",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "ロボット機体・開発基盤を提供するヴイストン株式会社。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-gigaworld-policy-06-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "GigaWorld-Policy-0.6：人間動画と時間圧縮による巧緻操作学習",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-30:gigaworld-policy-06-paper",
+          "event_kind": "research",
+          "published_on": "2026-11-30",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "行動表現と時間圧縮学習を提案。",
+          "claim_refs": [
+            {
+              "id": "clm-gigaworld-policy-06-action-representation",
+              "revision": 1
+            },
+            {
+              "id": "clm-gigaworld-policy-06-temporal-compression",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-gigaworld-policy-0-6",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-forcesteed-leivor-release",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "Forcesteed：機体Adapterを用いる統合開発環境の製品版",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-30:forcesteed-leivor-release",
+          "event_kind": "release",
+          "published_on": "2026-11-30",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "LEIVOR製品版を提供開始、425機種対応（検証未実施等を含む）を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-forcesteed-leivor-unified-dev",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-forcesteed-leivor",
+              "revision": 1
+            },
+            {
+              "id": "ent-forcesteed-robotics",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-vstone-airzero-release",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "ヴイストン：移動型双腕ロボットAirZero販売開始",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-30:vstone-airzero-release",
+          "event_kind": "release",
+          "published_on": "2026-11-30",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "公式製品一覧で発売を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-vstone-airzero-sale",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-vstone",
+              "revision": 1
+            },
+            {
+              "id": "ent-airzero",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261130-portable-development",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "共通行動表現と機体固有の制御・評価を分離する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "人間の経験をロボットの行動表現へ移す研究、多機種を扱う開発環境、利用できる機体の供給はそれぞれ開発能力の再利用に関わる。共通化は接続検証・機体別安全性・業務検証を不要にしない。",
+          "evidence_refs": [
+            {
+              "id": "evt-gigaworld-policy-06-paper",
+              "revision": 1
+            },
+            {
+              "id": "evt-forcesteed-leivor-release",
+              "revision": 1
+            },
+            {
+              "id": "evt-vstone-airzero-release",
+              "revision": 1
+            }
+          ],
+          "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261130-portable-skill-architecture",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "行動資産と機体Adapterを分ける開発構成",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "行動資産と機体Adapterを分ける開発構成",
+          "caption": "独立した研究・製品発表から構成した概念図。LEIVORがGigaWorldやAirZeroに対応済みという意味ではない。",
+          "refs": [
+            {
+              "id": "clm-gigaworld-policy-06-action-representation",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-unified-dev",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261130-portable-development",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "data",
+              "label": "人・実機の経験",
+              "column": 0,
+              "row": 1,
+              "role": "observation"
+            },
+            {
+              "id": "skill",
+              "label": "共通行動・技能",
+              "column": 1,
+              "row": 1,
+              "role": "knowledge"
+            },
+            {
+              "id": "adapter1",
+              "label": "機体AのAdapter",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "adapter2",
+              "label": "機体BのAdapter",
+              "column": 2,
+              "row": 2,
+              "role": "knowledge"
+            },
+            {
+              "id": "eval1",
+              "label": "機体Aの評価",
+              "column": 3,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "eval2",
+              "label": "機体Bの評価",
+              "column": 3,
+              "row": 2,
+              "role": "observation"
+            }
+          ],
+          "edges": [
+            {
+              "from": "data",
+              "to": "skill",
+              "relation": "information-flow",
+              "label": "学習"
+            },
+            {
+              "from": "skill",
+              "to": "adapter1",
+              "relation": "association",
+              "label": "変換"
+            },
+            {
+              "from": "skill",
+              "to": "adapter2",
+              "relation": "association",
+              "label": "変換"
+            },
+            {
+              "from": "adapter1",
+              "to": "eval1",
+              "relation": "dependency",
+              "label": "実機試験"
+            },
+            {
+              "from": "adapter2",
+              "to": "eval2",
+              "relation": "dependency",
+              "label": "実機試験"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261130-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-30｜人の経験・共通技能・機体Adapterによる開発資産の再利用",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-30",
+            "end": "2026-11-30"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/30の論文と二つの国内製品発表を観測。原論文要旨、企業の公式リリース・発売一覧の取得範囲に限定する。相互接続を確認していない製品を一つの導入構成として扱わない。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "GigaWorld-Policy-0.6は人間の腕と手の動きをロボット互換の行動空間へ移し、一人称動画とロボットの実演で動作と視覚変化を共同学習する世界行動モデルを提案した。模倣学習が遅い見本の動作時間を引き継ぐ問題に対して、対応する映像と行動を時間方向に圧縮した教師信号を使い、より速い協調動作を学習する。要旨は実機とシミュレーションでの評価を説明するが、今回の確認では試行分母や速度・成功率の詳細を確定しない。",
+                  "refs": [
+                    {
+                      "id": "clm-gigaworld-policy-06-action-representation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gigaworld-policy-06-temporal-compression",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Forcesteed RoboticsはLEIVORの製品版を11月30日に提供開始した。動作教示、AI学習・推論、仮想環境、実行制御を共通の開発環境で扱い、作業プログラムと機種固有の接続をAdapterによって分離すると説明する。33メーカー等425機種に対応するという発表には、試験提供中や実機で動作検証していない機種が含まれる。425機種で実際の業務が稼働していることを示す値ではない。ヴイストンは同日、台車移動型双腕ロボットAirZeroの販売開始を公式一覧で告知した。",
+                  "refs": [
+                    {
+                      "id": "clm-forcesteed-leivor-unified-dev",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-forcesteed-leivor-adapters",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-vstone-airzero-sale",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "人間の経験を複数のロボットで活用するには、記録された人の動作をそのまま機体の関節指令へ変換するだけでは足りない。手と物体の相対位置、接触条件、作業の達成状態、時間の対応を保存し、機体の可動域と制御仕様に適合する行動を生成する必要がある。GigaWorldの研究は共通の行動空間と時間圧縮を対象にする。LEIVORの製品は開発時の作業仕様と実行先の接続を分ける方向を示す。研究で共通の表現を得ることと、開発環境で機体へ接続できることは互いに関係するが、同一の達成状態ではない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261130-portable-development",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gigaworld-policy-06-action-representation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gigaworld-policy-06-temporal-compression",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-forcesteed-leivor-adapters",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "Adapterの評価では、接続可能な機種数、機体の基本動作を検証した機種数、対象業務を実機で検証した機種数、継続稼働中の機種数を分ける。通信やAPIが成立しても、腕の届く範囲、把持器の形状、駆動能力、停止動作が異なれば技能の前提条件が変わる。既存の作業プログラムを変更せずに再利用できた割合、機体固有の設定にかかった工数、安全試験に必要な時間を測ることで、共通化の実際の開発効果を把握できる。対応数の拡大によって共通部品の更新時に再試験すべき範囲も拡大するため、利用実績を含めた評価の優先順位が必要になる。",
+                  "refs": [
+                    {
+                      "id": "clm-forcesteed-leivor-unified-dev",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-forcesteed-leivor-adapters",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261130-portable-development",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "時間圧縮による動作高速化を評価する場合も、単体の行動生成の速度と業務の処理時間は異なる。速く動くことで接触や精度の失敗が増え、復旧や人の介入が増えれば全体の処理時間は短くならない可能性がある。速度、作業成功、接触時の品質、失敗時の時間を同じ試験条件で記録する必要がある。実機の販売開始は検証可能な身体が供給される事象だが、研究用方策や他製品のAdapterが対応することを証明しない。経験データ、学習済み技能、接続仕様、実機評価を独立して版管理することが、物理AI開発の再利用性と信頼性の両方に関わる。",
+                  "refs": [
+                    {
+                      "id": "clm-gigaworld-policy-06-temporal-compression",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-forcesteed-leivor-adapters",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-vstone-airzero-sale",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261130-portable-development",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "著者要旨、公式製品発表、発売一覧の範囲。論文の全評価値、Adapterの実機検証範囲、個別機体の仕様・出荷・稼働実績は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "人間から機体への行動変換誤差、時間圧縮と接触品質の関係、Adapter対応と実機検証の内訳、技能の再利用率、機種変更時の回帰評価を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-gigaworld-policy-06-action-representation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gigaworld-policy-06-temporal-compression",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-forcesteed-leivor-unified-dev",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-forcesteed-leivor-adapters",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-vstone-airzero-sale",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261130-portable-skill-architecture",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261130-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:21:44+09:00",
+          "classification": "public",
+          "title": "2026-11-30｜60秒 Brief：人の経験・共通技能・機体Adapterによる開発資産の再利用",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-30",
+            "end": "2026-11-30"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "GigaWorldは人間動画と時間圧縮で巧緻操作を学習。LEIVOR製品版は425機種対応（未検証等を含む）、AirZeroは販売開始。",
+                  "refs": [
+                    {
+                      "id": "clm-gigaworld-policy-06-action-representation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gigaworld-policy-06-temporal-compression",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-forcesteed-leivor-adapters",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-vstone-airzero-sale",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "学習資産、機体接続、実機評価を独立に管理する。",
+                  "refs": [
+                    {
+                      "id": "ins-20261130-portable-development",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "機体別の移植工数、評価範囲、速度と品質を確認。",
+                  "refs": [
+                    {
+                      "id": "clm-gigaworld-policy-06-temporal-compression",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-forcesteed-leivor-adapters",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-vstone-airzero-sale",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13選択的遡及調査。企業・法定発表の取得本文、原論文要旨または著者要旨転載と既存Claimに基づく。直接取得の失敗と取得時点を記録。全文精査・独立再現・全探索枠の消化は未実施。"
+    }
+  ],
+  "notes": "11月後半の7日。17事象。WeRide決算は9/30終了四半期、RoboCapカードは調査時点、競技はADAS、複数機体の評価は仮想環境、SenseTimeの日付差とROBOTERAの4月試験開始、FFの12月納入予定を区別。#33の11/16実証を再利用。未承認・未公開。"
+}

@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "clm-physics-aware-retargeting-method",
+      "revision": 1
+    },
+    {
+      "id": "clm-physics-aware-retargeting-collision",
+      "revision": 1
+    },
+    {
+      "id": "clm-physics-aware-retargeting-survival",
+      "revision": 1
+    },
+    {
+      "id": "clm-physics-aware-retargeting-real",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261206-physical-consistency",
+  "interpretation": "人間の姿勢を機体へ写す際、幾何的な見た目の一致と物理的な実行可能性を区別し、参照動作に含まれる実行不能な状態を学習前に減らすことが重要になる。",
+  "limitations": "一つの機体と動作集合の著者評価に限定。衝突フレーム率を現場事故率と混同しない。",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "データ変換の物理的妥当性を独立の品質指標にする",
+  "type": "insight"
+}

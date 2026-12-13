@@ -1,5 +1,140 @@
 [
   {
+    "id": "src-skild-series-c-20260114",
+    "published_on": "2026-01-14",
+    "publisher": "Skild AI",
+    "revision": 1,
+    "status": "verified",
+    "title": "Announcing Series C",
+    "url": "https://skild.ai/blogs/series-c"
+  },
+  {
+    "id": "src-sompo-ntt-care-20261112",
+    "published_on": "2026-11-12",
+    "publisher": "SOMPOホールディングス・NTT",
+    "revision": 1,
+    "status": "verified",
+    "title": "SOMPOホールディングスとNTTがパートナーシップ協定を締結",
+    "url": "https://group.ntt/jp/newsrelease/2026/11/12/261112b.html"
+  },
+  {
+    "id": "src-stretch-50m-boxes",
+    "published_on": "2026-12-02",
+    "publisher": "Boston Dynamics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Stretch commercial unloading milestone",
+    "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/"
+  },
+  {
+    "id": "src-sunday-memo-beta",
+    "published_on": "2026-12-03",
+    "publisher": "Sunday Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Bringing Intelligence Home",
+    "url": "https://www.sunday.ai/blog/beta"
+  },
+  {
+    "id": "src-terrafirma-felicis",
+    "published_on": "2026-12-01",
+    "publisher": "Felicis",
+    "revision": 1,
+    "status": "verified",
+    "title": "Breaking Ground",
+    "url": "https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment"
+  },
+  {
+    "id": "src-tges-macnica-inspection",
+    "published_on": "2026-11-05",
+    "publisher": "東京ガスエンジニアリングソリューションズ・マクニカ",
+    "revision": 1,
+    "status": "verified",
+    "title": "マクニカとTGES、フィジカルAIによるプラント・ユーティリティ設備の自律点検の実現に向けた共同実証を開始",
+    "url": "https://www.tokyo-gas.co.jp/news/press/20261105-05.html"
+  },
+  {
+    "id": "src-tutor-ti01",
+    "published_on": "2026-11-09",
+    "publisher": "Tutor Intelligence",
+    "revision": 1,
+    "status": "verified",
+    "title": "TI-0.1 Technical Report",
+    "url": "https://research.tutorintelligence.com/ti0-1"
+  },
+  {
+    "id": "src-ugo-mini-g2-canon-ems",
+    "published_on": "2026-11-02",
+    "publisher": "ugo",
+    "revision": 1,
+    "status": "verified",
+    "title": "キヤノン電子にAIロボット「ugo mini G2」の生産を委託",
+    "url": "https://ugo.plus/information/2026/11/02/canonems/"
+  },
+  {
+    "id": "src-ugo-nova-ntt-west",
+    "published_on": "2026-11-16",
+    "publisher": "ugo",
+    "revision": 1,
+    "status": "verified",
+    "title": "NTT西日本にugo Novaを導入、NTT R&D FORUM 2026で公開",
+    "url": "https://ugo.plus/information/2026/11/16/nttwest_nova/"
+  },
+  {
+    "id": "src-ugo-physical-ai-fabric",
+    "published_on": "2026-09-16",
+    "publisher": "ugo",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabricの発表",
+    "url": "https://ugo.plus/information/2026/09/16/ugo-physical-ai-fabric/"
+  },
+  {
+    "id": "src-vstone-airzero-release",
+    "published_on": "2026-11-30",
+    "publisher": "ヴイストン",
+    "revision": 1,
+    "status": "verified",
+    "title": "ヴイストン製品新着情報：AirZero販売開始",
+    "url": "https://www.vstone.co.jp/"
+  },
+  {
+    "id": "src-wall-oss-10-announcement",
+    "published_on": "2026-11-23",
+    "publisher": "X Square Robot",
+    "revision": 1,
+    "status": "verified",
+    "title": "X Square Robot introduces WALL-OSS-1.0",
+    "url": "https://www.globenewswire.com/fr/news-release/2026/11/23/3408046/0/en/x-square-robot-introduces-wall-oss-1-0-understand-more-act-better-a-native-foundation-model-for-the-physical-world.html"
+  },
+  {
+    "id": "src-we-dream-paper",
+    "published_on": "2026-12-07",
+    "publisher": "WE-Dream authors",
+    "revision": 1,
+    "status": "verified",
+    "title": "WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention",
+    "url": "https://arxiv.org/abs/2612.10741"
+  },
+  {
+    "id": "src-weride-q3-2026",
+    "published_on": "2026-11-20",
+    "publisher": "WeRide Inc.",
+    "revision": 1,
+    "status": "verified",
+    "title": "WeRide Inc. Announces Unaudited Financial Results for the Third Quarter of 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1867729/000110465926130438/tm2630019d1_ex99-1.htm"
+  },
+  {
+    "id": "src-weride-wrd3-competition",
+    "published_on": "2026-11-22",
+    "publisher": "WeRide Inc.",
+    "revision": 1,
+    "status": "verified",
+    "title": "WRD 3.0 Secures Ninth Championship Title, Making WeRide the China Urban Intelligent Driving Competition's Only Nine-Time Champion",
+    "url": "https://ir.weride.ai/news-releases/news-release-details/wrd-30-secures-ninth-championship-title-making-weride-china"
+  },
+  {
     "id": "src-xiaomi-robotics-0",
     "published_on": "2026-02-12",
     "publisher": "Xiaomi Robotics",

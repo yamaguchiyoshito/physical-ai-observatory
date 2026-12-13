@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者研究。動画時間はロボット実機の自律稼働時間ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-we-dream-paper",
+        "revision": 1
+      },
+      "support": "規模と事前学習方式。"
+    }
+  ],
+  "id": "clm-we-dream-pretraining",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "WE-Dreamの著者は16B世界行動モデルを最大1万時間の人の一人称動画から潜在行動事前学習すると報告した。",
+  "status": "verified",
+  "title": "人の動画による潜在行動事前学習",
+  "type": "claim"
+}

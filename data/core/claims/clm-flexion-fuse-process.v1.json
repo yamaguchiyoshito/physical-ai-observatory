@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業の方式説明。全工程の完全自動化や全機体での適用を保証しない。",
+  "evidence": [
+    {
+      "locator": "The Unified Skill Engine",
+      "source": {
+        "id": "src-flexion-fuse",
+        "revision": 1
+      },
+      "support": "工程の統合。"
+    }
+  ],
+  "id": "clm-flexion-fuse-process",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FlexionはFUSEで実環境の取り込み、変種生成、タスク定義、並列強化学習、実機転移、評価を一つの技能生産工程に統合したと説明した。",
+  "status": "verified",
+  "title": "技能生産の統合工程",
+  "type": "claim"
+}

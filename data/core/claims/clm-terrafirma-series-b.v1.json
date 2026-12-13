@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "主導投資家の公表。会社の利益や現場効果を示さない。",
+  "evidence": [
+    {
+      "locator": "Breaking Ground / 冒頭",
+      "source": {
+        "id": "src-terrafirma-felicis",
+        "revision": 1
+      },
+      "support": "調達額と主導投資家。"
+    }
+  ],
+  "id": "clm-terrafirma-series-b",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Felicisは2026年12月1日にTerraFirmaの2.9億ドルSeries Bを主導したと公表した。",
+  "status": "verified",
+  "title": "Series B資金調達",
+  "type": "claim"
+}

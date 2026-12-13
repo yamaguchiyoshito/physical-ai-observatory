@@ -1,0 +1,486 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "665d3c3ad4fd1a377e8eb19cb2f2814ba8345fa2",
+  "model": "GPT-6.2",
+  "notes": "PR #24の編集原稿を入力として照合。選択的遡及観測であり、毎日の30探索枠全消化を意味しない。 AGIBOT公式及び横琴政府後日資料を照合。差のある台数は統合しない。",
+  "period": {
+    "end": "2026-12-04",
+    "start": "2026-12-04"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-agibot-macao-hengqin",
+      "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。",
+      "published_on": "2026-12-04",
+      "publisher": "AGIBOT",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "AGIBOT Signs Agreements with Macao and Hengqin Authorities",
+      "type": "source",
+      "url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43"
+    },
+    {
+      "classification": "public",
+      "id": "src-hengqin-agibot-cooperation",
+      "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。 後日公表資料。",
+      "published_on": "2026-12-10",
+      "publisher": "Hengqin government",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Hengqin and Macao sign cooperation agreements with embodied AI leader AGIBOT",
+      "type": "source",
+      "url": "https://www.hengqin.gov.cn/macao_en/xwbb/content/post_3966133.html"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "覚書及び枠組み協定。確定発注・売上・稼働効果ではない。",
+      "evidence": [
+        {
+          "locator": "opening",
+          "source": {
+            "id": "src-agibot-macao-hengqin",
+            "revision": 1
+          },
+          "support": "二つの協力文書。"
+        }
+      ],
+      "id": "clm-agibot-macao-hengqin-agreements",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "AGIBOTはマカオの経済科技発展局と横琴の産業発展局との協力文書締結を12月4日に公表した。",
+      "status": "verified",
+      "title": "地域協力の締結",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "企業計画。法人の稼働開始・契約実績は未確認。",
+      "evidence": [
+        {
+          "locator": "Expanding AGIBOT's Presence",
+          "source": {
+            "id": "src-agibot-macao-hengqin",
+            "revision": 1
+          },
+          "support": "現地運用主体の計画。"
+        }
+      ],
+      "id": "clm-agibot-macao-local-operations",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "AGIBOTはマカオで展開、システム統合、用途開発、保守、アフターサービスを担う現地運用主体を設ける計画を説明した。",
+      "status": "verified",
+      "title": "地域運用主体の設立計画",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "deployment",
+      "classification": "public",
+      "conditions": "企業報告。対象範囲と稼働の定義は未確認。後日政府資料と単純統合しない。",
+      "evidence": [
+        {
+          "locator": "Expanding AGIBOT's Presence",
+          "source": {
+            "id": "src-agibot-macao-hengqin",
+            "revision": 1
+          },
+          "support": "約500台という企業報告。"
+        }
+      ],
+      "id": "clm-agibot-hengqin-company-fleet",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "AGIBOTは12月4日付発表で横琴のChimelong Spaceship Parkについて約500台が稼働中と記載した。",
+      "status": "verified",
+      "title": "企業による施設稼働台数の説明",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "deployment",
+      "classification": "public",
+      "conditions": "12月10日の後日資料。企業発表との対象範囲・時点・定義が一致するか未確認。",
+      "evidence": [
+        {
+          "locator": "paragraph on Chimelong Spaceship Park",
+          "source": {
+            "id": "src-hengqin-agibot-cooperation",
+            "revision": 1
+          },
+          "support": "300台超という政府報告。"
+        }
+      ],
+      "id": "clm-agibot-hengqin-government-fleet",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "横琴政府の12月10日付資料は同施設で300台超が稼働していると記載した。",
+      "status": "verified",
+      "title": "政府による施設稼働台数の説明",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-agibot-macao-hengqin-agreements",
+          "revision": 1
+        },
+        {
+          "id": "clm-agibot-macao-local-operations",
+          "revision": 1
+        },
+        {
+          "id": "clm-agibot-hengqin-company-fleet",
+          "revision": 1
+        },
+        {
+          "id": "clm-agibot-hengqin-government-fleet",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-agibot",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-04:agibot-macao-hengqin-cooperation",
+      "event_kind": "partnership",
+      "id": "evt-agibot-macao-hengqin-cooperation",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-12-04",
+      "published_on": "2026-12-04",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "地域のロボット利用、研究・事業開発に関する協力文書を締結。後日の政府資料も別条件の主張として参照する。",
+      "title": "AGIBOT：マカオ・横琴の地域協力",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "clm-agibot-macao-hengqin-agreements",
+          "revision": 1
+        },
+        {
+          "id": "clm-agibot-macao-local-operations",
+          "revision": 1
+        },
+        {
+          "id": "clm-agibot-hengqin-company-fleet",
+          "revision": 1
+        },
+        {
+          "id": "clm-agibot-hengqin-government-fleet",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261204-regional-deployment",
+      "interpretation": "ロボットを持ち込むだけでは継続稼働は成立しない。用途開発、設備接続、監視、保守と復旧を提供する地域運用能力は機体の供給と別の資産になる。",
+      "limitations": "覚書と計画から需要、利益、稼働効果を確定しない。異なる台数記載を統合しない。",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "機体の供給と地域運用資産を分ける",
+      "type": "insight"
+    },
+    {
+      "caption": "企業の運用主体設立計画に基づく概念図。実際の企業内組織・履行状況を示さない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "n0",
+          "label": "工程",
+          "relation": "sequence",
+          "to": "n1"
+        },
+        {
+          "from": "n1",
+          "label": "工程",
+          "relation": "sequence",
+          "to": "n2"
+        },
+        {
+          "from": "n2",
+          "label": "工程",
+          "relation": "sequence",
+          "to": "n3"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261204-regional-deployment",
+      "message": "供給から継続運用までには統合・保守の工程が必要となる。",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "n0",
+          "label": "機体の供給",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "n1",
+          "label": "現地用途・接続",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "n2",
+          "label": "保守・運用",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 3,
+          "id": "n3",
+          "label": "継続稼働の評価",
+          "role": "insight",
+          "row": 0
+        }
+      ],
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "refs": [
+        {
+          "id": "clm-agibot-macao-local-operations",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "地域で機体を運用するための工程",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261204-regional-deployment",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261204-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-04",
+        "start": "2026-12-04"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-agibot-macao-hengqin-agreements",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agibot-macao-local-operations",
+                  "revision": 1
+                }
+              ],
+              "text": "AGIBOTは12月4日にマカオと横琴の当局との協力文書締結を公表した。マカオではロボット展開、システム統合、用途開発、保守、アフターサービスを担当する現地運用主体を設ける計画を説明している。これらは協力の枠組みと計画であり、確定発注や生産性向上の実証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-agibot-hengqin-company-fleet",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agibot-hengqin-government-fleet",
+                  "revision": 1
+                }
+              ],
+              "text": "同社の資料はChimelong Spaceship Parkで約500台が稼働中と記述している。一方、12月10日に公表された横琴政府資料は300台超と記載する。後日公表であることを保持し、時点、対象施設、機種、稼働の定義を照合するまで単一値へ統合しない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-agibot-macao-local-operations",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261204-regional-deployment",
+                  "revision": 1
+                }
+              ],
+              "text": "機体が実際の施設で使われるまでには、施設の地図、作業の割当、複数機体の競合、人との動線、安全上の停止、充電と保守、障害からの復旧が必要になる。個別の施設条件を理解する現地の主体は、メーカーが機体を提供する工程とは異なる責任を担う。アプリケーションの適用範囲が増えるほど、機体の台数だけでなく、用途や設置条件の差を吸収できる運用資産が重要になる。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-agibot-hengqin-company-fleet",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agibot-hengqin-government-fleet",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261204-regional-deployment",
+                  "revision": 1
+                }
+              ],
+              "text": "稼働台数の記載が一致しないことは、Physical AIの市場観測で状態の定義が重要であることを示す。出荷済み、設置済み、試験稼働、日常運用、同時稼働などの状態を区別し、対象施設と集計時点を確認する必要がある。供給規模は導入活動の存在を示し得るが、継続的な施設価値や利益の証拠ではない。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "12月4日の企業発表と12月10日の政府資料の本文抜粋を照合した。協定の全条文、施設ごとの稼働時間、保守契約、投資規模は未確認。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-agibot-macao-local-operations",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agibot-hengqin-company-fleet",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agibot-hengqin-government-fleet",
+                  "revision": 1
+                }
+              ],
+              "text": "現地運用主体の設立・サービス提供開始、対象機体、稼働時間、施設ごとの保守責任・障害対応・導入時の個別開発量を追跡する。台数記載の範囲と定義を別途確認する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12-04｜機体の供給から地域の導入・保守基盤へ",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261204-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-04",
+        "start": "2026-12-04"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-agibot-macao-hengqin-agreements",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agibot-macao-local-operations",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agibot-hengqin-company-fleet",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agibot-hengqin-government-fleet",
+                  "revision": 1
+                }
+              ],
+              "text": "AGIBOTはマカオ・横琴と協力文書を締結し、地域の統合・保守主体を設ける計画を発表。施設稼働台数は企業の約500台と後日政府資料の300台超を区別する。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261204-regional-deployment",
+                  "revision": 1
+                }
+              ],
+              "text": "供給から継続稼働へ移るには地域の導入・保守能力が必要となる。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-agibot-macao-local-operations",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agibot-hengqin-company-fleet",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agibot-hengqin-government-fleet",
+                  "revision": 1
+                }
+              ],
+              "text": "運用責任、台数の定義、実働時間を確認する。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12-04｜60秒 Brief：地域の運用基盤",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

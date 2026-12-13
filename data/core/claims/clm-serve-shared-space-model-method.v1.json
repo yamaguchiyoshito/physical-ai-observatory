@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業発表。全車両への展開完了ではない。",
+  "evidence": [
+    {
+      "locator": "model introduction",
+      "source": {
+        "id": "src-serve-shared-space-model",
+        "revision": 1
+      },
+      "support": "歩行者と共有する空間を対象。"
+    }
+  ],
+  "id": "clm-serve-shared-space-model-method",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Serveは歩道や屋内通路の実世界経験から社会的な判断を学ぶエンドツーエンドの自律移動モデルを公表した。",
+  "status": "verified",
+  "title": "共有空間での行動モデル",
+  "type": "claim"
+}

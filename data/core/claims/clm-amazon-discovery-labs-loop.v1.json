@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "発表された研究工程であり、実験速度・成果の独立比較は未確認。",
+  "evidence": [
+    {
+      "locator": "How Amazon Discovery Labs uses AI to find new materials faster",
+      "source": {
+        "id": "src-amazon-discovery-labs",
+        "revision": 1
+      },
+      "support": "実験選択・実行・結果を受けた次の選択を連続させる方式の説明。"
+    }
+  ],
+  "id": "clm-amazon-discovery-labs-loop",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "AmazonはAIが次の実験を選択し、Lilaのロボット実験設備で実施、その結果を次の実験選択に反映する運用を説明した。",
+  "status": "verified",
+  "title": "実験の選択と実行の閉ループ",
+  "type": "claim"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "会社の戦略説明。統合製品や相乗効果の実績ではない。",
+  "evidence": [
+    {
+      "locator": "Exhibit 99.1 / 冒頭",
+      "source": {
+        "id": "src-cognex-realsense-ex99",
+        "revision": 1
+      },
+      "support": "深度センシングとロボット知覚を対象とした取得の狙い。"
+    }
+  ],
+  "id": "clm-cognex-realsense-scope",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "CognexはRealSenseの3D知覚・深度センサー技術を取得し、既存産業用マシンビジョンからロボット知覚へ事業を拡張する狙いを説明した。",
+  "status": "verified",
+  "title": "ロボット知覚への事業拡張",
+  "type": "claim"
+}

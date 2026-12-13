@@ -1,0 +1,42 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "clm-xiaomi-robotics-u1-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-u1-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-stretch-50m-boxes-total",
+      "revision": 1
+    },
+    {
+      "id": "clm-stretch-50m-boxes-weekly",
+      "revision": 1
+    },
+    {
+      "id": "clm-serve-shared-space-model-method",
+      "revision": 1
+    },
+    {
+      "id": "clm-serve-shared-space-model-intervention",
+      "revision": 1
+    },
+    {
+      "id": "clm-serve-shared-space-model-speed",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261202-generalization-to-operation",
+  "interpretation": "学習分布の拡張と現場での作業継続性は異なる階層である。実機での分布外評価に加えて介入、復帰、処理量を別々に測り、能力を業務成果に変換する条件を明らかにする。",
+  "limitations": "異なる企業・タスクの指標から共通の成功率や経済効果を推計しない。",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "分布外への適応から現場負担の削減へ",
+  "type": "insight"
+}

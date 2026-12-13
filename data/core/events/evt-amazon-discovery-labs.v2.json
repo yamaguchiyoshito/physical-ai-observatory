@@ -1,0 +1,48 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-amazon-discovery-labs-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-amazon-discovery-labs-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-amazon-discovery-labs-loop",
+      "revision": 1
+    },
+    {
+      "id": "clm-amazon-discovery-labs-cloud",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-amazon",
+      "revision": 1
+    },
+    {
+      "id": "ent-amazon-discovery-labs",
+      "revision": 1
+    },
+    {
+      "id": "ent-lila-sciences",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-12-01:amazon-discovery-labs",
+  "event_kind": "announcement",
+  "id": "evt-amazon-discovery-labs",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-12-01",
+  "published_on": "2026-12-01",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 2,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "Amazonは材料研究を加速するDiscovery Labsを発表し、最大1億米ドルをコミットすると説明した。 Lilaのロボット設備による閉ループ実験と、企業向けAWS環境の提供計画も公表した。",
+  "title": "Amazon Discovery Labs：AIとロボットによる材料研究",
+  "type": "event"
+}

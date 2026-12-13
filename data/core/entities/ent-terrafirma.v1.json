@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "TerraFirma",
+  "categories": [
+    "construction",
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "既存重機の改造と遠隔監督を用いて土工業務を提供する建設企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-terrafirma-felicis",
+        "revision": 1
+      },
+      "support": "社名と土工事業の説明。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-terrafirma",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "TerraFirma",
+  "type": "entity"
+}

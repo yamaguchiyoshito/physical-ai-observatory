@@ -2,6 +2,374 @@
   {
     "claim_refs": [
       {
+        "id": "clm-stretch-50m-boxes-total",
+        "revision": 1
+      },
+      {
+        "id": "clm-stretch-50m-boxes-weekly",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-boston-dynamics",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-02:stretch-50m-boxes",
+    "id": "evt-stretch-50m-boxes",
+    "occurred_on": null,
+    "published_on": "2026-12-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Stretch：商用現場の累計5,000万箱超"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-stretch-gen2-uptime",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-boston-dynamics",
+        "revision": 1
+      },
+      {
+        "id": "ent-stretch-gen2",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-03:stretch-gen2",
+    "id": "evt-stretch-gen2",
+    "occurred_on": null,
+    "published_on": "2026-11-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Boston Dynamics：保守性を重視したStretch Gen 2"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-sunday-memo-beta-scope",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-sunday-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-sunday-memo",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-03:sunday-memo-beta",
+    "id": "evt-sunday-memo-beta",
+    "occurred_on": null,
+    "published_on": "2026-12-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Sunday：Memo家庭内ベータ"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-terrafirma-series-b",
+        "revision": 1
+      },
+      {
+        "id": "clm-terrafirma-mixed-autonomy",
+        "revision": 1
+      },
+      {
+        "id": "clm-terrafirma-fleet",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-terrafirma",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-01:terrafirma-series-b",
+    "id": "evt-terrafirma-series-b",
+    "occurred_on": "2026-12-01",
+    "published_on": "2026-12-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "TerraFirma：混合自律型の土工事業とSeries B"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-tges-macnica-inspection-agreement",
+        "revision": 1
+      },
+      {
+        "id": "clm-tges-macnica-inspection-loop",
+        "revision": 1
+      },
+      {
+        "id": "clm-tges-macnica-inspection-scope",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-tges",
+        "revision": 1
+      },
+      {
+        "id": "ent-macnica",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-05:tges-macnica-inspection",
+    "id": "evt-tges-macnica-inspection",
+    "occurred_on": null,
+    "published_on": "2026-11-05",
+    "revision": 1,
+    "status": "verified",
+    "title": "TGES・マクニカ：設備点検の共同実証"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-tutor-trace-reconstruction",
+        "revision": 1
+      },
+      {
+        "id": "clm-tutor-trace-closed-loop",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-tutor-intelligence",
+        "revision": 1
+      },
+      {
+        "id": "ent-ti-01",
+        "revision": 1
+      },
+      {
+        "id": "ent-trace-tutor",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-09:tutor-ti01",
+    "id": "evt-tutor-ti01",
+    "occurred_on": null,
+    "published_on": "2026-11-09",
+    "revision": 1,
+    "status": "verified",
+    "title": "TI-0.1：仮想学習と実機評価を反復するTRACE"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-ugo-mini-g2-canon-ems",
+        "revision": 1
+      },
+      {
+        "id": "clm-ugo-mini-g1-shipments",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ugo",
+        "revision": 1
+      },
+      {
+        "id": "ent-canon-electronics",
+        "revision": 1
+      },
+      {
+        "id": "ent-ugo-mini-g2",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-02:ugo-mini-g2-canon-ems",
+    "id": "evt-ugo-mini-g2-canon-ems",
+    "occurred_on": null,
+    "published_on": "2026-11-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo：点検AIロボットの量産体制をEMSへ拡張"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-ugo-nova-ntt-west-introduction",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ugo",
+        "revision": 1
+      },
+      {
+        "id": "ent-ugo-nova",
+        "revision": 1
+      },
+      {
+        "id": "ent-ntt-west",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-16:ugo-nova-ntt-west",
+    "id": "evt-ugo-nova-ntt-west",
+    "occurred_on": null,
+    "published_on": "2026-11-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo：NTT西日本へのNova導入"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-ugo-physical-ai-fabric-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-ugo-physical-ai-fabric-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ugo",
+        "revision": 1
+      },
+      {
+        "id": "ent-ugo-physical-ai-fabric",
+        "revision": 1
+      },
+      {
+        "id": "ent-ugo-nova",
+        "revision": 1
+      },
+      {
+        "id": "ent-ugo-data-factory",
+        "revision": 1
+      },
+      {
+        "id": "ent-ugo-model-lab",
+        "revision": 1
+      },
+      {
+        "id": "ent-ken-matsui",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-09-16:ugo-physical-ai-fabric",
+    "id": "evt-ugo-physical-ai-fabric",
+    "occurred_on": "2026-09-16",
+    "published_on": "2026-09-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabricの発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-vstone-airzero-sale",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-vstone",
+        "revision": 1
+      },
+      {
+        "id": "ent-airzero",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-30:vstone-airzero-release",
+    "id": "evt-vstone-airzero-release",
+    "occurred_on": null,
+    "published_on": "2026-11-30",
+    "revision": 1,
+    "status": "verified",
+    "title": "ヴイストン：移動型双腕ロボットAirZero販売開始"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-wall-oss-10-pretraining",
+        "revision": 1
+      },
+      {
+        "id": "clm-wall-oss-10-zero-shot",
+        "revision": 1
+      },
+      {
+        "id": "clm-wall-oss-10-interface",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-x-square-robot",
+        "revision": 1
+      },
+      {
+        "id": "ent-wall-oss-10",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-23:wall-oss-10-announcement",
+    "id": "evt-wall-oss-10-announcement",
+    "occurred_on": null,
+    "published_on": "2026-11-23",
+    "revision": 1,
+    "status": "verified",
+    "title": "WALL-OSS-1.0：実機のゼロショット方策と実行インターフェース"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-we-dream-pretraining",
+        "revision": 1
+      },
+      {
+        "id": "clm-we-dream-benchmark",
+        "revision": 1
+      },
+      {
+        "id": "clm-we-dream-routing",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-we-dream",
+        "revision": 1
+      },
+      {
+        "id": "ent-unitree",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-07:we-dream",
+    "id": "evt-we-dream",
+    "occurred_on": null,
+    "published_on": "2026-12-07",
+    "revision": 1,
+    "status": "verified",
+    "title": "WE-Dream：人の経験から全身行動を学ぶ世界行動モデル"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-weride-q3-2026-revenue",
         "revision": 1
       },

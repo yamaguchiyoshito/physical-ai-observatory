@@ -1,0 +1,23 @@
+{
+  "claim_kind": "deployment",
+  "classification": "public",
+  "conditions": "企業報告。対象範囲と稼働の定義は未確認。後日政府資料と単純統合しない。",
+  "evidence": [
+    {
+      "locator": "Expanding AGIBOT's Presence",
+      "source": {
+        "id": "src-agibot-macao-hengqin",
+        "revision": 1
+      },
+      "support": "約500台という企業報告。"
+    }
+  ],
+  "id": "clm-agibot-hengqin-company-fleet",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "AGIBOTは12月4日付発表で横琴のChimelong Spaceship Parkについて約500台が稼働中と記載した。",
+  "status": "verified",
+  "title": "企業による施設稼働台数の説明",
+  "type": "claim"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "研究方法。Unitree G1で評価。任意の機体に対する一般性は未確認。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-physics-aware-retargeting-paper",
+        "revision": 1
+      },
+      "support": "参照動作と学習モデルを実機条件に対応。"
+    }
+  ],
+  "id": "clm-physics-aware-retargeting-method",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者は関節摩擦・自己衝突を含む対象ロボットモデルで参照動作を変換し、同じ物理効果を含むモデルでInstantTrackを用いて方策を学習する方式を報告した。",
+  "status": "verified",
+  "title": "実機に対応した参照動作と学習環境",
+  "type": "claim"
+}

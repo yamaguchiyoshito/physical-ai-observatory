@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "著者によるモデル構成の説明。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-neso-project",
+        "revision": 1
+      },
+      "support": "4B/27Bの閉ループ操作モデル、入力条件と出力指令。"
+    }
+  ],
+  "id": "clm-neso-model",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Nesoの4Bと27Bは指示・視覚観測・ロボット状態からエンドエフェクタ指令を生成する。",
+  "status": "verified",
+  "title": "閉ループ操作を行うロボット使用エージェント",
+  "type": "claim"
+}

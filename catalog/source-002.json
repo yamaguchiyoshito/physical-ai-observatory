@@ -1,5 +1,68 @@
 [
   {
+    "id": "src-jpower-hitachi-macnica-physical-ai",
+    "published_on": "2026-11-19",
+    "publisher": "日立製作所（Jパワー・マクニカとの共同発表）",
+    "revision": 1,
+    "status": "verified",
+    "title": "重要社会インフラ分野のフィジカルAI開発基盤に関する共同検討",
+    "url": "https://www.hitachi.com/ja-jp/press/articles/2026/11/1119/"
+  },
+  {
+    "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+    "published_on": "2026-11-27",
+    "publisher": "韓国産業通商部 国家技術標準院（KATS）",
+    "revision": 1,
+    "status": "verified",
+    "title": "AI 로봇이 배우는 동작 데이터, 국가표준(KS)으로 체계화 추진",
+    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172462/view?mno=&pageIndex=1"
+  },
+  {
+    "id": "src-kawasaki-beckhoff-mou",
+    "published_on": "2026-11-26",
+    "publisher": "Beckhoff Automation",
+    "revision": 1,
+    "status": "verified",
+    "title": "Open control technologies for next-generation robot systems",
+    "url": "https://www.beckhoff.com/cs-cz/company/news/open-control-technologies-for-next-generation-robot-systems.html"
+  },
+  {
+    "id": "src-kawasaki-home-leo-pilot",
+    "published_on": "2026-12-07",
+    "publisher": "川崎重工業",
+    "revision": 1,
+    "status": "verified",
+    "title": "ヘルスケア分野向けソーシャルロボット「Home LEO」が介護施設で実証開始",
+    "url": "https://www.khi.co.jp/pressrelease/detail/20261207_1.html"
+  },
+  {
+    "id": "src-kimi-agent-swarm-help",
+    "published_on": null,
+    "publisher": "Moonshot AI",
+    "revision": 1,
+    "status": "verified",
+    "title": "Kimi Agent Swarm Multi-Agent Collaboration Mode",
+    "url": "https://www.kimi.com/en/help/agent/agent-swarm"
+  },
+  {
+    "id": "src-kimi-k25-tech",
+    "published_on": null,
+    "publisher": "Moonshot AI",
+    "revision": 1,
+    "status": "verified",
+    "title": "Kimi K2.5: Visual Agentic Intelligence",
+    "url": "https://www.kimi.com/en/blog/kimi-k2-5"
+  },
+  {
+    "id": "src-lerobot-v070",
+    "published_on": "2026-11-05",
+    "publisher": "LeRobot",
+    "revision": 1,
+    "status": "verified",
+    "title": "LeRobot v0.7.0: From Terabytes to Prompting Robots",
+    "url": "https://huggingface.co/blog/lerobot/lerobot-release-v070"
+  },
+  {
     "id": "src-memories-replay",
     "published_on": "2026-12-08",
     "publisher": "Memories.ai",
@@ -79,6 +142,24 @@
     "status": "verified",
     "title": "国産マルチモーダル基盤モデル事業の採択",
     "url": "https://www.meti.go.jp/press/2026/06/20260630005/20260630005.html"
+  },
+  {
+    "id": "src-neso-code",
+    "published_on": null,
+    "publisher": "MolinX Team",
+    "revision": 1,
+    "status": "verified",
+    "title": "Neso official repository",
+    "url": "https://github.com/molinx-ai/Neso"
+  },
+  {
+    "id": "src-neso-project",
+    "published_on": "2026-12-01",
+    "publisher": "MolinX Team",
+    "revision": 1,
+    "status": "verified",
+    "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+    "url": "https://molinx.com/research/neso/index.html"
   },
   {
     "id": "src-neura-tum-robogym",
@@ -232,6 +313,15 @@
     "status": "verified",
     "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
     "url": "https://arxiv.org/abs/2611.18562"
+  },
+  {
+    "id": "src-physics-aware-retargeting-paper",
+    "published_on": "2026-12-06",
+    "publisher": "Huy Quang Dao and Le Chuong Nguyen",
+    "revision": 1,
+    "status": "verified",
+    "title": "Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot",
+    "url": "https://arxiv.org/abs/2612.09601"
   },
   {
     "id": "src-pi-07",
@@ -432,6 +522,15 @@
     "url": "https://www.sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138"
   },
   {
+    "id": "src-serve-shared-space-model",
+    "published_on": "2026-12-02",
+    "publisher": "Serve Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Serve Shared-Space Foundation Model announcement",
+    "url": "https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/index.html"
+  },
+  {
     "id": "src-serve-tmobile-partnership",
     "published_on": "2026-12-11",
     "publisher": "Serve Robotics",
@@ -439,104 +538,5 @@
     "status": "verified",
     "title": "Serve Robotics and T-Mobile Announce Strategic Partnership to Advance Physical AI with 5G-Advanced Connectivity",
     "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-and-t-mobile-announce-strategic-partnership"
-  },
-  {
-    "id": "src-skild-series-c-20260114",
-    "published_on": "2026-01-14",
-    "publisher": "Skild AI",
-    "revision": 1,
-    "status": "verified",
-    "title": "Announcing Series C",
-    "url": "https://skild.ai/blogs/series-c"
-  },
-  {
-    "id": "src-sompo-ntt-care-20261112",
-    "published_on": "2026-11-12",
-    "publisher": "SOMPOホールディングス・NTT",
-    "revision": 1,
-    "status": "verified",
-    "title": "SOMPOホールディングスとNTTがパートナーシップ協定を締結",
-    "url": "https://group.ntt/jp/newsrelease/2026/11/12/261112b.html"
-  },
-  {
-    "id": "src-tges-macnica-inspection",
-    "published_on": "2026-11-05",
-    "publisher": "東京ガスエンジニアリングソリューションズ・マクニカ",
-    "revision": 1,
-    "status": "verified",
-    "title": "マクニカとTGES、フィジカルAIによるプラント・ユーティリティ設備の自律点検の実現に向けた共同実証を開始",
-    "url": "https://www.tokyo-gas.co.jp/news/press/20261105-05.html"
-  },
-  {
-    "id": "src-tutor-ti01",
-    "published_on": "2026-11-09",
-    "publisher": "Tutor Intelligence",
-    "revision": 1,
-    "status": "verified",
-    "title": "TI-0.1 Technical Report",
-    "url": "https://research.tutorintelligence.com/ti0-1"
-  },
-  {
-    "id": "src-ugo-mini-g2-canon-ems",
-    "published_on": "2026-11-02",
-    "publisher": "ugo",
-    "revision": 1,
-    "status": "verified",
-    "title": "キヤノン電子にAIロボット「ugo mini G2」の生産を委託",
-    "url": "https://ugo.plus/information/2026/11/02/canonems/"
-  },
-  {
-    "id": "src-ugo-nova-ntt-west",
-    "published_on": "2026-11-16",
-    "publisher": "ugo",
-    "revision": 1,
-    "status": "verified",
-    "title": "NTT西日本にugo Novaを導入、NTT R&D FORUM 2026で公開",
-    "url": "https://ugo.plus/information/2026/11/16/nttwest_nova/"
-  },
-  {
-    "id": "src-ugo-physical-ai-fabric",
-    "published_on": "2026-09-16",
-    "publisher": "ugo",
-    "revision": 1,
-    "status": "verified",
-    "title": "ugo Physical AI Fabricの発表",
-    "url": "https://ugo.plus/information/2026/09/16/ugo-physical-ai-fabric/"
-  },
-  {
-    "id": "src-vstone-airzero-release",
-    "published_on": "2026-11-30",
-    "publisher": "ヴイストン",
-    "revision": 1,
-    "status": "verified",
-    "title": "ヴイストン製品新着情報：AirZero販売開始",
-    "url": "https://www.vstone.co.jp/"
-  },
-  {
-    "id": "src-wall-oss-10-announcement",
-    "published_on": "2026-11-23",
-    "publisher": "X Square Robot",
-    "revision": 1,
-    "status": "verified",
-    "title": "X Square Robot introduces WALL-OSS-1.0",
-    "url": "https://www.globenewswire.com/fr/news-release/2026/11/23/3408046/0/en/x-square-robot-introduces-wall-oss-1-0-understand-more-act-better-a-native-foundation-model-for-the-physical-world.html"
-  },
-  {
-    "id": "src-weride-q3-2026",
-    "published_on": "2026-11-20",
-    "publisher": "WeRide Inc.",
-    "revision": 1,
-    "status": "verified",
-    "title": "WeRide Inc. Announces Unaudited Financial Results for the Third Quarter of 2026",
-    "url": "https://www.sec.gov/Archives/edgar/data/1867729/000110465926130438/tm2630019d1_ex99-1.htm"
-  },
-  {
-    "id": "src-weride-wrd3-competition",
-    "published_on": "2026-11-22",
-    "publisher": "WeRide Inc.",
-    "revision": 1,
-    "status": "verified",
-    "title": "WRD 3.0 Secures Ninth Championship Title, Making WeRide the China Urban Intelligent Driving Competition's Only Nine-Time Champion",
-    "url": "https://ir.weride.ai/news-releases/news-release-details/wrd-30-secures-ninth-championship-title-making-weride-china"
   }
 ]

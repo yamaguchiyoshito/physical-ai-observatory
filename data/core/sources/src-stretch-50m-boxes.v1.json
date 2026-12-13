@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-stretch-50m-boxes",
+  "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。",
+  "published_on": "2026-12-02",
+  "publisher": "Boston Dynamics",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Stretch commercial unloading milestone",
+  "type": "source",
+  "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/"
+}

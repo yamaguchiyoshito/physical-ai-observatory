@@ -1,0 +1,32 @@
+{
+  "caption": "同一研究内の参照動作の比較。実機安全性の測定ではない。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "理想化モデル",
+      "value": 26.9
+    },
+    {
+      "label": "物理考慮型",
+      "value": 0.5
+    }
+  ],
+  "evaluation_conditions": "著者の対象ロボットモデルによる参照動作の自己貫通フレーム割合。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-20261206-retargeting-collision",
+  "message": "物理考慮型参照動作で自己貫通フレームが減少した。",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "refs": [
+    {
+      "id": "clm-physics-aware-retargeting-collision",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "参照フレームの自己貫通率",
+  "type": "figure",
+  "unit": "%"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "参照動作フレーム内の著者比較。実機の事故率ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-physics-aware-retargeting-paper",
+        "revision": 1
+      },
+      "support": "自己貫通フレーム率の比較。"
+    }
+  ],
+  "id": "clm-physics-aware-retargeting-collision",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "同研究で物理考慮型変換により自己貫通する参照フレームの割合が26.9%から0.5%に減ったと報告された。",
+  "status": "verified",
+  "title": "参照動作の自己貫通率",
+  "type": "claim"
+}

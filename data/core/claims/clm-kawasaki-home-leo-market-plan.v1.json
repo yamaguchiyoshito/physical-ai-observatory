@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "会社の目標であり、発売日・確定販売・導入契約ではない。",
+  "evidence": [
+    {
+      "locator": "製品説明",
+      "source": {
+        "id": "src-kawasaki-home-leo-pilot",
+        "revision": 1
+      },
+      "support": "市場投入目標年度。"
+    }
+  ],
+  "id": "clm-kawasaki-home-leo-market-plan",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "川崎重工は実証・改良を重ね、2028年度のHome LEO市場投入を目指すと説明した。",
+  "status": "verified",
+  "title": "市場投入の目標",
+  "type": "claim"
+}

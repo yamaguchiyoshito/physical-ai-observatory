@@ -1,0 +1,36 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-cognex-realsense-closing",
+      "revision": 1
+    },
+    {
+      "id": "clm-cognex-realsense-scope",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-cognex",
+      "revision": 1
+    },
+    {
+      "id": "ent-realsense",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-12-01:cognex-realsense-acquisition",
+  "event_kind": "acquisition",
+  "id": "evt-cognex-realsense-acquisition",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-12-01",
+  "published_on": "2026-12-02",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "12月1日の取得完了を12月2日付の法定開示で確認。産業用画像処理からロボット知覚への拡張を図る。",
+  "title": "CognexによるRealSense買収完了",
+  "type": "event"
+}

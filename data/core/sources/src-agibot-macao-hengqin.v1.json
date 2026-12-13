@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-agibot-macao-hengqin",
+  "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。",
+  "published_on": "2026-12-04",
+  "publisher": "AGIBOT",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "AGIBOT Signs Agreements with Macao and Hengqin Authorities",
+  "type": "source",
+  "url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43"
+}

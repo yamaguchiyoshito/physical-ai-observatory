@@ -1,0 +1,89 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261201-brief",
+  "manifest_id": "run-6300ef73453fb0a34653",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-01",
+    "start": "2026-12-01"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-neso-libero",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-openarm",
+              "revision": 1
+            },
+            {
+              "id": "clm-amazon-discovery-labs-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-terrafirma-series-b",
+              "revision": 1
+            },
+            {
+              "id": "clm-cognex-realsense-closing",
+              "revision": 1
+            }
+          ],
+          "text": "Nesoは実演なしのシミュレーション強化学習でLIBERO-Spatial成功率70.6%を報告したが、実機の未知4課題では12/40試行成功。Amazonは最大1億ドルのロボット材料研究、TerraFirmaは2.9億ドルの調達、Cognexは約5億ドルのRealSense買収完了を公表した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261201-experience-economics",
+              "revision": 1
+            }
+          ],
+          "text": "経験を生む設備、仮想学習、現場介入、知覚装置は別々の投資対象になっている。研究精度と実運用効果を分けて評価する。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-neso-openarm",
+              "revision": 1
+            },
+            {
+              "id": "clm-amazon-discovery-labs-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-terrafirma-mixed-autonomy",
+              "revision": 1
+            }
+          ],
+          "text": "実機の成功率と復旧率、実験コスト、遠隔介入時間を追跡する。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-01｜60秒 Brief：経験の生産と実世界の評価",
+  "type": "product"
+}

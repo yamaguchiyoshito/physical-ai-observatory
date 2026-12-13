@@ -1,0 +1,23 @@
+{
+  "claim_kind": "other",
+  "classification": "public",
+  "conditions": "市場調査機関による出荷推計。設置・稼働・売上・安全性とは別。",
+  "evidence": [
+    {
+      "locator": "key findings",
+      "source": {
+        "id": "src-counterpoint-humanoid-q3-2026",
+        "revision": 1
+      },
+      "support": "Q3及び年初来累計。"
+    }
+  ],
+  "id": "clm-counterpoint-humanoid-q3-shipments",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Counterpointは2026年Q3の世界ヒューマノイド出荷が1.6万台超、Q1〜Q3累計が3.8万台超と推計した。",
+  "status": "verified",
+  "title": "ヒューマノイド出荷の推計",
+  "type": "claim"
+}

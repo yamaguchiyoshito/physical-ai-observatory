@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "企業内部の四半期別コホート比較。技能構成や難易度が同一とは限らない。",
+  "evidence": [
+    {
+      "locator": "Less engineering in every skill / Figure 7",
+      "source": {
+        "id": "src-flexion-fuse",
+        "revision": 1
+      },
+      "support": "介入3回以内の割合。"
+    }
+  ],
+  "id": "clm-flexion-fuse-intervention",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Flexionは3回以内の技術者介入で学習目標に達した技能の割合がQ1開始分6%、Q4開始分38%と報告した。",
+  "status": "verified",
+  "title": "少数介入で獲得できた技能",
+  "type": "claim"
+}

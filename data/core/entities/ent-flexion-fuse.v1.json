@@ -1,0 +1,33 @@
+{
+  "aliases": [],
+  "canonical_name": "FUSE",
+  "categories": [
+    "reinforcement-learning",
+    "simulation"
+  ],
+  "classification": "public",
+  "definition": "Flexion Unified Skill Engine。仮想経験から技能を生産する統合事後学習工程。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "The Unified Skill Engine",
+      "source": {
+        "id": "src-flexion-fuse",
+        "revision": 1
+      },
+      "support": "正式名称と工程。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-flexion-fuse",
+  "identity_uris": [
+    "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning"
+  ],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "FUSE",
+  "type": "entity"
+}

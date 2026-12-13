@@ -18,6 +18,15 @@
     "url": "https://www.agibot.com/news/newsroom/post-130"
   },
   {
+    "id": "src-agibot-macao-hengqin",
+    "published_on": "2026-12-04",
+    "publisher": "AGIBOT",
+    "revision": 1,
+    "status": "verified",
+    "title": "AGIBOT Signs Agreements with Macao and Hengqin Authorities",
+    "url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43"
+  },
+  {
     "id": "src-agile-robots-series-f",
     "published_on": null,
     "publisher": "Agile Robots",
@@ -153,6 +162,24 @@
     "url": "https://www.anthropic.com/news/claude-opus-4-6"
   },
   {
+    "id": "src-cognex-realsense-8k",
+    "published_on": "2026-12-02",
+    "publisher": "Cognex Corporation",
+    "revision": 1,
+    "status": "verified",
+    "title": "Cognex Corporation Form 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/cgnx-20261201.htm"
+  },
+  {
+    "id": "src-cognex-realsense-ex99",
+    "published_on": "2026-12-02",
+    "publisher": "Cognex Corporation",
+    "revision": 1,
+    "status": "verified",
+    "title": "Cognex Completes Acquisition of RealSense",
+    "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm"
+  },
+  {
     "id": "src-cosmos-3-launch",
     "published_on": "2026-06-02",
     "publisher": "NVIDIA",
@@ -160,6 +187,15 @@
     "status": "verified",
     "title": "Cosmos 3の正式発表",
     "url": "https://blogs.nvidia.co.jp/blog/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai/"
+  },
+  {
+    "id": "src-counterpoint-humanoid-q3-2026",
+    "published_on": "2026-12-03",
+    "publisher": "Counterpoint Research",
+    "revision": 1,
+    "status": "verified",
+    "title": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026",
+    "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service?cat=top-stories"
   },
   {
     "id": "src-deconav-act-paper",
@@ -223,6 +259,15 @@
     "status": "verified",
     "title": "Helix 2.5: Zero-Shot 30-Home Generalization",
     "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization"
+  },
+  {
+    "id": "src-flexion-fuse",
+    "published_on": "2026-12-03",
+    "publisher": "Flexion",
+    "revision": 1,
+    "status": "verified",
+    "title": "FUSE: A New Post-Training Paradigm for Robot Learning",
+    "url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning"
   },
   {
     "id": "src-fluent-paper",
@@ -396,6 +441,15 @@
     "url": "https://investors.gxo.com/news-releases/news-release-details/gxo-and-apptronik-expand-partnership-scale-humanoid-deployment"
   },
   {
+    "id": "src-hengqin-agibot-cooperation",
+    "published_on": "2026-12-10",
+    "publisher": "Hengqin government",
+    "revision": 1,
+    "status": "verified",
+    "title": "Hengqin and Macao sign cooperation agreements with embodied AI leader AGIBOT",
+    "url": "https://www.hengqin.gov.cn/macao_en/xwbb/content/post_3966133.html"
+  },
+  {
     "id": "src-hololab-robot-simulation-kit",
     "published_on": "2026-11-26",
     "publisher": "ホロラボ",
@@ -484,59 +538,5 @@
     "status": "verified",
     "title": "J-HRTI関東データファクトリーの稼働開始",
     "url": "https://j-hrti.com/pr-20260826-df/"
-  },
-  {
-    "id": "src-jpower-hitachi-macnica-physical-ai",
-    "published_on": "2026-11-19",
-    "publisher": "日立製作所（Jパワー・マクニカとの共同発表）",
-    "revision": 1,
-    "status": "verified",
-    "title": "重要社会インフラ分野のフィジカルAI開発基盤に関する共同検討",
-    "url": "https://www.hitachi.com/ja-jp/press/articles/2026/11/1119/"
-  },
-  {
-    "id": "src-kats-robot-manipulation-dataset-ks-proposal",
-    "published_on": "2026-11-27",
-    "publisher": "韓国産業通商部 国家技術標準院（KATS）",
-    "revision": 1,
-    "status": "verified",
-    "title": "AI 로봇이 배우는 동작 데이터, 국가표준(KS)으로 체계화 추진",
-    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172462/view?mno=&pageIndex=1"
-  },
-  {
-    "id": "src-kawasaki-beckhoff-mou",
-    "published_on": "2026-11-26",
-    "publisher": "Beckhoff Automation",
-    "revision": 1,
-    "status": "verified",
-    "title": "Open control technologies for next-generation robot systems",
-    "url": "https://www.beckhoff.com/cs-cz/company/news/open-control-technologies-for-next-generation-robot-systems.html"
-  },
-  {
-    "id": "src-kimi-agent-swarm-help",
-    "published_on": null,
-    "publisher": "Moonshot AI",
-    "revision": 1,
-    "status": "verified",
-    "title": "Kimi Agent Swarm Multi-Agent Collaboration Mode",
-    "url": "https://www.kimi.com/en/help/agent/agent-swarm"
-  },
-  {
-    "id": "src-kimi-k25-tech",
-    "published_on": null,
-    "publisher": "Moonshot AI",
-    "revision": 1,
-    "status": "verified",
-    "title": "Kimi K2.5: Visual Agentic Intelligence",
-    "url": "https://www.kimi.com/en/blog/kimi-k2-5"
-  },
-  {
-    "id": "src-lerobot-v070",
-    "published_on": "2026-11-05",
-    "publisher": "LeRobot",
-    "revision": 1,
-    "status": "verified",
-    "title": "LeRobot v0.7.0: From Terabytes to Prompting Robots",
-    "url": "https://huggingface.co/blog/lerobot/lerobot-release-v070"
   }
 ]

@@ -1,0 +1,85 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261207-brief",
+  "manifest_id": "run-9aac4d0f167cd6f6adde",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-07",
+    "start": "2026-12-07"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-amd-robotec-acquisition-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-pretraining",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-benchmark",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-pilot-period",
+              "revision": 1
+            }
+          ],
+          "text": "AMDはRobotec.ai買収を公表。WE-Dreamは人の一人称動画による16B世界行動モデルを9家庭タスクで評価。川崎重工はHome LEOの介護施設実証を開始した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261207-validation-layers",
+              "revision": 1
+            }
+          ],
+          "text": "世界モデルの研究性能、物理試験の再現性、人の仕事の負担削減を別の検証層として扱う。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-we-dream-routing",
+              "revision": 1
+            },
+            {
+              "id": "clm-amd-robotec-acquisition-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-pilot-scope",
+              "revision": 1
+            }
+          ],
+          "text": "モデルの実機条件、試験環境の遅延・外乱、介護実証の職員工数と安全指標を確認する。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-07｜60秒 Brief：モデル・試験環境・介護現場",
+  "type": "product"
+}

@@ -1,6 +1,30 @@
 [
   {
     "aliases": [
+      "分散AI計算"
+    ],
+    "canonical_name": "Distributed AI compute",
+    "entity_type": "concept",
+    "id": "ent-distributed-ai-compute",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Distributed AI compute"
+  },
+  {
+    "aliases": [
+      "AIロボット・フィジカルAIを見据えたマルチモーダル基盤モデル開発事業"
+    ],
+    "canonical_name": "国産マルチモーダル基盤モデル開発事業",
+    "entity_type": "product",
+    "id": "ent-domestic-multimodal-program",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル開発事業"
+  },
+  {
+    "aliases": [
       "一人称視点映像"
     ],
     "canonical_name": "Egocentric human video",
@@ -140,6 +164,28 @@
     "revision": 1,
     "status": "verified",
     "title": "Fleet management"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Flexion",
+    "entity_type": "organization",
+    "id": "ent-flexion",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Flexion"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "FUSE",
+    "entity_type": "technology",
+    "id": "ent-flexion-fuse",
+    "identity_uris": [
+      "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning"
+    ],
+    "revision": 1,
+    "status": "verified",
+    "title": "FUSE"
   },
   {
     "aliases": [],
@@ -546,6 +592,16 @@
     "title": "HoloLab"
   },
   {
+    "aliases": [],
+    "canonical_name": "Home LEO",
+    "entity_type": "product",
+    "id": "ent-home-leo",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Home LEO"
+  },
+  {
     "aliases": [
       "Honda"
     ],
@@ -576,55 +632,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Hugging Face"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Human-1M",
-    "entity_type": "dataset",
-    "id": "ent-human-1m",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Human-1M"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Hyundai Motor Group",
-    "entity_type": "organization",
-    "id": "ent-hyundai-motor-group",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Hyundai Motor Group"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Thai Nguyen University of Information and Communication Technology",
-    "entity_type": "organization",
-    "id": "ent-ictu-thai-nguyen",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Thai Nguyen University of Information and Communication Technology"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "ID Logistics",
-    "entity_type": "organization",
-    "id": "ent-id-logistics",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "ID Logistics"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "INSOL-HIGH",
-    "entity_type": "organization",
-    "id": "ent-insol-high",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "INSOL-HIGH"
   }
 ]

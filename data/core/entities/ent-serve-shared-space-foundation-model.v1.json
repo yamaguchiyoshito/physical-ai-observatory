@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Serve Shared-Space Foundation Model",
+  "categories": [
+    "navigation",
+    "physical-ai"
+  ],
+  "classification": "public",
+  "definition": "歩行者と共有する空間の移動を対象とするServe Roboticsのモデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "model introduction",
+      "source": {
+        "id": "src-serve-shared-space-model",
+        "revision": 1
+      },
+      "support": "名称と用途。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-serve-shared-space-foundation-model",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Serve Shared-Space Foundation Model",
+  "type": "entity"
+}

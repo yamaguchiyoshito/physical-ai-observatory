@@ -1,0 +1,36 @@
+{
+  "caption": "MolinXの著者報告。4Bと27Bの学習工程は異なる。実機試験はこのグラフに含めない。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "27B 学習前",
+      "value": 0.2
+    },
+    {
+      "label": "27B 学習後",
+      "value": 70.6
+    },
+    {
+      "label": "4B 学習後",
+      "value": 71.6
+    }
+  ],
+  "evaluation_conditions": "LIBERO-Spatial、著者プロジェクトのExperimental Results。モデル規模と学習段階を区別。独立再現ではない。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-20261201-neso-libero",
+  "message": "27Bの事後学習前後の変化と、学習済み4Bの成功率を同じ評価名で示す。",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "refs": [
+    {
+      "id": "clm-neso-libero",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "NesoのLIBERO-Spatial評価",
+  "type": "figure",
+  "unit": "%"
+}

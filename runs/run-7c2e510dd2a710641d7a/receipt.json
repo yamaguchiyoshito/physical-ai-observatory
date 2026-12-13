@@ -1,0 +1,50 @@
+{
+  "accepted_at": "2026-12-13T21:32:11.365338+09:00",
+  "added": [
+    {
+      "id": "src-physics-aware-retargeting-paper",
+      "revision": 1
+    },
+    {
+      "id": "clm-physics-aware-retargeting-method",
+      "revision": 1
+    },
+    {
+      "id": "clm-physics-aware-retargeting-collision",
+      "revision": 1
+    },
+    {
+      "id": "clm-physics-aware-retargeting-survival",
+      "revision": 1
+    },
+    {
+      "id": "clm-physics-aware-retargeting-real",
+      "revision": 1
+    },
+    {
+      "id": "evt-physics-aware-retargeting",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261206-physical-consistency",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261206-retargeting-collision",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261206-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261206-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "5fe38059ccebb30e5c87e10320e63c690b200ef6858d526c77be586be3560ca7",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-7c2e510dd2a710641d7a",
+  "warnings": []
+}

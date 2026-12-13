@@ -1,0 +1,175 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202612-u1-ood-evaluation",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261202-daily-standard",
+  "manifest_id": "run-62515e69a944e551a873",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-02",
+    "start": "2026-12-02"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-u1-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-xiaomi-robotics-u1-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-xiaomi-robotics-u1-03",
+              "revision": 1
+            }
+          ],
+          "text": "Xiaomi Robotics U1はロボット状態を条件とする複数視点の生成・編集モデルである。対象物と機体を維持しながら背景・照明・妨害物を変えた実演をXR-1の事後学習に利用したところ、研究チームの実機評価では5種類の双腕作業で分布外成功率の平均が11.1%から82.2%へ変化した。各シナリオ・方策3試行であり、普遍的な作業成功率ではない。ScanARの13.1倍という速度は512×512画像生成の比較で、ロボットが13.1倍速く動くという意味ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-stretch-50m-boxes-total",
+              "revision": 1
+            },
+            {
+              "id": "clm-stretch-50m-boxes-weekly",
+              "revision": 1
+            }
+          ],
+          "text": "Boston Dynamicsは商用顧客現場のStretchが累計5,000万箱超を荷下ろしし、発表時点で顧客現場全体の週間処理量は約80万ケースと報告した。倉庫ごとの箱の形状・配置、処理量の分布、使用機体数、稼働時間、障害対応工数はこの集計だけでは求められない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-serve-shared-space-model-method",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-intervention",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-speed",
+              "revision": 1
+            }
+          ],
+          "text": "Serve Roboticsは歩行者が利用する歩道・通路を対象としたShared-Space Foundation Modelを発表した。初期展開の企業報告では人的介入が約3分の1減少し、難しい混雑環境で速度が50%超向上した。事故率、対象距離、比較母集団、計測期間が不明なため、安全性や採算の改善と読み替えない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-u1-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-xiaomi-robotics-u1-02",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261202-generalization-to-operation",
+              "revision": 1
+            }
+          ],
+          "text": "三つの事例はロボットの汎化と価値の異なる段階を測っている。U1の編集は学習データに含まれる観測条件の分布を操作する。背景を変えてもタスクの物理的意味と行動ラベルが変わらないようにできれば、再収集する必要のある経験を減らせる可能性がある。しかし対象の重量、摩擦、接触条件が変わる場合、画像編集だけで対応できるとは限らない。観測の多様化と物理的な行動の多様化を分ける必要がある。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-stretch-50m-boxes-total",
+              "revision": 1
+            },
+            {
+              "id": "clm-stretch-50m-boxes-weekly",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261202-generalization-to-operation",
+              "revision": 1
+            }
+          ],
+          "text": "物流の荷下ろしでは、学習済みの能力を多数の作業単位へ繰り返し適用できるかが問題になる。自動荷下ろしの箱数を業務上の成果に変換するには、投入された人時、機体の稼働時間、故障や例外、箱の損傷、停止からの復旧を分母と一緒に記録する。累計処理量だけで従来の手作業より生産性が高いとは言えない。倉庫の搬送設備と工程の待ち時間も実際の能力を制限する。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-serve-shared-space-model-method",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-intervention",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-speed",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261202-generalization-to-operation",
+              "revision": 1
+            }
+          ],
+          "text": "配送では歩行者との相互作用に応じた経路と速度の選択が必要になる。遠隔支援が減れば監督者が複数台を担当できる可能性がある一方、介入一件が長くなる場合は必要人時が減らない。速度向上も、安全境界や停止の頻度を同一条件で確認して初めて意味を持つ。研究・運用の両面で『成功の回数』だけでなく『失敗から通常状態へ戻るために必要な資源』が重要な設計変数になる。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "12月2日付の既存U1資料と今回の公式発表2件を再照合した。U1は既存正本と図を再利用した。運用指標を開示した企業の自己報告であり、異なる領域を同じ性能尺度で比較できない。全探索枠の消化と独立評価は未実施。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-u1-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-stretch-50m-boxes-weekly",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-intervention",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-speed",
+              "revision": 1
+            }
+          ],
+          "text": "次の検証ではU1の評価をシーン・物体・接触条件別に、Stretchを箱の種類・作業時間・例外別に、Serveを走行距離当たり介入回数・介入時間・安全関連停止・復帰時間別に分解する。分母と比較条件を固定して実機能力と業務成果を接続する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-02｜汎化の研究指標と物流・配送の運用指標を接続する",
+  "type": "product"
+}

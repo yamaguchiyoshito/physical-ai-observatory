@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "事後学習工程の説明。基盤モデルの事前学習まで実演データ不使用とは主張しない。",
+  "evidence": [
+    {
+      "locator": "Abstract / Training dynamics",
+      "source": {
+        "id": "src-neso-project",
+        "revision": 1
+      },
+      "support": "シミュレーションでの学習、段階的課題、進捗信号。"
+    }
+  ],
+  "id": "clm-neso-rl",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Neso-27BはLIBERO-Spatial由来のタスクで専門家実演・外部行動方策なしに強化学習し、段階的カリキュラムと検証可能な進捗を用いる。",
+  "status": "verified",
+  "title": "実演なしのシミュレーション事後学習",
+  "type": "claim"
+}

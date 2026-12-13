@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-cognex-realsense-8k",
+  "notes": "SEC掲載の発行体法定開示。Item 8.01で12月1日の完了、Item 7.01で12月2日の広報を区別。",
+  "published_on": "2026-12-02",
+  "publisher": "Cognex Corporation",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Cognex Corporation Form 8-K",
+  "type": "source",
+  "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/cgnx-20261201.htm"
+}

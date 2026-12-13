@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "同一名称の評価設定での著者報告。モデルサイズが異なる。実機結果と比較しない。",
+  "evidence": [
+    {
+      "locator": "Experimental Results — LIBERO-Spatial",
+      "source": {
+        "id": "src-neso-project",
+        "revision": 1
+      },
+      "support": "0.2%、70.6%、71.6%の各モデル・学習段階。"
+    }
+  ],
+  "id": "clm-neso-libero",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "LIBERO-SpatialでNeso-27Bは事後学習前0.2%、学習後70.6%、学習済みNeso-4Bは71.6%と著者が報告した。",
+  "status": "verified",
+  "title": "LIBERO-Spatial内の成功率",
+  "type": "claim"
+}

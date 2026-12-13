@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "企業計画。法人の稼働開始・契約実績は未確認。",
+  "evidence": [
+    {
+      "locator": "Expanding AGIBOT's Presence",
+      "source": {
+        "id": "src-agibot-macao-hengqin",
+        "revision": 1
+      },
+      "support": "現地運用主体の計画。"
+    }
+  ],
+  "id": "clm-agibot-macao-local-operations",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "AGIBOTはマカオで展開、システム統合、用途開発、保守、アフターサービスを担う現地運用主体を設ける計画を説明した。",
+  "status": "verified",
+  "title": "地域運用主体の設立計画",
+  "type": "claim"
+}

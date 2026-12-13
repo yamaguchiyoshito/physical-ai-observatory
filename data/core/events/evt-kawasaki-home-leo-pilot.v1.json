@@ -1,0 +1,40 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-kawasaki-home-leo-pilot-period",
+      "revision": 1
+    },
+    {
+      "id": "clm-kawasaki-home-leo-pilot-scope",
+      "revision": 1
+    },
+    {
+      "id": "clm-kawasaki-home-leo-market-plan",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-kawasaki-heavy-industries",
+      "revision": 1
+    },
+    {
+      "id": "ent-home-leo",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-12-07:kawasaki-home-leo-pilot",
+  "event_kind": "deployment",
+  "id": "evt-kawasaki-home-leo-pilot",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-12-07",
+  "published_on": "2026-12-07",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "介護施設で機能確認・ニーズ収集の実証を開始すると公表した。",
+  "title": "川崎重工：Home LEO介護施設実証",
+  "type": "event"
+}

@@ -1,0 +1,98 @@
+{
+  "accepted_at": "2026-12-13T21:32:00.840651+09:00",
+  "added": [
+    {
+      "id": "src-flexion-fuse",
+      "revision": 1
+    },
+    {
+      "id": "src-sunday-memo-beta",
+      "revision": 1
+    },
+    {
+      "id": "src-counterpoint-humanoid-q3-2026",
+      "revision": 1
+    },
+    {
+      "id": "clm-flexion-fuse-process",
+      "revision": 1
+    },
+    {
+      "id": "clm-flexion-fuse-experience",
+      "revision": 1
+    },
+    {
+      "id": "clm-flexion-fuse-skills",
+      "revision": 1
+    },
+    {
+      "id": "clm-flexion-fuse-intervention",
+      "revision": 1
+    },
+    {
+      "id": "clm-sunday-memo-beta-scope",
+      "revision": 1
+    },
+    {
+      "id": "clm-counterpoint-humanoid-q3-shipments",
+      "revision": 1
+    },
+    {
+      "id": "clm-counterpoint-humanoid-q3-shares",
+      "revision": 1
+    },
+    {
+      "id": "ent-flexion",
+      "revision": 1
+    },
+    {
+      "id": "ent-flexion-fuse",
+      "revision": 1
+    },
+    {
+      "id": "ent-sunday-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-sunday-memo",
+      "revision": 1
+    },
+    {
+      "id": "ent-counterpoint-research",
+      "revision": 1
+    },
+    {
+      "id": "evt-flexion-fuse",
+      "revision": 1
+    },
+    {
+      "id": "evt-sunday-memo-beta",
+      "revision": 1
+    },
+    {
+      "id": "evt-counterpoint-humanoid-q3-2026",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261203-skill-production",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261203-fuse-skill-breakdown",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261203-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261203-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "7e93980eee2ef834e65d5dc65051a55dccbd5c32d12f67845c32ae68ce3e8c4f",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-ceb74ad874504818ad2c",
+  "warnings": []
+}

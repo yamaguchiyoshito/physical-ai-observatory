@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Cognex Corporation",
+  "categories": [
+    "machine-vision"
+  ],
+  "classification": "public",
+  "definition": "産業用マシンビジョン企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "Form 8-K / registrant",
+      "source": {
+        "id": "src-cognex-realsense-8k",
+        "revision": 1
+      },
+      "support": "法定開示の発行体名。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-cognex",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Cognex Corporation",
+  "type": "entity"
+}

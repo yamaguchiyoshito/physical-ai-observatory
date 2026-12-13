@@ -1,0 +1,32 @@
+{
+  "aliases": [],
+  "canonical_name": "Memo",
+  "categories": [
+    "home-robotics"
+  ],
+  "classification": "public",
+  "definition": "Sunday Roboticsの家庭向けロボット。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "opening",
+      "source": {
+        "id": "src-sunday-memo-beta",
+        "revision": 1
+      },
+      "support": "家庭内ベータの対象。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-sunday-memo",
+  "identity_uris": [
+    "https://www.sunday.ai/blog/beta"
+  ],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Memo",
+  "type": "entity"
+}

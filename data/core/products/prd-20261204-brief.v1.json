@@ -1,0 +1,85 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261204-brief",
+  "manifest_id": "run-67173ff7448b9923d4b2",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-04",
+    "start": "2026-12-04"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-agibot-macao-hengqin-agreements",
+              "revision": 1
+            },
+            {
+              "id": "clm-agibot-macao-local-operations",
+              "revision": 1
+            },
+            {
+              "id": "clm-agibot-hengqin-company-fleet",
+              "revision": 1
+            },
+            {
+              "id": "clm-agibot-hengqin-government-fleet",
+              "revision": 1
+            }
+          ],
+          "text": "AGIBOTはマカオ・横琴と協力文書を締結し、地域の統合・保守主体を設ける計画を発表。施設稼働台数は企業の約500台と後日政府資料の300台超を区別する。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261204-regional-deployment",
+              "revision": 1
+            }
+          ],
+          "text": "供給から継続稼働へ移るには地域の導入・保守能力が必要となる。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-agibot-macao-local-operations",
+              "revision": 1
+            },
+            {
+              "id": "clm-agibot-hengqin-company-fleet",
+              "revision": 1
+            },
+            {
+              "id": "clm-agibot-hengqin-government-fleet",
+              "revision": 1
+            }
+          ],
+          "text": "運用責任、台数の定義、実働時間を確認する。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-04｜60秒 Brief：地域の運用基盤",
+  "type": "product"
+}

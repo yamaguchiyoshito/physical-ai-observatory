@@ -1,0 +1,33 @@
+{
+  "aliases": [],
+  "canonical_name": "WE-Dream",
+  "categories": [
+    "world-action-model",
+    "humanoid"
+  ],
+  "classification": "public",
+  "definition": "人の一人称動画から潜在行動を学習する16Bヒューマノイド世界行動モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-we-dream-paper",
+        "revision": 1
+      },
+      "support": "名称とモデル概要。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-we-dream",
+  "identity_uris": [
+    "https://arxiv.org/abs/2612.10741"
+  ],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "WE-Dream",
+  "type": "entity"
+}

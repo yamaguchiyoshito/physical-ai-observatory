@@ -1,10 +1,220 @@
 [
   {
     "claim_kind": "announcement",
+    "id": "clm-renesas-rzt2n-integration",
+    "revision": 1,
+    "status": "verified",
+    "title": "モータ制御とアプリケーション処理の統合"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rhoda-mobile-dva-policy",
+    "revision": 1,
+    "status": "verified",
+    "title": "移動と操作の統合方策"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ricoh-latent-action-model-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "リコー：潜在行動表現による機体非依存学習：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ricoh-latent-action-model-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "リコー：潜在行動表現による機体非依存学習：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rldx-1-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1：巧緻性を中心とする身体知能：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rldx-1-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1：巧緻性を中心とする身体知能：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rlwrld-dexbench-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "巧緻操作の評価範囲"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rlwrld-gtc-taipei-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1のGTC Taipei展示：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rlwrld-gtc-taipei-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1のGTC Taipei展示：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-robocap-10k-distribution",
+    "revision": 1,
+    "status": "verified",
+    "title": "配布形式と取得条件"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-robocap-10k-limitations",
+    "revision": 1,
+    "status": "verified",
+    "title": "データの選別と制約"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-robocap-10k-metric",
+    "revision": 1,
+    "status": "verified",
+    "title": "カメラ・IMUと3Dラベル"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-robocap-10k-scale",
+    "revision": 1,
+    "status": "verified",
+    "title": "職業作業の一人称データ規模"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-robodojo-agent-rules-20261114",
+    "revision": 1,
+    "status": "verified",
+    "title": "エージェント評価条件の明文化"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-robodojo-agent-track-separate-mixed",
+    "revision": 1,
+    "status": "verified",
+    "title": "規則準拠結果と移行期結果の表示区分"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-robodojo-agent-track-update-20261128",
+    "revision": 1,
+    "status": "verified",
+    "title": "移行期の提出結果を区別して掲載"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-robotera-china-post-fleet",
+    "revision": 1,
+    "status": "verified",
+    "title": "郵便拠点での試験配置"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-robotera-china-post-throughput",
+    "revision": 1,
+    "status": "verified",
+    "title": "特定試験時間の処理能力"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-robouniverse-10k-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "物理環境の生成と検証"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-robouniverse-10k-sft",
+    "revision": 1,
+    "status": "verified",
+    "title": "事後学習による評価改善"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ropedia-xperience2-dataset",
+    "revision": 1,
+    "status": "verified",
+    "title": "環境と人の作業の共同取得"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ropedia-xperience2-reuse",
+    "revision": 1,
+    "status": "verified",
+    "title": "取得データの再利用"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rynnbrain-10-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.0のコード・モデル公開：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rynnbrain-10-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.0のコード・モデル公開：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rynnbrain-11-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rynnbrain-11-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-sensenova-roborsi-real",
+    "revision": 1,
+    "status": "verified",
+    "title": "シミュレーション学習から実機への転移"
+  },
+  {
+    "claim_kind": "announcement",
     "id": "clm-sensenova-roborsi-routing",
     "revision": 1,
     "status": "verified",
     "title": "VLAとコード制御の選択"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-serve-shared-space-model-intervention",
+    "revision": 1,
+    "status": "verified",
+    "title": "人的介入の変化"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-serve-shared-space-model-method",
+    "revision": 1,
+    "status": "verified",
+    "title": "共有空間での行動モデル"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-serve-shared-space-model-speed",
+    "revision": 1,
+    "status": "verified",
+    "title": "混雑環境での移動速度"
   },
   {
     "claim_kind": "announcement",
@@ -70,11 +280,53 @@
     "title": "間接業務を起点とする検討"
   },
   {
+    "claim_kind": "commercial-result",
+    "id": "clm-stretch-50m-boxes-total",
+    "revision": 1,
+    "status": "verified",
+    "title": "商用現場の累計荷下ろし実績"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-stretch-50m-boxes-weekly",
+    "revision": 1,
+    "status": "verified",
+    "title": "商用現場の週間処理量"
+  },
+  {
     "claim_kind": "announcement",
     "id": "clm-stretch-gen2-uptime",
     "revision": 1,
     "status": "verified",
     "title": "運用データを利用した機体改良"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-sunday-memo-beta-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "家庭内ベータの範囲"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-terrafirma-fleet",
+    "revision": 1,
+    "status": "verified",
+    "title": "導入実績の投資家報告"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-terrafirma-mixed-autonomy",
+    "revision": 1,
+    "status": "verified",
+    "title": "建設現場の混合自律運用"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-terrafirma-series-b",
+    "revision": 1,
+    "status": "verified",
+    "title": "Series B資金調達"
   },
   {
     "claim_kind": "announcement",
@@ -166,145 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "視覚・言語・行動の統一事前学習"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-wall-oss-10-zero-shot",
-    "revision": 1,
-    "status": "verified",
-    "title": "実機タスクのゼロショット評価"
-  },
-  {
-    "claim_kind": "commercial-result",
-    "id": "clm-weride-q3-2026-revenue",
-    "revision": 1,
-    "status": "verified",
-    "title": "未監査四半期売上と粗利率"
-  },
-  {
-    "claim_kind": "commercial-result",
-    "id": "clm-weride-q3-2026-robotaxi",
-    "revision": 1,
-    "status": "verified",
-    "title": "RobotaxiとAI Infrastructureの収益"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-weride-wrd3-adas",
-    "revision": 1,
-    "status": "verified",
-    "title": "量産車の運転支援システム"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-weride-wrd3-competition-win",
-    "revision": 1,
-    "status": "verified",
-    "title": "競技結果の公表"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-0-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-0の発表：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-0-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-0の発表：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-xiaomi-robotics-0-posttrain-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-0-posttrain-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-1-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-1-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-1-03",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張3"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-1-04",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張4"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-u1-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-u1-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-u1-03",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張3"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-xnova-genbaken-demo",
-    "revision": 1,
-    "status": "verified",
-    "title": "現場向け巡回と施工ロボット"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-xnova-genbaken-provision",
-    "revision": 1,
-    "status": "verified",
-    "title": "建設向け提供計画"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-xpeng-iron-rollout",
-    "revision": 1,
-    "status": "verified",
-    "title": "IRONとRobotaxiの計画"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-xpeng-turing-architecture",
-    "revision": 1,
-    "status": "verified",
-    "title": "車両・ロボットの統合アーキテクチャ"
   }
 ]

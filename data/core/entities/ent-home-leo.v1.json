@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Home LEO",
+  "categories": [
+    "healthcare",
+    "service-robotics"
+  ],
+  "classification": "public",
+  "definition": "川崎重工の高齢者生活支援用ソーシャルロボット。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "製品説明",
+      "source": {
+        "id": "src-kawasaki-home-leo-pilot",
+        "revision": 1
+      },
+      "support": "名称・用途。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-home-leo",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Home LEO",
+  "type": "entity"
+}

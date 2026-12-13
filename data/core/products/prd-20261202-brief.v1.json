@@ -1,0 +1,81 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261202-brief",
+  "manifest_id": "run-62515e69a944e551a873",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-02",
+    "start": "2026-12-02"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-u1-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-stretch-50m-boxes-total",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-intervention",
+              "revision": 1
+            }
+          ],
+          "text": "U1は5双腕作業の分布外評価で11.1%→82.2%を報告。Stretchは商用顧客現場で累計5,000万箱超、Serveは初期展開で人的介入約3分の1減を公表した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261202-generalization-to-operation",
+              "revision": 1
+            }
+          ],
+          "text": "研究の成功率と運用の成果は別物。能力の価値は介入・停止・復旧に必要な時間も含めて測る。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-stretch-50m-boxes-weekly",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-intervention",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-shared-space-model-speed",
+              "revision": 1
+            }
+          ],
+          "text": "作業時間・距離で正規化した介入、復旧、安全指標を確認する。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-02｜60秒 Brief：研究の汎化と現場の継続性",
+  "type": "product"
+}

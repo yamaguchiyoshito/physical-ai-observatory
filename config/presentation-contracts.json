@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "scope": "design-target-not-runtime-schema",
   "reader_dimensions": [
     "role",
@@ -150,7 +150,8 @@
     "preferred": "same-section-after-related-content",
     "fallback": "existing-figure-list",
     "future_manifest": "product-id-and-revision",
-    "require_explicit_mapping": true
+    "require_explicit_mapping": true,
+    "runtime_manifest": "design/presentation/figure-placements.json"
   },
   "defaults": {
     "language": "ja",
@@ -198,5 +199,18 @@
         "evidence"
       ]
     }
-  ]
+  ],
+  "reader": {
+    "layout": "independent-reader",
+    "body_role": "reading_body",
+    "toc": "section-heading",
+    "references": "numbered-exact-revision",
+    "figure_fallback": "appendix",
+    "inspector": "non-modal",
+    "reading_time": "profile-design-budget-not-measured",
+    "report_list_density": [
+      "standard",
+      "compact"
+    ]
+  }
 }

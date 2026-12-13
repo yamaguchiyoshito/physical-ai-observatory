@@ -11,6 +11,7 @@ from pathlib import Path
 
 from .render import render_figure
 from .design_theme import resolve_theme
+from .reader import figure_placements
 from .store import (ROOT, JST, ContractError, ancestors, key, latest, read_json,
                     read_store, stale_references, validate_store)
 
@@ -89,14 +90,14 @@ def build_experience(store: Path, mode: str, out: Path, *, preview=False, png=Fa
     data = {
         'schema_version': '1.0', 'mode': mode, 'preview': preview,
         'as_of': max((datetime.fromisoformat(r['recorded_at'].replace('Z','+00:00')).astimezone(JST).date().isoformat() for r in visible.values()), default=None),
-        'presentation': theme['presentation'],
+        'presentation': {**theme['presentation'], 'figure_placements': figure_placements(visible)},
         'counts': dict(sorted(Counter(r['type'] for r in current.values()).items())),
         'record_count': len(visible), 'latest': [rid(r) for r in sorted(current.values(), key=lambda r:r['id'])],
         'records': [r for k, r in sorted(visible.items())],
         'figures': figures,
         'stale': [rid(r) for r in current.values() if stale_references(r, visible)] if preview else [],
     }
-    css = theme['css'] + (ASSETS/'app.css').read_text(encoding='utf-8')
+    css = theme['css'] + (ASSETS/'app.css').read_text(encoding='utf-8') + '\n' + (ASSETS/'reader.css').read_text(encoding='utf-8')
     js = (ASSETS/'app.js').read_text(encoding='utf-8')
     if '</script' in js.lower() or '</style' in css.lower():
         raise ContractError('unsafe trusted template terminator')

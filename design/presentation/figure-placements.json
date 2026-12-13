@@ -1,0 +1,78 @@
+{
+  "version": "1.0.0",
+  "note": "編集者による明示的な配置。2026-12-13特集の本文とFigを照合した。意味・根拠・承認は変更しない。未指定は巻末。",
+  "placements": [
+    {
+      "product": {
+        "id": "prd-special-20261213-experience-academy",
+        "revision": 1
+      },
+      "figure": {
+        "id": "fig-special-20261213-learning-loop",
+        "revision": 1
+      },
+      "section": 1,
+      "heading": "仕組みと具体例"
+    },
+    {
+      "product": {
+        "id": "prd-special-20261213-experience-research",
+        "revision": 1
+      },
+      "figure": {
+        "id": "fig-202611-airoa-evaluation",
+        "revision": 1
+      },
+      "section": 2,
+      "heading": "評価条件と比較"
+    },
+    {
+      "product": {
+        "id": "prd-special-20261213-experience-research",
+        "revision": 1
+      },
+      "figure": {
+        "id": "fig-202611-groot2-adaptation",
+        "revision": 1
+      },
+      "section": 2,
+      "heading": "評価条件と比較"
+    },
+    {
+      "product": {
+        "id": "prd-special-20261213-experience-research",
+        "revision": 1
+      },
+      "figure": {
+        "id": "fig-202612-u1-ood-evaluation",
+        "revision": 1
+      },
+      "section": 2,
+      "heading": "評価条件と比較"
+    },
+    {
+      "product": {
+        "id": "prd-special-20261213-experience-executive",
+        "revision": 1
+      },
+      "figure": {
+        "id": "fig-special-20261213-decision-gates",
+        "revision": 1
+      },
+      "section": 3,
+      "heading": "判断条件と次の審議"
+    },
+    {
+      "product": {
+        "id": "prd-special-20261213-experience-business",
+        "revision": 1
+      },
+      "figure": {
+        "id": "fig-special-20261213-testing-offer",
+        "revision": 1
+      },
+      "section": 2,
+      "heading": "窓と成立条件"
+    }
+  ]
+}

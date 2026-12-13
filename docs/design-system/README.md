@@ -1,7 +1,7 @@
 # Knowledge Experience Design System v1.0
 **Quiet Intelligence — One Visual Language.** UIは静かに、知識は豊かに表現する。
 
-状態: 設計規範採用済み / Global Shell移行。2026-12-13。ExperienceのshellとFig配色を共通tokenから生成する。旧standalone renderer・Reader/個別ビュー・Fig幾何は全面移行前。
+状態: 設計規範採用済み / Global Shell・Reader移行。2026-12-13。ExperienceのshellとFig配色を共通tokenから生成する。Readerの精読レイアウト・根拠導線・明示的Fig配置を実装。旧standalone renderer・個別ビュー・Fig幾何は全面移行前。
 
 ## 正本と責務
 | 領域 | Rule | 値・契約 |
@@ -28,7 +28,7 @@ registryのルールとthemeが指すファイルはprepareでManifestのconfig_
 ## 移行順序と受入
 1. Foundation: 規範・token・presentation契約・参照/contrastテスト（PR #10）。
 2. Global Shell: 共通token解決、白いshell、検索、ナビ、レスポンシブ。共通Fig配色も接続する（今回）。旧standalone rendererは互換維持。
-3. Reading: 独立Reader、Typography、出典、明示的Fig配置。
+3. Reading: 独立Reader、Typography、出典、明示的Fig配置（今回）。
 4. Exploration: 辞典・名鑑・時系列・Atlas、図版目録。
 5. Decision: Radar・Business・Evidence。
 6. Refinement: 10ビューの回帰・配色識別・キーボード・拡大・実表示、人レビュー。

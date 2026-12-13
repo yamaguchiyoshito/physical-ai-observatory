@@ -38,3 +38,11 @@ jobs:
           name: demo-preview
           path: build/demo-site
           retention-days: 7
+      - run: node --check design/experience/app.js
+      - run: python -m observatory experience --preview --png --out build/knowledge-experience
+      - run: python -m observatory experience --out build/knowledge-experience-approved
+      - uses: actions/upload-artifact@v4
+        with:
+          name: knowledge-experience-private-preview
+          path: build/knowledge-experience/
+          retention-days: 7

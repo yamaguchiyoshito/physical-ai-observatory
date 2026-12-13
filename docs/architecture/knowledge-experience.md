@@ -1,0 +1,40 @@
+# DOC-020 Knowledge Experience / v0.7
+
+## Purpose
+知識資産を記事数で消費させず、異なる入口から同じ根拠・概念・関係へ到達できるようにする。Coreの版付きrecordが正本。サイトのためのDB、AI、独自記事・評価点は不要。
+
+## Views and interaction
+| View | 認知目的 | 入力・表示単位 |
+|---|---|---|
+| Overview | 全体と最近の変化 | 最新版の件数、出来事の月別分布、読者別レポート |
+| Reports | 読む | Profile、終了月で絞るProduct |
+| Timeline | 時間で捉える | Eventの発生日、なければ発表日、別に観測日 |
+| Living Lexicon | 語彙を理解する | Entity、定義、別名、日本語名、カテゴリ |
+| Players | 主体を調べる | organization/personのEntity |
+| Atlas | 関係を辿る | 選択Entityの登録済みRelationの近傍（図は最大12、一覧は全件） |
+| Evidence Radar | 観測の偏りを知る | 多重分類されたカテゴリ別語彙数、出来事分布。成熟度・市場シェア・ランキングではない |
+| Figure Library | 説明資産を再利用する | Figureの型・根拠種別、SVG/任意PNG、参照と条件 |
+| Business | 仮説・判断材料を探索する | Hypothesis/Insight、Executive/Business等のProduct。案件・需要・合意の実在を意味しない |
+| Evidence | 根拠を検証する | Claim、Source、Candidate、Relation |
+| 横断検索 | 必要な記録を発見する | NFKC・小文字化、空白区切りAND検索、タイプ絞り込み。外部検索なし |
+
+詳細パネルは exact record ID + revision を保持。直接参照、出典を遡る参照、逆参照、旧版、訂正要否を表示する。Entityに紐づくEventのClaimと同じ主張を参照するProductを関連レポートとして示す（意味的な同一性の推論ではない）。AtlasはEntity IDで近傍を集約し、Relationの端点版・方向・根拠・期間は詳細に表示する。図の距離・位置・サイズから意味的な強さを推定しない。リンクは `#view=lexicon&record=ent-vla.v1` 形式。オフラインのため共有時には同じ版のHTMLが必要。履歴/前後移動はブラウザ標準のhash変更。ページング30件（カード18件）。
+
+## Architecture and design
+`observatory/experience.py` がstoreの検証、公開範囲選択、Figure IR描画、HTML生成を担当。`design/experience/app.css`・`app.js` は閲覧状態と表示だけを担う。`design/tokens.json` をブランド色・背景・文字色の正本とし、DAGの意味やデータを画面側で変更しない。表示データはJSONで同梱し、DOMのtextContentで構築。SVGは既存の安全なFigure IRレンダラで生成し、data URIの画像として格納する。ネットワーク、CDN、外部フォント、外部JS、分析トラッキング、Webストレージは使用しない。CSPで実行スクリプトとstyleをハッシュ固定、外部通信を禁止。外部出典は明示操作によるHTTP(S)リンクのみ。PNGは生成されたローカル相対パス。サイトは小規模のオフラインsnapshotであり、動的Web APIやサーバー運用は不要。件数が大きくなればページ分割データへ移行する。
+
+## Release boundary
+Coreは公開情報に基づくものだが、個人privateリポジトリに置いた知識の公開承認ではない。`--preview` は未承認を含む私的閲覧モード（デモは必須）。組織Overlayは出力拒否。非previewは現行参照かつ承認済みProductを根として、その厳密な参照閉包だけを出力する。出典・Claim・Entity・Event・Relationは検証済み状態、Fig・Insightはreview済み、Productはapprovedが必要。明示されたHypothesisは状態を保持する。候補、draft、旧版への陳腐化参照がある場合は当該Productを除外する。許可外データは画面だけで隠さずHTMLにも含めない。既存出力ディレクトリの再利用を拒否し、previewの残留を防止。配信先・承認者認証・権限は別途必要。現時点で承認済みProductは0件なので非previewは空のビューとなる。
+
+## Acceptance
+- データ契約・参照・分類を検証し、715件（2026-12-13時点）の既存レコードを変えずにpreview生成。191 Entity、69 Event、29 Product、21 Figure。
+- Pythonテスト: 参照閉包、承認境界、旧版、出力先、inert JSON、実データ。Nodeによる構文検証。
+- ブラウザ操作: 全角略語で横断検索→語彙詳細→Atlas、Academyフィルタ→詳細、図解表示、10ビュー、hash、390px幅。実行環境のURLアクセス制限下で生成HTMLを直接Chromiumへロードして検証。実際の社内ホスティング・ブラウザ互換性・アクセシビリティの全面評価は未実施。
+- CIが `knowledge-experience-private-preview` を生成（7日間保持）。認証済みのリポジトリ閲覧者用。GitHub Pages、外部公開、社内チャネルへの配信はしない。
+
+ブラウザ試験の再現（任意の承認済みChromiumを指定。Playwrightは開発・検証専用）:
+
+```bash
+python -m pip install 'playwright>=1.50,<2'
+python -m scripts.check_experience_ui --site build/knowledge-experience --chromium /path/to/chromium
+```

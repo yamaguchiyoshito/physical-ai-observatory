@@ -41,6 +41,9 @@ jobs:
       - run: node --check design/experience/app.js
       - run: python -m observatory experience --preview --png --out build/knowledge-experience
       - run: python -m observatory experience --out build/knowledge-experience-approved
+      - run: python -m pip install 'playwright>=1.50,<2'
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m scripts.check_experience_ui --site build/knowledge-experience --approved-site build/knowledge-experience-approved
       - uses: actions/upload-artifact@v4
         with:
           name: knowledge-experience-private-preview

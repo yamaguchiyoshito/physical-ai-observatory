@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表企業による調達額。売上・利益とは異なる。",
+  "evidence": [
+    {
+      "locator": "冒頭の資金調達段落",
+      "source": {
+        "id": "src-skild-series-c-20260114",
+        "revision": 1
+      },
+      "support": "Skild AIは14億米ドルの資金調達を発表した。"
+    }
+  ],
+  "id": "clm-skild-series-c-funding",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Skild AIは14億米ドルの資金調達を発表した。",
+  "status": "verified",
+  "title": "Skild AIシリーズC調達額",
+  "type": "claim"
+}

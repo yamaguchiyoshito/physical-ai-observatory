@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Hugging Face",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "機械学習モデル・データ・ロボティクスツールの共有基盤を提供する組織。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "NVIDIA and Hugging Face Accelerate Open-Source Physical AI Development",
+      "source": {
+        "id": "src-nvidia-ces-2026",
+        "revision": 1
+      },
+      "support": "機械学習モデル・データ・ロボティクスツールの共有基盤を提供する組織。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-hugging-face",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Hugging Face",
+  "type": "entity"
+}

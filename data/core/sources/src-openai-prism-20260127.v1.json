@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-openai-prism-20260127",
+  "notes": "記事冒頭には後日の2027-01-01終了予定の追記もある。1月当時の提供開始と区別する。",
+  "published_on": "2026-01-27",
+  "publisher": "OpenAI",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Introducing Prism",
+  "type": "source",
+  "url": "https://openai.com/index/introducing-prism/"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "提供者によるデータセット規模の記載。収録条件の網羅性は未検証。",
+  "evidence": [
+    {
+      "locator": "PhysicalAI-Autonomous-Vehicles dataset",
+      "source": {
+        "id": "src-nvidia-alpamayo-20260105",
+        "revision": 1
+      },
+      "support": "PhysicalAI-Autonomous-Vehiclesは1,727時間、25カ国、2,500超の都市の走行データを含むと報告された。"
+    }
+  ],
+  "id": "clm-alpamayo-dataset",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "PhysicalAI-Autonomous-Vehiclesは1,727時間、25カ国、2,500超の都市の走行データを含むと報告された。",
+  "status": "verified",
+  "title": "走行データの規模",
+  "type": "claim"
+}

@@ -1,0 +1,60 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-alpamayo-outputs",
+      "revision": 1
+    },
+    {
+      "id": "clm-alpamayo-dataset",
+      "revision": 1
+    },
+    {
+      "id": "clm-alpamayo-closed-loop",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "ent-alpamayo-r1-10b",
+      "revision": 1
+    },
+    {
+      "id": "ent-alpasim",
+      "revision": 1
+    },
+    {
+      "id": "ent-physical-ai-autonomous-vehicles",
+      "revision": 1
+    },
+    {
+      "id": "ent-marco-pavone",
+      "revision": 1
+    },
+    {
+      "id": "ent-closed-loop-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "ent-vla",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-01-05:alpamayo-20260105",
+  "event_kind": "announcement",
+  "id": "evt-alpamayo-20260105",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-01-05",
+  "published_on": "2026-01-05",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "推論型VLAとデータセット・閉ループ評価の開発エコシステム。",
+  "title": "Alpamayo：推論型自動運転モデルと評価環境",
+  "type": "event"
+}

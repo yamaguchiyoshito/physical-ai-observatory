@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "NVIDIAの技術報告。理由の忠実性や実車安全性は保証しない。",
+  "evidence": [
+    {
+      "locator": "Alpamayo-R1-10B model",
+      "source": {
+        "id": "src-nvidia-alpamayo-20260105",
+        "revision": 1
+      },
+      "support": "Alpamayo-R1-10Bは走行軌跡と人が読める判断理由の記述を生成する。"
+    }
+  ],
+  "id": "clm-alpamayo-outputs",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Alpamayo-R1-10Bは走行軌跡と人が読める判断理由の記述を生成する。",
+  "status": "verified",
+  "title": "Alpamayoの出力",
+  "type": "claim"
+}

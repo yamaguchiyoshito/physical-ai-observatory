@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "GR00T N1.6"
+  ],
+  "canonical_name": "Isaac GR00T N1.6",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "public",
+  "definition": "ヒューマノイドの全身動作を対象とするVLAモデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "New Open Models Advance Robot Learning and Reasoning",
+      "source": {
+        "id": "src-nvidia-ces-2026",
+        "revision": 1
+      },
+      "support": "ヒューマノイドの全身動作を対象とするVLAモデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-groot-n1-6",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Isaac GR00T N1.6",
+  "type": "entity"
+}

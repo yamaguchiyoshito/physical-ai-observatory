@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-aws-japan-physical-ai-program-20260127",
+  "notes": "発表主体の一次資料。2026年12月13日に遡及確認。",
+  "published_on": "2026-01-27",
+  "publisher": "AWS Japan",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "フィジカル AI 開発支援プログラム by AWS ジャパン",
+  "type": "source",
+  "url": "https://aws.amazon.com/jp/blogs/news/aws-japan-physical-ai-development-support-program/"
+}

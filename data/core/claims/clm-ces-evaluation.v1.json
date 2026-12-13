@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表時点の機能説明。実機安全認証ではない。",
+  "evidence": [
+    {
+      "locator": "New Open-Source Simulation and Compute Frameworks for Robotics Development",
+      "source": {
+        "id": "src-nvidia-ces-2026",
+        "revision": 1
+      },
+      "support": "NVIDIAはシミュレーションでロボット方策を評価するIsaac Lab-Arenaを公開した。"
+    }
+  ],
+  "id": "clm-ces-evaluation",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAはシミュレーションでロボット方策を評価するIsaac Lab-Arenaを公開した。",
+  "status": "verified",
+  "title": "Isaac Lab-Arena",
+  "type": "claim"
+}

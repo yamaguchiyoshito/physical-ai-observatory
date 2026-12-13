@@ -1,0 +1,44 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-kimi-k25-release-date",
+      "revision": 1
+    },
+    {
+      "id": "clm-kimi-k25-swarm-limit",
+      "revision": 1
+    },
+    {
+      "id": "clm-kimi-k25-swarm-speed",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-moonshot-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-kimi-k2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-agent-swarm",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-01-27:kimi-k25-20260127",
+  "event_kind": "release",
+  "id": "evt-kimi-k25-20260127",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-01-27",
+  "published_on": "2026-01-27",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "デジタルエージェントの並列化。身体制御への応用は未検証。",
+  "title": "Kimi K2.5：Agent Swarm",
+  "type": "event"
+}

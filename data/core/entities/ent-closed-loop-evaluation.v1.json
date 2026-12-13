@@ -1,0 +1,32 @@
+{
+  "aliases": [],
+  "canonical_name": "Closed-loop evaluation",
+  "categories": [
+    "safety",
+    "data-and-simulation"
+  ],
+  "classification": "public",
+  "definition": "行動後の環境変化を次の観測に反映して評価する方法。",
+  "entity_type": "concept",
+  "evidence": [
+    {
+      "locator": "閉ループ評価の説明",
+      "source": {
+        "id": "src-nvidia-alpamayo-20260105",
+        "revision": 1
+      },
+      "support": "行動後の環境変化を次の観測に反映して評価する方法。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-closed-loop-evaluation",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "name_ja": "閉ループ評価",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Closed-loop evaluation",
+  "type": "entity"
+}

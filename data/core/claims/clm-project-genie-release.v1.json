@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "米国の18歳以上のGoogle AI Ultra利用者向けの当時の限定提供。",
+  "evidence": [
+    {
+      "locator": "Starting todayの段落",
+      "source": {
+        "id": "src-google-project-genie-20260129",
+        "revision": 1
+      },
+      "support": "Googleは2026年1月29日にProject Genieの研究プロトタイプの提供を開始した。"
+    }
+  ],
+  "id": "clm-project-genie-release",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Googleは2026年1月29日にProject Genieの研究プロトタイプの提供を開始した。",
+  "status": "verified",
+  "title": "Project Genie提供開始",
+  "type": "claim"
+}

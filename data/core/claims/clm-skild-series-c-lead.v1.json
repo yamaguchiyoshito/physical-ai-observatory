@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "投資主体としての発表。具体的な契約条件は未確認。",
+  "evidence": [
+    {
+      "locator": "冒頭の資金調達段落",
+      "source": {
+        "id": "src-skild-series-c-20260114",
+        "revision": 1
+      },
+      "support": "Skild AIはSoftBankがシリーズCを主導したと発表した。"
+    }
+  ],
+  "id": "clm-skild-series-c-lead",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Skild AIはSoftBankがシリーズCを主導したと発表した。",
+  "status": "verified",
+  "title": "SoftBankの主導",
+  "type": "claim"
+}

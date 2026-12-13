@@ -1,0 +1,33 @@
+{
+  "aliases": [
+    "AWSジャパン"
+  ],
+  "canonical_name": "AWS Japan",
+  "categories": [
+    "market-and-policy",
+    "data-and-simulation"
+  ],
+  "classification": "public",
+  "definition": "日本に拠点を持つ企業・団体のフィジカルAI開発を支援するAWSの日本組織。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "プログラム概要",
+      "source": {
+        "id": "src-aws-japan-physical-ai-program-20260127",
+        "revision": 1
+      },
+      "support": "日本に拠点を持つ企業・団体のフィジカルAI開発を支援するAWSの日本組織。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-aws-japan",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "AWS Japan",
+  "type": "entity"
+}

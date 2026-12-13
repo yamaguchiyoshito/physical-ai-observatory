@@ -1,0 +1,32 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-physical-ai-testing-adjacency",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "refutation_condition": "顧客課題が実在しない、既存のメーカー機能のみで十分、または統合・安全性検証費用が便益を上回る場合は保留・再設計。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "機体・モデル・評価環境の組み合わせが増えると、変更影響分析と回帰検証を提供する事業機会が形成される可能性がある。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "clm-ces-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "clm-alpamayo-closed-loop",
+      "revision": 1
+    },
+    {
+      "id": "clm-atlas-orbit-integration",
+      "revision": 1
+    },
+    {
+      "id": "ins-202601-physical-ai-stack",
+      "revision": 1
+    }
+  ],
+  "test_plan": "ロボット導入企業・メーカーの担当者に検証業務の負荷と支払意思を確認し、実機またはシミュレーションで更新前後の同一タスクの評価工数・再現性を比較する。",
+  "title": "身体知能の評価・統合がSIerの隣接事業になる",
+  "type": "hypothesis"
+}

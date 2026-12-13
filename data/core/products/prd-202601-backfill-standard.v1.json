@@ -1,0 +1,233 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202601-robotics-development-stack",
+      "revision": 1
+    },
+    {
+      "id": "fig-202601-atlas-enterprise-integration",
+      "revision": 1
+    },
+    {
+      "id": "fig-202601-skild-learning-resources",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202601-backfill-standard",
+  "manifest_id": "run-d8dfa343ffeb3a1d6f05",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-01-31",
+    "start": "2026-01-01"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026年1月の遡及調査（観測日2026-12-13）。主要な一次情報10件を再確認した選択的な初回バックフィル。全発表の網羅、第三者検証、当時の知識状態の完全再現ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202601-physical-ai-stack",
+              "revision": 1
+            }
+          ],
+          "text": "身体知能だけでなく、学習環境、シミュレーション評価、機体と業務の統合、開発支援が独立した観測対象になっている。"
+        }
+      ],
+      "heading": "結論"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-ces-open-models",
+              "revision": 1
+            },
+            {
+              "id": "clm-ces-evaluation",
+              "revision": 1
+            },
+            {
+              "id": "clm-ces-osmo",
+              "revision": 1
+            },
+            {
+              "id": "clm-ces-lerobot",
+              "revision": 1
+            }
+          ],
+          "text": "1/5 NVIDIA：新しいCosmos・GR00T、Isaac Lab-Arena、OSMO、LeRobot連携を発表。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-alpamayo-outputs",
+              "revision": 1
+            },
+            {
+              "id": "clm-alpamayo-dataset",
+              "revision": 1
+            },
+            {
+              "id": "clm-alpamayo-closed-loop",
+              "revision": 1
+            }
+          ],
+          "text": "1/5 Alpamayo：走行軌跡・理由記述を生成するモデル、走行データ、閉ループ評価を提示。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-atlas-product-announcement",
+              "revision": 1
+            },
+            {
+              "id": "clm-atlas-deployment-plan",
+              "revision": 1
+            },
+            {
+              "id": "clm-atlas-dof",
+              "revision": 1
+            },
+            {
+              "id": "clm-atlas-orbit-integration",
+              "revision": 1
+            },
+            {
+              "id": "clm-atlas-deepmind-partner",
+              "revision": 1
+            }
+          ],
+          "text": "1/5 Atlas：製品版公開、HyundaiとGoogle DeepMind向け出荷計画、Orbitによる産業システムとの接続を発表。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-skild-series-c-funding",
+              "revision": 1
+            },
+            {
+              "id": "clm-skild-series-c-valuation",
+              "revision": 1
+            },
+            {
+              "id": "clm-skild-series-c-lead",
+              "revision": 1
+            }
+          ],
+          "text": "1/14 Skild AI：14億米ドルの調達、140億米ドル超の評価額を発表。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-meti-robotics-strategy-meeting-1",
+              "revision": 1
+            }
+          ],
+          "text": "1/21 経済産業省：第1回AIロボティクス戦略検討会議開催。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-aws-physical-ai-application",
+              "revision": 1
+            },
+            {
+              "id": "clm-aws-physical-ai-credits",
+              "revision": 1
+            },
+            {
+              "id": "clm-aws-physical-ai-support",
+              "revision": 1
+            }
+          ],
+          "text": "1/27 AWS Japan：開発支援の応募受付を開始。クレジット提供予定は全体で最大600万米ドル規模。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-kimi-k25-release-date",
+              "revision": 1
+            },
+            {
+              "id": "clm-kimi-k25-swarm-limit",
+              "revision": 1
+            }
+          ],
+          "text": "1/27 Kimi K2.5：Agent Swarmを発表。デジタルエージェントの並列化に関する動向。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-prism-release",
+              "revision": 1
+            }
+          ],
+          "text": "1/27 OpenAI：科学研究用ワークスペースPrismの提供開始を発表。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-project-genie-release",
+              "revision": 1
+            },
+            {
+              "id": "clm-project-genie-worlds",
+              "revision": 1
+            }
+          ],
+          "text": "1/29 Project Genie：米国の対象利用者に生成環境の研究プロトタイプを提供。"
+        }
+      ],
+      "heading": "主要動向"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-physical-ai-testing-adjacency",
+              "revision": 1
+            }
+          ],
+          "text": "機体・モデル・評価環境の組み合わせが増えると、変更影響分析と回帰検証を提供する事業機会が形成される可能性がある。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-physical-ai-testing-adjacency",
+              "revision": 1
+            }
+          ],
+          "text": "モデル更新に伴う再検証の現場負荷を確認し、閉ループ評価と既存業務統合の適用条件を整理する。社内の需要・予算・協業関係はまだ未確認。"
+        }
+      ],
+      "heading": "事業仮説と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026年1月｜フィジカルAIの開発エコシステム",
+  "type": "product"
+}

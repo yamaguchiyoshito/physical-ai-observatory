@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "メーカー公称仕様。",
+  "evidence": [
+    {
+      "locator": "Atlas has 56 degrees of freedomの段落",
+      "source": {
+        "id": "src-boston-dynamics-atlas-20260105",
+        "revision": 1
+      },
+      "support": "発表資料ではAtlasの自由度は56とされる。"
+    }
+  ],
+  "id": "clm-atlas-dof",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "発表資料ではAtlasの自由度は56とされる。",
+  "status": "verified",
+  "title": "Atlasの自由度",
+  "type": "claim"
+}

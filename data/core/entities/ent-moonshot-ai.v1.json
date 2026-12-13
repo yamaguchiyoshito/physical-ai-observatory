@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Moonshot AI",
+  "categories": [
+    "agent-ai"
+  ],
+  "classification": "public",
+  "definition": "Kimi K2.5を開発・提供するAI企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "Agent Swarm Capabilities",
+      "source": {
+        "id": "src-kimi-agent-swarm-help",
+        "revision": 1
+      },
+      "support": "Kimi K2.5を開発・提供するAI企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-moonshot-ai",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Moonshot AI",
+  "type": "entity"
+}

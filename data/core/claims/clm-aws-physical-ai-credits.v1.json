@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "2026-01-27時点の予定上限。採択企業ごとの支給額や実績ではない。",
+  "evidence": [
+    {
+      "locator": "脚注2",
+      "source": {
+        "id": "src-aws-japan-physical-ai-program-20260127",
+        "revision": 1
+      },
+      "support": "プログラム全体のAWSクレジット提供は最大600万米ドル規模を予定していた。"
+    }
+  ],
+  "id": "clm-aws-physical-ai-credits",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "プログラム全体のAWSクレジット提供は最大600万米ドル規模を予定していた。",
+  "status": "verified",
+  "title": "AWS支援のクレジット予定規模",
+  "type": "claim"
+}

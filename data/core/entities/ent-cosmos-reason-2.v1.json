@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Cosmos Reason 2",
+  "categories": [
+    "world-models"
+  ],
+  "classification": "public",
+  "definition": "物理環境の認識・推論を対象とするNVIDIAの視覚言語モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "New Open Models Advance Robot Learning and Reasoning",
+      "source": {
+        "id": "src-nvidia-ces-2026",
+        "revision": 1
+      },
+      "support": "物理環境の認識・推論を対象とするNVIDIAの視覚言語モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-cosmos-reason-2",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Cosmos Reason 2",
+  "type": "entity"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "フィジカルAI開発支援プログラム by AWS ジャパン",
+  "categories": [
+    "market-and-policy"
+  ],
+  "classification": "public",
+  "definition": "ロボット基盤モデル開発を技術・クラウド費用・交流・事業展開の面から支援するプログラム。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "プログラム内容",
+      "source": {
+        "id": "src-aws-japan-physical-ai-program-20260127",
+        "revision": 1
+      },
+      "support": "ロボット基盤モデル開発を技術・クラウド費用・交流・事業展開の面から支援するプログラム。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-aws-physical-ai-development-support",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "フィジカルAI開発支援プログラム by AWS ジャパン",
+  "type": "entity"
+}

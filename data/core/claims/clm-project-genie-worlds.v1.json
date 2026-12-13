@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "物理的正確性やロボット訓練への有用性を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭のプロトタイプ説明",
+      "source": {
+        "id": "src-google-project-genie-20260129",
+        "revision": 1
+      },
+      "support": "Project Genieはユーザーが生成した環境を作成・探索・リミックスできる研究プロトタイプである。"
+    }
+  ],
+  "id": "clm-project-genie-worlds",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Project Genieはユーザーが生成した環境を作成・探索・リミックスできる研究プロトタイプである。",
+  "status": "verified",
+  "title": "インタラクティブ環境の生成",
+  "type": "claim"
+}

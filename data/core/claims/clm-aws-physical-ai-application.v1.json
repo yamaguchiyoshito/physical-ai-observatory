@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "日本に法人または拠点を持つ企業・団体が対象。1月時点の案内。",
+  "evidence": [
+    {
+      "locator": "応募受付を開始",
+      "source": {
+        "id": "src-aws-japan-physical-ai-program-20260127",
+        "revision": 1
+      },
+      "support": "AWS Japanは2026年1月27日にフィジカルAI開発支援プログラムの応募受付を開始した。"
+    }
+  ],
+  "id": "clm-aws-physical-ai-application",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "AWS Japanは2026年1月27日にフィジカルAI開発支援プログラムの応募受付を開始した。",
+  "status": "verified",
+  "title": "AWS支援プログラム応募開始",
+  "type": "claim"
+}

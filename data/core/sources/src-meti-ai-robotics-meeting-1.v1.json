@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-meti-ai-robotics-meeting-1",
+  "notes": "開催日は2026-01-21。ページの最終更新日は2026-02-02。初回公開日は未確認。",
+  "published_on": null,
+  "publisher": "経済産業省",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "第1回 AIロボティクス戦略検討会議",
+  "type": "source",
+  "url": "https://www.meti.go.jp/shingikai/mono_info_service/ai_robotics_strategy/001.html"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "開発元の最大値。対象タスクの分割可能性に依存し、一般保証ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭のAgent Swarm説明",
+      "source": {
+        "id": "src-kimi-k25-tech",
+        "revision": 1
+      },
+      "support": "Kimi K2.5の開発元は単一エージェントと比較し実行時間を最大4.5倍高速化すると報告した。"
+    }
+  ],
+  "id": "clm-kimi-k25-swarm-speed",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Kimi K2.5の開発元は単一エージェントと比較し実行時間を最大4.5倍高速化すると報告した。",
+  "status": "verified",
+  "title": "Agent Swarmの高速化",
+  "type": "claim"
+}

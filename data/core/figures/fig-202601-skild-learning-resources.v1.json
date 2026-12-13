@@ -1,0 +1,57 @@
+{
+  "caption": "Skild AI自身の説明を再構成。データの比率・性能向上の因果効果は未確認。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "pre",
+      "label": "学習入力",
+      "relation": "information-flow",
+      "to": "model"
+    },
+    {
+      "from": "post",
+      "label": "追加学習",
+      "relation": "information-flow",
+      "to": "model"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202601-skild-learning-resources",
+  "message": "シミュレーション・映像による事前学習と遠隔操作・実世界導入による事後学習を分ける。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "pre",
+      "label": "事前学習：シミュレーション・映像",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "post",
+      "label": "事後学習：遠隔操作・現場",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "model",
+      "label": "Skild Brain",
+      "role": "insight",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "refs": [
+    {
+      "id": "clm-skild-data-flywheel",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "Skild AIが示した学習資源",
+  "type": "figure"
+}

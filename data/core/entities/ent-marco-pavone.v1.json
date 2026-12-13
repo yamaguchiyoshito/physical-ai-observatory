@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Marco Pavone",
+  "categories": [
+    "autonomous-driving"
+  ],
+  "classification": "public",
+  "definition": "NVIDIAの2026年1月5日付Alpamayo技術解説の著者。",
+  "entity_type": "person",
+  "evidence": [
+    {
+      "locator": "著者欄",
+      "source": {
+        "id": "src-nvidia-alpamayo-20260105",
+        "revision": 1
+      },
+      "support": "NVIDIAの2026年1月5日付Alpamayo技術解説の著者。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-marco-pavone",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Marco Pavone",
+  "type": "entity"
+}

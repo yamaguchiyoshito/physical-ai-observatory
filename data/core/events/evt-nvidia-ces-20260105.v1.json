@@ -1,0 +1,84 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-ces-open-models",
+      "revision": 1
+    },
+    {
+      "id": "clm-ces-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "clm-ces-osmo",
+      "revision": 1
+    },
+    {
+      "id": "clm-ces-lerobot",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-reason-2",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-predict-2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-transfer-2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-groot-n1-6",
+      "revision": 1
+    },
+    {
+      "id": "ent-isaac-lab-arena",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia-osmo",
+      "revision": 1
+    },
+    {
+      "id": "ent-hugging-face",
+      "revision": 1
+    },
+    {
+      "id": "ent-lerobot",
+      "revision": 1
+    },
+    {
+      "id": "ent-jensen-huang",
+      "revision": 1
+    },
+    {
+      "id": "ent-vla",
+      "revision": 1
+    },
+    {
+      "id": "ent-world-model",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-01-05:nvidia-ces-20260105",
+  "event_kind": "announcement",
+  "id": "evt-nvidia-ces-20260105",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-01-05",
+  "published_on": "2026-01-05",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "モデル、評価、計算管理、オープン開発ツールを一体で拡充。",
+  "title": "CES：ロボティクス開発基盤の拡充",
+  "type": "event"
+}

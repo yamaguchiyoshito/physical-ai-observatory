@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Skild AI",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "public",
+  "definition": "機体横断的なロボット基盤モデルを開発する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "The Vision: Omni-Bodied Intelligence",
+      "source": {
+        "id": "src-skild-series-c-20260114",
+        "revision": 1
+      },
+      "support": "機体横断的なロボット基盤モデルを開発する企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-skild-ai",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Skild AI",
+  "type": "entity"
+}

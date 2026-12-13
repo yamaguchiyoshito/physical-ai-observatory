@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表。対応機体・ライセンス・利用条件を確認していない。",
+  "evidence": [
+    {
+      "locator": "副題および発表概要",
+      "source": {
+        "id": "src-wall-oss-10-announcement",
+        "revision": 1
+      },
+      "support": "X Square Robotは計画と実行をつなぐXR Harnessと開発者向けWALL-API-1.0も発表した。"
+    }
+  ],
+  "id": "clm-wall-oss-10-interface",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "X Square Robotは計画と実行をつなぐXR Harnessと開発者向けWALL-API-1.0も発表した。",
+  "status": "verified",
+  "title": "計画・実行と開発者接続",
+  "type": "claim"
+}

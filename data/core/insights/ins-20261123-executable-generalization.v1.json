@@ -1,0 +1,26 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-wall-oss-10-announcement",
+      "revision": 1
+    },
+    {
+      "id": "evt-arcadian-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-foveawam-paper",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261123-executable-generalization",
+  "interpretation": "三事象は、未知作業の適応、世界の変化に間に合う推論、機体と評価資産の再現という異なる開発課題を扱う。モデル単体の成功率では実行可能な汎用性を評価できない。",
+  "limitations": "異なる研究・発表の独立した解釈。各方式が接続済みという事実ではなく、性能値の比較もしない。",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "汎用方策の価値は時間制約と実機再現性に依存する",
+  "type": "insight"
+}

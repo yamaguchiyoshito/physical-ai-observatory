@@ -16,10 +16,46 @@
     "strategy": 0
   },
   "eligible_candidates": 1,
-  "eligible_established": 198,
+  "eligible_established": 203,
   "eligible_open_queries": 12,
   "note": "検索計画のみ。社内方針なしのため戦略枠を既知/探索へ比例再配分。URL自動巡回・外部送信なし。",
   "queries": [
+    {
+      "entity_ref": {
+        "id": "ent-ugo-model-lab",
+        "revision": 1
+      },
+      "lane": "established",
+      "query": "\"ugo Model Lab\" physical AI robotics",
+      "reason": "rotating verified vocabulary"
+    },
+    {
+      "entity_ref": {
+        "id": "ent-ugo-nova",
+        "revision": 1
+      },
+      "lane": "established",
+      "query": "\"ugo Nova\" physical AI robotics",
+      "reason": "rotating verified vocabulary"
+    },
+    {
+      "entity_ref": {
+        "id": "ent-ugo-physical-ai-fabric",
+        "revision": 1
+      },
+      "lane": "established",
+      "query": "\"ugo Physical AI Fabric\" physical AI robotics",
+      "reason": "rotating verified vocabulary"
+    },
+    {
+      "entity_ref": {
+        "id": "ent-umi",
+        "revision": 1
+      },
+      "lane": "established",
+      "query": "\"Universal Manipulation Interface\" physical AI robotics",
+      "reason": "rotating verified vocabulary"
+    },
     {
       "entity_ref": {
         "id": "ent-unitree",
@@ -67,6 +103,15 @@
     },
     {
       "entity_ref": {
+        "id": "ent-wall-oss-10",
+        "revision": 1
+      },
+      "lane": "established",
+      "query": "\"WALL-OSS-1.0\" physical AI robotics",
+      "reason": "rotating verified vocabulary"
+    },
+    {
+      "entity_ref": {
         "id": "ent-whole-body-control",
         "revision": 1
       },
@@ -90,6 +135,15 @@
       },
       "lane": "established",
       "query": "\"World Model\" physical AI robotics",
+      "reason": "rotating verified vocabulary"
+    },
+    {
+      "entity_ref": {
+        "id": "ent-x-square-robot",
+        "revision": 1
+      },
+      "lane": "established",
+      "query": "\"X Square Robot\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
@@ -153,60 +207,6 @@
       },
       "lane": "established",
       "query": "\"Yueh-Hua Wu\" physical AI robotics",
-      "reason": "rotating verified vocabulary"
-    },
-    {
-      "entity_ref": {
-        "id": "ent-4ne1-gen-4",
-        "revision": 1
-      },
-      "lane": "established",
-      "query": "\"4NE1 Gen 4\" physical AI robotics",
-      "reason": "rotating verified vocabulary"
-    },
-    {
-      "entity_ref": {
-        "id": "ent-5g-advanced",
-        "revision": 1
-      },
-      "lane": "established",
-      "query": "\"5G Advanced\" physical AI robotics",
-      "reason": "rotating verified vocabulary"
-    },
-    {
-      "entity_ref": {
-        "id": "ent-abb-robotics",
-        "revision": 1
-      },
-      "lane": "established",
-      "query": "\"ABB Robotics\" physical AI robotics",
-      "reason": "rotating verified vocabulary"
-    },
-    {
-      "entity_ref": {
-        "id": "ent-agent-swarm",
-        "revision": 1
-      },
-      "lane": "established",
-      "query": "\"Agent Swarm\" physical AI robotics",
-      "reason": "rotating verified vocabulary"
-    },
-    {
-      "entity_ref": {
-        "id": "ent-agibot",
-        "revision": 1
-      },
-      "lane": "established",
-      "query": "\"AGIBOT\" physical AI robotics",
-      "reason": "rotating verified vocabulary"
-    },
-    {
-      "entity_ref": {
-        "id": "ent-agibot-genie-studio-2-0",
-        "revision": 1
-      },
-      "lane": "established",
-      "query": "\"Genie Studio 2.0\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {

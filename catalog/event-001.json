@@ -322,6 +322,31 @@
   {
     "claim_refs": [
       {
+        "id": "clm-arcadian-fabrication",
+        "revision": 1
+      },
+      {
+        "id": "clm-arcadian-open-resources",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-arcadian",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-23:arcadian-paper",
+    "id": "evt-arcadian-paper",
+    "occurred_on": null,
+    "published_on": "2026-11-23",
+    "revision": 1,
+    "status": "verified",
+    "title": "Arcadian：研究教育用ヒューマノイドの再現可能な開発資産"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-atlas-product-announcement",
         "revision": 1
       },
@@ -724,6 +749,39 @@
     "revision": 1,
     "status": "verified",
     "title": "Figure Helix 2.5：未学習の家庭環境での評価"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-foveawam-representation",
+        "revision": 1
+      },
+      {
+        "id": "clm-foveawam-latency",
+        "revision": 1
+      },
+      {
+        "id": "clm-foveawam-ontimebench",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-foveawam",
+        "revision": 1
+      },
+      {
+        "id": "ent-ontimebench",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-23:foveawam-paper",
+    "id": "evt-foveawam-paper",
+    "occurred_on": null,
+    "published_on": "2026-11-23",
+    "revision": 1,
+    "status": "verified",
+    "title": "FoveaWAM：動的操作の役割別予測と遅延を考慮した評価"
   },
   {
     "claim_refs": [
@@ -2280,67 +2338,5 @@
     "revision": 1,
     "status": "verified",
     "title": "PFN・PFR：PLaMo-SemGround共同開発"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-prism-release",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-openai",
-        "revision": 1
-      },
-      {
-        "id": "ent-openai-prism",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-01-27:prism-20260127",
-    "id": "evt-prism-20260127",
-    "occurred_on": "2026-01-27",
-    "published_on": "2026-01-27",
-    "revision": 1,
-    "status": "verified",
-    "title": "OpenAI：研究ワークスペースPrism"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-project-genie-release",
-        "revision": 1
-      },
-      {
-        "id": "clm-project-genie-worlds",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-google-deepmind",
-        "revision": 1
-      },
-      {
-        "id": "ent-project-genie",
-        "revision": 1
-      },
-      {
-        "id": "ent-genie-3",
-        "revision": 1
-      },
-      {
-        "id": "ent-world-model",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-01-29:project-genie-20260129",
-    "id": "evt-project-genie-20260129",
-    "occurred_on": "2026-01-29",
-    "published_on": "2026-01-29",
-    "revision": 1,
-    "status": "verified",
-    "title": "Project Genie：生成世界の探索"
   }
 ]

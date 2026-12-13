@@ -2,6 +2,68 @@
   {
     "claim_refs": [
       {
+        "id": "clm-prism-release",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-openai",
+        "revision": 1
+      },
+      {
+        "id": "ent-openai-prism",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-01-27:prism-20260127",
+    "id": "evt-prism-20260127",
+    "occurred_on": "2026-01-27",
+    "published_on": "2026-01-27",
+    "revision": 1,
+    "status": "verified",
+    "title": "OpenAI：研究ワークスペースPrism"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-project-genie-release",
+        "revision": 1
+      },
+      {
+        "id": "clm-project-genie-worlds",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      },
+      {
+        "id": "ent-project-genie",
+        "revision": 1
+      },
+      {
+        "id": "ent-genie-3",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-model",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-01-29:project-genie-20260129",
+    "id": "evt-project-genie-20260129",
+    "occurred_on": "2026-01-29",
+    "published_on": "2026-01-29",
+    "revision": 1,
+    "status": "verified",
+    "title": "Project Genie：生成世界の探索"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-ricoh-latent-action-model-01",
         "revision": 1
       },
@@ -306,6 +368,39 @@
     "revision": 1,
     "status": "verified",
     "title": "ugo Physical AI Fabricの発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-wall-oss-10-pretraining",
+        "revision": 1
+      },
+      {
+        "id": "clm-wall-oss-10-zero-shot",
+        "revision": 1
+      },
+      {
+        "id": "clm-wall-oss-10-interface",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-x-square-robot",
+        "revision": 1
+      },
+      {
+        "id": "ent-wall-oss-10",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-23:wall-oss-10-announcement",
+    "id": "evt-wall-oss-10-announcement",
+    "occurred_on": null,
+    "published_on": "2026-11-23",
+    "revision": 1,
+    "status": "verified",
+    "title": "WALL-OSS-1.0：実機のゼロショット方策と実行インターフェース"
   },
   {
     "claim_refs": [

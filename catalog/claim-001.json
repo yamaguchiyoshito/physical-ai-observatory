@@ -133,6 +133,20 @@
     "title": "AMDによるRobotec.ai買収：主張2"
   },
   {
+    "claim_kind": "research-result",
+    "id": "clm-arcadian-fabrication",
+    "revision": 1,
+    "status": "verified",
+    "title": "研究・教育用機体の構造と費用"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-arcadian-open-resources",
+    "revision": 1,
+    "status": "verified",
+    "title": "研究用機体の再現資産と実機評価"
+  },
+  {
     "claim_kind": "plan",
     "id": "clm-atlas-deepmind-partner",
     "revision": 1,
@@ -350,6 +364,27 @@
     "title": "Figure Helix 2.5：未学習の家庭環境での評価：主張2"
   },
   {
+    "claim_kind": "research-result",
+    "id": "clm-foveawam-latency",
+    "revision": 1,
+    "status": "verified",
+    "title": "世界行動モデルの計算時間"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-foveawam-ontimebench",
+    "revision": 1,
+    "status": "verified",
+    "title": "計算中も場面が変化する評価"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-foveawam-representation",
+    "revision": 1,
+    "status": "verified",
+    "title": "動的操作向けの役割別空間表現"
+  },
+  {
     "claim_kind": "policy",
     "id": "clm-frontia-project-01",
     "revision": 1,
@@ -383,40 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張3"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-fujitsu-kozuchi-physical-os-04",
-    "revision": 1,
-    "status": "verified",
-    "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張4"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-gemini-robotics-2-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Gemini Robotics 2：全身知能への拡張：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-gemini-robotics-2-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Gemini Robotics 2：全身知能への拡張：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-gemini-robotics-2-5-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-gemini-robotics-2-5-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張2"
   }
 ]

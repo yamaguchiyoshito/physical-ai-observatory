@@ -72,6 +72,12 @@
     "title": "物理AIの価値はモデル・設備・業務・運用の結合に宿る"
   },
   {
+    "id": "ins-20261123-executable-generalization",
+    "revision": 1,
+    "status": "draft",
+    "title": "汎用方策の価値は時間制約と実機再現性に依存する"
+  },
+  {
     "id": "ins-202612-development",
     "revision": 1,
     "status": "draft",

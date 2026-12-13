@@ -251,6 +251,16 @@
     "title": "Apptronik"
   },
   {
+    "aliases": [],
+    "canonical_name": "Arcadian",
+    "entity_type": "product",
+    "id": "ent-arcadian",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Arcadian"
+  },
+  {
     "aliases": [
       "非同期実行"
     ],
@@ -622,17 +632,5 @@
     "revision": 1,
     "status": "verified",
     "title": "FAR-1 Navigation"
-  },
-  {
-    "aliases": [
-      "Figure AI"
-    ],
-    "canonical_name": "Figure",
-    "entity_type": "organization",
-    "id": "ent-figure-ai",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Figure"
   }
 ]

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者報告のモデル処理時間。カメラ、通信、アクチュエータを含むエンドツーエンド遅延ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract — latency",
+      "source": {
+        "id": "src-foveawam-paper",
+        "revision": 1
+      },
+      "support": "FoveaWAMの著者はRTX 5090単体で15.1msの処理時間を報告した。"
+    }
+  ],
+  "id": "clm-foveawam-latency",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FoveaWAMの著者はRTX 5090単体で15.1msの処理時間を報告した。",
+  "status": "verified",
+  "title": "世界行動モデルの計算時間",
+  "type": "claim"
+}

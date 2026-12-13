@@ -1,5 +1,23 @@
 [
   {
+    "id": "src-plamo-semground",
+    "published_on": "2026-09-09",
+    "publisher": "Preferred Networks / Preferred Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "PFN・PFR：PLaMo-SemGround共同開発",
+    "url": "https://www.preferred.jp/ja/news/pr20260909?=2"
+  },
+  {
+    "id": "src-ricoh-latent-action-model",
+    "published_on": "2026-08-31",
+    "publisher": "リコー",
+    "revision": 1,
+    "status": "verified",
+    "title": "リコー：潜在行動表現による機体非依存学習",
+    "url": "https://jp.ricoh.com/release/2026/0831_1"
+  },
+  {
     "id": "src-rldx-1",
     "published_on": "2026-05-07",
     "publisher": "RLWRLD",
@@ -52,6 +70,15 @@
     "status": "verified",
     "title": "ugo Physical AI Fabricの発表",
     "url": "https://ugo.plus/information/2026/09/16/ugo-physical-ai-fabric/"
+  },
+  {
+    "id": "src-wall-oss-10-announcement",
+    "published_on": "2026-11-23",
+    "publisher": "X Square Robot",
+    "revision": 1,
+    "status": "verified",
+    "title": "X Square Robot introduces WALL-OSS-1.0",
+    "url": "https://www.globenewswire.com/fr/news-release/2026/11/23/3408046/0/en/x-square-robot-introduces-wall-oss-1-0-understand-more-act-better-a-native-foundation-model-for-the-physical-world.html"
   },
   {
     "id": "src-xiaomi-robotics-0",

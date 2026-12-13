@@ -264,6 +264,28 @@
     "title": "2026-11-19｜仮想世界から業務の閉ループへ：設備・制御・人の結合"
   },
   {
+    "id": "prd-20261123-brief",
+    "period": {
+      "end": "2026-11-23",
+      "start": "2026-11-23"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-23｜60秒 Brief：汎用性・計算時間・実機再現性"
+  },
+  {
+    "id": "prd-20261123-daily-standard",
+    "period": {
+      "end": "2026-11-23",
+      "start": "2026-11-23"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-23｜汎用方策を実行可能にする時間制約と機体資産"
+  },
+  {
     "id": "prd-202612-backfill-research",
     "period": {
       "end": "2026-12-13",

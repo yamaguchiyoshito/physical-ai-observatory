@@ -1,0 +1,95 @@
+{
+  "caption": "FoveaWAM要旨を基にした説明図。正確なネットワーク構造ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "scene",
+      "label": "高精度",
+      "relation": "information-flow",
+      "to": "target"
+    },
+    {
+      "from": "scene",
+      "label": "疎な表現",
+      "relation": "information-flow",
+      "to": "surround"
+    },
+    {
+      "from": "scene",
+      "label": "現時点",
+      "relation": "information-flow",
+      "to": "static"
+    },
+    {
+      "from": "target",
+      "label": "接触",
+      "relation": "information-flow",
+      "to": "action"
+    },
+    {
+      "from": "surround",
+      "label": "干渉",
+      "relation": "information-flow",
+      "to": "action"
+    },
+    {
+      "from": "static",
+      "label": "背景",
+      "relation": "information-flow",
+      "to": "action"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261123-foveawam-representation",
+  "message": "操作対象と周囲の物体で必要な予測精度を変え、限られた計算時間を配分する。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "scene",
+      "label": "現在の観測",
+      "role": "observation",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "target",
+      "label": "対象の姿勢軌跡",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "surround",
+      "label": "周囲の疎な運動",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "static",
+      "label": "静止物の現観測",
+      "role": "knowledge",
+      "row": 2
+    },
+    {
+      "column": 2,
+      "id": "action",
+      "label": "動作生成",
+      "role": "knowledge",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "refs": [
+    {
+      "id": "clm-foveawam-representation",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "動的操作に必要な情報の分担",
+  "type": "figure"
+}

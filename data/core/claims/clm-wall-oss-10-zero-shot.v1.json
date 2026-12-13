@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "企業による評価。各タスクの試行分母・選択条件は全文未確認。実機での長期稼働や安全を保証しない。",
+  "evidence": [
+    {
+      "locator": "副題の評価条件・結果",
+      "source": {
+        "id": "src-wall-oss-10-announcement",
+        "revision": 1
+      },
+      "support": "X Square Robotは個別タスク用の追加学習なしで312の実機タスクに対する55.1%の成功率を報告した。"
+    }
+  ],
+  "id": "clm-wall-oss-10-zero-shot",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "X Square Robotは個別タスク用の追加学習なしで312の実機タスクに対する55.1%の成功率を報告した。",
+  "status": "verified",
+  "title": "実機タスクのゼロショット評価",
+  "type": "claim"
+}

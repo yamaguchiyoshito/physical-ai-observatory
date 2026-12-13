@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "OnTimeBench",
+  "categories": [
+    "evaluation",
+    "dynamic-manipulation"
+  ],
+  "classification": "public",
+  "definition": "方策の計算中にもシーンを進行させる動的操作評価。",
+  "entity_type": "benchmark",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-foveawam-paper",
+        "revision": 1
+      },
+      "support": "OnTimeBenchの名称と対象技術を資料で確認。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-ontimebench",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "OnTimeBench",
+  "type": "entity"
+}

@@ -1,5 +1,27 @@
 [
   {
+    "aliases": [
+      "METI"
+    ],
+    "canonical_name": "経済産業省",
+    "entity_type": "organization",
+    "id": "ent-meti",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "経済産業省"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Michał Niezgoda",
+    "entity_type": "person",
+    "id": "ent-michal-niezgoda",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Michał Niezgoda"
+  },
+  {
     "aliases": [],
     "canonical_name": "mimic robotics",
     "entity_type": "organization",
@@ -171,6 +193,16 @@
     "revision": 1,
     "status": "verified",
     "title": "NVIDIA Vera Rubin"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "OnTimeBench",
+    "entity_type": "benchmark",
+    "id": "ent-ontimebench",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "OnTimeBench"
   },
   {
     "aliases": [],
@@ -611,37 +643,5 @@
     "revision": 1,
     "status": "verified",
     "title": "TUM RoboGym"
-  },
-  {
-    "aliases": [
-      "ｕｇｏ株式会社"
-    ],
-    "canonical_name": "ugo",
-    "entity_type": "organization",
-    "id": "ent-ugo",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "ugo"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "ugo Data Factory",
-    "entity_type": "product",
-    "id": "ent-ugo-data-factory",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "ugo Data Factory"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "ugo Model Lab",
-    "entity_type": "product",
-    "id": "ent-ugo-model-lab",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "ugo Model Lab"
   }
 ]

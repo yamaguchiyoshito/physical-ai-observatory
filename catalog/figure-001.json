@@ -102,6 +102,18 @@
     "title": "自動倉庫とケース積み付けの連携"
   },
   {
+    "id": "fig-20261123-execution-constraints",
+    "revision": 1,
+    "status": "draft",
+    "title": "汎用能力を実行可能にする三つの条件"
+  },
+  {
+    "id": "fig-20261123-foveawam-representation",
+    "revision": 1,
+    "status": "draft",
+    "title": "動的操作に必要な情報の分担"
+  },
+  {
     "id": "fig-202612-architecture",
     "revision": 1,
     "status": "draft",

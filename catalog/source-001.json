@@ -63,6 +63,15 @@
     "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
   },
   {
+    "id": "src-arcadian-paper",
+    "published_on": "2026-11-23",
+    "publisher": "Zelin Shen et al.",
+    "revision": 1,
+    "status": "verified",
+    "title": "Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education",
+    "url": "https://arxiv.org/abs/2611.29868"
+  },
+  {
     "id": "src-atom-physical-ai-foundry",
     "published_on": "2026-08-26",
     "publisher": "株式会社アトム",
@@ -151,6 +160,15 @@
     "status": "verified",
     "title": "Helix 2.5: Zero-Shot 30-Home Generalization",
     "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization"
+  },
+  {
+    "id": "src-foveawam-paper",
+    "published_on": "2026-11-23",
+    "publisher": "Jiaqi Yin et al.",
+    "revision": 1,
+    "status": "verified",
+    "title": "FoveaWAM: Role-Aware 4D World-Action Modeling for Dynamic Manipulation",
+    "url": "https://arxiv.org/abs/2611.31705"
   },
   {
     "id": "src-frontia-project",
@@ -520,23 +538,5 @@
     "status": "verified",
     "title": "Precise Manipulation with Efficient Online RL",
     "url": "https://www.pi.website/research/rlt"
-  },
-  {
-    "id": "src-plamo-semground",
-    "published_on": "2026-09-09",
-    "publisher": "Preferred Networks / Preferred Robotics",
-    "revision": 1,
-    "status": "verified",
-    "title": "PFN・PFR：PLaMo-SemGround共同開発",
-    "url": "https://www.preferred.jp/ja/news/pr20260909?=2"
-  },
-  {
-    "id": "src-ricoh-latent-action-model",
-    "published_on": "2026-08-31",
-    "publisher": "リコー",
-    "revision": 1,
-    "status": "verified",
-    "title": "リコー：潜在行動表現による機体非依存学習",
-    "url": "https://jp.ricoh.com/release/2026/0831_1"
   }
 ]

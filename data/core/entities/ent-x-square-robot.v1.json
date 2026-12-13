@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "X Square Robot",
+  "categories": [
+    "robotics",
+    "physical-ai"
+  ],
+  "classification": "public",
+  "definition": "視覚言語行動モデルとロボット開発技術を発表する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表主体",
+      "source": {
+        "id": "src-wall-oss-10-announcement",
+        "revision": 1
+      },
+      "support": "X Square Robotの名称と対象技術を資料で確認。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-x-square-robot",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "X Square Robot",
+  "type": "entity"
+}

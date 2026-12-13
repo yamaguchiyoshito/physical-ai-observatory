@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "要旨の著者記述。全配布物、耐久性、他研究室での再現性は未検証。",
+  "evidence": [
+    {
+      "locator": "Abstract — resources and tests",
+      "source": {
+        "id": "src-arcadian-paper",
+        "revision": 1
+      },
+      "support": "Arcadianの著者はCAD・部品表・組立資料・学習と展開のコードを公開したと記載し、仮想環境で学習した歩行方策の実機移植、VR遠隔操作による単純な双腕操作を報告した。"
+    }
+  ],
+  "id": "clm-arcadian-open-resources",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Arcadianの著者はCAD・部品表・組立資料・学習と展開のコードを公開したと記載し、仮想環境で学習した歩行方策の実機移植、VR遠隔操作による単純な双腕操作を報告した。",
+  "status": "verified",
+  "title": "研究用機体の再現資産と実機評価",
+  "type": "claim"
+}

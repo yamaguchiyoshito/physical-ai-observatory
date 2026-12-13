@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-wall-oss-10-announcement",
+  "notes": "発表主体による配信資料の検索取得本文・見出し。公式ブログも検索取得できたが直接openは失敗。モデル公開時の全情報・独立再現は未確認。",
+  "published_on": "2026-11-23",
+  "publisher": "X Square Robot",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "X Square Robot introduces WALL-OSS-1.0",
+  "type": "source",
+  "url": "https://www.globenewswire.com/fr/news-release/2026/11/23/3408046/0/en/x-square-robot-introduces-wall-oss-1-0-understand-more-act-better-a-native-foundation-model-for-the-physical-world.html"
+}

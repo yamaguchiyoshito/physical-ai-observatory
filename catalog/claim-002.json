@@ -1,5 +1,40 @@
 [
   {
+    "claim_kind": "plan",
+    "id": "clm-fujitsu-kozuchi-physical-os-04",
+    "revision": 1,
+    "status": "verified",
+    "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張4"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-gemini-robotics-2-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2：全身知能への拡張：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-gemini-robotics-2-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2：全身知能への拡張：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-gemini-robotics-2-5-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-gemini-robotics-2-5-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張2"
+  },
+  {
     "claim_kind": "announcement",
     "id": "clm-gemini-robotics-2-5-03",
     "revision": 1,
@@ -383,40 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "NoetraとNVIDIAの計算基盤構築計画：主張1"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-noetra-nvidia-infrastructure-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "NoetraとNVIDIAの計算基盤構築計画：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-nvidia-gtc-ecosystem-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "GTC：ロボティクス企業との開発・導入協業：主張1"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-nvidia-gtc-ecosystem-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "GTC：ロボティクス企業との開発・導入協業：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-nvidia-gtc-models-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-nvidia-gtc-models-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5：主張2"
   }
 ]

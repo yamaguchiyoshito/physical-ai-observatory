@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Arcadian",
+  "categories": [
+    "humanoid",
+    "open-hardware"
+  ],
+  "classification": "public",
+  "definition": "研究・教育向けに組立・改造可能なヒューマノイドと開発資産。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-arcadian-paper",
+        "revision": 1
+      },
+      "support": "Arcadianの名称と対象技術を資料で確認。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-arcadian",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:53:41+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Arcadian",
+  "type": "entity"
+}

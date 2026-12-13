@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "physical-ai-observatory"
-version = "0.3.0"
+version = "0.4.0"
 description = "Git-native Physical AI knowledge production foundation"
 requires-python = ">=3.11"
 dependencies = ["jsonschema>=4.18,<5"]

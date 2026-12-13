@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence-backed lexical mentions",
+  "type": "array",
+  "maxItems": 500,
+  "items": {
+    "type": "object",
+    "required": [
+      "term",
+      "proposed_type",
+      "context",
+      "evidence"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "term": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 240
+      },
+      "proposed_type": {
+        "enum": [
+          "organization",
+          "person",
+          "technology",
+          "concept",
+          "model",
+          "product",
+          "dataset",
+          "benchmark",
+          "standard",
+          "industry",
+          "use-case"
+        ]
+      },
+      "context": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 16000
+      },
+      "identity_uri": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://",
+        "maxLength": 2048
+      },
+      "evidence": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 100,
+        "items": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "ref": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)+$",
+          "maxLength": 120
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "id",
+        "revision"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/ref"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "support": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16000
+        }
+      },
+      "required": [
+        "source",
+        "locator",
+        "support"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

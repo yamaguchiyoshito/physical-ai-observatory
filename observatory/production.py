@@ -6,6 +6,7 @@ import subprocess
 from datetime import date, datetime
 from pathlib import Path
 
+from .lexicon import export_lexicon, guard_ai_lexicon
 from .store import (ROOT, CORE, JST, ContractError, canonical, sha, read_json, write_json,
                     schema, validate_schema, validate_record, read_store, validate_store,
                     key, ref, latest, ancestors, digest, record_path, ingest_lock)
@@ -28,7 +29,8 @@ def _config_paths(period):
     paths = [path, 'rules/registry.json', 'config/observation.json', 'sources/registry.json',
              'design/tokens.json','contracts/schemas/record.schema.json',
              'contracts/schemas/bundle.schema.json','contracts/schemas/manifest.schema.json',
-             'AGENTS.md']
+             'AGENTS.md','config/lexicon.json','contracts/schemas/lexicon-mentions.schema.json',
+             'observatory/lexicon.py','observatory/production.py']
     paths += [r['path'] for r in rules if 'all' in r['scope'] or period in r['scope']]
     paths += [f'profiles/{n}.json' for n in pipeline['profiles']]
     paths += [f'skills/{n}/SKILL.md' for n in pipeline['steps']]
@@ -88,19 +90,25 @@ def prepare(store: Path, mode, period, start, end, as_of, out: Path):
     out.mkdir(parents=True,exist_ok=True)
     write_json(out/'manifest.json',manifest)
     write_json(out/'context.json',context)
+    # Full compact index is intentionally separate from the bounded semantic context.
+    export_lexicon(records, mode, start, end, as_of, out)
     write_json(out/'watchlist.json',{
         'seed_sources':read_json(ROOT/'sources/registry.json'),
+        'observation_plan':'observation-plan.json', 'full_lexicon_index':'lexicon-index.json',
         'verified_entity_candidates':[{'ref':ref(r),'name':r['canonical_name'],'aliases':r['aliases'],'uris':r['identity_uris']}
               for r in current.values() if r['type']=='entity' and r['status'] in {'verified','established'}][:limit],
         'unresolved_candidates':[{'ref':ref(r),'term':r['raw_term']} for r in current.values()
               if r['type']=='candidate' and r['status']=='candidate'][:limit],
         'note':'候補は調査対象であり、アクセス許可や出典の正しさを保証しない。',
     })
-    for name in ('record','bundle','manifest'):
+    for name in ('record','bundle','manifest','lexicon-mentions'):
         shutil.copyfile(ROOT/'contracts/schemas'/f'{name}.schema.json',out/f'{name}.schema.json')
     parts=[f'# Production request — {manifest["run_id"]}',
            f'対象期間: {start}〜{end}（JST）、調査カットオフ: {as_of}、周期: {period}、mode: {mode}。',
-           '入力ファイル: manifest.json, context.json, watchlist.json, record.schema.json, bundle.schema.json。',
+           '入力ファイル: manifest.json, context.json, watchlist.json, lexicon-index.json, lexicon-delta.json, observation-plan.json, record.schema.json, bundle.schema.json。',
+           '語彙の照合は全件lexicon-index.jsonを使う。既存の名称・別名・日本語名・識別URIを確認し、名称だけでは同一性を確定しない。',
+           '観測はobservation-plan.jsonを参考に、未確認語彙と未知領域の探索も実施する。検索計画はアクセス許可ではない。',
+           '既存Entityの意味・名称・分類変更や統合は人によるレビューを要する。候補として提案し、勝手に上書きしない。',
            '以下のルールとSkillに従い、Webの一次情報で事実を再確認し、bundle.schema.jsonに合うJSONを返す。',
            'bundle.run_idはmanifest.run_idと一致させる。modelには実際に使用したモデル名（取得できない場合はunknownと明記）。',
            '新規recordはrevision=1、訂正は現在のrevision+1。既存データを上書きしない。すべての参照をIDとrevisionで記述する。',
@@ -112,7 +120,7 @@ def prepare(store: Path, mode, period, start, end, as_of, out: Path):
            '\n## Manifest\n```json\n'+json.dumps(manifest,ensure_ascii=False,indent=2)+'\n```']
     # Attach rule, profile and skill text; contracts are supplied separately.
     for path in paths:
-        if path.startswith('contracts/'):
+        if path.startswith(('contracts/','observatory/')):
             continue
         parts += [f'\n## {path}', (ROOT/path).read_text(encoding='utf-8')]
     (out/'agent-request.md').write_text('\n\n'.join(parts)+'\n',encoding='utf-8')
@@ -166,6 +174,7 @@ def ingest(store: Path, mode, manifest_path: Path, bundle_path: Path, runs: Path
             raise ContractError('knowledge snapshot changed since prepare; prepare again')
         if any(k in current and current[k] != r for k,r in candidates.items()):
             raise ContractError('immutable record revision conflict')
+        guard_ai_lexicon(current, candidates)
         combined=current|candidates
         warnings=validate_store(combined,mode)
         new = [r for k,r in candidates.items() if k not in current]

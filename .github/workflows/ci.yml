@@ -20,6 +20,14 @@ jobs:
       - run: python -m pytest -q
       - run: python -m observatory validate
       - run: python -m observatory validate --store examples/demo/data --mode demo
+      - run: python -m scripts.prepare_scheduled --period daily --out build/lexicon-request
+      - run: python -m scripts.prepare_scheduled --period weekly --out build/lexicon-weekly
+      - run: python -m scripts.prepare_scheduled --period monthly --out build/lexicon-monthly
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lexicon-preview
+          path: build/lexicon-request/
+          retention-days: 7
       - run: python -m observatory render --store examples/demo/data --mode demo --preview --png --out build/demo-site
       - run: python -m observatory render --out build/approved-preview
       - uses: actions/upload-artifact@v4

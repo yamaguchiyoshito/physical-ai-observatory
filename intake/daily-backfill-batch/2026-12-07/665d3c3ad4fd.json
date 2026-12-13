@@ -1332,9 +1332,7 @@
           "entity_type": "model",
           "aliases": [],
           "definition": "歩行者と共有する空間の移動を対象とするServe Roboticsのモデル。",
-          "identity_uris": [
-            "https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/index.html"
-          ],
+          "identity_uris": [],
           "categories": [
             "navigation",
             "physical-ai"
@@ -1958,9 +1956,7 @@
           "entity_type": "organization",
           "aliases": [],
           "definition": "ロボット技能の強化学習・転移を開発する企業。",
-          "identity_uris": [
-            "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning"
-          ],
+          "identity_uris": [],
           "categories": [
             "robot-learning"
           ],
@@ -2023,9 +2019,7 @@
           "entity_type": "organization",
           "aliases": [],
           "definition": "家庭向けロボットMemoを開発する企業。",
-          "identity_uris": [
-            "https://www.sunday.ai/blog/beta"
-          ],
+          "identity_uris": [],
           "categories": [
             "home-robotics"
           ],
@@ -2087,9 +2081,7 @@
           "entity_type": "organization",
           "aliases": [],
           "definition": "技術市場の調査・推計を行う調査機関。",
-          "identity_uris": [
-            "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service?cat=top-stories"
-          ],
+          "identity_uris": [],
           "categories": [
             "market-research"
           ],
@@ -2557,7 +2549,7 @@
           "figure_refs": []
         }
       ],
-      "notes": "PR #24の編集原稿を入力として照合。選択的遡及観測であり、毎日の30探索枠全消化を意味しない。 FUSE公式記事、Sunday公式記事、Counterpointの発表本文を照合。FAR-1既存参照を保持。"
+      "notes": "PR #24の編集原稿を入力として照合。選択的遡及観測であり、毎日の30探索枠全消化を意味しない。 FUSE公式記事、Sunday公式記事、Counterpointの発表本文を照合。FAR-1既存参照を保持。 再提出: 企業を指すidentity_urisと製品・技術に関する出典を分離。企業・製品の識別に不適切な記事URLはidentity_urisから除外し、evidence参照を保持。"
     },
     {
       "schema_version": "1.0",
@@ -3759,9 +3751,7 @@
           "entity_type": "product",
           "aliases": [],
           "definition": "川崎重工の高齢者生活支援用ソーシャルロボット。",
-          "identity_uris": [
-            "https://www.khi.co.jp/pressrelease/detail/20261207_1.html"
-          ],
+          "identity_uris": [],
           "categories": [
             "healthcare",
             "service-robotics"
@@ -4283,5 +4273,5 @@
       "notes": "PR #24の編集原稿を入力として照合。選択的遡及観測であり、毎日の30探索枠全消化を意味しない。 AMD既存Claimを再利用。川崎重工公式本文とWE-Dream原論文要旨を照合。"
     }
   ],
-  "notes": "DEC-01。PR #26の12/1候補およびPR #24の再調査原稿を正式な日別packetへ変換。検索結果本文・arXiv要旨を再確認し、既存のAmazon、Xiaomi、FAR-1、AMDを再利用。12/5は根拠不足で限定形式。後日資料、事象日と公表日、著者・企業・市場推計、実績と計画を区別。30検索枠全消化、独立再現、承認、公開は未実施。"
+  "notes": "DEC-01。PR #26の12/1候補およびPR #24の再調査原稿を正式な日別packetへ変換。検索結果本文・arXiv要旨を再確認し、既存のAmazon、Xiaomi、FAR-1、AMDを再利用。12/5は根拠不足で限定形式。後日資料、事象日と公表日、著者・企業・市場推計、実績と計画を区別。30検索枠全消化、独立再現、承認、公開は未実施。 正本化の再試行: 出典記事URLを実体識別URIとして重複利用した問題を修正。独立した実体IDと根拠参照は保持。"
 }

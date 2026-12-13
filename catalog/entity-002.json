@@ -1,0 +1,630 @@
+[
+  {
+    "aliases": [
+      "フリート管理"
+    ],
+    "canonical_name": "Fleet management",
+    "entity_type": "technology",
+    "id": "ent-fleet-management",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Fleet management"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "FLUX-mimic-x",
+    "entity_type": "model",
+    "id": "ent-flux-mimic-x",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FLUX-mimic-x"
+  },
+  {
+    "aliases": [
+      "フロンティア"
+    ],
+    "canonical_name": "FRONTia",
+    "entity_type": "product",
+    "id": "ent-frontia",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FRONTia"
+  },
+  {
+    "aliases": [
+      "Fujitsu"
+    ],
+    "canonical_name": "富士通",
+    "entity_type": "organization",
+    "id": "ent-fujitsu",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "富士通"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Fujitsu Kozuchi Physical OS V1.0",
+    "entity_type": "product",
+    "id": "ent-fujitsu-kozuchi-physical-os",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Fujitsu Kozuchi Physical OS V1.0"
+  },
+  {
+    "aliases": [
+      "3DGS"
+    ],
+    "canonical_name": "3D Gaussian Splatting",
+    "entity_type": "technology",
+    "id": "ent-gaussian-splatting",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "3D Gaussian Splatting"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Gemini API",
+    "entity_type": "product",
+    "id": "ent-gemini-api",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini API"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Gemini Robotics 2",
+    "entity_type": "model",
+    "id": "ent-gemini-robotics-2",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Gemini Robotics 2.5",
+    "entity_type": "model",
+    "id": "ent-gemini-robotics-2-5",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2.5"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Gemini Robotics-ER 1.6",
+    "entity_type": "model",
+    "id": "ent-gemini-robotics-er-1-6",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics-ER 1.6"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "GENE-26.5",
+    "entity_type": "model",
+    "id": "ent-gene-26-5",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "GENE-26.5"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Genesis AI",
+    "entity_type": "organization",
+    "id": "ent-genesis-ai",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Genesis AI"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "GENIAC",
+    "entity_type": "product",
+    "id": "ent-geniac",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "GENIAC"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Genie 3",
+    "entity_type": "model",
+    "id": "ent-genie-3",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 3"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Genie 4",
+    "entity_type": "model",
+    "id": "ent-genie-4",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Google DeepMind",
+    "entity_type": "organization",
+    "id": "ent-google-deepmind",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Google DeepMind"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "GPT-5.4",
+    "entity_type": "model",
+    "id": "ent-gpt-5-4",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "GPT-5.4"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "GPT-5.5",
+    "entity_type": "model",
+    "id": "ent-gpt-5-5",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "GPT-5.5"
+  },
+  {
+    "aliases": [
+      "Isaac GR00T 2"
+    ],
+    "canonical_name": "GR00T 2",
+    "entity_type": "model",
+    "id": "ent-groot-2",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T 2"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "GR00T 2 Turbo",
+    "entity_type": "model",
+    "id": "ent-groot-2-turbo",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T 2 Turbo"
+  },
+  {
+    "aliases": [
+      "GR00T N1.6"
+    ],
+    "canonical_name": "Isaac GR00T N1.6",
+    "entity_type": "model",
+    "id": "ent-groot-n1-6",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac GR00T N1.6"
+  },
+  {
+    "aliases": [
+      "GR00T N1.7"
+    ],
+    "canonical_name": "Isaac GR00T N1.7",
+    "entity_type": "model",
+    "id": "ent-groot-n1-7",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac GR00T N1.7"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Isaac GR00T Reference Humanoid Robot",
+    "entity_type": "product",
+    "id": "ent-groot-reference-humanoid",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac GR00T Reference Humanoid Robot"
+  },
+  {
+    "aliases": [
+      "HIL"
+    ],
+    "canonical_name": "Hardware-in-the-loop",
+    "entity_type": "technology",
+    "id": "ent-hardware-in-the-loop",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Hardware-in-the-loop"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Helix 2.5",
+    "entity_type": "model",
+    "id": "ent-helix-2-5",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Helix 2.5"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "丹波廣寅",
+    "entity_type": "person",
+    "id": "ent-hirotora-tamba",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "丹波廣寅"
+  },
+  {
+    "aliases": [
+      "Honda"
+    ],
+    "canonical_name": "本田技研工業",
+    "entity_type": "organization",
+    "id": "ent-honda",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "本田技研工業"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "HorizonGS",
+    "entity_type": "benchmark",
+    "id": "ent-horizongs-benchmark",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "HorizonGS"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Hugging Face",
+    "entity_type": "organization",
+    "id": "ent-hugging-face",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Hugging Face"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Human-1M",
+    "entity_type": "dataset",
+    "id": "ent-human-1m",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Human-1M"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Hyundai Motor Group",
+    "entity_type": "organization",
+    "id": "ent-hyundai-motor-group",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Hyundai Motor Group"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "INSOL-HIGH",
+    "entity_type": "organization",
+    "id": "ent-insol-high",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "INSOL-HIGH"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Isaac Lab 3.0",
+    "entity_type": "product",
+    "id": "ent-isaac-lab-3-0",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac Lab 3.0"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Isaac Lab-Arena",
+    "entity_type": "product",
+    "id": "ent-isaac-lab-arena",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac Lab-Arena"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Isaac OS",
+    "entity_type": "product",
+    "id": "ent-isaac-os",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac OS"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Isaac ROS 5.0",
+    "entity_type": "product",
+    "id": "ent-isaac-ros-5-0",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac ROS 5.0"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "J-HRTI",
+    "entity_type": "organization",
+    "id": "ent-j-hrti",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "J-HRTI"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "AIロボティクス戦略",
+    "entity_type": "product",
+    "id": "ent-japan-ai-robotics-strategy",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "AIロボティクス戦略"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Jensen Huang",
+    "entity_type": "person",
+    "id": "ent-jensen-huang",
+    "identity_uris": [],
+    "name_ja": "ジェンスン・フアン",
+    "revision": 1,
+    "status": "verified",
+    "title": "Jensen Huang"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "NVIDIA Jetson Thor",
+    "entity_type": "product",
+    "id": "ent-jetson-thor",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA Jetson Thor"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "J-HRTI 関東データファクトリー",
+    "entity_type": "product",
+    "id": "ent-jhrti-kanto-data-factory",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "J-HRTI 関東データファクトリー"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Kei Ota",
+    "entity_type": "person",
+    "id": "ent-kei-ota",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Kei Ota"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "松井健",
+    "entity_type": "person",
+    "id": "ent-ken-matsui",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "松井健"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Kimi K2.5",
+    "entity_type": "model",
+    "id": "ent-kimi-k2-5",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Kimi K2.5"
+  },
+  {
+    "aliases": [
+      "LAM",
+      "潜在行動モデル"
+    ],
+    "canonical_name": "Latent Action Model",
+    "entity_type": "technology",
+    "id": "ent-latent-action-model",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Latent Action Model"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Laura Graesser",
+    "entity_type": "person",
+    "id": "ent-laura-graesser",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Laura Graesser"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "LeRobot",
+    "entity_type": "product",
+    "id": "ent-lerobot",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "LeRobot"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Lila Sciences",
+    "entity_type": "organization",
+    "id": "ent-lila-sciences",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Lila Sciences"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Marco Pavone",
+    "entity_type": "person",
+    "id": "ent-marco-pavone",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Marco Pavone"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Action0",
+    "entity_type": "model",
+    "id": "ent-memories-action0",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Action0"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Memories.ai",
+    "entity_type": "organization",
+    "id": "ent-memories-ai",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Memories.ai"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Memories Replay",
+    "entity_type": "product",
+    "id": "ent-memories-replay",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Memories Replay"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Mercedes-Benz",
+    "entity_type": "organization",
+    "id": "ent-mercedes-benz",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Mercedes-Benz"
+  },
+  {
+    "aliases": [
+      "METI"
+    ],
+    "canonical_name": "経済産業省",
+    "entity_type": "organization",
+    "id": "ent-meti",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "経済産業省"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Michał Niezgoda",
+    "entity_type": "person",
+    "id": "ent-michal-niezgoda",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Michał Niezgoda"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "mimic robotics",
+    "entity_type": "organization",
+    "id": "ent-mimic-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "mimic robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "MolmoAct 2",
+    "entity_type": "model",
+    "id": "ent-molmoact-2",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "MolmoAct 2"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Moonshot AI",
+    "entity_type": "organization",
+    "id": "ent-moonshot-ai",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Moonshot AI"
+  },
+  {
+    "aliases": [
+      "マルチロボット協調制御"
+    ],
+    "canonical_name": "Multi-robot coordination",
+    "entity_type": "technology",
+    "id": "ent-multi-robot-coordination",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Multi-robot coordination"
+  },
+  {
+    "aliases": [
+      "MEM"
+    ],
+    "canonical_name": "Multi-scale Embodied Memory",
+    "entity_type": "technology",
+    "id": "ent-multi-scale-embodied-memory",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Multi-scale Embodied Memory"
+  }
+]

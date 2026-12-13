@@ -1,0 +1,902 @@
+[
+  {
+    "id": "rel-gemini-robotics-er-1-6-developed-by-google-deepmind",
+    "object": {
+      "id": "ent-google-deepmind",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-gemini-robotics-er-1-6",
+      "revision": 1
+    },
+    "title": "Gemini Robotics-ER 1.6 — developed_by — Google DeepMind"
+  },
+  {
+    "id": "rel-gene-26-5-developed-by-genesis-ai",
+    "object": {
+      "id": "ent-genesis-ai",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-gene-26-5",
+      "revision": 1
+    },
+    "title": "GENE-26.5 — developed_by — Genesis AI"
+  },
+  {
+    "id": "rel-genie-4-developed-by-google-deepmind",
+    "object": {
+      "id": "ent-google-deepmind",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-genie-4",
+      "revision": 1
+    },
+    "title": "Genie 4 — developed_by — Google DeepMind"
+  },
+  {
+    "id": "rel-genie-4-related-to-gemini-api",
+    "object": {
+      "id": "ent-gemini-api",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-genie-4",
+      "revision": 1
+    },
+    "title": "Genie 4 — related_to — Gemini API"
+  },
+  {
+    "id": "rel-genie-4-related-to-project-genie",
+    "object": {
+      "id": "ent-project-genie",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-genie-4",
+      "revision": 1
+    },
+    "title": "Genie 4 — related_to — Project Genie"
+  },
+  {
+    "id": "rel-genie3-world-model",
+    "object": {
+      "id": "ent-world-model",
+      "revision": 1
+    },
+    "relation_type": "specializes",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-genie-3",
+      "revision": 1
+    },
+    "title": "Genie 3とWorld Model"
+  },
+  {
+    "id": "rel-gpt-5-4-developed-by-openai",
+    "object": {
+      "id": "ent-openai",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-gpt-5-4",
+      "revision": 1
+    },
+    "title": "GPT-5.4 — developed_by — OpenAI"
+  },
+  {
+    "id": "rel-gpt-5-5-developed-by-openai",
+    "object": {
+      "id": "ent-openai",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-gpt-5-5",
+      "revision": 1
+    },
+    "title": "GPT-5.5 — developed_by — OpenAI"
+  },
+  {
+    "id": "rel-groot-2-developed-by-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-groot-2",
+      "revision": 1
+    },
+    "title": "GR00T 2 — developed_by — NVIDIA"
+  },
+  {
+    "id": "rel-groot-2-related-to-world-action-model",
+    "object": {
+      "id": "ent-world-action-model",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-groot-2",
+      "revision": 1
+    },
+    "title": "GR00T 2 — related_to — World-Action Model"
+  },
+  {
+    "id": "rel-groot-2-turbo-based-on-groot-2",
+    "object": {
+      "id": "ent-groot-2",
+      "revision": 1
+    },
+    "relation_type": "based_on",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-groot-2-turbo",
+      "revision": 1
+    },
+    "title": "GR00T 2 Turbo — based_on — GR00T 2"
+  },
+  {
+    "id": "rel-groot-2-uses-human-1m",
+    "object": {
+      "id": "ent-human-1m",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-groot-2",
+      "revision": 1
+    },
+    "title": "GR00T 2 — uses — Human-1M"
+  },
+  {
+    "id": "rel-groot-n1-6-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-groot-n1-6",
+      "revision": 1
+    },
+    "title": "Isaac GR00T N1.6の開発主体"
+  },
+  {
+    "id": "rel-groot-n1-7-developed-by-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-groot-n1-7",
+      "revision": 1
+    },
+    "title": "Isaac GR00T N1.7 — developed_by — NVIDIA"
+  },
+  {
+    "id": "rel-groot-reference-humanoid-related-to-sharpa",
+    "object": {
+      "id": "ent-sharpa",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-groot-reference-humanoid",
+      "revision": 1
+    },
+    "title": "Isaac GR00T Reference Humanoid Robot — related_to — Sharpa"
+  },
+  {
+    "id": "rel-groot-reference-humanoid-uses-jetson-thor",
+    "object": {
+      "id": "ent-jetson-thor",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-groot-reference-humanoid",
+      "revision": 1
+    },
+    "title": "Isaac GR00T Reference Humanoid Robot — uses — NVIDIA Jetson Thor"
+  },
+  {
+    "id": "rel-groot-reference-humanoid-uses-unitree-h2-plus",
+    "object": {
+      "id": "ent-unitree-h2-plus",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-groot-reference-humanoid",
+      "revision": 1
+    },
+    "title": "Isaac GR00T Reference Humanoid Robot — uses — Unitree H2 Plus"
+  },
+  {
+    "id": "rel-groot-vla",
+    "object": {
+      "id": "ent-vla",
+      "revision": 1
+    },
+    "relation_type": "specializes",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-groot-n1-6",
+      "revision": 1
+    },
+    "title": "GR00T N1.6とVLA"
+  },
+  {
+    "id": "rel-helix-2-5-developed-by-figure-ai",
+    "object": {
+      "id": "ent-figure-ai",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-helix-2-5",
+      "revision": 1
+    },
+    "title": "Helix 2.5 — developed_by — Figure"
+  },
+  {
+    "id": "rel-helix-2-5-uses-figure-index",
+    "object": {
+      "id": "ent-figure-index",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-helix-2-5",
+      "revision": 1
+    },
+    "title": "Helix 2.5 — uses — Index"
+  },
+  {
+    "id": "rel-hirotora-tamba-employed-by-noetra",
+    "object": {
+      "id": "ent-noetra",
+      "revision": 1
+    },
+    "relation_type": "employed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-hirotora-tamba",
+      "revision": 1
+    },
+    "title": "丹波廣寅 — employed_by — Noetra"
+  },
+  {
+    "id": "rel-honda-invested-in-noetra",
+    "object": {
+      "id": "ent-noetra",
+      "revision": 1
+    },
+    "relation_type": "invested_in",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-honda",
+      "revision": 1
+    },
+    "title": "本田技研工業 — invested_in — Noetra"
+  },
+  {
+    "id": "rel-isaac-lab-3-0-developed-by-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-isaac-lab-3-0",
+      "revision": 1
+    },
+    "title": "Isaac Lab 3.0 — developed_by — NVIDIA"
+  },
+  {
+    "id": "rel-isaac-lab-arena-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-isaac-lab-arena",
+      "revision": 1
+    },
+    "title": "Isaac Lab-Arenaの開発主体"
+  },
+  {
+    "id": "rel-isaac-os-developed-by-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-isaac-os",
+      "revision": 1
+    },
+    "title": "Isaac OS — developed_by — NVIDIA"
+  },
+  {
+    "id": "rel-isaac-ros-5-0-based-on-ros",
+    "object": {
+      "id": "ent-ros",
+      "revision": 1
+    },
+    "relation_type": "based_on",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-isaac-ros-5-0",
+      "revision": 1
+    },
+    "title": "Isaac ROS 5.0 — based_on — Robot Operating System"
+  },
+  {
+    "id": "rel-isaac-ros-5-0-developed-by-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-isaac-ros-5-0",
+      "revision": 1
+    },
+    "title": "Isaac ROS 5.0 — developed_by — NVIDIA"
+  },
+  {
+    "id": "rel-japan-ai-robotics-strategy-related-to-meti",
+    "object": {
+      "id": "ent-meti",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-japan-ai-robotics-strategy",
+      "revision": 1
+    },
+    "title": "AIロボティクス戦略 — related_to — 経済産業省"
+  },
+  {
+    "id": "rel-jensen-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "employed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-jensen-huang",
+      "revision": 1
+    },
+    "title": "Jensen HuangのNVIDIAでの役割"
+  },
+  {
+    "id": "rel-jhrti-kanto-data-factory-related-to-insol-high",
+    "object": {
+      "id": "ent-insol-high",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-jhrti-kanto-data-factory",
+      "revision": 1
+    },
+    "title": "J-HRTI 関東データファクトリー — related_to — INSOL-HIGH"
+  },
+  {
+    "id": "rel-jhrti-kanto-data-factory-related-to-j-hrti",
+    "object": {
+      "id": "ent-j-hrti",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-jhrti-kanto-data-factory",
+      "revision": 1
+    },
+    "title": "J-HRTI 関東データファクトリー — related_to — J-HRTI"
+  },
+  {
+    "id": "rel-ken-matsui-employed-by-ugo",
+    "object": {
+      "id": "ent-ugo",
+      "revision": 1
+    },
+    "relation_type": "employed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-ken-matsui",
+      "revision": 1
+    },
+    "title": "松井健 — employed_by — ugo"
+  },
+  {
+    "id": "rel-kimi-k25-moonshot",
+    "object": {
+      "id": "ent-moonshot-ai",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-kimi-k2-5",
+      "revision": 1
+    },
+    "title": "Kimi K2.5の開発主体"
+  },
+  {
+    "id": "rel-kimi-k25-swarm",
+    "object": {
+      "id": "ent-agent-swarm",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-kimi-k2-5",
+      "revision": 1
+    },
+    "title": "Kimi K2.5とAgent Swarm"
+  },
+  {
+    "id": "rel-memories-replay-developed-by-memories-ai",
+    "object": {
+      "id": "ent-memories-ai",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-memories-replay",
+      "revision": 1
+    },
+    "title": "Memories Replay — developed_by — Memories.ai"
+  },
+  {
+    "id": "rel-memories-replay-uses-egocentric-human-video",
+    "object": {
+      "id": "ent-egocentric-human-video",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-memories-replay",
+      "revision": 1
+    },
+    "title": "Memories Replay — uses — Egocentric human video"
+  },
+  {
+    "id": "rel-memories-replay-uses-memories-action0",
+    "object": {
+      "id": "ent-memories-action0",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-memories-replay",
+      "revision": 1
+    },
+    "title": "Memories Replay — uses — Action0"
+  },
+  {
+    "id": "rel-michal-niezgoda-employed-by-robotec-ai",
+    "object": {
+      "id": "ent-robotec-ai",
+      "revision": 1
+    },
+    "relation_type": "employed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-michal-niezgoda",
+      "revision": 1
+    },
+    "title": "Michał Niezgoda — employed_by — Robotec.ai"
+  },
+  {
+    "id": "rel-molmoact-2-developed-by-ai2",
+    "object": {
+      "id": "ent-ai2",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-molmoact-2",
+      "revision": 1
+    },
+    "title": "MolmoAct 2 — developed_by — Ai2"
+  },
+  {
+    "id": "rel-molmoact-2-related-to-lerobot",
+    "object": {
+      "id": "ent-lerobot",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-molmoact-2",
+      "revision": 1
+    },
+    "title": "MolmoAct 2 — related_to — LeRobot"
+  },
+  {
+    "id": "rel-multi-scale-embodied-memory-developed-by-physical-intelligence",
+    "object": {
+      "id": "ent-physical-intelligence",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-multi-scale-embodied-memory",
+      "revision": 1
+    },
+    "title": "Multi-scale Embodied Memory — developed_by — Physical Intelligence"
+  },
+  {
+    "id": "rel-nec-invested-in-noetra",
+    "object": {
+      "id": "ent-noetra",
+      "revision": 1
+    },
+    "relation_type": "invested_in",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-nec",
+      "revision": 1
+    },
+    "title": "日本電気 — invested_in — Noetra"
+  },
+  {
+    "id": "rel-neura-robotics-partners-with-tum",
+    "object": {
+      "id": "ent-tum",
+      "revision": 1
+    },
+    "relation_type": "partners_with",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-neura-robotics",
+      "revision": 1
+    },
+    "title": "NEURA Robotics — partners_with — Technical University of Munich"
+  },
+  {
+    "id": "rel-noetra-partners-with-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "partners_with",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-noetra",
+      "revision": 1
+    },
+    "title": "Noetra — partners_with — NVIDIA"
+  },
+  {
+    "id": "rel-noetra-related-to-domestic-multimodal-program",
+    "object": {
+      "id": "ent-domestic-multimodal-program",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-noetra",
+      "revision": 1
+    },
+    "title": "Noetra — related_to — 国産マルチモーダル基盤モデル開発事業"
+  },
+  {
+    "id": "rel-nvidia-hugging-face-ces",
+    "object": {
+      "id": "ent-hugging-face",
+      "revision": 1
+    },
+    "relation_type": "partners_with",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "title": "NVIDIAとHugging Faceの連携"
+  },
+  {
+    "id": "rel-nvidia-osmo-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-nvidia-osmo",
+      "revision": 1
+    },
+    "title": "NVIDIA OSMOの開発主体"
+  },
+  {
+    "id": "rel-pi-0-6-uses-multi-scale-embodied-memory",
+    "object": {
+      "id": "ent-multi-scale-embodied-memory",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-pi-0-6",
+      "revision": 1
+    },
+    "title": "π0.6 — uses — Multi-scale Embodied Memory"
+  },
+  {
+    "id": "rel-pi-0-7-developed-by-physical-intelligence",
+    "object": {
+      "id": "ent-physical-intelligence",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-pi-0-7",
+      "revision": 1
+    },
+    "title": "π0.7 — developed_by — Physical Intelligence"
+  },
+  {
+    "id": "rel-pi-0-7-related-to-compositional-generalization",
+    "object": {
+      "id": "ent-compositional-generalization",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-pi-0-7",
+      "revision": 1
+    },
+    "title": "π0.7 — related_to — Compositional generalization"
+  },
+  {
+    "id": "rel-pi-0-7-uses-visual-subgoal",
+    "object": {
+      "id": "ent-visual-subgoal",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-pi-0-7",
+      "revision": 1
+    },
+    "title": "π0.7 — uses — Visual subgoal"
+  },
+  {
+    "id": "rel-pi-api-developed-by-physical-intelligence",
+    "object": {
+      "id": "ent-physical-intelligence",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-pi-api",
+      "revision": 1
+    },
+    "title": "Pi API — developed_by — Physical Intelligence"
+  },
+  {
+    "id": "rel-plamo-semground-developed-by-preferred-networks",
+    "object": {
+      "id": "ent-preferred-networks",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-plamo-semground",
+      "revision": 1
+    },
+    "title": "PLaMo-SemGround — developed_by — Preferred Networks"
+  },
+  {
+    "id": "rel-plamo-semground-developed-by-preferred-robotics",
+    "object": {
+      "id": "ent-preferred-robotics",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-plamo-semground",
+      "revision": 1
+    },
+    "title": "PLaMo-SemGround — developed_by — Preferred Robotics"
+  },
+  {
+    "id": "rel-playter-boston-dynamics",
+    "object": {
+      "id": "ent-boston-dynamics",
+      "revision": 1
+    },
+    "relation_type": "employed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-robert-playter",
+      "revision": 1
+    },
+    "title": "Robert Playterの所属"
+  },
+  {
+    "id": "rel-preferred-networks-partners-with-preferred-robotics",
+    "object": {
+      "id": "ent-preferred-robotics",
+      "revision": 1
+    },
+    "relation_type": "partners_with",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-preferred-networks",
+      "revision": 1
+    },
+    "title": "Preferred Networks — partners_with — Preferred Robotics"
+  },
+  {
+    "id": "rel-prism-openai",
+    "object": {
+      "id": "ent-openai",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-openai-prism",
+      "revision": 1
+    },
+    "title": "Prismの開発主体"
+  },
+  {
+    "id": "rel-project-genie-genie3",
+    "object": {
+      "id": "ent-genie-3",
+      "revision": 1
+    },
+    "relation_type": "based_on",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-project-genie",
+      "revision": 1
+    },
+    "title": "Project Genieのモデル基盤"
+  },
+  {
+    "id": "rel-ricoh-uses-latent-action-model",
+    "object": {
+      "id": "ent-latent-action-model",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-ricoh",
+      "revision": 1
+    },
+    "title": "リコー — uses — Latent Action Model"
+  },
+  {
+    "id": "rel-rl-tokens-developed-by-physical-intelligence",
+    "object": {
+      "id": "ent-physical-intelligence",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-rl-tokens",
+      "revision": 1
+    },
+    "title": "RL Tokens — developed_by — Physical Intelligence"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ins-202601-physical-ai-stack",
+    "revision": 1,
+    "status": "draft",
+    "title": "1月：開発・評価・実行の責務分離"
+  },
+  {
+    "id": "ins-202602-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "経験の獲得・世界理解・実行時間を分ける"
+  },
+  {
+    "id": "ins-202603-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "記憶・追加学習・開発基盤の共通化"
+  },
+  {
+    "id": "ins-202604-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "技能合成と身体性推論の検証"
+  },
+  {
+    "id": "ins-202605-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "身体と学習資産を同時に設計する"
+  },
+  {
+    "id": "ins-202606-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "再利用可能な参照設計と国内基盤"
+  },
+  {
+    "id": "ins-202607-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "学習規模と国内供給体制"
+  },
+  {
+    "id": "ins-202608-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "経験生産の共通インフラ化"
+  },
+  {
+    "id": "ins-202609-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "機体・データ・開発を接続する基盤"
+  },
+  {
+    "id": "ins-202610-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "学習・開発・運用のサービス境界"
+  },
+  {
+    "id": "ins-202611-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "経験の転移・触覚・閉ループ行動"
+  },
+  {
+    "id": "ins-202612-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "学習・世界表現・実行・事業の統合"
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "claim_kind": "announcement",
+    "id": "clm-gemini-robotics-er-16-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics-ER 1.6：物理環境の推論強化：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-genesis-gene-265-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GENE-26.5：身体・データ生産・基盤モデルの統合：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-genesis-gene-265-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GENE-26.5：身体・データ生産・基盤モデルの統合：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-genie-4-api-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4：Gemini APIとAI Studioでの提供：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-genie-4-api-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4：Gemini APIとAI Studioでの提供：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-genie-4-project-genie-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4：Project Genieで対象者への提供開始：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-genie-4-project-genie-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4：Project Genieで対象者への提供開始：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-genie-4-research-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4：リアルタイムに編集可能な世界生成：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-genie-4-research-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4：リアルタイムに編集可能な世界生成：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-gpt-54-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GPT-5.4の発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-gpt-54-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GPT-5.4の発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-gpt-55-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GPT-5.5の発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-gpt-55-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GPT-5.5の発表：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-groot-2-research-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T 2：世界と行動の同時予測：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-groot-2-research-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T 2：世界と行動の同時予測：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-groot-2-research-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T 2：世界と行動の同時予測：主張3"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-groot-2-research-04",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T 2：世界と行動の同時予測：主張4"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-isaac-platform-berlin-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaacの拡張：Isaac OS・Isaac Lab 3.0：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-isaac-platform-berlin-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaacの拡張：Isaac OS・Isaac Lab 3.0：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-isaac-reference-humanoid-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T Reference Humanoid Robot：研究用参照機体：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-isaac-reference-humanoid-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T Reference Humanoid Robot：研究用参照機体：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-isaac-ros-5-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac ROS 5.0：エージェント型ロボット開発：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-isaac-ros-5-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac ROS 5.0：エージェント型ロボット開発：主張2"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-jhrti-kanto-factory-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "J-HRTI関東データファクトリーの稼働開始：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-jhrti-kanto-factory-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "J-HRTI関東データファクトリーの稼働開始：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-kimi-k25-release-date",
+    "revision": 1,
+    "status": "verified",
+    "title": "Kimi K2.5公開日"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-kimi-k25-swarm-limit",
+    "revision": 1,
+    "status": "verified",
+    "title": "K2.5のサブエージェント規模"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-kimi-k25-swarm-speed",
+    "revision": 1,
+    "status": "verified",
+    "title": "Agent Swarmの高速化"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-memories-replay-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Memories Replay：人間の作業映像のアノテーション：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-memories-replay-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Memories Replay：人間の作業映像のアノテーション：主張2"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-meti-ai-robotics-strategy-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "日本政府のAIロボティクス戦略の決定：主張1"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-meti-ai-robotics-strategy-revision-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "AIロボティクス戦略の改訂：主張1"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-meti-robotics-strategy-meeting-1",
+    "revision": 1,
+    "status": "verified",
+    "title": "第1回戦略検討会議"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-molmoact-2-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "MolmoAct 2：オープンなロボット基盤モデル：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-molmoact-2-training-assets-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "MolmoAct 2の学習資産公開とLeRobot統合：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-molmoact-2-training-assets-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "MolmoAct 2の学習資産公開とLeRobot統合：主張2"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-nedo-multimodal-call-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル開発事業の公募：主張1"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-nedo-multimodal-selection-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル事業の採択：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-nedo-multimodal-selection-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル事業の採択：主張2"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-neura-tum-robogym-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym開設と4NE1 Gen 4発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-neura-tum-robogym-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym開設と4NE1 Gen 4発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-niantic-vega-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-niantic-vega-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-niantic-vega-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-noetra-investors-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Noetra：国内44社からの出資を発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-noetra-investors-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Noetra：国内44社からの出資を発表：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-noetra-nvidia-infrastructure-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "NoetraとNVIDIAの計算基盤構築計画：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-noetra-nvidia-infrastructure-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "NoetraとNVIDIAの計算基盤構築計画：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-nvidia-gtc-ecosystem-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：ロボティクス企業との開発・導入協業：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-nvidia-gtc-ecosystem-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：ロボティクス企業との開発・導入協業：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-nvidia-gtc-models-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-nvidia-gtc-models-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-panasonic-t-rex-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Rex：触覚に即応するロボット操作AI：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-panasonic-t-rex-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Rex：触覚に即応するロボット操作AI：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-07-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7：多様な技能の構成的汎化：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-07-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7：多様な技能の構成的汎化：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-07-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7：多様な技能の構成的汎化：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-pi-api-beta-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Pi API beta：基盤モデルの学習・推論サービス：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-pi-api-beta-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Pi API beta：基盤モデルの学習・推論サービス：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-mem-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "MEM：ロボットの長期・短期記憶：主張1"
+  }
+]

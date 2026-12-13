@@ -1,0 +1,268 @@
+[
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-mem-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "MEM：ロボットの長期・短期記憶：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-rlt-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RL Tokens：精密操作の高速な追加学習：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-rlt-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RL Tokens：精密操作の高速な追加学習：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-plamo-semground-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "PFN・PFR：PLaMo-SemGround共同開発：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-plamo-semground-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "PFN・PFR：PLaMo-SemGround共同開発：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-prism-release",
+    "revision": 1,
+    "status": "verified",
+    "title": "Prism提供開始"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-project-genie-release",
+    "revision": 1,
+    "status": "verified",
+    "title": "Project Genie提供開始"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-project-genie-worlds",
+    "revision": 1,
+    "status": "verified",
+    "title": "インタラクティブ環境の生成"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ricoh-latent-action-model-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "リコー：潜在行動表現による機体非依存学習：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ricoh-latent-action-model-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "リコー：潜在行動表現による機体非依存学習：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rldx-1-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1：巧緻性を中心とする身体知能：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rldx-1-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1：巧緻性を中心とする身体知能：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rlwrld-gtc-taipei-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1のGTC Taipei展示：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rlwrld-gtc-taipei-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1のGTC Taipei展示：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rynnbrain-10-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.0のコード・モデル公開：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rynnbrain-10-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.0のコード・モデル公開：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rynnbrain-11-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rynnbrain-11-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-serve-tmobile-partnership-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Serve Robotics・T-Mobile：通信と分散推論の連携：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-serve-tmobile-partnership-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Serve Robotics・T-Mobile：通信と分散推論の連携：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-skild-cross-embodiment",
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild Brainの設計目標"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-skild-data-flywheel",
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild AIの学習資源"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-skild-series-c-funding",
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild AIシリーズC調達額"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-skild-series-c-lead",
+    "revision": 1,
+    "status": "verified",
+    "title": "SoftBankの主導"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-skild-series-c-valuation",
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild AI評価額"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ugo-physical-ai-fabric-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabricの発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ugo-physical-ai-fabric-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabricの発表：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-0-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の発表：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-0-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-xiaomi-robotics-0-posttrain-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-0-posttrain-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-1-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-1-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-1-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張3"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-1-04",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張4"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-u1-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-u1-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-u1-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張3"
+  }
+]

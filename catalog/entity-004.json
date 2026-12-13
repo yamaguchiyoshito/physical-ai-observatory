@@ -1,0 +1,126 @@
+[
+  {
+    "aliases": [
+      "VLA",
+      "VLA model"
+    ],
+    "canonical_name": "Vision-Language-Action",
+    "entity_type": "technology",
+    "id": "ent-vla",
+    "identity_uris": [],
+    "name_ja": "視覚言語行動モデル",
+    "revision": 1,
+    "status": "verified",
+    "title": "Vision-Language-Action"
+  },
+  {
+    "aliases": [
+      "全身制御"
+    ],
+    "canonical_name": "Whole-body control",
+    "entity_type": "technology",
+    "id": "ent-whole-body-control",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Whole-body control"
+  },
+  {
+    "aliases": [
+      "WAM",
+      "世界・行動モデル"
+    ],
+    "canonical_name": "World-Action Model",
+    "entity_type": "technology",
+    "id": "ent-world-action-model",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "World-Action Model"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "World Model",
+    "entity_type": "concept",
+    "id": "ent-world-model",
+    "identity_uris": [],
+    "name_ja": "ワールドモデル",
+    "revision": 1,
+    "status": "verified",
+    "title": "World Model"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Xiaomi Robotics",
+    "entity_type": "organization",
+    "id": "ent-xiaomi-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Xiaomi-Robotics-0",
+    "entity_type": "model",
+    "id": "ent-xiaomi-robotics-0",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Xiaomi-Robotics-1",
+    "entity_type": "model",
+    "id": "ent-xiaomi-robotics-1",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Xiaomi-Robotics-U1",
+    "entity_type": "model",
+    "id": "ent-xiaomi-robotics-u1",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1"
+  },
+  {
+    "aliases": [
+      "安川電機"
+    ],
+    "canonical_name": "YASKAWA",
+    "entity_type": "organization",
+    "id": "ent-yaskawa",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "YASKAWA"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "YUBI",
+    "entity_type": "product",
+    "id": "ent-yubi",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "YUBI"
+  },
+  {
+    "aliases": [
+      "Kris Wu"
+    ],
+    "canonical_name": "Yueh-Hua Wu",
+    "entity_type": "person",
+    "id": "ent-yueh-hua-wu",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Yueh-Hua Wu"
+  }
+]

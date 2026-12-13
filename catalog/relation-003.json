@@ -1,0 +1,527 @@
+[
+  {
+    "id": "rel-rldx-1-developed-by-rlwrld",
+    "object": {
+      "id": "ent-rlwrld",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-rldx-1",
+      "revision": 1
+    },
+    "title": "RLDX-1 — developed_by — RLWRLD"
+  },
+  {
+    "id": "rel-rldx-1-evaluated-on-robocasa-kitchen",
+    "object": {
+      "id": "ent-robocasa-kitchen",
+      "revision": 1
+    },
+    "relation_type": "evaluated_on",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-rldx-1",
+      "revision": 1
+    },
+    "title": "RLDX-1 — evaluated_on — RoboCasa Kitchen"
+  },
+  {
+    "id": "rel-robotec-ai-uses-hardware-in-the-loop",
+    "object": {
+      "id": "ent-hardware-in-the-loop",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-robotec-ai",
+      "revision": 1
+    },
+    "title": "Robotec.ai — uses — Hardware-in-the-loop"
+  },
+  {
+    "id": "rel-rynnbrain-1-0-developed-by-alibaba-damo-academy",
+    "object": {
+      "id": "ent-alibaba-damo-academy",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-rynnbrain-1-0",
+      "revision": 1
+    },
+    "title": "RynnBrain 1.0 — developed_by — Alibaba DAMO Academy"
+  },
+  {
+    "id": "rel-rynnbrain-1-0-evaluated-on-rynnbrain-bench",
+    "object": {
+      "id": "ent-rynnbrain-bench",
+      "revision": 1
+    },
+    "relation_type": "evaluated_on",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-rynnbrain-1-0",
+      "revision": 1
+    },
+    "title": "RynnBrain 1.0 — evaluated_on — RynnBrain-Bench"
+  },
+  {
+    "id": "rel-rynnbrain-1-1-developed-by-alibaba-damo-academy",
+    "object": {
+      "id": "ent-alibaba-damo-academy",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-rynnbrain-1-1",
+      "revision": 1
+    },
+    "title": "RynnBrain 1.1 — developed_by — Alibaba DAMO Academy"
+  },
+  {
+    "id": "rel-rynnbrain-1-1-supersedes-rynnbrain-1-0",
+    "object": {
+      "id": "ent-rynnbrain-1-0",
+      "revision": 1
+    },
+    "relation_type": "supersedes",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-rynnbrain-1-1",
+      "revision": 1
+    },
+    "title": "RynnBrain 1.1 — supersedes — RynnBrain 1.0"
+  },
+  {
+    "id": "rel-rynnbrain-1-1-uses-contact-point-prediction",
+    "object": {
+      "id": "ent-contact-point-prediction",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-rynnbrain-1-1",
+      "revision": 1
+    },
+    "title": "RynnBrain 1.1 — uses — Contact point prediction"
+  },
+  {
+    "id": "rel-serve-robotics-partners-with-t-mobile",
+    "object": {
+      "id": "ent-t-mobile",
+      "revision": 1
+    },
+    "relation_type": "partners_with",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-serve-robotics",
+      "revision": 1
+    },
+    "title": "Serve Robotics — partners_with — T-Mobile"
+  },
+  {
+    "id": "rel-serve-robotics-related-to-distributed-ai-compute",
+    "object": {
+      "id": "ent-distributed-ai-compute",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-serve-robotics",
+      "revision": 1
+    },
+    "title": "Serve Robotics — related_to — Distributed AI compute"
+  },
+  {
+    "id": "rel-shunsuke-aoki-employed-by-atom-humanoid",
+    "object": {
+      "id": "ent-atom-humanoid",
+      "revision": 1
+    },
+    "relation_type": "employed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-shunsuke-aoki",
+      "revision": 1
+    },
+    "title": "青木俊介 — employed_by — 株式会社アトム"
+  },
+  {
+    "id": "rel-skild-brain-skild-ai",
+    "object": {
+      "id": "ent-skild-ai",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-skild-brain",
+      "revision": 1
+    },
+    "title": "Skild Brainの開発主体"
+  },
+  {
+    "id": "rel-softbank-invested-in-noetra",
+    "object": {
+      "id": "ent-noetra",
+      "revision": 1
+    },
+    "relation_type": "invested_in",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-softbank",
+      "revision": 1
+    },
+    "title": "SoftBank — invested_in — Noetra"
+  },
+  {
+    "id": "rel-softbank-skild-investment",
+    "object": {
+      "id": "ent-skild-ai",
+      "revision": 1
+    },
+    "relation_type": "invested_in",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-softbank",
+      "revision": 1
+    },
+    "title": "SoftBankのSkild AIへの投資"
+  },
+  {
+    "id": "rel-sony-group-invested-in-noetra",
+    "object": {
+      "id": "ent-noetra",
+      "revision": 1
+    },
+    "relation_type": "invested_in",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-sony-group",
+      "revision": 1
+    },
+    "title": "ソニーグループ — invested_in — Noetra"
+  },
+  {
+    "id": "rel-t-mobile-uses-5g-advanced",
+    "object": {
+      "id": "ent-5g-advanced",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-t-mobile",
+      "revision": 1
+    },
+    "title": "T-Mobile — uses — 5G Advanced"
+  },
+  {
+    "id": "rel-t-rex-developed-by-panasonic-hd",
+    "object": {
+      "id": "ent-panasonic-hd",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-t-rex",
+      "revision": 1
+    },
+    "title": "Tactile-Reactive Dexterous Manipulation — developed_by — パナソニック ホールディングス"
+  },
+  {
+    "id": "rel-t-rex-uses-tactile-feedback",
+    "object": {
+      "id": "ent-tactile-feedback",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-t-rex",
+      "revision": 1
+    },
+    "title": "Tactile-Reactive Dexterous Manipulation — uses — Tactile feedback"
+  },
+  {
+    "id": "rel-tum-robogym-related-to-tum",
+    "object": {
+      "id": "ent-tum",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-tum-robogym",
+      "revision": 1
+    },
+    "title": "TUM RoboGym — related_to — Technical University of Munich"
+  },
+  {
+    "id": "rel-ugo-physical-ai-fabric-developed-by-ugo",
+    "object": {
+      "id": "ent-ugo",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-ugo-physical-ai-fabric",
+      "revision": 1
+    },
+    "title": "ugo Physical AI Fabric — developed_by — ugo"
+  },
+  {
+    "id": "rel-ugo-physical-ai-fabric-uses-ugo-data-factory",
+    "object": {
+      "id": "ent-ugo-data-factory",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-ugo-physical-ai-fabric",
+      "revision": 1
+    },
+    "title": "ugo Physical AI Fabric — uses — ugo Data Factory"
+  },
+  {
+    "id": "rel-ugo-physical-ai-fabric-uses-ugo-model-lab",
+    "object": {
+      "id": "ent-ugo-model-lab",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-ugo-physical-ai-fabric",
+      "revision": 1
+    },
+    "title": "ugo Physical AI Fabric — uses — ugo Model Lab"
+  },
+  {
+    "id": "rel-ugo-physical-ai-fabric-uses-ugo-nova",
+    "object": {
+      "id": "ent-ugo-nova",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-ugo-physical-ai-fabric",
+      "revision": 1
+    },
+    "title": "ugo Physical AI Fabric — uses — ugo Nova"
+  },
+  {
+    "id": "rel-vega-spatial-model-developed-by-niantic-spatial",
+    "object": {
+      "id": "ent-niantic-spatial",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-vega-spatial-model",
+      "revision": 1
+    },
+    "title": "Vega — developed_by — Niantic Spatial"
+  },
+  {
+    "id": "rel-vega-spatial-model-evaluated-on-horizongs-benchmark",
+    "object": {
+      "id": "ent-horizongs-benchmark",
+      "revision": 1
+    },
+    "relation_type": "evaluated_on",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-vega-spatial-model",
+      "revision": 1
+    },
+    "title": "Vega — evaluated_on — HorizonGS"
+  },
+  {
+    "id": "rel-vega-spatial-model-uses-gaussian-splatting",
+    "object": {
+      "id": "ent-gaussian-splatting",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-vega-spatial-model",
+      "revision": 1
+    },
+    "title": "Vega — uses — 3D Gaussian Splatting"
+  },
+  {
+    "id": "rel-xiaomi-robotics-0-developed-by-xiaomi-robotics",
+    "object": {
+      "id": "ent-xiaomi-robotics",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-xiaomi-robotics-0",
+      "revision": 1
+    },
+    "title": "Xiaomi-Robotics-0 — developed_by — Xiaomi Robotics"
+  },
+  {
+    "id": "rel-xiaomi-robotics-0-uses-asynchronous-execution",
+    "object": {
+      "id": "ent-asynchronous-execution",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-xiaomi-robotics-0",
+      "revision": 1
+    },
+    "title": "Xiaomi-Robotics-0 — uses — Asynchronous execution"
+  },
+  {
+    "id": "rel-xiaomi-robotics-1-developed-by-xiaomi-robotics",
+    "object": {
+      "id": "ent-xiaomi-robotics",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-xiaomi-robotics-1",
+      "revision": 1
+    },
+    "title": "Xiaomi-Robotics-1 — developed_by — Xiaomi Robotics"
+  },
+  {
+    "id": "rel-xiaomi-robotics-1-related-to-pi-0-5",
+    "object": {
+      "id": "ent-pi-0-5",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-xiaomi-robotics-1",
+      "revision": 1
+    },
+    "title": "Xiaomi-Robotics-1 — related_to — π0.5"
+  },
+  {
+    "id": "rel-xiaomi-robotics-1-uses-umi",
+    "object": {
+      "id": "ent-umi",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-xiaomi-robotics-1",
+      "revision": 1
+    },
+    "title": "Xiaomi-Robotics-1 — uses — Universal Manipulation Interface"
+  },
+  {
+    "id": "rel-xiaomi-robotics-u1-developed-by-xiaomi-robotics",
+    "object": {
+      "id": "ent-xiaomi-robotics",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-xiaomi-robotics-u1",
+      "revision": 1
+    },
+    "title": "Xiaomi-Robotics-U1 — developed_by — Xiaomi Robotics"
+  },
+  {
+    "id": "rel-xiaomi-robotics-u1-related-to-xiaomi-robotics-1",
+    "object": {
+      "id": "ent-xiaomi-robotics-1",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-xiaomi-robotics-u1",
+      "revision": 1
+    },
+    "title": "Xiaomi-Robotics-U1 — related_to — Xiaomi-Robotics-1"
+  },
+  {
+    "id": "rel-xiaomi-robotics-u1-uses-scanar",
+    "object": {
+      "id": "ent-scanar",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-xiaomi-robotics-u1",
+      "revision": 1
+    },
+    "title": "Xiaomi-Robotics-U1 — uses — ScanAR"
+  },
+  {
+    "id": "rel-yaskawa-uses-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-yaskawa",
+      "revision": 1
+    },
+    "title": "YASKAWA — uses — NVIDIA"
+  }
+]

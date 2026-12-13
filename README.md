@@ -4,7 +4,7 @@ Observe the world. Reveal its structure. Enable action.
 
 外部技術の観測から知識の形成・認識伝播・事業成立条件の探索までを支援する、Gitベースの知識生産基盤。
 
-**現在の状態: v0.4.0 / Living Lexicon**。2026年1月〜12月13日の初期知識資産を収録。`examples/demo/` は架空の検証データ。社内機密情報の格納・公開、AIの無人実行、GitHub Pages配信、CRM連携は未有効化。
+**現在の状態: v0.5.0 / Automated Production bridge**。2026年1月〜12月13日の初期知識資産を収録。`examples/demo/` は架空の検証データ。社内機密情報の格納・公開、GitHub Pages配信、CRM連携は未有効化。定期実行の実績は運用記録を参照。
 
 ## まず動かす
 
@@ -45,6 +45,17 @@ python -m observatory lexicon-resolve --mentions incoming/mentions.json --as-of 
 ```
 
 3行目は`contracts/schemas/lexicon-mentions.schema.json`準拠の根拠付き言及データがある場合の例。新規Sourceを同じbundleに含める場合は `--staged-sources` を使用できる。候補を生成するだけで正本は更新しない。`prepare` は全語彙索引・差分・観測計画も同梱する。Coreは戦略Overlayなしのため初期の検索候補30枠を既知21・探索9に再配分する。自動Web検索や自動公開は有効化しない。
+
+## Automated Production
+
+定期タスクは [GitHub連携プロトコル](docs/operations/automated-production.md) に従い、mainの `catalog/index.json` と規範を参照する。候補JSONのみをdraft PRで提出し、ownerの `/observatory materialize` コメントを起点にmainの検証コードが候補を正式なManifest・Bundle・Receipt・版付きrecordに変換する。変換後もdraft PRのまま、公開・マージは人が判断する。
+
+```bash
+python -m observatory.catalog --check
+python -m observatory.intake --check
+```
+
+手動で正本を変更した場合は `python -m observatory.catalog` で派生索引を更新する。カタログは正本ではない。
 
 ## 設計書
 

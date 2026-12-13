@@ -8,3 +8,8 @@
 - 新規Entityを候補として抽出し、正式名称・同名異義・別名・根拠を確認してから確定する。
 - AIは候補Bundleを生成する。承認、PRマージ、社外公開、配信、事業意思決定は担当者の権限に従う。勝手に変更しない。
 - `python -m observatory validate` と `pytest -q` が通ることを確認する。テスト用データを本番に混ぜない。
+
+## 定期実行・候補提出
+- GitHub上の定期処理は `docs/operations/automated-production.md` を読む。mainの`catalog/index.json`から既報・Entity・Sourceの参照を解決し、正本を確認する。
+- `intake`専用ブランチに、`contracts/schemas/intake.schema.json`準拠のJSONを1ファイルだけ追加する。draft PRを作成して `/observatory materialize` をコメントする。コード、Workflow、正本、設定を候補ブランチへ直接書かない。
+- 人による承認・公開・マージは別工程。GitHubの疎通や権限がない場合は候補を保存できなかった旨を報告し、成功扱いしない。

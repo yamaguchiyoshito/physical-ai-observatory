@@ -23,3 +23,6 @@ AI Adapter: `produce(request) -> bundle`。Storage Adapter: `read(ref,snapshot)`
 
 ## 運用
 `build/`は派生物でGit対象外。manifest、実行結果、PR URL、エラー分類を承認済みrun履歴に保持する。未完了runは再開し、エラー時に成功扱いしない。Gitの競合時は新snapshotでprepareし直す。定期のActionは初期状態でrepo変数によって停止。Actionはmanifest artifactを生成するだけでChatGPTタスクを起動しない。運用で二重実行を避ける。発表なしは無理にニュースを作らない。
+
+## Connector-native intake (v0.5)
+`catalog/` は正本の全レコードから再生成したページ分割索引。定期タスクは現在のmain SHAで規範と索引を固定してWeb調査し、候補packetをdraft PRへ提出する。`issue_comment`でownerが明示した処理だけをmainのworkerが受け付ける。PR headはデータとして読み、mainのコードでprepare/ingestを実行する。PR headのコードやworkflowを実行しない。旧base・予期しないファイル・別リポジトリ・非公開分類・承認済み成果物を拒否する。生成したcommitを同じPRへ通常のfast-forwardで追加し、検証結果をcommit statusで記録する。`runs/<run_id>/intake.json`に元packetのパスとdigestを保存。`python -m observatory.intake --check` は未処理packetと改変を検出する。既存のschedule prepare workflowとは独立し、定期Actionの変数を無断で有効化しない。詳細は [automated-production.md](../operations/automated-production.md)。

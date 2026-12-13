@@ -1,0 +1,647 @@
+[
+  {
+    "aliases": [
+      "NEC"
+    ],
+    "canonical_name": "日本電気",
+    "entity_type": "organization",
+    "id": "ent-nec",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "日本電気"
+  },
+  {
+    "aliases": [
+      "新エネルギー・産業技術総合開発機構"
+    ],
+    "canonical_name": "NEDO",
+    "entity_type": "organization",
+    "id": "ent-nedo",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NEDO"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "NEURA Robotics",
+    "entity_type": "organization",
+    "id": "ent-neura-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NEURA Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Niantic Spatial",
+    "entity_type": "organization",
+    "id": "ent-niantic-spatial",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Niantic Spatial"
+  },
+  {
+    "aliases": [
+      "Noetra株式会社",
+      "ノエトラ"
+    ],
+    "canonical_name": "Noetra",
+    "entity_type": "organization",
+    "id": "ent-noetra",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Noetra"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "NVIDIA",
+    "entity_type": "organization",
+    "id": "ent-nvidia",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "NVIDIA DSX",
+    "entity_type": "product",
+    "id": "ent-nvidia-dsx",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA DSX"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "NVIDIA Halos",
+    "entity_type": "product",
+    "id": "ent-nvidia-halos",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA Halos"
+  },
+  {
+    "aliases": [
+      "OSMO"
+    ],
+    "canonical_name": "NVIDIA OSMO",
+    "entity_type": "product",
+    "id": "ent-nvidia-osmo",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA OSMO"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "NVIDIA Vera Rubin",
+    "entity_type": "product",
+    "id": "ent-nvidia-vera-rubin",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA Vera Rubin"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "OpenAI",
+    "entity_type": "organization",
+    "id": "ent-openai",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "OpenAI"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Prism",
+    "entity_type": "product",
+    "id": "ent-openai-prism",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Prism"
+  },
+  {
+    "aliases": [
+      "Panasonic HD",
+      "パナソニックHD"
+    ],
+    "canonical_name": "パナソニック ホールディングス",
+    "entity_type": "organization",
+    "id": "ent-panasonic-hd",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "パナソニック ホールディングス"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Peng Xu",
+    "entity_type": "person",
+    "id": "ent-peng-xu",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Peng Xu"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "PhysicalAI-Autonomous-Vehicles",
+    "entity_type": "dataset",
+    "id": "ent-physical-ai-autonomous-vehicles",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "PhysicalAI-Autonomous-Vehicles"
+  },
+  {
+    "aliases": [
+      "π"
+    ],
+    "canonical_name": "Physical Intelligence",
+    "entity_type": "organization",
+    "id": "ent-physical-intelligence",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Physical Intelligence"
+  },
+  {
+    "aliases": [
+      "pi0.5"
+    ],
+    "canonical_name": "π0.5",
+    "entity_type": "model",
+    "id": "ent-pi-0-5",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.5"
+  },
+  {
+    "aliases": [
+      "pi0.6"
+    ],
+    "canonical_name": "π0.6",
+    "entity_type": "model",
+    "id": "ent-pi-0-6",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.6"
+  },
+  {
+    "aliases": [
+      "pi0.7"
+    ],
+    "canonical_name": "π0.7",
+    "entity_type": "model",
+    "id": "ent-pi-0-7",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7"
+  },
+  {
+    "aliases": [
+      "Pi API beta"
+    ],
+    "canonical_name": "Pi API",
+    "entity_type": "product",
+    "id": "ent-pi-api",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Pi API"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "PLaMo-SemGround",
+    "entity_type": "model",
+    "id": "ent-plamo-semground",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "PLaMo-SemGround"
+  },
+  {
+    "aliases": [
+      "PFN"
+    ],
+    "canonical_name": "Preferred Networks",
+    "entity_type": "organization",
+    "id": "ent-preferred-networks",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Preferred Networks"
+  },
+  {
+    "aliases": [
+      "PFR"
+    ],
+    "canonical_name": "Preferred Robotics",
+    "entity_type": "organization",
+    "id": "ent-preferred-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Preferred Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Project Genie",
+    "entity_type": "product",
+    "id": "ent-project-genie",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Project Genie"
+  },
+  {
+    "aliases": [
+      "Ricoh"
+    ],
+    "canonical_name": "リコー",
+    "entity_type": "organization",
+    "id": "ent-ricoh",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "リコー"
+  },
+  {
+    "aliases": [
+      "RLT"
+    ],
+    "canonical_name": "RL Tokens",
+    "entity_type": "technology",
+    "id": "ent-rl-tokens",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RL Tokens"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RLDX-1",
+    "entity_type": "model",
+    "id": "ent-rldx-1",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RLWRLD",
+    "entity_type": "organization",
+    "id": "ent-rlwrld",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RLWRLD"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Robert Playter",
+    "entity_type": "person",
+    "id": "ent-robert-playter",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Robert Playter"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RoboCasa Kitchen",
+    "entity_type": "benchmark",
+    "id": "ent-robocasa-kitchen",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboCasa Kitchen"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Robotec.ai",
+    "entity_type": "organization",
+    "id": "ent-robotec-ai",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Robotec.ai"
+  },
+  {
+    "aliases": [
+      "ROS"
+    ],
+    "canonical_name": "Robot Operating System",
+    "entity_type": "standard",
+    "id": "ent-ros",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Robot Operating System"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Ruijie Zheng",
+    "entity_type": "person",
+    "id": "ent-ruijie-zheng",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Ruijie Zheng"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RxR-CE",
+    "entity_type": "benchmark",
+    "id": "ent-rxr-ce",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RxR-CE"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RynnBrain 1.0",
+    "entity_type": "model",
+    "id": "ent-rynnbrain-1-0",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.0"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RynnBrain 1.1",
+    "entity_type": "model",
+    "id": "ent-rynnbrain-1-1",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.1"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RynnBrain-Bench",
+    "entity_type": "benchmark",
+    "id": "ent-rynnbrain-bench",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain-Bench"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ScanAR",
+    "entity_type": "technology",
+    "id": "ent-scanar",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ScanAR"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Serve Robotics",
+    "entity_type": "organization",
+    "id": "ent-serve-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Serve Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Sharpa",
+    "entity_type": "organization",
+    "id": "ent-sharpa",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Sharpa"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "青木俊介",
+    "entity_type": "person",
+    "id": "ent-shunsuke-aoki",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "青木俊介"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Skild AI",
+    "entity_type": "organization",
+    "id": "ent-skild-ai",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild AI"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Skild Brain",
+    "entity_type": "model",
+    "id": "ent-skild-brain",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild Brain"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "SoftBank",
+    "entity_type": "organization",
+    "id": "ent-softbank",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "SoftBank"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ソニーグループ",
+    "entity_type": "organization",
+    "id": "ent-sony-group",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ソニーグループ"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "T-Mobile",
+    "entity_type": "organization",
+    "id": "ent-t-mobile",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Mobile"
+  },
+  {
+    "aliases": [
+      "T-Rex"
+    ],
+    "canonical_name": "Tactile-Reactive Dexterous Manipulation",
+    "entity_type": "technology",
+    "id": "ent-t-rex",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Tactile-Reactive Dexterous Manipulation"
+  },
+  {
+    "aliases": [
+      "触覚フィードバック"
+    ],
+    "canonical_name": "Tactile feedback",
+    "entity_type": "technology",
+    "id": "ent-tactile-feedback",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Tactile feedback"
+  },
+  {
+    "aliases": [
+      "TUM",
+      "ミュンヘン工科大学"
+    ],
+    "canonical_name": "Technical University of Munich",
+    "entity_type": "organization",
+    "id": "ent-tum",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Technical University of Munich"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "TUM RoboGym",
+    "entity_type": "product",
+    "id": "ent-tum-robogym",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym"
+  },
+  {
+    "aliases": [
+      "ｕｇｏ株式会社"
+    ],
+    "canonical_name": "ugo",
+    "entity_type": "organization",
+    "id": "ent-ugo",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo Data Factory",
+    "entity_type": "product",
+    "id": "ent-ugo-data-factory",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Data Factory"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo Model Lab",
+    "entity_type": "product",
+    "id": "ent-ugo-model-lab",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Model Lab"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo Nova",
+    "entity_type": "product",
+    "id": "ent-ugo-nova",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Nova"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo Physical AI Fabric",
+    "entity_type": "product",
+    "id": "ent-ugo-physical-ai-fabric",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabric"
+  },
+  {
+    "aliases": [
+      "UMI"
+    ],
+    "canonical_name": "Universal Manipulation Interface",
+    "entity_type": "technology",
+    "id": "ent-umi",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Universal Manipulation Interface"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Unitree",
+    "entity_type": "organization",
+    "id": "ent-unitree",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Unitree"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Unitree H2 Plus",
+    "entity_type": "product",
+    "id": "ent-unitree-h2-plus",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Unitree H2 Plus"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Vega",
+    "entity_type": "model",
+    "id": "ent-vega-spatial-model",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Vega"
+  },
+  {
+    "aliases": [
+      "視覚的サブゴール"
+    ],
+    "canonical_name": "Visual subgoal",
+    "entity_type": "concept",
+    "id": "ent-visual-subgoal",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Visual subgoal"
+  }
+]

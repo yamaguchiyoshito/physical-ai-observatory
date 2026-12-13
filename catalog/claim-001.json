@@ -1,0 +1,422 @@
+[
+  {
+    "claim_kind": "announcement",
+    "id": "clm-agibot-genie-studio-2-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-agibot-genie-studio-2-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-agibot-genie-studio-2-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-airoa-0-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "AIRoA-0：ロボットを用いない操作データからの学習：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-airoa-0-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "AIRoA-0：ロボットを用いない操作データからの学習：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-airoa-0-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "AIRoA-0：ロボットを用いない操作データからの学習：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-airoa-0-paper-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "AIRoA-0技術論文：手持ち実演からの長期双腕操作：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-airoa-0-paper-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "AIRoA-0技術論文：手持ち実演からの長期双腕操作：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-alpamayo-2-super-weights-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Alpamayo 2 Super：モデル重みの公開：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-alpamayo-2-super-weights-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Alpamayo 2 Super：モデル重みの公開：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-alpamayo-closed-loop",
+    "revision": 1,
+    "status": "verified",
+    "title": "AlpaSimの閉ループ評価"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-alpamayo-dataset",
+    "revision": 1,
+    "status": "verified",
+    "title": "走行データの規模"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-alpamayo-outputs",
+    "revision": 1,
+    "status": "verified",
+    "title": "Alpamayoの出力"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-amazon-discovery-labs-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Amazon Discovery Labs：AIとロボットによる材料研究：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-amazon-discovery-labs-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Amazon Discovery Labs：AIとロボットによる材料研究：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-amazon-far-1-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1：ロボティクス向け統合モデルの研究公開：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-amazon-far-1-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1：ロボティクス向け統合モデルの研究公開：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-amd-robotec-acquisition-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "AMDによるRobotec.ai買収：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-amd-robotec-acquisition-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "AMDによるRobotec.ai買収：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-atlas-deepmind-partner",
+    "revision": 1,
+    "status": "verified",
+    "title": "Google DeepMindとの協業"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-atlas-deployment-plan",
+    "revision": 1,
+    "status": "verified",
+    "title": "Atlasの2026年出荷計画"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-atlas-dof",
+    "revision": 1,
+    "status": "verified",
+    "title": "Atlasの自由度"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-atlas-orbit-integration",
+    "revision": 1,
+    "status": "verified",
+    "title": "Atlasと産業システムの接続"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-atlas-product-announcement",
+    "revision": 1,
+    "status": "verified",
+    "title": "Atlas製品版公開"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-atom-physical-ai-foundry-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "アトム フィジカルAIファウンドリの開設：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-atom-physical-ai-foundry-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "アトム フィジカルAIファウンドリの開設：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-atom-physical-ai-foundry-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "アトム フィジカルAIファウンドリの開設：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-aws-physical-ai-application",
+    "revision": 1,
+    "status": "verified",
+    "title": "AWS支援プログラム応募開始"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-aws-physical-ai-credits",
+    "revision": 1,
+    "status": "verified",
+    "title": "AWS支援のクレジット予定規模"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-aws-physical-ai-support",
+    "revision": 1,
+    "status": "verified",
+    "title": "AWS支援の範囲"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-bfl-mimic-acquisition-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Black Forest Labsによるmimic robotics買収：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-bfl-mimic-acquisition-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Black Forest Labsによるmimic robotics買収：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ces-evaluation",
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac Lab-Arena"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ces-lerobot",
+    "revision": 1,
+    "status": "verified",
+    "title": "LeRobot連携"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ces-open-models",
+    "revision": 1,
+    "status": "verified",
+    "title": "CosmosとGR00Tの新モデル"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ces-osmo",
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA OSMO"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-claude-opus-46-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Claude Opus 4.6の発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-claude-opus-46-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Claude Opus 4.6の発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-cosmos-3-launch-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Cosmos 3の正式発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-cosmos-3-launch-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Cosmos 3の正式発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-cosmos-3-launch-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Cosmos 3の正式発表：主張3"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-egoscale-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "EgoScale：人間の映像による身体知能のスケーリング：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-egoscale-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "EgoScale：人間の映像による身体知能のスケーリング：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-egoscale-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "EgoScale：人間の映像による身体知能のスケーリング：主張3"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-far-1-navigation-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-far-1-navigation-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-figure-helix-2-5-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Figure Helix 2.5：未学習の家庭環境での評価：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-figure-helix-2-5-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Figure Helix 2.5：未学習の家庭環境での評価：主張2"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-frontia-project-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "FRONTiaプロジェクト名称の公表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-frontia-project-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "FRONTiaプロジェクト名称の公表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-fujitsu-kozuchi-physical-os-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-fujitsu-kozuchi-physical-os-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-fujitsu-kozuchi-physical-os-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張3"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-fujitsu-kozuchi-physical-os-04",
+    "revision": 1,
+    "status": "verified",
+    "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張4"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-gemini-robotics-2-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2：全身知能への拡張：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-gemini-robotics-2-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2：全身知能への拡張：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-gemini-robotics-2-5-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-gemini-robotics-2-5-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-gemini-robotics-2-5-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-gemini-robotics-er-16-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics-ER 1.6：物理環境の推論強化：主張1"
+  }
+]

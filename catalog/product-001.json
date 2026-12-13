@@ -1,0 +1,266 @@
+[
+  {
+    "id": "prd-202601-backfill-research",
+    "period": {
+      "end": "2026-01-31",
+      "start": "2026-01-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026年1月｜研究ダイジェスト：学習・評価・実機統合"
+  },
+  {
+    "id": "prd-202601-backfill-standard",
+    "period": {
+      "end": "2026-01-31",
+      "start": "2026-01-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026年1月｜フィジカルAIの開発エコシステム"
+  },
+  {
+    "id": "prd-202602-backfill-research",
+    "period": {
+      "end": "2026-02-28",
+      "start": "2026-02-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-02｜経験の獲得・世界理解・実行時間を分ける（研究版）"
+  },
+  {
+    "id": "prd-202602-backfill-standard",
+    "period": {
+      "end": "2026-02-28",
+      "start": "2026-02-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-02｜経験の獲得・世界理解・実行時間を分ける"
+  },
+  {
+    "id": "prd-202603-backfill-research",
+    "period": {
+      "end": "2026-03-31",
+      "start": "2026-03-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-03｜記憶・追加学習・開発基盤の共通化（研究版）"
+  },
+  {
+    "id": "prd-202603-backfill-standard",
+    "period": {
+      "end": "2026-03-31",
+      "start": "2026-03-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-03｜記憶・追加学習・開発基盤の共通化"
+  },
+  {
+    "id": "prd-202604-backfill-research",
+    "period": {
+      "end": "2026-04-30",
+      "start": "2026-04-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-04｜技能合成と身体性推論の検証（研究版）"
+  },
+  {
+    "id": "prd-202604-backfill-standard",
+    "period": {
+      "end": "2026-04-30",
+      "start": "2026-04-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-04｜技能合成と身体性推論の検証"
+  },
+  {
+    "id": "prd-202605-backfill-research",
+    "period": {
+      "end": "2026-05-31",
+      "start": "2026-05-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-05｜身体と学習資産を同時に設計する（研究版）"
+  },
+  {
+    "id": "prd-202605-backfill-standard",
+    "period": {
+      "end": "2026-05-31",
+      "start": "2026-05-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-05｜身体と学習資産を同時に設計する"
+  },
+  {
+    "id": "prd-202606-backfill-research",
+    "period": {
+      "end": "2026-06-30",
+      "start": "2026-06-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-06｜再利用可能な参照設計と国内基盤（研究版）"
+  },
+  {
+    "id": "prd-202606-backfill-standard",
+    "period": {
+      "end": "2026-06-30",
+      "start": "2026-06-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-06｜再利用可能な参照設計と国内基盤"
+  },
+  {
+    "id": "prd-202607-backfill-research",
+    "period": {
+      "end": "2026-07-31",
+      "start": "2026-07-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-07｜学習規模と国内供給体制（研究版）"
+  },
+  {
+    "id": "prd-202607-backfill-standard",
+    "period": {
+      "end": "2026-07-31",
+      "start": "2026-07-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-07｜学習規模と国内供給体制"
+  },
+  {
+    "id": "prd-202608-backfill-research",
+    "period": {
+      "end": "2026-08-31",
+      "start": "2026-08-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-08｜経験生産の共通インフラ化（研究版）"
+  },
+  {
+    "id": "prd-202608-backfill-standard",
+    "period": {
+      "end": "2026-08-31",
+      "start": "2026-08-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-08｜経験生産の共通インフラ化"
+  },
+  {
+    "id": "prd-202609-backfill-research",
+    "period": {
+      "end": "2026-09-30",
+      "start": "2026-09-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-09｜機体・データ・開発を接続する基盤（研究版）"
+  },
+  {
+    "id": "prd-202609-backfill-standard",
+    "period": {
+      "end": "2026-09-30",
+      "start": "2026-09-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-09｜機体・データ・開発を接続する基盤"
+  },
+  {
+    "id": "prd-202610-backfill-research",
+    "period": {
+      "end": "2026-10-31",
+      "start": "2026-10-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-10｜学習・開発・運用のサービス境界（研究版）"
+  },
+  {
+    "id": "prd-202610-backfill-standard",
+    "period": {
+      "end": "2026-10-31",
+      "start": "2026-10-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-10｜学習・開発・運用のサービス境界"
+  },
+  {
+    "id": "prd-202611-backfill-research",
+    "period": {
+      "end": "2026-11-30",
+      "start": "2026-11-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11｜経験の転移・触覚・閉ループ行動（研究版）"
+  },
+  {
+    "id": "prd-202611-backfill-standard",
+    "period": {
+      "end": "2026-11-30",
+      "start": "2026-11-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11｜経験の転移・触覚・閉ループ行動"
+  },
+  {
+    "id": "prd-202612-backfill-research",
+    "period": {
+      "end": "2026-12-13",
+      "start": "2026-12-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12（13日まで）｜学習・世界表現・実行・事業の統合（研究版）"
+  },
+  {
+    "id": "prd-202612-backfill-standard",
+    "period": {
+      "end": "2026-12-13",
+      "start": "2026-12-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12（13日まで）｜学習・世界表現・実行・事業の統合"
+  }
+]

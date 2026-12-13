@@ -1,0 +1,110 @@
+[
+  {
+    "id": "fig-202601-atlas-enterprise-integration",
+    "revision": 1,
+    "status": "draft",
+    "title": "Atlasと業務システムの接続"
+  },
+  {
+    "id": "fig-202601-robotics-development-stack",
+    "revision": 1,
+    "status": "draft",
+    "title": "フィジカルAI開発の機能分担"
+  },
+  {
+    "id": "fig-202601-skild-learning-resources",
+    "revision": 1,
+    "status": "draft",
+    "title": "Skild AIが示した学習資源"
+  },
+  {
+    "id": "fig-202602-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "経験の獲得・世界理解・実行時間を分ける"
+  },
+  {
+    "id": "fig-202603-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "記憶・追加学習・開発基盤の共通化"
+  },
+  {
+    "id": "fig-202604-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "技能合成と身体性推論の検証"
+  },
+  {
+    "id": "fig-202605-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "身体と学習資産を同時に設計する"
+  },
+  {
+    "id": "fig-202606-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "再利用可能な参照設計と国内基盤"
+  },
+  {
+    "id": "fig-202607-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "学習規模と国内供給体制"
+  },
+  {
+    "id": "fig-202608-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "経験生産の共通インフラ化"
+  },
+  {
+    "id": "fig-202609-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "機体・データ・開発を接続する基盤"
+  },
+  {
+    "id": "fig-202610-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "学習・開発・運用のサービス境界"
+  },
+  {
+    "id": "fig-202611-airoa-evaluation",
+    "revision": 1,
+    "status": "draft",
+    "title": "AIRoA-0の評価：同一10作業の比較"
+  },
+  {
+    "id": "fig-202611-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "経験の転移・触覚・閉ループ行動"
+  },
+  {
+    "id": "fig-202611-groot2-adaptation",
+    "revision": 1,
+    "status": "draft",
+    "title": "GR00T 2：対象機体が未経験の50タスク"
+  },
+  {
+    "id": "fig-202612-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "学習・世界表現・実行・事業の統合"
+  },
+  {
+    "id": "fig-202612-fujitsu-coordination-evaluation",
+    "revision": 1,
+    "status": "draft",
+    "title": "富士通の協調タスク評価"
+  },
+  {
+    "id": "fig-202612-u1-ood-evaluation",
+    "revision": 1,
+    "status": "draft",
+    "title": "U1の編集データ利用前後の分布外作業成功率"
+  }
+]

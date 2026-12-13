@@ -1,5 +1,5 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.1",
   "rules": [
     {
       "id": "security",
@@ -43,7 +43,7 @@
     },
     {
       "id": "writing",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "priority": 60,
       "scope": [
         "all"
@@ -53,7 +53,7 @@
     },
     {
       "id": "editorial",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "priority": 60,
       "scope": [
         "all"
@@ -63,7 +63,7 @@
     },
     {
       "id": "figure",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "priority": 60,
       "scope": [
         "all"
@@ -73,7 +73,7 @@
     },
     {
       "id": "brand",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "priority": 55,
       "scope": [
         "all"
@@ -83,7 +83,7 @@
     },
     {
       "id": "design",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "priority": 55,
       "scope": [
         "all"
@@ -113,13 +113,73 @@
     },
     {
       "id": "editions",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "priority": 62,
       "scope": [
         "all"
       ],
       "severity": "mandatory",
       "path": "rules/editions.md"
+    },
+    {
+      "id": "color",
+      "version": "1.0.0",
+      "priority": 55,
+      "scope": [
+        "all"
+      ],
+      "severity": "recommended",
+      "path": "rules/color.md"
+    },
+    {
+      "id": "visualization",
+      "version": "1.0.0",
+      "priority": 60,
+      "scope": [
+        "all"
+      ],
+      "severity": "recommended",
+      "path": "rules/visualization.md"
+    },
+    {
+      "id": "typography",
+      "version": "1.0.0",
+      "priority": 55,
+      "scope": [
+        "all"
+      ],
+      "severity": "recommended",
+      "path": "rules/typography.md"
+    },
+    {
+      "id": "layout",
+      "version": "1.0.0",
+      "priority": 55,
+      "scope": [
+        "all"
+      ],
+      "severity": "recommended",
+      "path": "rules/layout.md"
+    },
+    {
+      "id": "ux",
+      "version": "1.0.0",
+      "priority": 55,
+      "scope": [
+        "all"
+      ],
+      "severity": "recommended",
+      "path": "rules/ux.md"
+    },
+    {
+      "id": "accessibility",
+      "version": "1.0.0",
+      "priority": 64,
+      "scope": [
+        "all"
+      ],
+      "severity": "mandatory",
+      "path": "rules/accessibility.md"
     }
   ]
 }

@@ -1,0 +1,129 @@
+{
+  "version": "1.0.0",
+  "primitive_file": "design/tokens/primitives/color.json",
+  "categorical": [
+    {
+      "color": "blue",
+      "tint": "pale_blue"
+    },
+    {
+      "color": "violet",
+      "tint": "pale_violet"
+    },
+    {
+      "color": "teal",
+      "tint": "pale_teal"
+    },
+    {
+      "color": "sage",
+      "tint": "pale_sage"
+    },
+    {
+      "color": "ochre",
+      "tint": "pale_ochre"
+    },
+    {
+      "color": "rose",
+      "tint": "pale_rose"
+    },
+    {
+      "color": "slate",
+      "tint": "pale_slate"
+    },
+    {
+      "color": "clay",
+      "tint": "pale_clay"
+    }
+  ],
+  "sequential": {
+    "blue": [
+      "blue_50",
+      "pale_blue",
+      "blue_200",
+      "blue_300",
+      "blue_500",
+      "blue",
+      "blue_dark"
+    ],
+    "violet": [
+      "violet_50",
+      "pale_violet",
+      "violet_200",
+      "violet_300",
+      "violet_500",
+      "violet",
+      "violet_dark"
+    ]
+  },
+  "diverging": {
+    "blue_ochre": [
+      "blue",
+      "blue_300",
+      "pale_blue",
+      "mist",
+      "pale_ochre",
+      "ochre_300",
+      "ochre"
+    ],
+    "center_index": 3
+  },
+  "architecture": {
+    "data_observation": "slate",
+    "perception_world": "blue",
+    "reasoning_action": "violet",
+    "control_execution": "teal",
+    "physical_environment": "ochre"
+  },
+  "reference_series": "slate",
+  "text_on_tints": "ink",
+  "warning_reserved": [
+    "risk",
+    "rose"
+  ],
+  "color_budget": {
+    "concept": [
+      2,
+      3
+    ],
+    "flow": [
+      2,
+      4
+    ],
+    "architecture": [
+      3,
+      5
+    ],
+    "comparison": [
+      2,
+      6
+    ],
+    "landscape": [
+      2,
+      8
+    ]
+  },
+  "encoding": {
+    "information_flow": {
+      "line": "solid",
+      "arrow": true
+    },
+    "feedback": {
+      "line": "dashed",
+      "arrow": true
+    },
+    "association": {
+      "line": "dashed",
+      "arrow": false
+    },
+    "comparison": {
+      "line": "solid",
+      "arrow": false
+    }
+  },
+  "notes": [
+    "色は分類・量・差のいずれかを凡例で明示する。",
+    "白地の系列色は直接ラベル・形・線種を併用。淡色の文字はink。",
+    "警告がある図ではroseを通常カテゴリに使わない。",
+    "比較対象にレポート横断の一律固定色を与えない。"
+  ]
+}

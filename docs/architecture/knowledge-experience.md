@@ -38,3 +38,6 @@ Coreは公開情報に基づくものだが、個人privateリポジトリに置
 python -m pip install 'playwright>=1.50,<2'
 python -m scripts.check_experience_ui --site build/knowledge-experience --chromium /path/to/chromium
 ```
+
+## Design Foundation v1.0（規範の更新）
+[Design System](../design-system/README.md) を今後のUI・Fig・レポート表現の設計正本とする。白/青/紫のQuiet Intelligenceと拡張palette、読者別表示、Typography/Spacing/Visual Grammarを統一した。上記v0.7の実装記述は現行runtimeの説明として残す。現在は規格のみを反映し、renderer・画面・既存Figure IRを変更していない。後続のGlobal Shell → Reader → Exploration → Decisionの移行PRで適用する。

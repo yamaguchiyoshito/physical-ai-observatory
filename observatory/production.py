@@ -33,6 +33,9 @@ def _config_paths(period):
              'AGENTS.md','config/lexicon.json','contracts/schemas/lexicon-mentions.schema.json',
              'observatory/lexicon.py','observatory/production.py',
              'config/edition-contracts.json','observatory/editions.py']
+    # The approved design foundation is an input to the agent, not the legacy renderer.
+    foundation = 'design/themes/quiet-intelligence.json'
+    paths += [foundation, *read_json(ROOT / foundation)['token_files']]
     paths += [r['path'] for r in rules if 'all' in r['scope'] or period in r['scope']]
     paths += [f'profiles/{n}.json' for n in pipeline['profiles']]
     paths += [f'skills/{n}/SKILL.md' for n in pipeline['steps']]

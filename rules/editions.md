@@ -6,3 +6,6 @@
 - Academyは前提知識と例、理解確認。Researchは方法・データ・同一条件での比較・限界・再現案。Executiveは複数の選択肢・費用負担・追加資源・不確実性・投資判断条件。Businessは課題仮説・提供価値・窓・検証先・撤退条件。Briefは選別し、関連する詳細版の参照を妨げない。
 - 契約は構成の最低条件であり、事実と解釈の正しさ、想定読者の理解、投資の妥当性は別途レビューする。実際の顧客需要、支払意思、社内予算、事業の成立は未確認なら未確認と記す。
 - 過去のProductは生成時のルールで保持する。新規Core ingestのみ新しい契約を適用する（demoは旧fixtureを維持）。既存のレポートの無断改変・承認・公開はしない。
+
+## Presentation contract
+`config/presentation-contracts.json` は読者・認知目的・表示密度・推奨文字量・レイアウトの設計値。既存の `config/edition-contracts.json` が必須条件の正本であり、推奨文字量は最低字数ではない。Fig配置は明示的な対応がある場合だけ関連箇所へ置く。新たなPresentation Manifestを現行Schemaへ勝手に追加しない。

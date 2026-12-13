@@ -1,0 +1,184 @@
+{
+  "version": "1.0.0",
+  "primitive_file": "design/tokens/primitives/color.json",
+  "ui": {
+    "background": "mist",
+    "surface": "white",
+    "text": "ink",
+    "text_secondary": "secondary_ink",
+    "text_muted_on_white": "muted_ink",
+    "border": "soft_border",
+    "control_border": "control_border",
+    "primary": "blue",
+    "primary_text": "white",
+    "link": "blue",
+    "selected_background": "pale_blue",
+    "selected_text": "blue",
+    "focus": "blue",
+    "insight_background": "pale_violet",
+    "insight_text": "violet"
+  },
+  "knowledge": {
+    "observation": {
+      "color": "slate",
+      "background": "pale_slate",
+      "text": "ink",
+      "label": "観測"
+    },
+    "knowledge": {
+      "color": "blue",
+      "background": "pale_blue",
+      "text": "blue",
+      "label": "根拠付き知識"
+    },
+    "insight": {
+      "color": "violet",
+      "background": "pale_violet",
+      "text": "violet",
+      "label": "考察"
+    },
+    "hypothesis": {
+      "color": "violet_dark",
+      "background": "pale_violet",
+      "text": "violet_dark",
+      "label": "仮説",
+      "line": "dashed"
+    },
+    "opportunity": {
+      "color": "blue_dark",
+      "background": "pale_blue",
+      "text": "blue_dark",
+      "label": "行動案"
+    },
+    "risk": {
+      "color": "risk",
+      "background": "pale_risk",
+      "text": "risk",
+      "label": "リスク"
+    }
+  },
+  "status": {
+    "success": {
+      "color": "success",
+      "background": "pale_success",
+      "label": "成功"
+    },
+    "warning": {
+      "color": "warning",
+      "background": "pale_ochre",
+      "label": "注意"
+    },
+    "error": {
+      "color": "risk",
+      "background": "pale_risk",
+      "label": "エラー"
+    },
+    "neutral": {
+      "color": "secondary_ink",
+      "background": "mist",
+      "label": "未確認・中立"
+    }
+  },
+  "contrast": {
+    "normal_text_min": 4.5,
+    "large_text_min": 3,
+    "essential_graphic_min": 3,
+    "text_pairs": [
+      [
+        "ink",
+        "white"
+      ],
+      [
+        "ink",
+        "mist"
+      ],
+      [
+        "secondary_ink",
+        "white"
+      ],
+      [
+        "secondary_ink",
+        "mist"
+      ],
+      [
+        "muted_ink",
+        "white"
+      ],
+      [
+        "blue",
+        "white"
+      ],
+      [
+        "blue",
+        "mist"
+      ],
+      [
+        "blue",
+        "pale_blue"
+      ],
+      [
+        "white",
+        "blue"
+      ],
+      [
+        "violet",
+        "white"
+      ],
+      [
+        "violet",
+        "mist"
+      ],
+      [
+        "violet",
+        "pale_violet"
+      ],
+      [
+        "ink",
+        "pale_slate"
+      ],
+      [
+        "violet_dark",
+        "pale_violet"
+      ],
+      [
+        "blue_dark",
+        "pale_blue"
+      ],
+      [
+        "risk",
+        "pale_risk"
+      ],
+      [
+        "success",
+        "pale_success"
+      ],
+      [
+        "warning",
+        "pale_ochre"
+      ]
+    ],
+    "control_pairs": [
+      [
+        "control_border",
+        "white"
+      ],
+      [
+        "control_border",
+        "mist"
+      ],
+      [
+        "blue",
+        "white"
+      ],
+      [
+        "blue",
+        "mist"
+      ]
+    ]
+  },
+  "notes": [
+    "知識の種類とレビュー状態は別属性。状態は文字ラベルを伴う。",
+    "淡い装飾境界を操作要素の唯一の識別手段にしない。",
+    "Observationの色はマーク用。淡色背景の小文字はinkを使用する。"
+  ]
+}

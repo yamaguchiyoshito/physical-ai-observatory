@@ -15,3 +15,8 @@
 - 人による承認・公開・マージは別工程。GitHubの疎通や権限がない場合は候補を保存できなかった旨を報告し、成功扱いしない。
 
 - Product生成は `config/edition-contracts.json` と `rules/editions.md` に従う。新規Core ingestで見出し・kind・文字数・Fig数を検証する。
+
+## Knowledge Experience Design Foundation
+- 新規UI・Fig・レポートの設計は `design/themes/quiet-intelligence.json`、`config/presentation-contracts.json`、`docs/design-system/README.md` および registry 内の brand/design/color/visualization/typography/layout/ux/accessibility/writing/figure/editions に従う。
+- UIは白・青・紫、Fig/可視化は共通primitiveの拡張paletteを利用可能。見た目の変更で知識・状態・根拠を変えない。
+- Design Foundation規格は有効、現行rendererは移行前。規格だけのPRでは旧token/CSS/JS/既存recordを変更しない。

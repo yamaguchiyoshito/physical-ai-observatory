@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "AIRoA自身の10作業での評価。比較対象は同じ事後学習データを使用した4つのモデル。",
+  "evidence": [
+    {
+      "locator": "発表冒頭の評価結果",
+      "source": {
+        "id": "src-airoa-0",
+        "revision": 1
+      },
+      "support": "学習データ収集環境とは異なる場所で実施した10種類の作業の平均成功率は78%で、同じデータで事後学習した4モデルの最高値は27%と報告された。"
+    }
+  ],
+  "id": "clm-airoa-0-02",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "学習データ収集環境とは異なる場所で実施した10種類の作業の平均成功率は78%で、同じデータで事後学習した4モデルの最高値は27%と報告された。",
+  "status": "verified",
+  "title": "AIRoA-0：ロボットを用いない操作データからの学習：主張2",
+  "type": "claim"
+}

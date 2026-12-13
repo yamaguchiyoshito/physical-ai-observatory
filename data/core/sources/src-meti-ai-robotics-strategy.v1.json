@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-meti-ai-robotics-strategy",
+  "notes": "同ページは5月27日の改訂も明記。3月・5月は別イベントとして記録。",
+  "published_on": null,
+  "publisher": "経済産業省",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "日本政府のAIロボティクス戦略の決定",
+  "type": "source",
+  "url": "https://www.meti.go.jp/policy/mono_info_service/mono/robot/index.html"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "開発支援機能。エージェントが安全性を自動保証するわけではない。",
+  "evidence": [
+    {
+      "locator": "冒頭のnew agentic workflows",
+      "source": {
+        "id": "src-isaac-ros-5",
+        "revision": 1
+      },
+      "support": "新しいエージェント型開発ワークフローとJetson上のプラットフォーム対応を発表した。"
+    }
+  ],
+  "id": "clm-isaac-ros-5-02",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "新しいエージェント型開発ワークフローとJetson上のプラットフォーム対応を発表した。",
+  "status": "verified",
+  "title": "Isaac ROS 5.0：エージェント型ロボット開発：主張2",
+  "type": "claim"
+}

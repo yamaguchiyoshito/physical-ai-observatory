@@ -1,0 +1,23 @@
+{
+  "claim_kind": "policy",
+  "classification": "public",
+  "conditions": "3月26日決定の方針の改訂。改訂前後の個別施策の差分はこの登録では未確認。",
+  "evidence": [
+    {
+      "locator": "ロボット政策の方向性",
+      "source": {
+        "id": "src-meti-ai-robotics-strategy",
+        "revision": 1
+      },
+      "support": "政府のAIロボティクスの社会実装に向けた方向性は5月27日に関係府省連絡会議で改訂されたと経済産業省が記載している。"
+    }
+  ],
+  "id": "clm-meti-ai-robotics-strategy-revision-01",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "政府のAIロボティクスの社会実装に向けた方向性は5月27日に関係府省連絡会議で改訂されたと経済産業省が記載している。",
+  "status": "verified",
+  "title": "AIロボティクス戦略の改訂：主張1",
+  "type": "claim"
+}

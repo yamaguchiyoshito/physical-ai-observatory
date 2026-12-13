@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "選定された巧緻操作タスクの自社研究評価。54ポイント改善ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭の実験結果 / Pre-training Boosts Robot Task Performance",
+      "source": {
+        "id": "src-egoscale",
+        "revision": 1
+      },
+      "support": "22自由度のロボットハンドを用いた評価で、事前学習なしの基準に対し平均成功率が相対54%向上したと報告した。"
+    }
+  ],
+  "id": "clm-egoscale-03",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "22自由度のロボットハンドを用いた評価で、事前学習なしの基準に対し平均成功率が相対54%向上したと報告した。",
+  "status": "verified",
+  "title": "EgoScale：人間の映像による身体知能のスケーリング：主張3",
+  "type": "claim"
+}

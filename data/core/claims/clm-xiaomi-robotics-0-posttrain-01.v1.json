@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "Research / Apr 27, 2026",
+      "source": {
+        "id": "src-xiaomi-robotics-0-posttrain",
+        "revision": 1
+      },
+      "support": "Xiaomi RoboticsはXiaomi-Robotics-0の事後学習パイプラインのオープンソース化を4月27日の研究項目として掲載した。"
+    }
+  ],
+  "id": "clm-xiaomi-robotics-0-posttrain-01",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Xiaomi RoboticsはXiaomi-Robotics-0の事後学習パイプラインのオープンソース化を4月27日の研究項目として掲載した。",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張1",
+  "type": "claim"
+}

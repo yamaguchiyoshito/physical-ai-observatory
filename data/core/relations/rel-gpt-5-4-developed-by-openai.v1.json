@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-gpt-54",
+        "revision": 1
+      },
+      "support": "OpenAIによる製品発表。"
+    }
+  ],
+  "id": "rel-gpt-5-4-developed-by-openai",
+  "object": {
+    "id": "ent-openai",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-gpt-5-4",
+    "revision": 1
+  },
+  "title": "GPT-5.4 — developed_by — OpenAI",
+  "type": "relation"
+}

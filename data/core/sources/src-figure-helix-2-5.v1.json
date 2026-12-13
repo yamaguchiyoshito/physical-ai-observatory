@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-figure-helix-2-5",
+  "notes": "公式サイトの検索取得本文で冒頭を確認。直接openでは本文の追加取得に失敗したため成功率や試行数の詳細は保留。",
+  "published_on": "2026-09-17",
+  "publisher": "Figure",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Helix 2.5: Zero-Shot 30-Home Generalization",
+  "type": "source",
+  "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization"
+}

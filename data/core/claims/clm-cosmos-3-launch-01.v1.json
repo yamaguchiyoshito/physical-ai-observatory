@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "3月GTCの予告・発表と区別。",
+  "evidence": [
+    {
+      "locator": "ニュース概要・発表日時",
+      "source": {
+        "id": "src-cosmos-3-launch",
+        "revision": 1
+      },
+      "support": "NVIDIAは台湾時間6月1日にCosmos 3を発表し、物理世界の推論・シミュレーション・行動生成を対象とするモデルとして説明した。"
+    }
+  ],
+  "id": "clm-cosmos-3-launch-01",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAは台湾時間6月1日にCosmos 3を発表し、物理世界の推論・シミュレーション・行動生成を対象とするモデルとして説明した。",
+  "status": "verified",
+  "title": "Cosmos 3の正式発表：主張1",
+  "type": "claim"
+}

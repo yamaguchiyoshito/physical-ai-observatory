@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-xiaomi-robotics-1",
+  "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+  "published_on": "2026-07-16",
+  "publisher": "Xiaomi Robotics",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-1",
+  "type": "source",
+  "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html"
+}

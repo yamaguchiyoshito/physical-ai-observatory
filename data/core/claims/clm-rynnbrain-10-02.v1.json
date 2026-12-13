@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "1.0由来の説明に限る。7月の1.1の機能と区別。",
+  "evidence": [
+    {
+      "locator": "README / From RynnBrain 1.0",
+      "source": {
+        "id": "src-rynnbrain-10",
+        "revision": 1
+      },
+      "support": "RynnBrain 1.0では空間的な位置づけを含む推論、ナビゲーション、行動計画を扱うための追加学習手法と評価が示された。"
+    }
+  ],
+  "id": "clm-rynnbrain-10-02",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RynnBrain 1.0では空間的な位置づけを含む推論、ナビゲーション、行動計画を扱うための追加学習手法と評価が示された。",
+  "status": "verified",
+  "title": "RynnBrain 1.0のコード・モデル公開：主張2",
+  "type": "claim"
+}

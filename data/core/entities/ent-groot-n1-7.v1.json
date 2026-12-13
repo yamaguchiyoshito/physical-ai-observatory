@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "GR00T N1.7"
+  ],
+  "canonical_name": "Isaac GR00T N1.7",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "public",
+  "definition": "GTC 2026で発表されたIsaac GR00T系列のロボット基盤モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-nvidia-gtc-models",
+        "revision": 1
+      },
+      "support": "GTC 2026で発表されたIsaac GR00T系列のロボット基盤モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-groot-n1-7",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Isaac GR00T N1.7",
+  "type": "entity"
+}

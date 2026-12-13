@@ -1,0 +1,1456 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-02 選択的な一次情報再検証。後日更新資料、提供計画、評価条件は注記。公開未承認。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-claude-opus-46",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-02-05",
+      "publisher": "Anthropic",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Introducing Claude Opus 4.6",
+      "type": "source",
+      "url": "https://www.anthropic.com/news/claude-opus-4-6"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭のモデル発表",
+          "source": {
+            "id": "src-claude-opus-46",
+            "revision": 1
+          },
+          "support": "Anthropicは長時間のエージェント型作業、コーディング、文書作業を改善したClaude Opus 4.6を発表した。"
+        }
+      ],
+      "id": "clm-claude-opus-46-01",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Anthropicは長時間のエージェント型作業、コーディング、文書作業を改善したClaude Opus 4.6を発表した。",
+      "status": "verified",
+      "title": "Claude Opus 4.6の発表：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表時のベータ提供。全利用者への一般提供ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭の1M token context window in beta",
+          "source": {
+            "id": "src-claude-opus-46",
+            "revision": 1
+          },
+          "support": "Opus 4.6は100万トークンのコンテキストウィンドウをベータとして導入した。"
+        }
+      ],
+      "id": "clm-claude-opus-46-02",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Opus 4.6は100万トークンのコンテキストウィンドウをベータとして導入した。",
+      "status": "verified",
+      "title": "Claude Opus 4.6の発表：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Anthropic",
+      "categories": [
+        "agent-ai"
+      ],
+      "classification": "public",
+      "definition": "Claudeモデルを開発・提供するAI企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-claude-opus-46",
+            "revision": 1
+          },
+          "support": "Claudeモデルを開発・提供するAI企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-anthropic",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Anthropic",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Claude Opus 4.6",
+      "categories": [
+        "agent-ai"
+      ],
+      "classification": "public",
+      "definition": "長時間のエージェント作業等を対象とするClaudeのモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-claude-opus-46",
+            "revision": 1
+          },
+          "support": "長時間のエージェント作業等を対象とするClaudeのモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-claude-opus-4-6",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Claude Opus 4.6",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-claude-opus-46",
+            "revision": 1
+          },
+          "support": "Anthropic自身がOpus 4.6を発表。"
+        }
+      ],
+      "id": "rel-claude-opus-4-6-developed-by-anthropic",
+      "object": {
+        "id": "ent-anthropic",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-claude-opus-4-6",
+        "revision": 1
+      },
+      "title": "Claude Opus 4.6 — developed_by — Anthropic",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-claude-opus-46-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-claude-opus-46-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-anthropic",
+          "revision": 1
+        },
+        {
+          "id": "ent-claude-opus-4-6",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-02-05:claude-opus-46",
+      "event_kind": "release",
+      "id": "evt-claude-opus-46",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-02-05",
+      "published_on": "2026-02-05",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Anthropicは長時間のエージェント型作業、コーディング、文書作業を改善したClaude Opus 4.6を発表した。",
+      "title": "Claude Opus 4.6の発表",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-rynnbrain-10",
+      "notes": "公式READMEは7月の1.1公開後に更新されている。2月9日の公開記録を根拠とし、ページの初回公開日は未確認。",
+      "published_on": null,
+      "publisher": "Alibaba DAMO Academy",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "RynnBrain official repository",
+      "type": "source",
+      "url": "https://github.com/alibaba-damo-academy/RynnBrain"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "後日更新された公式リポジトリの公開履歴。技術報告のリポジトリ掲載日は2月17日。",
+      "evidence": [
+        {
+          "locator": "README / News [2026.02.09]",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "RynnBrain 1.0のコードとモデルのチェックポイントは2月9日に公開された。"
+        }
+      ],
+      "id": "clm-rynnbrain-10-01",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "RynnBrain 1.0のコードとモデルのチェックポイントは2月9日に公開された。",
+      "status": "verified",
+      "title": "RynnBrain 1.0のコード・モデル公開：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "1.0由来の説明に限る。7月の1.1の機能と区別。",
+      "evidence": [
+        {
+          "locator": "README / From RynnBrain 1.0",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "RynnBrain 1.0では空間的な位置づけを含む推論、ナビゲーション、行動計画を扱うための追加学習手法と評価が示された。"
+        }
+      ],
+      "id": "clm-rynnbrain-10-02",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "RynnBrain 1.0では空間的な位置づけを含む推論、ナビゲーション、行動計画を扱うための追加学習手法と評価が示された。",
+      "status": "verified",
+      "title": "RynnBrain 1.0のコード・モデル公開：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Alibaba DAMO Academy",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "RynnBrainを公開する研究組織。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "RynnBrainを公開する研究組織。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-alibaba-damo-academy",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Alibaba DAMO Academy",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "RynnBrain 1.0",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "身体性認識・推論・計画のためのマルチモーダルモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "身体性認識・推論・計画のためのマルチモーダルモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-rynnbrain-1-0",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "RynnBrain 1.0",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "RynnBrain-Bench",
+      "categories": [
+        "safety"
+      ],
+      "classification": "public",
+      "definition": "物体・空間の認識、位置づけ、指示対象を評価するベンチマーク。",
+      "entity_type": "benchmark",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "物体・空間の認識、位置づけ、指示対象を評価するベンチマーク。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-rynnbrain-bench",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "RynnBrain-Bench",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "公式研究リポジトリの提供主体。"
+        }
+      ],
+      "id": "rel-rynnbrain-1-0-developed-by-alibaba-damo-academy",
+      "object": {
+        "id": "ent-alibaba-damo-academy",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-rynnbrain-1-0",
+        "revision": 1
+      },
+      "title": "RynnBrain 1.0 — developed_by — Alibaba DAMO Academy",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "README / From RynnBrain 1.0",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "1.0で導入された評価体系。"
+        }
+      ],
+      "id": "rel-rynnbrain-1-0-evaluated-on-rynnbrain-bench",
+      "object": {
+        "id": "ent-rynnbrain-bench",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "relation_type": "evaluated_on",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-rynnbrain-1-0",
+        "revision": 1
+      },
+      "title": "RynnBrain 1.0 — evaluated_on — RynnBrain-Bench",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-rynnbrain-10-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-rynnbrain-10-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-alibaba-damo-academy",
+          "revision": 1
+        },
+        {
+          "id": "ent-rynnbrain-1-0",
+          "revision": 1
+        },
+        {
+          "id": "ent-rynnbrain-bench",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-02-09:rynnbrain-10",
+      "event_kind": "release",
+      "id": "evt-rynnbrain-10",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-02-09",
+      "published_on": null,
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "RynnBrain 1.0のコードとモデルのチェックポイントは2月9日に公開された。",
+      "title": "RynnBrain 1.0のコード・モデル公開",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-xiaomi-robotics-0",
+      "notes": "4月27日の事後学習パイプライン公開追記は別イベントとして扱う。",
+      "published_on": "2026-02-12",
+      "publisher": "Xiaomi Robotics",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-0の発表",
+      "type": "source",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-0.html"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭のtraining recipe",
+          "source": {
+            "id": "src-xiaomi-robotics-0",
+            "revision": 1
+          },
+          "support": "Xiaomi-Robotics-0は複数機体の動作軌跡と視覚言語データで事前学習するVLAモデルとして紹介された。"
+        }
+      ],
+      "id": "clm-xiaomi-robotics-0-01",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Xiaomi-Robotics-0は複数機体の動作軌跡と視覚言語データで事前学習するVLAモデルとして紹介された。",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-0の発表：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "研究モデルの実行方式。任意の機体での遅延保証ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭のdeployment strategy",
+          "source": {
+            "id": "src-xiaomi-robotics-0",
+            "revision": 1
+          },
+          "support": "事後学習・実行時の非同期処理によって、推論遅延による動作の中断を抑える方式を採用した。"
+        }
+      ],
+      "id": "clm-xiaomi-robotics-0-02",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "事後学習・実行時の非同期処理によって、推論遅延による動作の中断を抑える方式を採用した。",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-0の発表：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Xiaomi Robotics",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "Xiaomiのロボティクス研究開発チーム。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-0",
+            "revision": 1
+          },
+          "support": "Xiaomiのロボティクス研究開発チーム。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-xiaomi-robotics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Xiaomi Robotics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Xiaomi-Robotics-0",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "複数機体の軌跡による事前学習と非同期実行を用いるVLAモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-0",
+            "revision": 1
+          },
+          "support": "複数機体の軌跡による事前学習と非同期実行を用いるVLAモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-xiaomi-robotics-0",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-0",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "非同期実行"
+      ],
+      "canonical_name": "Asynchronous execution",
+      "categories": [
+        "edge-compute"
+      ],
+      "classification": "public",
+      "definition": "動作と次の推論処理を時間的に重ねる方式。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-0",
+            "revision": 1
+          },
+          "support": "動作と次の推論処理を時間的に重ねる方式。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-asynchronous-execution",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Asynchronous execution",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-0",
+            "revision": 1
+          },
+          "support": "公式ページのモデル発表。"
+        }
+      ],
+      "id": "rel-xiaomi-robotics-0-developed-by-xiaomi-robotics",
+      "object": {
+        "id": "ent-xiaomi-robotics",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-xiaomi-robotics-0",
+        "revision": 1
+      },
+      "title": "Xiaomi-Robotics-0 — developed_by — Xiaomi Robotics",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-0",
+            "revision": 1
+          },
+          "support": "非同期実行方式を採用。"
+        }
+      ],
+      "id": "rel-xiaomi-robotics-0-uses-asynchronous-execution",
+      "object": {
+        "id": "ent-asynchronous-execution",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-xiaomi-robotics-0",
+        "revision": 1
+      },
+      "title": "Xiaomi-Robotics-0 — uses — Asynchronous execution",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-xiaomi-robotics-0-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-xiaomi-robotics-0-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-xiaomi-robotics",
+          "revision": 1
+        },
+        {
+          "id": "ent-xiaomi-robotics-0",
+          "revision": 1
+        },
+        {
+          "id": "ent-asynchronous-execution",
+          "revision": 1
+        },
+        {
+          "id": "ent-vla",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-02-12:xiaomi-robotics-0",
+      "event_kind": "research",
+      "id": "evt-xiaomi-robotics-0",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-02-12",
+      "published_on": "2026-02-12",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Xiaomi-Robotics-0は複数機体の動作軌跡と視覚言語データで事前学習するVLAモデルとして紹介された。",
+      "title": "Xiaomi-Robotics-0の発表",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-egoscale",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-02-19",
+      "publisher": "NVIDIA Research",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "EgoScale: Scaling Human Video to Unlock Dexterous Robot Intelligence",
+      "type": "source",
+      "url": "https://research.nvidia.com/labs/gear/egoscale/"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "映像・手首運動・リターゲットされた手の動作。ロボット遠隔操作時間とは異なる。",
+      "evidence": [
+        {
+          "locator": "Human-to-Robot Learning Framework",
+          "source": {
+            "id": "src-egoscale",
+            "revision": 1
+          },
+          "support": "EgoScaleは20,854時間の一人称視点の人間動作映像を事前学習に使った。"
+        }
+      ],
+      "id": "clm-egoscale-01",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "EgoScaleは20,854時間の一人称視点の人間動作映像を事前学習に使った。",
+      "status": "verified",
+      "title": "EgoScale：人間の映像による身体知能のスケーリング：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "対象データ規模1,000〜20,000時間の実験。普遍的なスケーリング則とはしない。",
+      "evidence": [
+        {
+          "locator": "Policy Performance Scales with Pretraining Data Size",
+          "source": {
+            "id": "src-egoscale",
+            "revision": 1
+          },
+          "support": "人間データ量と収束時の検証損失との関係に対し、研究チームはR²=0.9983の対数線形近似を報告した。"
+        }
+      ],
+      "id": "clm-egoscale-02",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "人間データ量と収束時の検証損失との関係に対し、研究チームはR²=0.9983の対数線形近似を報告した。",
+      "status": "verified",
+      "title": "EgoScale：人間の映像による身体知能のスケーリング：主張2",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "選定された巧緻操作タスクの自社研究評価。54ポイント改善ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭の実験結果 / Pre-training Boosts Robot Task Performance",
+          "source": {
+            "id": "src-egoscale",
+            "revision": 1
+          },
+          "support": "22自由度のロボットハンドを用いた評価で、事前学習なしの基準に対し平均成功率が相対54%向上したと報告した。"
+        }
+      ],
+      "id": "clm-egoscale-03",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "22自由度のロボットハンドを用いた評価で、事前学習なしの基準に対し平均成功率が相対54%向上したと報告した。",
+      "status": "verified",
+      "title": "EgoScale：人間の映像による身体知能のスケーリング：主張3",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "EgoScale",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "人間の一人称映像による事前学習と対応データによる中間学習を用いる技能転移手法。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-egoscale",
+            "revision": 1
+          },
+          "support": "人間の一人称映像による事前学習と対応データによる中間学習を用いる技能転移手法。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-egoscale",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "EgoScale",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "一人称視点映像"
+      ],
+      "canonical_name": "Egocentric human video",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "人間の一人称視点から取得した作業・行動映像。",
+      "entity_type": "concept",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-egoscale",
+            "revision": 1
+          },
+          "support": "人間の一人称視点から取得した作業・行動映像。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-egocentric-human-video",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Egocentric human video",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Ruijie Zheng",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "EgoScale研究ページに記載された著者の一人。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "Authors",
+          "source": {
+            "id": "src-egoscale",
+            "revision": 1
+          },
+          "support": "EgoScale研究ページに記載された著者の一人。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ruijie-zheng",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Ruijie Zheng",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-egoscale",
+            "revision": 1
+          },
+          "support": "NVIDIA Researchの研究発表。"
+        }
+      ],
+      "id": "rel-egoscale-developed-by-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-egoscale",
+        "revision": 1
+      },
+      "title": "EgoScale — developed_by — NVIDIA",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Human-to-Robot Learning Framework",
+          "source": {
+            "id": "src-egoscale",
+            "revision": 1
+          },
+          "support": "人間の一人称視点映像を事前学習に使用。"
+        }
+      ],
+      "id": "rel-egoscale-uses-egocentric-human-video",
+      "object": {
+        "id": "ent-egocentric-human-video",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-egoscale",
+        "revision": 1
+      },
+      "title": "EgoScale — uses — Egocentric human video",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-egoscale-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-egoscale-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-egoscale-03",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-egoscale",
+          "revision": 1
+        },
+        {
+          "id": "ent-egocentric-human-video",
+          "revision": 1
+        },
+        {
+          "id": "ent-ruijie-zheng",
+          "revision": 1
+        },
+        {
+          "id": "ent-nvidia",
+          "revision": 1
+        },
+        {
+          "id": "ent-vla",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-02-19:egoscale",
+      "event_kind": "research",
+      "id": "evt-egoscale",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-02-19",
+      "published_on": "2026-02-19",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "EgoScaleは20,854時間の一人称視点の人間動作映像を事前学習に使った。",
+      "title": "EgoScale：人間の映像による身体知能のスケーリング",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-claude-opus-46",
+          "revision": 1
+        },
+        {
+          "id": "evt-rynnbrain-10",
+          "revision": 1
+        },
+        {
+          "id": "evt-xiaomi-robotics-0",
+          "revision": 1
+        },
+        {
+          "id": "evt-egoscale",
+          "revision": 1
+        }
+      ],
+      "id": "ins-202602-development",
+      "interpretation": "EgoScaleの人間映像、RynnBrainの位置推論、Xiaomiの非同期実行は、異なる制約を対象とする。モデルの一括比較より、収集と認識と実行を分けて評価する必要がある。",
+      "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "経験の獲得・世界理解・実行時間を分ける",
+      "type": "insight"
+    },
+    {
+      "classification": "public",
+      "counterevidence_refs": [],
+      "id": "hyp-202602-business-research",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "refutation_condition": "同等の成功率を得るための総収集・適応費用が減らない場合。",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "人間映像を共通学習資源として利用すると、対象機体ごとの追加実演コストを削減できる可能性がある。",
+      "status": "proposed",
+      "support_refs": [
+        {
+          "id": "ins-202602-development",
+          "revision": 1
+        },
+        {
+          "id": "evt-claude-opus-46",
+          "revision": 1
+        },
+        {
+          "id": "evt-rynnbrain-10",
+          "revision": 1
+        },
+        {
+          "id": "evt-xiaomi-robotics-0",
+          "revision": 1
+        },
+        {
+          "id": "evt-egoscale",
+          "revision": 1
+        }
+      ],
+      "test_plan": "同一の機体・タスク・評価条件で、人間映像事前学習あり／なしを比較。実演時間、失敗率、再学習工数を測る。",
+      "title": "人間映像を共通学習資源として利用すると、対象機体ごとの追加実演コストを削減できる可能性がある。",
+      "type": "hypothesis"
+    },
+    {
+      "caption": "EgoScaleの学習手順を抽象化した図。性能保証ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "n0",
+          "label": "関連",
+          "relation": "association",
+          "to": "n1"
+        },
+        {
+          "from": "n1",
+          "label": "関連",
+          "relation": "association",
+          "to": "n2"
+        },
+        {
+          "from": "n2",
+          "label": "関連",
+          "relation": "association",
+          "to": "n3"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-202602-architecture",
+      "message": "経験の獲得・世界理解・実行時間を分ける",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "n0",
+          "label": "人間の一人称映像",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "n1",
+          "label": "人・ロボット間の中間学習",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "n2",
+          "label": "タスクへの事後学習",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 1,
+          "id": "n3",
+          "label": "巧緻操作の実機評価",
+          "role": "insight",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "refs": [
+        {
+          "id": "clm-egoscale-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-egoscale-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-egoscale-03",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "経験の獲得・世界理解・実行時間を分ける",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202602-architecture",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202602-backfill-standard",
+      "manifest_id": "run-12453ab8bab861faa745",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-02-28",
+        "start": "2026-02-01"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-02の選択的遡及調査。観測日2026-12-13。対象イベント4件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202602-development",
+                  "revision": 1
+                }
+              ],
+              "text": "EgoScaleの人間映像、RynnBrainの位置推論、Xiaomiの非同期実行は、異なる制約を対象とする。モデルの一括比較より、収集と認識と実行を分けて評価する必要がある。"
+            }
+          ],
+          "heading": "結論"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-claude-opus-46-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-claude-opus-46-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-02-05｜Anthropicは長時間のエージェント型作業、コーディング、文書作業を改善したClaude Opus 4.6を発表した。 Opus 4.6は100万トークンのコンテキストウィンドウをベータとして導入した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-rynnbrain-10-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-rynnbrain-10-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-02-09｜RynnBrain 1.0のコードとモデルのチェックポイントは2月9日に公開された。 RynnBrain 1.0では空間的な位置づけを含む推論、ナビゲーション、行動計画を扱うための追加学習手法と評価が示された。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-0-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xiaomi-robotics-0-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-02-12｜Xiaomi-Robotics-0は複数機体の動作軌跡と視覚言語データで事前学習するVLAモデルとして紹介された。 事後学習・実行時の非同期処理によって、推論遅延による動作の中断を抑える方式を採用した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-egoscale-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-egoscale-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-egoscale-03",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-02-19｜EgoScaleは20,854時間の一人称視点の人間動作映像を事前学習に使った。 人間データ量と収束時の検証損失との関係に対し、研究チームはR²=0.9983の対数線形近似を報告した。 22自由度のロボットハンドを用いた評価で、事前学習なしの基準に対し平均成功率が相対54%向上したと報告した。"
+            }
+          ],
+          "heading": "主要動向"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202602-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "人間映像を共通学習資源として利用すると、対象機体ごとの追加実演コストを削減できる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202602-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "同一の機体・タスク・評価条件で、人間映像事前学習あり／なしを比較。実演時間、失敗率、再学習工数を測る。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "社内需要・予算・合意は未確認。GPT-5.3-Codex、Spark、Sonnet 4.6、GLM-5、Qwen3.5、IFR等は今回の再検証対象外。"
+            }
+          ],
+          "heading": "事業・研究仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-02｜経験の獲得・世界理解・実行時間を分ける",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202602-architecture",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202602-backfill-research",
+      "manifest_id": "run-12453ab8bab861faa745",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-02-28",
+        "start": "2026-02-01"
+      },
+      "profile": "research",
+      "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-02の選択的遡及調査。観測日2026-12-13。対象イベント4件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202602-development",
+                  "revision": 1
+                }
+              ],
+              "text": "EgoScaleの人間映像、RynnBrainの位置推論、Xiaomiの非同期実行は、異なる制約を対象とする。モデルの一括比較より、収集と認識と実行を分けて評価する必要がある。"
+            }
+          ],
+          "heading": "対象と研究上の論点"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-claude-opus-46-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Anthropicは長時間のエージェント型作業、コーディング、文書作業を改善したClaude Opus 4.6を発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-claude-opus-46-02",
+                  "revision": 1
+                }
+              ],
+              "text": "Opus 4.6は100万トークンのコンテキストウィンドウをベータとして導入した。 評価条件：発表時のベータ提供。全利用者への一般提供ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-rynnbrain-10-01",
+                  "revision": 1
+                }
+              ],
+              "text": "RynnBrain 1.0のコードとモデルのチェックポイントは2月9日に公開された。 評価条件：後日更新された公式リポジトリの公開履歴。技術報告のリポジトリ掲載日は2月17日。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-rynnbrain-10-02",
+                  "revision": 1
+                }
+              ],
+              "text": "RynnBrain 1.0では空間的な位置づけを含む推論、ナビゲーション、行動計画を扱うための追加学習手法と評価が示された。 評価条件：1.0由来の説明に限る。7月の1.1の機能と区別。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-0-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Xiaomi-Robotics-0は複数機体の動作軌跡と視覚言語データで事前学習するVLAモデルとして紹介された。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-0-02",
+                  "revision": 1
+                }
+              ],
+              "text": "事後学習・実行時の非同期処理によって、推論遅延による動作の中断を抑える方式を採用した。 評価条件：研究モデルの実行方式。任意の機体での遅延保証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-egoscale-01",
+                  "revision": 1
+                }
+              ],
+              "text": "EgoScaleは20,854時間の一人称視点の人間動作映像を事前学習に使った。 評価条件：映像・手首運動・リターゲットされた手の動作。ロボット遠隔操作時間とは異なる。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-egoscale-02",
+                  "revision": 1
+                }
+              ],
+              "text": "人間データ量と収束時の検証損失との関係に対し、研究チームはR²=0.9983の対数線形近似を報告した。 評価条件：対象データ規模1,000〜20,000時間の実験。普遍的なスケーリング則とはしない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-egoscale-03",
+                  "revision": 1
+                }
+              ],
+              "text": "22自由度のロボットハンドを用いた評価で、事前学習なしの基準に対し平均成功率が相対54%向上したと報告した。 評価条件：選定された巧緻操作タスクの自社研究評価。54ポイント改善ではない。"
+            }
+          ],
+          "heading": "根拠・評価条件"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202602-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "人間映像を共通学習資源として利用すると、対象機体ごとの追加実演コストを削減できる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202602-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "同一の機体・タスク・評価条件で、人間映像事前学習あり／なしを比較。実演時間、失敗率、再学習工数を測る。 反証条件：同等の成功率を得るための総収集・適応費用が減らない場合。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "GPT-5.3-Codex、Spark、Sonnet 4.6、GLM-5、Qwen3.5、IFR等は今回の再検証対象外。"
+            }
+          ],
+          "heading": "検証すべき仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-02｜経験の獲得・世界理解・実行時間を分ける（研究版）",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-12453ab8bab861faa745",
+  "schema_version": "1.0"
+}

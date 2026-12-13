@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Carolina Parada",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "public",
+  "definition": "Gemini Robotics 2公式発表記事の著者。",
+  "entity_type": "person",
+  "evidence": [
+    {
+      "locator": "著者欄",
+      "source": {
+        "id": "src-gemini-robotics-2",
+        "revision": 1
+      },
+      "support": "Gemini Robotics 2公式発表記事の著者。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-carolina-parada",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Carolina Parada",
+  "type": "entity"
+}

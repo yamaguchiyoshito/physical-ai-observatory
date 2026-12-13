@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "TUM RoboGym",
+  "categories": [
+    "data-and-simulation"
+  ],
+  "classification": "public",
+  "definition": "企業の作業知識とロボット研究・学習を接続する拠点。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-neura-tum-robogym",
+        "revision": 1
+      },
+      "support": "企業の作業知識とロボット研究・学習を接続する拠点。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-tum-robogym",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "TUM RoboGym",
+  "type": "entity"
+}

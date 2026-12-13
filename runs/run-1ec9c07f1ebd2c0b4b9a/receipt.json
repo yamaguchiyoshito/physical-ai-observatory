@@ -1,0 +1,258 @@
+{
+  "accepted_at": "2026-12-13T12:31:30.345371+09:00",
+  "added": [
+    {
+      "id": "src-xiaomi-robotics-1",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-1-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-1-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-1-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-1-04",
+      "revision": 1
+    },
+    {
+      "id": "ent-xiaomi-robotics-1",
+      "revision": 1
+    },
+    {
+      "id": "ent-umi",
+      "revision": 1
+    },
+    {
+      "id": "ent-pi-0-5",
+      "revision": 1
+    },
+    {
+      "id": "rel-xiaomi-robotics-1-developed-by-xiaomi-robotics",
+      "revision": 1
+    },
+    {
+      "id": "rel-xiaomi-robotics-1-uses-umi",
+      "revision": 1
+    },
+    {
+      "id": "rel-xiaomi-robotics-1-related-to-pi-0-5",
+      "revision": 1
+    },
+    {
+      "id": "evt-xiaomi-robotics-1",
+      "revision": 1
+    },
+    {
+      "id": "clm-rynnbrain-11-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-rynnbrain-11-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-rynnbrain-1-1",
+      "revision": 1
+    },
+    {
+      "id": "ent-contact-point-prediction",
+      "revision": 1
+    },
+    {
+      "id": "rel-rynnbrain-1-1-developed-by-alibaba-damo-academy",
+      "revision": 1
+    },
+    {
+      "id": "rel-rynnbrain-1-1-supersedes-rynnbrain-1-0",
+      "revision": 1
+    },
+    {
+      "id": "rel-rynnbrain-1-1-uses-contact-point-prediction",
+      "revision": 1
+    },
+    {
+      "id": "evt-rynnbrain-11",
+      "revision": 1
+    },
+    {
+      "id": "src-frontia-project",
+      "revision": 1
+    },
+    {
+      "id": "clm-frontia-project-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-frontia-project-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-frontia",
+      "revision": 1
+    },
+    {
+      "id": "ent-geniac",
+      "revision": 1
+    },
+    {
+      "id": "rel-frontia-related-to-domestic-multimodal-program",
+      "revision": 1
+    },
+    {
+      "id": "rel-frontia-related-to-geniac",
+      "revision": 1
+    },
+    {
+      "id": "evt-frontia-project",
+      "revision": 1
+    },
+    {
+      "id": "src-noetra-investors",
+      "revision": 1
+    },
+    {
+      "id": "clm-noetra-investors-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-noetra-investors-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-sony-group",
+      "revision": 1
+    },
+    {
+      "id": "ent-nec",
+      "revision": 1
+    },
+    {
+      "id": "ent-honda",
+      "revision": 1
+    },
+    {
+      "id": "ent-hirotora-tamba",
+      "revision": 1
+    },
+    {
+      "id": "rel-sony-group-invested-in-noetra",
+      "revision": 1
+    },
+    {
+      "id": "rel-softbank-invested-in-noetra",
+      "revision": 1
+    },
+    {
+      "id": "rel-nec-invested-in-noetra",
+      "revision": 1
+    },
+    {
+      "id": "rel-honda-invested-in-noetra",
+      "revision": 1
+    },
+    {
+      "id": "rel-hirotora-tamba-employed-by-noetra",
+      "revision": 1
+    },
+    {
+      "id": "evt-noetra-investors",
+      "revision": 1
+    },
+    {
+      "id": "src-noetra-nvidia-infrastructure",
+      "revision": 1
+    },
+    {
+      "id": "clm-noetra-nvidia-infrastructure-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-noetra-nvidia-infrastructure-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia-dsx",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia-vera-rubin",
+      "revision": 1
+    },
+    {
+      "id": "rel-noetra-partners-with-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "evt-noetra-nvidia-infrastructure",
+      "revision": 1
+    },
+    {
+      "id": "src-gemini-robotics-2",
+      "revision": 1
+    },
+    {
+      "id": "clm-gemini-robotics-2-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-gemini-robotics-2-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-gemini-robotics-2",
+      "revision": 1
+    },
+    {
+      "id": "ent-whole-body-control",
+      "revision": 1
+    },
+    {
+      "id": "ent-carolina-parada",
+      "revision": 1
+    },
+    {
+      "id": "rel-gemini-robotics-2-developed-by-google-deepmind",
+      "revision": 1
+    },
+    {
+      "id": "rel-gemini-robotics-2-related-to-whole-body-control",
+      "revision": 1
+    },
+    {
+      "id": "evt-gemini-robotics-2",
+      "revision": 1
+    },
+    {
+      "id": "ins-202607-development",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202607-business-research",
+      "revision": 1
+    },
+    {
+      "id": "fig-202607-architecture",
+      "revision": 1
+    },
+    {
+      "id": "prd-202607-backfill-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-202607-backfill-research",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "cb74eee241cf57866c0a5bb4a06ecfca85a3c4d67602a1fb0d37cfc181f70609",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-1ec9c07f1ebd2c0b4b9a",
+  "warnings": []
+}

@@ -1,0 +1,2250 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-07 選択的な一次情報再検証。後日更新資料、提供計画、評価条件は注記。公開未承認。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-xiaomi-robotics-1",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-07-16",
+      "publisher": "Xiaomi Robotics",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-1",
+      "type": "source",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "手持ち装置による操作軌跡。遠隔操作ロボットの稼働時間ではない。",
+      "evidence": [
+        {
+          "locator": "Data / Pre-training",
+          "source": {
+            "id": "src-xiaomi-robotics-1",
+            "revision": 1
+          },
+          "support": "Xiaomi-Robotics-1は1,700超の場面に及ぶ約100,000時間のUMI操作軌跡を事前学習に使用した。"
+        }
+      ],
+      "id": "clm-xiaomi-robotics-1-01",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Xiaomi-Robotics-1は1,700超の場面に及ぶ約100,000時間のUMI操作軌跡を事前学習に使用した。",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "Data / Post-training",
+          "source": {
+            "id": "src-xiaomi-robotics-1",
+            "revision": 1
+          },
+          "support": "事後学習では実家庭で取得した7,200時間超の自社実機データを含む複数機体のデータを利用した。"
+        }
+      ],
+      "id": "clm-xiaomi-robotics-1-02",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "事後学習では実家庭で取得した7,200時間超の自社実機データを含む複数機体のデータを利用した。",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張2",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "同一提供元実験、4タスク、平均10時間未満/タスクのデモ予算。別ベンチマークとの比較不可。",
+      "evidence": [
+        {
+          "locator": "Efficient Adaptation to New Tasks / Overall行",
+          "source": {
+            "id": "src-xiaomi-robotics-1",
+            "revision": 1
+          },
+          "support": "新規4タスクの平均10時間未満の実機データによる比較でXR-1は75%、π0.5は40%の総合成功率を報告した。"
+        }
+      ],
+      "id": "clm-xiaomi-robotics-1-03",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "新規4タスクの平均10時間未満の実機データによる比較でXR-1は75%、π0.5は40%の総合成功率を報告した。",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張3",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "同一4タスク、平均40時間未満/タスクのデモ予算。",
+      "evidence": [
+        {
+          "locator": "Efficient Adaptation to New Tasks / Overall行",
+          "source": {
+            "id": "src-xiaomi-robotics-1",
+            "revision": 1
+          },
+          "support": "平均40時間未満/タスクの比較ではXR-1は85%、π0.5は53%の総合成功率と報告された。"
+        }
+      ],
+      "id": "clm-xiaomi-robotics-1-04",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "平均40時間未満/タスクの比較ではXR-1は85%、π0.5は53%の総合成功率と報告された。",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張4",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Xiaomi-Robotics-1",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "機体非依存のUMI操作データで大規模事前学習し、実機データで適応するロボット基盤モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-1",
+            "revision": 1
+          },
+          "support": "機体非依存のUMI操作データで大規模事前学習し、実機データで適応するロボット基盤モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-xiaomi-robotics-1",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-1",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "UMI"
+      ],
+      "canonical_name": "Universal Manipulation Interface",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "手持ちグリッパー等で人間の操作を記録し、ロボット向けの学習データとして利用する方式。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-1",
+            "revision": 1
+          },
+          "support": "手持ちグリッパー等で人間の操作を記録し、ロボット向けの学習データとして利用する方式。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-umi",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Universal Manipulation Interface",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "pi0.5"
+      ],
+      "canonical_name": "π0.5",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "Xiaomi-Robotics-1の新規タスク適応比較で用いられたロボット基盤モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-1",
+            "revision": 1
+          },
+          "support": "Xiaomi-Robotics-1の新規タスク適応比較で用いられたロボット基盤モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-pi-0-5",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "π0.5",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-1",
+            "revision": 1
+          },
+          "support": "Xiaomi Roboticsの研究発表。"
+        }
+      ],
+      "id": "rel-xiaomi-robotics-1-developed-by-xiaomi-robotics",
+      "object": {
+        "id": "ent-xiaomi-robotics",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-xiaomi-robotics-1",
+        "revision": 1
+      },
+      "title": "Xiaomi-Robotics-1 — developed_by — Xiaomi Robotics",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Data",
+          "source": {
+            "id": "src-xiaomi-robotics-1",
+            "revision": 1
+          },
+          "support": "事前学習データとしてUMI操作軌跡を利用。"
+        }
+      ],
+      "id": "rel-xiaomi-robotics-1-uses-umi",
+      "object": {
+        "id": "ent-umi",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-xiaomi-robotics-1",
+        "revision": 1
+      },
+      "title": "Xiaomi-Robotics-1 — uses — Universal Manipulation Interface",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Efficient Adaptation to New Tasks",
+          "source": {
+            "id": "src-xiaomi-robotics-1",
+            "revision": 1
+          },
+          "support": "π0.5との比較実験。競合関係や開発依存を意味しない。"
+        }
+      ],
+      "id": "rel-xiaomi-robotics-1-related-to-pi-0-5",
+      "object": {
+        "id": "ent-pi-0-5",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-xiaomi-robotics-1",
+        "revision": 1
+      },
+      "title": "Xiaomi-Robotics-1 — related_to — π0.5",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-xiaomi-robotics-1-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-xiaomi-robotics-1-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-xiaomi-robotics-1-03",
+          "revision": 1
+        },
+        {
+          "id": "clm-xiaomi-robotics-1-04",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-xiaomi-robotics-1",
+          "revision": 1
+        },
+        {
+          "id": "ent-umi",
+          "revision": 1
+        },
+        {
+          "id": "ent-pi-0-5",
+          "revision": 1
+        },
+        {
+          "id": "ent-xiaomi-robotics",
+          "revision": 1
+        },
+        {
+          "id": "ent-vla",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-07-16:xiaomi-robotics-1",
+      "event_kind": "research",
+      "id": "evt-xiaomi-robotics-1",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-07-16",
+      "published_on": "2026-07-16",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Xiaomi-Robotics-1は1,700超の場面に及ぶ約100,000時間のUMI操作軌跡を事前学習に使用した。",
+      "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習",
+      "type": "event"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "README / News [2026.07.16]",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "RynnBrain 1.1の2B、9B、122B-A10Bのチェックポイントと技術報告を7月16日に公開した。"
+        }
+      ],
+      "id": "clm-rynnbrain-11-01",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "RynnBrain 1.1の2B、9B、122B-A10Bのチェックポイントと技術報告を7月16日に公開した。",
+      "status": "verified",
+      "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "提供元の研究報告。一般的な3次元計測精度や実環境での安全性を保証しない。",
+      "evidence": [
+        {
+          "locator": "What’s New in 1.1",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "1.1は3次元位置づけ、接触点予測、実機ロボット制御への転移を扱う構成を導入した。"
+        }
+      ],
+      "id": "clm-rynnbrain-11-02",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "1.1は3次元位置づけ、接触点予測、実機ロボット制御への転移を扱う構成を導入した。",
+      "status": "verified",
+      "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "RynnBrain 1.1",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "RynnBrain 1.0を拡張し、3次元の位置づけ・接触点予測などを扱う身体性認識モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "RynnBrain 1.0を拡張し、3次元の位置づけ・接触点予測などを扱う身体性認識モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-rynnbrain-1-1",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "RynnBrain 1.1",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Contact point prediction",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "指示や画像に基づき物体に触れる位置等を予測する技術。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "指示や画像に基づき物体に触れる位置等を予測する技術。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-contact-point-prediction",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Contact point prediction",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "提供元の公式リポジトリ。"
+        }
+      ],
+      "id": "rel-rynnbrain-1-1-developed-by-alibaba-damo-academy",
+      "object": {
+        "id": "ent-alibaba-damo-academy",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-rynnbrain-1-1",
+        "revision": 1
+      },
+      "title": "RynnBrain 1.1 — developed_by — Alibaba DAMO Academy",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Introduction",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "1.0の体系的なアップグレードとして説明。"
+        }
+      ],
+      "id": "rel-rynnbrain-1-1-supersedes-rynnbrain-1-0",
+      "object": {
+        "id": "ent-rynnbrain-1-0",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "supersedes",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-rynnbrain-1-1",
+        "revision": 1
+      },
+      "title": "RynnBrain 1.1 — supersedes — RynnBrain 1.0",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "What’s New in 1.1",
+          "source": {
+            "id": "src-rynnbrain-10",
+            "revision": 1
+          },
+          "support": "接触点の予測を新規タスクとして導入。"
+        }
+      ],
+      "id": "rel-rynnbrain-1-1-uses-contact-point-prediction",
+      "object": {
+        "id": "ent-contact-point-prediction",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-rynnbrain-1-1",
+        "revision": 1
+      },
+      "title": "RynnBrain 1.1 — uses — Contact point prediction",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-rynnbrain-11-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-rynnbrain-11-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-rynnbrain-1-1",
+          "revision": 1
+        },
+        {
+          "id": "ent-contact-point-prediction",
+          "revision": 1
+        },
+        {
+          "id": "ent-alibaba-damo-academy",
+          "revision": 1
+        },
+        {
+          "id": "ent-rynnbrain-1-0",
+          "revision": 1
+        },
+        {
+          "id": "ent-rynnbrain-bench",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-07-16:rynnbrain-11",
+      "event_kind": "release",
+      "id": "evt-rynnbrain-11",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-07-16",
+      "published_on": null,
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "RynnBrain 1.1の2B、9B、122B-A10Bのチェックポイントと技術報告を7月16日に公開した。",
+      "title": "RynnBrain 1.1：身体性認識モデルの拡張",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-frontia-project",
+      "notes": "開催日・名称公表日は7月16日。公式イベントレポートの掲載日は確認できないためnull。",
+      "published_on": null,
+      "publisher": "FRONTia / 経済産業省",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "FRONTiaプロジェクト名称の公表",
+      "type": "source",
+      "url": "https://www.frontia-ai.go.jp/report_0716"
+    },
+    {
+      "claim_kind": "policy",
+      "classification": "public",
+      "conditions": "名称公表の事実。モデルの提供開始とは別。",
+      "evidence": [
+        {
+          "locator": "7/16開催 イベントレポート",
+          "source": {
+            "id": "src-frontia-project",
+            "revision": 1
+          },
+          "support": "7月16日の政府の対外発信イベントで、国産マルチモーダル基盤モデル開発プロジェクト名FRONTiaが初めて公表された。"
+        }
+      ],
+      "id": "clm-frontia-project-01",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "7月16日の政府の対外発信イベントで、国産マルチモーダル基盤モデル開発プロジェクト名FRONTiaが初めて公表された。",
+      "status": "verified",
+      "title": "FRONTiaプロジェクト名称の公表：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "イベントレポートの登壇・参加組織の説明",
+          "source": {
+            "id": "src-frontia-project",
+            "revision": 1
+          },
+          "support": "イベントではNoetraと産総研の取り組みと、GENIAC等の採択事業者との連携が紹介された。"
+        }
+      ],
+      "id": "clm-frontia-project-02",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "イベントではNoetraと産総研の取り組みと、GENIAC等の採択事業者との連携が紹介された。",
+      "status": "verified",
+      "title": "FRONTiaプロジェクト名称の公表：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [
+        "フロンティア"
+      ],
+      "canonical_name": "FRONTia",
+      "categories": [
+        "market-and-policy"
+      ],
+      "classification": "public",
+      "definition": "国産マルチモーダル基盤モデル開発プロジェクトの名称。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-frontia-project",
+            "revision": 1
+          },
+          "support": "国産マルチモーダル基盤モデル開発プロジェクトの名称。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-frontia",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "FRONTia",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "GENIAC",
+      "categories": [
+        "market-and-policy"
+      ],
+      "classification": "public",
+      "definition": "政府の生成AI基盤モデル開発支援に関わるプロジェクト。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-frontia-project",
+            "revision": 1
+          },
+          "support": "政府の生成AI基盤モデル開発支援に関わるプロジェクト。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-geniac",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "GENIAC",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-frontia-project",
+            "revision": 1
+          },
+          "support": "国産マルチモーダル基盤モデル開発プロジェクトの名称として公表。"
+        }
+      ],
+      "id": "rel-frontia-related-to-domestic-multimodal-program",
+      "object": {
+        "id": "ent-domestic-multimodal-program",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-frontia",
+        "revision": 1
+      },
+      "title": "FRONTia — related_to — 国産マルチモーダル基盤モデル開発事業",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-frontia-project",
+            "revision": 1
+          },
+          "support": "連携事業として紹介。"
+        }
+      ],
+      "id": "rel-frontia-related-to-geniac",
+      "object": {
+        "id": "ent-geniac",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-frontia",
+        "revision": 1
+      },
+      "title": "FRONTia — related_to — GENIAC",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-frontia-project-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-frontia-project-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-frontia",
+          "revision": 1
+        },
+        {
+          "id": "ent-geniac",
+          "revision": 1
+        },
+        {
+          "id": "ent-noetra",
+          "revision": 1
+        },
+        {
+          "id": "ent-aist",
+          "revision": 1
+        },
+        {
+          "id": "ent-domestic-multimodal-program",
+          "revision": 1
+        },
+        {
+          "id": "ent-meti",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-07-16:frontia-project",
+      "event_kind": "policy",
+      "id": "evt-frontia-project",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-07-16",
+      "published_on": null,
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "7月16日の政府の対外発信イベントで、国産マルチモーダル基盤モデル開発プロジェクト名FRONTiaが初めて公表された。",
+      "title": "FRONTiaプロジェクト名称の公表",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-noetra-investors",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-07-16",
+      "publisher": "Noetra・ソニーグループ等",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "国産マルチモーダル基盤モデルの開発に向けて本格始動",
+      "type": "source",
+      "url": "https://www.sony.com/ja/SonyInfo/News/Press/202607/26-0716/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "出資社数。調達総額、実際の資金執行、モデル性能は確認していない。",
+      "evidence": [
+        {
+          "locator": "報道資料冒頭",
+          "source": {
+            "id": "src-noetra-investors",
+            "revision": 1
+          },
+          "support": "Noetraと出資中核企業は合計44社から出資を受け、国産マルチモーダル基盤モデルの研究開発を本格化すると発表した。"
+        }
+      ],
+      "id": "clm-noetra-investors-01",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Noetraと出資中核企業は合計44社から出資を受け、国産マルチモーダル基盤モデルの研究開発を本格化すると発表した。",
+      "status": "verified",
+      "title": "Noetra：国内44社からの出資を発表：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "報道資料冒頭",
+          "source": {
+            "id": "src-noetra-investors",
+            "revision": 1
+          },
+          "support": "ソニーグループ、ソフトバンク、日本電気、本田技研工業が中核の出資企業として記載されている。"
+        }
+      ],
+      "id": "clm-noetra-investors-02",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "ソニーグループ、ソフトバンク、日本電気、本田技研工業が中核の出資企業として記載されている。",
+      "status": "verified",
+      "title": "Noetra：国内44社からの出資を発表：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "ソニーグループ",
+      "categories": [
+        "market-and-policy"
+      ],
+      "classification": "public",
+      "definition": "Noetraへの出資中核企業として発表された企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-noetra-investors",
+            "revision": 1
+          },
+          "support": "Noetraへの出資中核企業として発表された企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-sony-group",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "ソニーグループ",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "NEC"
+      ],
+      "canonical_name": "日本電気",
+      "categories": [
+        "market-and-policy"
+      ],
+      "classification": "public",
+      "definition": "Noetraへの出資中核企業として発表された企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-noetra-investors",
+            "revision": 1
+          },
+          "support": "Noetraへの出資中核企業として発表された企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-nec",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "日本電気",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "Honda"
+      ],
+      "canonical_name": "本田技研工業",
+      "categories": [
+        "market-and-policy"
+      ],
+      "classification": "public",
+      "definition": "Noetraへの出資中核企業として発表された企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-noetra-investors",
+            "revision": 1
+          },
+          "support": "Noetraへの出資中核企業として発表された企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-honda",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "本田技研工業",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "丹波廣寅",
+      "categories": [
+        "market-and-policy"
+      ],
+      "classification": "public",
+      "definition": "2026年7月16日の発表資料でNoetraの代表取締役社長として記載された人物。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "報道資料冒頭",
+          "source": {
+            "id": "src-noetra-investors",
+            "revision": 1
+          },
+          "support": "2026年7月16日の発表資料でNoetraの代表取締役社長として記載された人物。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-hirotora-tamba",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "丹波廣寅",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-noetra-investors",
+            "revision": 1
+          },
+          "support": "出資中核企業と発表。"
+        }
+      ],
+      "id": "rel-sony-group-invested-in-noetra",
+      "object": {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "invested_in",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-sony-group",
+        "revision": 1
+      },
+      "title": "ソニーグループ — invested_in — Noetra",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-noetra-investors",
+            "revision": 1
+          },
+          "support": "出資中核企業と発表。"
+        }
+      ],
+      "id": "rel-softbank-invested-in-noetra",
+      "object": {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "invested_in",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-softbank",
+        "revision": 1
+      },
+      "title": "SoftBank — invested_in — Noetra",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-noetra-investors",
+            "revision": 1
+          },
+          "support": "出資中核企業と発表。"
+        }
+      ],
+      "id": "rel-nec-invested-in-noetra",
+      "object": {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "invested_in",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-nec",
+        "revision": 1
+      },
+      "title": "日本電気 — invested_in — Noetra",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-noetra-investors",
+            "revision": 1
+          },
+          "support": "出資中核企業と発表。"
+        }
+      ],
+      "id": "rel-honda-invested-in-noetra",
+      "object": {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "invested_in",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-honda",
+        "revision": 1
+      },
+      "title": "本田技研工業 — invested_in — Noetra",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "報道資料冒頭",
+          "source": {
+            "id": "src-noetra-investors",
+            "revision": 1
+          },
+          "support": "発表時点の代表取締役社長。"
+        }
+      ],
+      "id": "rel-hirotora-tamba-employed-by-noetra",
+      "object": {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "employed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-hirotora-tamba",
+        "revision": 1
+      },
+      "title": "丹波廣寅 — employed_by — Noetra",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-noetra-investors-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-noetra-investors-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-sony-group",
+          "revision": 1
+        },
+        {
+          "id": "ent-nec",
+          "revision": 1
+        },
+        {
+          "id": "ent-honda",
+          "revision": 1
+        },
+        {
+          "id": "ent-hirotora-tamba",
+          "revision": 1
+        },
+        {
+          "id": "ent-noetra",
+          "revision": 1
+        },
+        {
+          "id": "ent-softbank",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-07-16:noetra-investors",
+      "event_kind": "funding",
+      "id": "evt-noetra-investors",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-07-16",
+      "published_on": "2026-07-16",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Noetraと出資中核企業は合計44社から出資を受け、国産マルチモーダル基盤モデルの研究開発を本格化すると発表した。",
+      "title": "Noetra：国内44社からの出資を発表",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-noetra-nvidia-infrastructure",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-07-16",
+      "publisher": "NVIDIA",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "日本政府、産業界のリーダー、NVIDIA が世界初となる国家 AI インフラを始動",
+      "type": "source",
+      "url": "https://blogs.nvidia.co.jp/blog/japan-government-industrial-leaders-and-nvidia-launch-the-worlds-first-national-ai-infrastructure/?trk=public_post_comment-text"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "発表時点の計画。施設の完成・稼働は未確認。",
+      "evidence": [
+        {
+          "locator": "ニュース概要",
+          "source": {
+            "id": "src-noetra-nvidia-infrastructure",
+            "revision": 1
+          },
+          "support": "NVIDIAはNoetraと提携し、Vera RubinとDSXを利用するAIファクトリーの構築を発表した。"
+        }
+      ],
+      "id": "clm-noetra-nvidia-infrastructure-01",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAはNoetraと提携し、Vera RubinとDSXを利用するAIファクトリーの構築を発表した。",
+      "status": "verified",
+      "title": "NoetraとNVIDIAの計算基盤構築計画：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "計画値。実際の納入・稼働規模や消費電力とは区別。",
+      "evidence": [
+        {
+          "locator": "ニュース概要",
+          "source": {
+            "id": "src-noetra-nvidia-infrastructure",
+            "revision": 1
+          },
+          "support": "計画ではVera CPU 13,750基超、Rubin GPU 27,500基超、容量140 MWを示している。"
+        }
+      ],
+      "id": "clm-noetra-nvidia-infrastructure-02",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "計画ではVera CPU 13,750基超、Rubin GPU 27,500基超、容量140 MWを示している。",
+      "status": "verified",
+      "title": "NoetraとNVIDIAの計算基盤構築計画：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "NVIDIA DSX",
+      "categories": [
+        "edge-compute"
+      ],
+      "classification": "public",
+      "definition": "AIデータセンターの構築に利用されるNVIDIAのプラットフォーム。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-noetra-nvidia-infrastructure",
+            "revision": 1
+          },
+          "support": "AIデータセンターの構築に利用されるNVIDIAのプラットフォーム。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-nvidia-dsx",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "NVIDIA DSX",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "NVIDIA Vera Rubin",
+      "categories": [
+        "edge-compute"
+      ],
+      "classification": "public",
+      "definition": "AIファクトリー構築計画に使用するNVIDIAの計算プラットフォーム。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-noetra-nvidia-infrastructure",
+            "revision": 1
+          },
+          "support": "AIファクトリー構築計画に使用するNVIDIAの計算プラットフォーム。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-nvidia-vera-rubin",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "NVIDIA Vera Rubin",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-noetra-nvidia-infrastructure",
+            "revision": 1
+          },
+          "support": "AIファクトリー構築の提携を公表。"
+        }
+      ],
+      "id": "rel-noetra-partners-with-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "partners_with",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      "title": "Noetra — partners_with — NVIDIA",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-noetra-nvidia-infrastructure-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-noetra-nvidia-infrastructure-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-nvidia-dsx",
+          "revision": 1
+        },
+        {
+          "id": "ent-nvidia-vera-rubin",
+          "revision": 1
+        },
+        {
+          "id": "ent-noetra",
+          "revision": 1
+        },
+        {
+          "id": "ent-nvidia",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-07-16:noetra-nvidia-infrastructure",
+      "event_kind": "partnership",
+      "id": "evt-noetra-nvidia-infrastructure",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-07-16",
+      "published_on": "2026-07-16",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "NVIDIAはNoetraと提携し、Vera RubinとDSXを利用するAIファクトリーの構築を発表した。",
+      "title": "NoetraとNVIDIAの計算基盤構築計画",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-gemini-robotics-2",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-07-30",
+      "publisher": "Google DeepMind",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Gemini Robotics 2：全身知能への拡張",
+      "type": "source",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/?lid=1t0ZAML2as805lyVr"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "研究・モデル発表。すべての機体に共通する導入可能性を実証したものではない。",
+      "evidence": [
+        {
+          "locator": "冒頭のモデル説明",
+          "source": {
+            "id": "src-gemini-robotics-2",
+            "revision": 1
+          },
+          "support": "Google DeepMindは全身制御、巧緻性、協調作業を対象とするGemini Robotics 2を発表した。"
+        }
+      ],
+      "id": "clm-gemini-robotics-2-01",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Google DeepMindは全身制御、巧緻性、協調作業を対象とするGemini Robotics 2を発表した。",
+      "status": "verified",
+      "title": "Gemini Robotics 2：全身知能への拡張：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭の問題設定",
+          "source": {
+            "id": "src-gemini-robotics-2",
+            "revision": 1
+          },
+          "support": "異なる身体のロボットへの技能移植と、複雑なタスクの遂行を課題として掲げた。"
+        }
+      ],
+      "id": "clm-gemini-robotics-2-02",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "異なる身体のロボットへの技能移植と、複雑なタスクの遂行を課題として掲げた。",
+      "status": "verified",
+      "title": "Gemini Robotics 2：全身知能への拡張：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Gemini Robotics 2",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "全身制御・巧緻操作・協調作業を対象とするGoogle DeepMindのロボティクスモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gemini-robotics-2",
+            "revision": 1
+          },
+          "support": "全身制御・巧緻操作・協調作業を対象とするGoogle DeepMindのロボティクスモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-gemini-robotics-2",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Gemini Robotics 2",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "全身制御"
+      ],
+      "canonical_name": "Whole-body control",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "姿勢・移動・操作を含む身体全体の運動を協調させる制御。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gemini-robotics-2",
+            "revision": 1
+          },
+          "support": "姿勢・移動・操作を含む身体全体の運動を協調させる制御。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-whole-body-control",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Whole-body control",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Carolina Parada",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "Gemini Robotics 2公式発表記事の著者。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "著者欄",
+          "source": {
+            "id": "src-gemini-robotics-2",
+            "revision": 1
+          },
+          "support": "Gemini Robotics 2公式発表記事の著者。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-carolina-parada",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Carolina Parada",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gemini-robotics-2",
+            "revision": 1
+          },
+          "support": "Google DeepMindによる発表。"
+        }
+      ],
+      "id": "rel-gemini-robotics-2-developed-by-google-deepmind",
+      "object": {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-gemini-robotics-2",
+        "revision": 1
+      },
+      "title": "Gemini Robotics 2 — developed_by — Google DeepMind",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gemini-robotics-2",
+            "revision": 1
+          },
+          "support": "全身知能を対象として発表。"
+        }
+      ],
+      "id": "rel-gemini-robotics-2-related-to-whole-body-control",
+      "object": {
+        "id": "ent-whole-body-control",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-gemini-robotics-2",
+        "revision": 1
+      },
+      "title": "Gemini Robotics 2 — related_to — Whole-body control",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-gemini-robotics-2-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-gemini-robotics-2-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-gemini-robotics-2",
+          "revision": 1
+        },
+        {
+          "id": "ent-whole-body-control",
+          "revision": 1
+        },
+        {
+          "id": "ent-carolina-parada",
+          "revision": 1
+        },
+        {
+          "id": "ent-google-deepmind",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-07-30:gemini-robotics-2",
+      "event_kind": "announcement",
+      "id": "evt-gemini-robotics-2",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-07-30",
+      "published_on": "2026-07-30",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Google DeepMindは全身制御、巧緻性、協調作業を対象とするGemini Robotics 2を発表した。",
+      "title": "Gemini Robotics 2：全身知能への拡張",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-xiaomi-robotics-1",
+          "revision": 1
+        },
+        {
+          "id": "evt-rynnbrain-11",
+          "revision": 1
+        },
+        {
+          "id": "evt-frontia-project",
+          "revision": 1
+        },
+        {
+          "id": "evt-noetra-investors",
+          "revision": 1
+        },
+        {
+          "id": "evt-noetra-nvidia-infrastructure",
+          "revision": 1
+        },
+        {
+          "id": "evt-gemini-robotics-2",
+          "revision": 1
+        }
+      ],
+      "id": "ins-202607-development",
+      "interpretation": "Xiaomiの機体非依存データ学習、Gemini Robotics 2の全身制御、FRONTiaとNoetraの動きは、データ・機体適応・計算資源を個別に評価する必要性を示す。",
+      "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "学習規模と国内供給体制",
+      "type": "insight"
+    },
+    {
+      "classification": "public",
+      "counterevidence_refs": [],
+      "id": "hyp-202607-business-research",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "refutation_condition": "追加の機体適応が大きく、総費用または品質面で実機実演を下回る場合。",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "手持ち操作データの共通化は、実機稼働時間に依存した学習データ収集を部分的に代替できる可能性がある。",
+      "status": "proposed",
+      "support_refs": [
+        {
+          "id": "ins-202607-development",
+          "revision": 1
+        },
+        {
+          "id": "evt-xiaomi-robotics-1",
+          "revision": 1
+        },
+        {
+          "id": "evt-rynnbrain-11",
+          "revision": 1
+        },
+        {
+          "id": "evt-frontia-project",
+          "revision": 1
+        },
+        {
+          "id": "evt-noetra-investors",
+          "revision": 1
+        },
+        {
+          "id": "evt-noetra-nvidia-infrastructure",
+          "revision": 1
+        },
+        {
+          "id": "evt-gemini-robotics-2",
+          "revision": 1
+        }
+      ],
+      "test_plan": "同一タスクでロボット実演と手持ち実演の取得費用、適応費用、現場成功率を比較する。",
+      "title": "手持ち操作データの共通化は、実機稼働時間に依存した学習データ収集を部分的に代替できる可能性がある。",
+      "type": "hypothesis"
+    },
+    {
+      "caption": "Xiaomi-Robotics-1の方式を抽象化した図。データの量と有用性は別の評価軸。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "n0",
+          "label": "関連",
+          "relation": "association",
+          "to": "n1"
+        },
+        {
+          "from": "n1",
+          "label": "関連",
+          "relation": "association",
+          "to": "n2"
+        },
+        {
+          "from": "n2",
+          "label": "関連",
+          "relation": "association",
+          "to": "n3"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-202607-architecture",
+      "message": "学習規模と国内供給体制",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "n0",
+          "label": "手持ちデバイスの実演",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "n1",
+          "label": "機体非依存の学習データ",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "n2",
+          "label": "基盤モデル事前学習",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 1,
+          "id": "n3",
+          "label": "対象機体への適応",
+          "role": "insight",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "refs": [
+        {
+          "id": "clm-xiaomi-robotics-1-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-xiaomi-robotics-1-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-xiaomi-robotics-1-03",
+          "revision": 1
+        },
+        {
+          "id": "clm-xiaomi-robotics-1-04",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "学習規模と国内供給体制",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202607-architecture",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202607-backfill-standard",
+      "manifest_id": "run-1ec9c07f1ebd2c0b4b9a",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-07-31",
+        "start": "2026-07-01"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-07の選択的遡及調査。観測日2026-12-13。対象イベント6件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202607-development",
+                  "revision": 1
+                }
+              ],
+              "text": "Xiaomiの機体非依存データ学習、Gemini Robotics 2の全身制御、FRONTiaとNoetraの動きは、データ・機体適応・計算資源を個別に評価する必要性を示す。"
+            }
+          ],
+          "heading": "結論"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-1-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xiaomi-robotics-1-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xiaomi-robotics-1-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xiaomi-robotics-1-04",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-07-16｜Xiaomi-Robotics-1は1,700超の場面に及ぶ約100,000時間のUMI操作軌跡を事前学習に使用した。 事後学習では実家庭で取得した7,200時間超の自社実機データを含む複数機体のデータを利用した。 新規4タスクの平均10時間未満の実機データによる比較でXR-1は75%、π0.5は40%の総合成功率を報告した。 平均40時間未満/タスクの比較ではXR-1は85%、π0.5は53%の総合成功率と報告された。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-rynnbrain-11-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-rynnbrain-11-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-07-16｜RynnBrain 1.1の2B、9B、122B-A10Bのチェックポイントと技術報告を7月16日に公開した。 1.1は3次元位置づけ、接触点予測、実機ロボット制御への転移を扱う構成を導入した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-frontia-project-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-frontia-project-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-07-16｜7月16日の政府の対外発信イベントで、国産マルチモーダル基盤モデル開発プロジェクト名FRONTiaが初めて公表された。 イベントではNoetraと産総研の取り組みと、GENIAC等の採択事業者との連携が紹介された。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-noetra-investors-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-noetra-investors-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-07-16｜Noetraと出資中核企業は合計44社から出資を受け、国産マルチモーダル基盤モデルの研究開発を本格化すると発表した。 ソニーグループ、ソフトバンク、日本電気、本田技研工業が中核の出資企業として記載されている。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-noetra-nvidia-infrastructure-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-noetra-nvidia-infrastructure-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-07-16｜NVIDIAはNoetraと提携し、Vera RubinとDSXを利用するAIファクトリーの構築を発表した。 計画ではVera CPU 13,750基超、Rubin GPU 27,500基超、容量140 MWを示している。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-2-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gemini-robotics-2-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-07-30｜Google DeepMindは全身制御、巧緻性、協調作業を対象とするGemini Robotics 2を発表した。 異なる身体のロボットへの技能移植と、複雑なタスクの遂行を課題として掲げた。"
+            }
+          ],
+          "heading": "主要動向"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202607-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "手持ち操作データの共通化は、実機稼働時間に依存した学習データ収集を部分的に代替できる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202607-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "同一タスクでロボット実演と手持ち実演の取得費用、適応費用、現場成功率を比較する。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "社内需要・予算・合意は未確認。VTLA等の個別コンソーシアム、企業別の導入実績は保留。"
+            }
+          ],
+          "heading": "事業・研究仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-07｜学習規模と国内供給体制",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202607-architecture",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202607-backfill-research",
+      "manifest_id": "run-1ec9c07f1ebd2c0b4b9a",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-07-31",
+        "start": "2026-07-01"
+      },
+      "profile": "research",
+      "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-07の選択的遡及調査。観測日2026-12-13。対象イベント6件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202607-development",
+                  "revision": 1
+                }
+              ],
+              "text": "Xiaomiの機体非依存データ学習、Gemini Robotics 2の全身制御、FRONTiaとNoetraの動きは、データ・機体適応・計算資源を個別に評価する必要性を示す。"
+            }
+          ],
+          "heading": "対象と研究上の論点"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-1-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Xiaomi-Robotics-1は1,700超の場面に及ぶ約100,000時間のUMI操作軌跡を事前学習に使用した。 評価条件：手持ち装置による操作軌跡。遠隔操作ロボットの稼働時間ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-1-02",
+                  "revision": 1
+                }
+              ],
+              "text": "事後学習では実家庭で取得した7,200時間超の自社実機データを含む複数機体のデータを利用した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-1-03",
+                  "revision": 1
+                }
+              ],
+              "text": "新規4タスクの平均10時間未満の実機データによる比較でXR-1は75%、π0.5は40%の総合成功率を報告した。 評価条件：同一提供元実験、4タスク、平均10時間未満/タスクのデモ予算。別ベンチマークとの比較不可。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-1-04",
+                  "revision": 1
+                }
+              ],
+              "text": "平均40時間未満/タスクの比較ではXR-1は85%、π0.5は53%の総合成功率と報告された。 評価条件：同一4タスク、平均40時間未満/タスクのデモ予算。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-rynnbrain-11-01",
+                  "revision": 1
+                }
+              ],
+              "text": "RynnBrain 1.1の2B、9B、122B-A10Bのチェックポイントと技術報告を7月16日に公開した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-rynnbrain-11-02",
+                  "revision": 1
+                }
+              ],
+              "text": "1.1は3次元位置づけ、接触点予測、実機ロボット制御への転移を扱う構成を導入した。 評価条件：提供元の研究報告。一般的な3次元計測精度や実環境での安全性を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-frontia-project-01",
+                  "revision": 1
+                }
+              ],
+              "text": "7月16日の政府の対外発信イベントで、国産マルチモーダル基盤モデル開発プロジェクト名FRONTiaが初めて公表された。 評価条件：名称公表の事実。モデルの提供開始とは別。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-frontia-project-02",
+                  "revision": 1
+                }
+              ],
+              "text": "イベントではNoetraと産総研の取り組みと、GENIAC等の採択事業者との連携が紹介された。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-noetra-investors-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Noetraと出資中核企業は合計44社から出資を受け、国産マルチモーダル基盤モデルの研究開発を本格化すると発表した。 評価条件：出資社数。調達総額、実際の資金執行、モデル性能は確認していない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-noetra-investors-02",
+                  "revision": 1
+                }
+              ],
+              "text": "ソニーグループ、ソフトバンク、日本電気、本田技研工業が中核の出資企業として記載されている。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-noetra-nvidia-infrastructure-01",
+                  "revision": 1
+                }
+              ],
+              "text": "NVIDIAはNoetraと提携し、Vera RubinとDSXを利用するAIファクトリーの構築を発表した。 評価条件：発表時点の計画。施設の完成・稼働は未確認。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-noetra-nvidia-infrastructure-02",
+                  "revision": 1
+                }
+              ],
+              "text": "計画ではVera CPU 13,750基超、Rubin GPU 27,500基超、容量140 MWを示している。 評価条件：計画値。実際の納入・稼働規模や消費電力とは区別。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-2-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Google DeepMindは全身制御、巧緻性、協調作業を対象とするGemini Robotics 2を発表した。 評価条件：研究・モデル発表。すべての機体に共通する導入可能性を実証したものではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-2-02",
+                  "revision": 1
+                }
+              ],
+              "text": "異なる身体のロボットへの技能移植と、複雑なタスクの遂行を課題として掲げた。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            }
+          ],
+          "heading": "根拠・評価条件"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202607-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "手持ち操作データの共通化は、実機稼働時間に依存した学習データ収集を部分的に代替できる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202607-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "同一タスクでロボット実演と手持ち実演の取得費用、適応費用、現場成功率を比較する。 反証条件：追加の機体適応が大きく、総費用または品質面で実機実演を下回る場合。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "VTLA等の個別コンソーシアム、企業別の導入実績は保留。"
+            }
+          ],
+          "heading": "検証すべき仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-07｜学習規模と国内供給体制（研究版）",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-1ec9c07f1ebd2c0b4b9a",
+  "schema_version": "1.0"
+}

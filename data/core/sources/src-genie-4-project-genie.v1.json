@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-genie-4-project-genie",
+  "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+  "published_on": "2026-11-18",
+  "publisher": "Google",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Genie 4 is now available",
+  "type": "source",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+}

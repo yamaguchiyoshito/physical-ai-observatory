@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "Adapting VLAs for Fast Online RL via RL Tokens",
+      "source": {
+        "id": "src-pi-rlt",
+        "revision": 1
+      },
+      "support": "RL Tokens（RLT）はVLAの表現を圧縮したインターフェースを軽量の強化学習方策に渡し、全モデルを再学習せず動作を調整する方式である。"
+    }
+  ],
+  "id": "clm-pi-rlt-01",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RL Tokens（RLT）はVLAの表現を圧縮したインターフェースを軽量の強化学習方策に渡し、全モデルを再学習せず動作を調整する方式である。",
+  "status": "verified",
+  "title": "RL Tokens：精密操作の高速な追加学習：主張1",
+  "type": "claim"
+}

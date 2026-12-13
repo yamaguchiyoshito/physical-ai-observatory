@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-atom-physical-ai-foundry",
+  "notes": "PR TIMES上で発表主体自身が配信した一次プレスリリース。",
+  "published_on": "2026-08-26",
+  "publisher": "株式会社アトム",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "アトム フィジカルAIファウンドリの開設",
+  "type": "source",
+  "url": "https://prtimes.jp/main/html/rd/p/000000007.000172692.html"
+}

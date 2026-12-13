@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "ニュース概要",
+      "source": {
+        "id": "src-cosmos-3-launch",
+        "revision": 1
+      },
+      "support": "Cosmos 3はテキスト、画像、動画、環境音、行動を扱うと発表された。"
+    }
+  ],
+  "id": "clm-cosmos-3-launch-02",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Cosmos 3はテキスト、画像、動画、環境音、行動を扱うと発表された。",
+  "status": "verified",
+  "title": "Cosmos 3の正式発表：主張2",
+  "type": "claim"
+}

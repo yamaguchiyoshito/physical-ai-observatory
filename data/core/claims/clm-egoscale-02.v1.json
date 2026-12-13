@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "対象データ規模1,000〜20,000時間の実験。普遍的なスケーリング則とはしない。",
+  "evidence": [
+    {
+      "locator": "Policy Performance Scales with Pretraining Data Size",
+      "source": {
+        "id": "src-egoscale",
+        "revision": 1
+      },
+      "support": "人間データ量と収束時の検証損失との関係に対し、研究チームはR²=0.9983の対数線形近似を報告した。"
+    }
+  ],
+  "id": "clm-egoscale-02",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "人間データ量と収束時の検証損失との関係に対し、研究チームはR²=0.9983の対数線形近似を報告した。",
+  "status": "verified",
+  "title": "EgoScale：人間の映像による身体知能のスケーリング：主張2",
+  "type": "claim"
+}

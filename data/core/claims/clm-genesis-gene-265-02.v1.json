@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業のデモ・システム発表。人間同等の全般性能や無制限なデータ供給は実証されていない。",
+  "evidence": [
+    {
+      "locator": "プレスリリース冒頭のproprietary components",
+      "source": {
+        "id": "src-genesis-gene-265",
+        "revision": 1
+      },
+      "support": "学習データ生産のため、人間の手と対応する巧緻ロボットハンドとデータエンジンを組み合わせたシステムを発表した。"
+    }
+  ],
+  "id": "clm-genesis-gene-265-02",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "学習データ生産のため、人間の手と対応する巧緻ロボットハンドとデータエンジンを組み合わせたシステムを発表した。",
+  "status": "verified",
+  "title": "GENE-26.5：身体・データ生産・基盤モデルの統合：主張2",
+  "type": "claim"
+}

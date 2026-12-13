@@ -1,0 +1,170 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202604-architecture",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202604-backfill-research",
+  "manifest_id": "run-1d18874413f2e7cf2c52",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-04-30",
+    "start": "2026-04-01"
+  },
+  "profile": "research",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026-04の選択的遡及調査。観測日2026-12-13。対象イベント4件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202604-development",
+              "revision": 1
+            }
+          ],
+          "text": "π0.7の構成的汎化とGemini Robotics-ER 1.6の身体性推論は、技能生成と状況理解を別々に改善する方向を示す。"
+        }
+      ],
+      "heading": "対象と研究上の論点"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gemini-robotics-er-16-01",
+              "revision": 1
+            }
+          ],
+          "text": "Google DeepMindは空間推論と複数視点の理解を強化した推論モデルGemini Robotics-ER 1.6を発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gemini-robotics-er-16-02",
+              "revision": 1
+            }
+          ],
+          "text": "同モデルはゲージ等の計器の読取りなどロボット向けの視覚的・物理的推論を対象とする。 評価条件：推論モデルの能力。物理動作の自律制御や安全認証とは別。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-pi-07-01",
+              "revision": 1
+            }
+          ],
+          "text": "π0.7では異なる作業で学習した技能を組み合わせ、新しい指示や用途に適応する構成的汎化の初期的な事例が示された。 評価条件：研究チームの実験事例。あらゆる未知タスクへの汎化を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-pi-07-02",
+              "revision": 1
+            }
+          ],
+          "text": "学習・実行時の条件として言語、動作方法、品質や速度などのメタデータ、視覚的なサブゴールを利用する。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-pi-07-03",
+              "revision": 1
+            }
+          ],
+          "text": "視覚的サブゴールを軽量ワールドモデルから生成して実行時の指示に使えると説明されている。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gpt-55-01",
+              "revision": 1
+            }
+          ],
+          "text": "OpenAIはコード、知識業務、科学研究など複雑な実務を対象とするGPT-5.5を4月23日に発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gpt-55-02",
+              "revision": 1
+            }
+          ],
+          "text": "API提供は4月24日の追記で開始が告知されている。 評価条件：4月23日の発表とAPI提供開始を区別。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-0-posttrain-01",
+              "revision": 1
+            }
+          ],
+          "text": "Xiaomi RoboticsはXiaomi-Robotics-0の事後学習パイプラインのオープンソース化を4月27日の研究項目として掲載した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-0-posttrain-02",
+              "revision": 1
+            }
+          ],
+          "text": "同研究項目ではイヤホンのケース挿入を20時間の事後学習データで実現したと説明している。 評価条件：個別タスクの提供元報告。成功率や産業環境での性能を示さない。"
+        }
+      ],
+      "heading": "根拠・評価条件"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-202604-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "既知技能の組合せを独立に評価すれば、新規業務の適応負荷を予測しやすくなる可能性がある。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202604-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "単一技能と未経験の技能組合せで成功率、失敗の局所化、追加学習時間を比較する。 反証条件：組合せ時の誤差累積が大きく、個別技能の評価から全体性能を予測できない場合。"
+        },
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "Gemma 4、Glasswing、DeepSeek V4、Sereact資金調達等は未収録。"
+        }
+      ],
+      "heading": "検証すべき仮説"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-04｜技能合成と身体性推論の検証（研究版）",
+  "type": "product"
+}

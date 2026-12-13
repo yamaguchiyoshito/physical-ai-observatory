@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "視覚的サブゴール"
+  ],
+  "canonical_name": "Visual subgoal",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "public",
+  "definition": "作業途中に達成すべき状態を画像として表現する条件入力。",
+  "entity_type": "concept",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-pi-07",
+        "revision": 1
+      },
+      "support": "作業途中に達成すべき状態を画像として表現する条件入力。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-visual-subgoal",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Visual subgoal",
+  "type": "entity"
+}

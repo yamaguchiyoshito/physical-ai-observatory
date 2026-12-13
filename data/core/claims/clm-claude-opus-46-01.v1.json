@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭のモデル発表",
+      "source": {
+        "id": "src-claude-opus-46",
+        "revision": 1
+      },
+      "support": "Anthropicは長時間のエージェント型作業、コーディング、文書作業を改善したClaude Opus 4.6を発表した。"
+    }
+  ],
+  "id": "clm-claude-opus-46-01",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Anthropicは長時間のエージェント型作業、コーディング、文書作業を改善したClaude Opus 4.6を発表した。",
+  "status": "verified",
+  "title": "Claude Opus 4.6の発表：主張1",
+  "type": "claim"
+}

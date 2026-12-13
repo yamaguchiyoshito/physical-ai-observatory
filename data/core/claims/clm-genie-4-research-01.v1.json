@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭の研究発表",
+      "source": {
+        "id": "src-genie-4-research",
+        "revision": 1
+      },
+      "support": "Googleは自然言語によるシーンのリアルタイム変更と音声生成を備える研究モデルGenie 4を発表した。"
+    }
+  ],
+  "id": "clm-genie-4-research-01",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Googleは自然言語によるシーンのリアルタイム変更と音声生成を備える研究モデルGenie 4を発表した。",
+  "status": "verified",
+  "title": "Genie 4：リアルタイムに編集可能な世界生成：主張1",
+  "type": "claim"
+}

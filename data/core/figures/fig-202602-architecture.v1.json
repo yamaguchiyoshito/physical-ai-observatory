@@ -1,0 +1,78 @@
+{
+  "caption": "EgoScaleの学習手順を抽象化した図。性能保証ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "関連",
+      "relation": "association",
+      "to": "n1"
+    },
+    {
+      "from": "n1",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "関連",
+      "relation": "association",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202602-architecture",
+  "message": "経験の獲得・世界理解・実行時間を分ける",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "人間の一人称映像",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "人・ロボット間の中間学習",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "n2",
+      "label": "タスクへの事後学習",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "n3",
+      "label": "巧緻操作の実機評価",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "refs": [
+    {
+      "id": "clm-egoscale-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-egoscale-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-egoscale-03",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "経験の獲得・世界理解・実行時間を分ける",
+  "type": "figure"
+}

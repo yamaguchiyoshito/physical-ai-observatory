@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "News Summary",
+      "source": {
+        "id": "src-isaac-platform-berlin",
+        "revision": 1
+      },
+      "support": "NVIDIAはGTC BerlinでIsaac OSランタイム、Isaac Lab 3.0、学習・評価用の参照ワークフローなどを発表した。"
+    }
+  ],
+  "id": "clm-isaac-platform-berlin-01",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAはGTC BerlinでIsaac OSランタイム、Isaac Lab 3.0、学習・評価用の参照ワークフローなどを発表した。",
+  "status": "verified",
+  "title": "Isaacの拡張：Isaac OS・Isaac Lab 3.0：主張1",
+  "type": "claim"
+}

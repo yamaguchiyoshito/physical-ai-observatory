@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-isaac-platform-berlin",
+  "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+  "published_on": "2026-10-21",
+  "publisher": "NVIDIA",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "NVIDIA Advances Isaac Platform for General-Purpose Robotics With New Reference Humanoid, Frameworks, Simulation Pipelines and Data",
+  "type": "source",
+  "url": "https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data/"
+}

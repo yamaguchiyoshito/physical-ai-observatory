@@ -1,0 +1,56 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-xiaomi-robotics-1-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-1-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-1-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-1-04",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-xiaomi-robotics-1",
+      "revision": 1
+    },
+    {
+      "id": "ent-umi",
+      "revision": 1
+    },
+    {
+      "id": "ent-pi-0-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-xiaomi-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-vla",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-07-16:xiaomi-robotics-1",
+  "event_kind": "research",
+  "id": "evt-xiaomi-robotics-1",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-07-16",
+  "published_on": "2026-07-16",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "Xiaomi-Robotics-1は1,700超の場面に及ぶ約100,000時間のUMI操作軌跡を事前学習に使用した。",
+  "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習",
+  "type": "event"
+}

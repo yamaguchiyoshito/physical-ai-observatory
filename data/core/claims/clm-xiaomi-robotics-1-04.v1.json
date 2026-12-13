@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "同一4タスク、平均40時間未満/タスクのデモ予算。",
+  "evidence": [
+    {
+      "locator": "Efficient Adaptation to New Tasks / Overall行",
+      "source": {
+        "id": "src-xiaomi-robotics-1",
+        "revision": 1
+      },
+      "support": "平均40時間未満/タスクの比較ではXR-1は85%、π0.5は53%の総合成功率と報告された。"
+    }
+  ],
+  "id": "clm-xiaomi-robotics-1-04",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "平均40時間未満/タスクの比較ではXR-1は85%、π0.5は53%の総合成功率と報告された。",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張4",
+  "type": "claim"
+}

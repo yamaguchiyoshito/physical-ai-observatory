@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "研究で選んだタスクの結果。15分間の全業務自律稼働を意味しない。",
+  "evidence": [
+    {
+      "locator": "Long-horizon tasks / 冒頭",
+      "source": {
+        "id": "src-pi-mem",
+        "revision": 1
+      },
+      "support": "π0.6とMEMの組み合わせで、最大約15分の記憶を必要とするタスクへの対応を研究チームが示した。"
+    }
+  ],
+  "id": "clm-pi-mem-02",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "π0.6とMEMの組み合わせで、最大約15分の記憶を必要とするタスクへの対応を研究チームが示した。",
+  "status": "verified",
+  "title": "MEM：ロボットの長期・短期記憶：主張2",
+  "type": "claim"
+}

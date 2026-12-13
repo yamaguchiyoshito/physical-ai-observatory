@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "提供元の最短目安。すべての案件で7日以内に完了する保証ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭のinitial deployment and validation",
+      "source": {
+        "id": "src-agibot-genie-studio-2",
+        "revision": 1
+      },
+      "support": "新規作業環境での初期配備・検証について最短7日と説明した。"
+    }
+  ],
+  "id": "clm-agibot-genie-studio-2-03",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "新規作業環境での初期配備・検証について最短7日と説明した。",
+  "status": "verified",
+  "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合：主張3",
+  "type": "claim"
+}

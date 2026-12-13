@@ -1,0 +1,74 @@
+{
+  "caption": "参照設計の利用箇所を説明する模式図。特定製品の必須構成ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n1",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "関連",
+      "relation": "association",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202606-architecture",
+  "message": "再利用可能な参照設計と国内基盤",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "世界生成・学習環境",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "研究用の参照機体",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "n2",
+      "label": "基盤モデル・実装",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "n3",
+      "label": "実機・シミュレーション評価",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "refs": [
+    {
+      "id": "clm-isaac-reference-humanoid-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-isaac-reference-humanoid-02",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "再利用可能な参照設計と国内基盤",
+  "type": "figure"
+}

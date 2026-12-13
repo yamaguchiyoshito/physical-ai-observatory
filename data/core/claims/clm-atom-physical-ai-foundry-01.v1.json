@@ -1,0 +1,23 @@
+{
+  "claim_kind": "deployment",
+  "classification": "public",
+  "conditions": "企業自身のプレスリリース。",
+  "evidence": [
+    {
+      "locator": "プレスリリース冒頭",
+      "source": {
+        "id": "src-atom-physical-ai-foundry",
+        "revision": 1
+      },
+      "support": "株式会社アトムは8月26日に東京・豊洲でフィジカルAI学習データの生産拠点を開設したと発表した。"
+    }
+  ],
+  "id": "clm-atom-physical-ai-foundry-01",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "株式会社アトムは8月26日に東京・豊洲でフィジカルAI学習データの生産拠点を開設したと発表した。",
+  "status": "verified",
+  "title": "アトム フィジカルAIファウンドリの開設：主張1",
+  "type": "claim"
+}

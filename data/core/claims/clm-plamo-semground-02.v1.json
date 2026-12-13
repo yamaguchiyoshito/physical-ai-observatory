@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "目標モデル規模と対象能力。実測精度は未確認。",
+  "evidence": [
+    {
+      "locator": "ニュースリリース冒頭",
+      "source": {
+        "id": "src-plamo-semground",
+        "revision": 1
+      },
+      "support": "計画は自然言語、RGB画像、深度情報から走行可能・禁止領域等を理解する2Bパラメータ級以下の小型モデルを対象とする。"
+    }
+  ],
+  "id": "clm-plamo-semground-02",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "計画は自然言語、RGB画像、深度情報から走行可能・禁止領域等を理解する2Bパラメータ級以下の小型モデルを対象とする。",
+  "status": "verified",
+  "title": "PFN・PFR：PLaMo-SemGround共同開発：主張2",
+  "type": "claim"
+}

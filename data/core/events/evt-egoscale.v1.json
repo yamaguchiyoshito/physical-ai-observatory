@@ -1,0 +1,52 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-egoscale-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-egoscale-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-egoscale-03",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-egoscale",
+      "revision": 1
+    },
+    {
+      "id": "ent-egocentric-human-video",
+      "revision": 1
+    },
+    {
+      "id": "ent-ruijie-zheng",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "ent-vla",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-02-19:egoscale",
+  "event_kind": "research",
+  "id": "evt-egoscale",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-02-19",
+  "published_on": "2026-02-19",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "EgoScaleは20,854時間の一人称視点の人間動作映像を事前学習に使った。",
+  "title": "EgoScale：人間の映像による身体知能のスケーリング",
+  "type": "event"
+}

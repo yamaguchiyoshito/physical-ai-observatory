@@ -1,0 +1,32 @@
+{
+  "caption": "他の機体・人間のデータに存在するタスク。全く未知の作業の汎化とは異なる。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "ゼロショット",
+      "value": 40
+    },
+    {
+      "label": "5実演/タスク",
+      "value": 95
+    }
+  ],
+  "evaluation_conditions": "NVIDIA Researchの50タスク評価、対象機体にとって未経験、追加学習条件はClaim参照。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-202611-groot2-adaptation",
+  "message": "同じ研究のゼロショットと5実演/タスクの比較。",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "refs": [
+    {
+      "id": "clm-groot-2-research-03",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "GR00T 2：対象機体が未経験の50タスク",
+  "type": "figure",
+  "unit": "%"
+}

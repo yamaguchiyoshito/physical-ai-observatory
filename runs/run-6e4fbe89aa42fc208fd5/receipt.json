@@ -1,0 +1,250 @@
+{
+  "accepted_at": "2026-12-13T12:31:27.359337+09:00",
+  "added": [
+    {
+      "id": "src-pi-mem",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-mem-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-mem-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-physical-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "ent-multi-scale-embodied-memory",
+      "revision": 1
+    },
+    {
+      "id": "ent-pi-0-6",
+      "revision": 1
+    },
+    {
+      "id": "ent-chelsea-finn",
+      "revision": 1
+    },
+    {
+      "id": "rel-multi-scale-embodied-memory-developed-by-physical-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "rel-pi-0-6-uses-multi-scale-embodied-memory",
+      "revision": 1
+    },
+    {
+      "id": "evt-pi-mem",
+      "revision": 1
+    },
+    {
+      "id": "src-gpt-54",
+      "revision": 1
+    },
+    {
+      "id": "clm-gpt-54-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-gpt-54-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-gpt-5-4",
+      "revision": 1
+    },
+    {
+      "id": "rel-gpt-5-4-developed-by-openai",
+      "revision": 1
+    },
+    {
+      "id": "evt-gpt-54",
+      "revision": 1
+    },
+    {
+      "id": "src-nvidia-gtc-models",
+      "revision": 1
+    },
+    {
+      "id": "clm-nvidia-gtc-models-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-nvidia-gtc-models-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-groot-n1-7",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-3",
+      "revision": 1
+    },
+    {
+      "id": "ent-alpamayo-1-5",
+      "revision": 1
+    },
+    {
+      "id": "rel-groot-n1-7-developed-by-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-cosmos-3-developed-by-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-alpamayo-1-5-developed-by-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "evt-nvidia-gtc-models",
+      "revision": 1
+    },
+    {
+      "id": "src-nvidia-gtc-ecosystem",
+      "revision": 1
+    },
+    {
+      "id": "clm-nvidia-gtc-ecosystem-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-nvidia-gtc-ecosystem-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-abb-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-fanuc",
+      "revision": 1
+    },
+    {
+      "id": "ent-yaskawa",
+      "revision": 1
+    },
+    {
+      "id": "ent-figure-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-agibot",
+      "revision": 1
+    },
+    {
+      "id": "rel-abb-robotics-uses-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-fanuc-uses-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-yaskawa-uses-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "evt-nvidia-gtc-ecosystem",
+      "revision": 1
+    },
+    {
+      "id": "src-pi-rlt",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-rlt-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-rlt-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-rl-tokens",
+      "revision": 1
+    },
+    {
+      "id": "rel-rl-tokens-developed-by-physical-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "evt-pi-rlt",
+      "revision": 1
+    },
+    {
+      "id": "src-nedo-multimodal-call",
+      "revision": 1
+    },
+    {
+      "id": "clm-nedo-multimodal-call-01",
+      "revision": 1
+    },
+    {
+      "id": "ent-nedo",
+      "revision": 1
+    },
+    {
+      "id": "ent-domestic-multimodal-program",
+      "revision": 1
+    },
+    {
+      "id": "rel-domestic-multimodal-program-related-to-nedo",
+      "revision": 1
+    },
+    {
+      "id": "evt-nedo-multimodal-call",
+      "revision": 1
+    },
+    {
+      "id": "src-meti-ai-robotics-strategy",
+      "revision": 1
+    },
+    {
+      "id": "clm-meti-ai-robotics-strategy-01",
+      "revision": 1
+    },
+    {
+      "id": "ent-japan-ai-robotics-strategy",
+      "revision": 1
+    },
+    {
+      "id": "rel-japan-ai-robotics-strategy-related-to-meti",
+      "revision": 1
+    },
+    {
+      "id": "evt-meti-ai-robotics-strategy",
+      "revision": 1
+    },
+    {
+      "id": "ins-202603-development",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202603-business-research",
+      "revision": 1
+    },
+    {
+      "id": "fig-202603-architecture",
+      "revision": 1
+    },
+    {
+      "id": "prd-202603-backfill-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-202603-backfill-research",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "f22fcc45ebd70a207ac0030875b837db29bd1cdba7ff61adba58d34a8ba965ad",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-6e4fbe89aa42fc208fd5",
+  "warnings": []
+}

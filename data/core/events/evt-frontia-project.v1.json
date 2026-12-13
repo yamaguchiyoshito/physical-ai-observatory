@@ -1,0 +1,52 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-frontia-project-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-frontia-project-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-frontia",
+      "revision": 1
+    },
+    {
+      "id": "ent-geniac",
+      "revision": 1
+    },
+    {
+      "id": "ent-noetra",
+      "revision": 1
+    },
+    {
+      "id": "ent-aist",
+      "revision": 1
+    },
+    {
+      "id": "ent-domestic-multimodal-program",
+      "revision": 1
+    },
+    {
+      "id": "ent-meti",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-07-16:frontia-project",
+  "event_kind": "policy",
+  "id": "evt-frontia-project",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-07-16",
+  "published_on": null,
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "7月16日の政府の対外発信イベントで、国産マルチモーダル基盤モデル開発プロジェクト名FRONTiaが初めて公表された。",
+  "title": "FRONTiaプロジェクト名称の公表",
+  "type": "event"
+}

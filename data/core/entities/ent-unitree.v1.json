@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Unitree",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "参照機体の提供予定主体として記載されたロボット企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-isaac-reference-humanoid",
+        "revision": 1
+      },
+      "support": "参照機体の提供予定主体として記載されたロボット企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-unitree",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Unitree",
+  "type": "entity"
+}

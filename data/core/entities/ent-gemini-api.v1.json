@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Gemini API",
+  "categories": [
+    "agent-ai"
+  ],
+  "classification": "public",
+  "definition": "GoogleのGeminiモデル等を開発者が利用するAPI。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-genie-4-api",
+        "revision": 1
+      },
+      "support": "GoogleのGeminiモデル等を開発者が利用するAPI。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-gemini-api",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Gemini API",
+  "type": "entity"
+}

@@ -1,0 +1,48 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202611-business-research",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "refutation_condition": "来歴が失敗要因の識別に寄与せず、記録・維持の負担が便益を超える場合。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "データの取得方法と実機の適応条件を追跡する経験来歴管理が、技能移植の評価・再利用に役立つ可能性がある。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "ins-202611-development",
+      "revision": 1
+    },
+    {
+      "id": "evt-panasonic-t-rex",
+      "revision": 1
+    },
+    {
+      "id": "evt-airoa-0",
+      "revision": 1
+    },
+    {
+      "id": "evt-gemini-robotics-2-5",
+      "revision": 1
+    },
+    {
+      "id": "evt-groot-2-research",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-api",
+      "revision": 1
+    },
+    {
+      "id": "evt-airoa-0-paper",
+      "revision": 1
+    }
+  ],
+  "test_plan": "機体・グリッパー・観測条件・学習資源の来歴を記録し、変更後の性能低下の原因特定工数を比較。",
+  "title": "データの取得方法と実機の適応条件を追跡する経験来歴管理が、技能移植の評価・再利用に役立つ可能性がある。",
+  "type": "hypothesis"
+}

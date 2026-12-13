@@ -1,0 +1,138 @@
+{
+  "accepted_at": "2026-12-13T12:31:28.742339+09:00",
+  "added": [
+    {
+      "id": "src-molmoact-2",
+      "revision": 1
+    },
+    {
+      "id": "clm-molmoact-2-01",
+      "revision": 1
+    },
+    {
+      "id": "ent-ai2",
+      "revision": 1
+    },
+    {
+      "id": "ent-molmoact-2",
+      "revision": 1
+    },
+    {
+      "id": "rel-molmoact-2-developed-by-ai2",
+      "revision": 1
+    },
+    {
+      "id": "evt-molmoact-2",
+      "revision": 1
+    },
+    {
+      "id": "src-genesis-gene-265",
+      "revision": 1
+    },
+    {
+      "id": "clm-genesis-gene-265-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-genesis-gene-265-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-genesis-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-gene-26-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-dexterous-robot-hand",
+      "revision": 1
+    },
+    {
+      "id": "rel-gene-26-5-developed-by-genesis-ai",
+      "revision": 1
+    },
+    {
+      "id": "evt-genesis-gene-265",
+      "revision": 1
+    },
+    {
+      "id": "src-rldx-1",
+      "revision": 1
+    },
+    {
+      "id": "clm-rldx-1-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-rldx-1-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-rlwrld",
+      "revision": 1
+    },
+    {
+      "id": "ent-rldx-1",
+      "revision": 1
+    },
+    {
+      "id": "rel-rldx-1-developed-by-rlwrld",
+      "revision": 1
+    },
+    {
+      "id": "evt-rldx-1",
+      "revision": 1
+    },
+    {
+      "id": "clm-meti-ai-robotics-strategy-revision-01",
+      "revision": 1
+    },
+    {
+      "id": "evt-meti-ai-robotics-strategy-revision",
+      "revision": 1
+    },
+    {
+      "id": "clm-molmoact-2-training-assets-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-molmoact-2-training-assets-02",
+      "revision": 1
+    },
+    {
+      "id": "rel-molmoact-2-related-to-lerobot",
+      "revision": 1
+    },
+    {
+      "id": "evt-molmoact-2-training-assets",
+      "revision": 1
+    },
+    {
+      "id": "ins-202605-development",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202605-business-research",
+      "revision": 1
+    },
+    {
+      "id": "fig-202605-architecture",
+      "revision": 1
+    },
+    {
+      "id": "prd-202605-backfill-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-202605-backfill-research",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "78ac1044228ef96a43f96c854ba1b951ab00ecc3a7b47743b3defbf3504d126b",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-ed5e3736dc05d138f268",
+  "warnings": []
+}

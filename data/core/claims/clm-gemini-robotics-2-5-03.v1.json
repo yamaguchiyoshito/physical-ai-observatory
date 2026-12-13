@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "評価手法と限定的展開。安全認証や一般提供とは区別。",
+  "evidence": [
+    {
+      "locator": "Safety / rolling out",
+      "source": {
+        "id": "src-gemini-robotics-2-5",
+        "revision": 1
+      },
+      "support": "ロボット固有の敵対的入力に対する安全性の評価ベンチマークを導入したと説明し、ロボティクスパートナーへの展開を発表した。"
+    }
+  ],
+  "id": "clm-gemini-robotics-2-5-03",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "ロボット固有の敵対的入力に対する安全性の評価ベンチマークを導入したと説明し、ロボティクスパートナーへの展開を発表した。",
+  "status": "verified",
+  "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張3",
+  "type": "claim"
+}

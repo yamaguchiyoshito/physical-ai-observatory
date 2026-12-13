@@ -1,0 +1,286 @@
+{
+  "accepted_at": "2026-12-13T12:31:34.328409+09:00",
+  "added": [
+    {
+      "id": "src-panasonic-t-rex",
+      "revision": 1
+    },
+    {
+      "id": "clm-panasonic-t-rex-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-panasonic-t-rex-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-panasonic-hd",
+      "revision": 1
+    },
+    {
+      "id": "ent-t-rex",
+      "revision": 1
+    },
+    {
+      "id": "ent-tactile-feedback",
+      "revision": 1
+    },
+    {
+      "id": "rel-t-rex-developed-by-panasonic-hd",
+      "revision": 1
+    },
+    {
+      "id": "rel-t-rex-uses-tactile-feedback",
+      "revision": 1
+    },
+    {
+      "id": "evt-panasonic-t-rex",
+      "revision": 1
+    },
+    {
+      "id": "src-airoa-0",
+      "revision": 1
+    },
+    {
+      "id": "clm-airoa-0-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-airoa-0-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-airoa-0-03",
+      "revision": 1
+    },
+    {
+      "id": "ent-airoa",
+      "revision": 1
+    },
+    {
+      "id": "ent-airoa-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-yubi",
+      "revision": 1
+    },
+    {
+      "id": "rel-airoa-0-developed-by-airoa",
+      "revision": 1
+    },
+    {
+      "id": "rel-airoa-0-uses-yubi",
+      "revision": 1
+    },
+    {
+      "id": "rel-airoa-0-based-on-pi-0-5",
+      "revision": 1
+    },
+    {
+      "id": "evt-airoa-0",
+      "revision": 1
+    },
+    {
+      "id": "src-gemini-robotics-2-5",
+      "revision": 1
+    },
+    {
+      "id": "clm-gemini-robotics-2-5-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-gemini-robotics-2-5-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-gemini-robotics-2-5-03",
+      "revision": 1
+    },
+    {
+      "id": "ent-gemini-robotics-2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-mercedes-benz",
+      "revision": 1
+    },
+    {
+      "id": "ent-apptronik",
+      "revision": 1
+    },
+    {
+      "id": "ent-apollo-2",
+      "revision": 1
+    },
+    {
+      "id": "rel-gemini-robotics-2-5-developed-by-google-deepmind",
+      "revision": 1
+    },
+    {
+      "id": "rel-gemini-robotics-2-5-related-to-apollo-2",
+      "revision": 1
+    },
+    {
+      "id": "rel-apollo-2-developed-by-apptronik",
+      "revision": 1
+    },
+    {
+      "id": "evt-gemini-robotics-2-5",
+      "revision": 1
+    },
+    {
+      "id": "src-groot-2-research",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-04",
+      "revision": 1
+    },
+    {
+      "id": "ent-groot-2",
+      "revision": 1
+    },
+    {
+      "id": "ent-groot-2-turbo",
+      "revision": 1
+    },
+    {
+      "id": "ent-world-action-model",
+      "revision": 1
+    },
+    {
+      "id": "ent-human-1m",
+      "revision": 1
+    },
+    {
+      "id": "rel-groot-2-developed-by-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-groot-2-uses-human-1m",
+      "revision": 1
+    },
+    {
+      "id": "rel-groot-2-related-to-world-action-model",
+      "revision": 1
+    },
+    {
+      "id": "rel-groot-2-turbo-based-on-groot-2",
+      "revision": 1
+    },
+    {
+      "id": "evt-groot-2-research",
+      "revision": 1
+    },
+    {
+      "id": "src-genie-4-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "clm-genie-4-project-genie-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-genie-4-project-genie-02",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "src-genie-4-api",
+      "revision": 1
+    },
+    {
+      "id": "clm-genie-4-api-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-genie-4-api-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-gemini-api",
+      "revision": 1
+    },
+    {
+      "id": "rel-genie-4-related-to-gemini-api",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-api",
+      "revision": 1
+    },
+    {
+      "id": "src-airoa-0-paper",
+      "revision": 1
+    },
+    {
+      "id": "clm-airoa-0-paper-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-airoa-0-paper-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-yueh-hua-wu",
+      "revision": 1
+    },
+    {
+      "id": "ent-kei-ota",
+      "revision": 1
+    },
+    {
+      "id": "evt-airoa-0-paper",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-development",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202611-business-research",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-architecture",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-airoa-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-groot2-adaptation",
+      "revision": 1
+    },
+    {
+      "id": "prd-202611-backfill-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-202611-backfill-research",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "83dfd7a8b717c3969491e152c2b2ecae9dcbc78818c698732ea41104ae65718a",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-49441757af7807436d37",
+  "warnings": []
+}

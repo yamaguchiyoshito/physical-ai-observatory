@@ -1,0 +1,36 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202609-business-research",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "refutation_condition": "機体固有差により共通層の維持コストが個別統合より増加する場合。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "異種機体・認識モデル・開発ツールの接続契約を共通化すれば、SIerの導入コストを低減できる可能性がある。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "ins-202609-development",
+      "revision": 1
+    },
+    {
+      "id": "evt-plamo-semground",
+      "revision": 1
+    },
+    {
+      "id": "evt-ugo-physical-ai-fabric",
+      "revision": 1
+    },
+    {
+      "id": "evt-figure-helix-2-5",
+      "revision": 1
+    },
+    {
+      "id": "evt-isaac-ros-5",
+      "revision": 1
+    }
+  ],
+  "test_plan": "2種類以上の機体と認識機能で、個別統合と共通契約利用時の開発費用と変更時の回帰評価を比較する。",
+  "title": "異種機体・認識モデル・開発ツールの接続契約を共通化すれば、SIerの導入コストを低減できる可能性がある。",
+  "type": "hypothesis"
+}

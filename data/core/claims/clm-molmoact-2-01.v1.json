@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "5月28日のコード・学習データ追加公開とは区別。",
+  "evidence": [
+    {
+      "locator": "冒頭のモデル発表",
+      "source": {
+        "id": "src-molmoact-2",
+        "revision": 1
+      },
+      "support": "Ai2は実環境のロボットを対象とするオープンな基盤モデルMolmoAct 2を5月5日に発表した。"
+    }
+  ],
+  "id": "clm-molmoact-2-01",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Ai2は実環境のロボットを対象とするオープンな基盤モデルMolmoAct 2を5月5日に発表した。",
+  "status": "verified",
+  "title": "MolmoAct 2：オープンなロボット基盤モデル：主張1",
+  "type": "claim"
+}

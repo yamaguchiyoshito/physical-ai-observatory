@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "NVIDIA Halos",
+  "categories": [
+    "safety"
+  ],
+  "classification": "public",
+  "definition": "ロボティクス等の安全性に関わるNVIDIAの技術スタック。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-isaac-platform-berlin",
+        "revision": 1
+      },
+      "support": "ロボティクス等の安全性に関わるNVIDIAの技術スタック。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-nvidia-halos",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "NVIDIA Halos",
+  "type": "entity"
+}

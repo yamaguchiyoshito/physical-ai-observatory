@@ -1,0 +1,162 @@
+{
+  "accepted_at": "2026-12-13T12:31:31.262760+09:00",
+  "added": [
+    {
+      "id": "src-alpamayo-2-super-weights",
+      "revision": 1
+    },
+    {
+      "id": "clm-alpamayo-2-super-weights-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-alpamayo-2-super-weights-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-alpamayo-2-super",
+      "revision": 1
+    },
+    {
+      "id": "rel-alpamayo-2-super-developed-by-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-alpamayo-2-super-based-on-cosmos-3",
+      "revision": 1
+    },
+    {
+      "id": "evt-alpamayo-2-super-weights",
+      "revision": 1
+    },
+    {
+      "id": "src-jhrti-kanto-factory",
+      "revision": 1
+    },
+    {
+      "id": "clm-jhrti-kanto-factory-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-jhrti-kanto-factory-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-j-hrti",
+      "revision": 1
+    },
+    {
+      "id": "ent-jhrti-kanto-data-factory",
+      "revision": 1
+    },
+    {
+      "id": "ent-insol-high",
+      "revision": 1
+    },
+    {
+      "id": "rel-jhrti-kanto-data-factory-related-to-j-hrti",
+      "revision": 1
+    },
+    {
+      "id": "rel-jhrti-kanto-data-factory-related-to-insol-high",
+      "revision": 1
+    },
+    {
+      "id": "evt-jhrti-kanto-factory",
+      "revision": 1
+    },
+    {
+      "id": "src-atom-physical-ai-foundry",
+      "revision": 1
+    },
+    {
+      "id": "clm-atom-physical-ai-foundry-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-atom-physical-ai-foundry-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-atom-physical-ai-foundry-03",
+      "revision": 1
+    },
+    {
+      "id": "ent-atom-humanoid",
+      "revision": 1
+    },
+    {
+      "id": "ent-atom-physical-ai-foundry",
+      "revision": 1
+    },
+    {
+      "id": "ent-shunsuke-aoki",
+      "revision": 1
+    },
+    {
+      "id": "rel-atom-physical-ai-foundry-related-to-atom-humanoid",
+      "revision": 1
+    },
+    {
+      "id": "rel-shunsuke-aoki-employed-by-atom-humanoid",
+      "revision": 1
+    },
+    {
+      "id": "evt-atom-physical-ai-foundry",
+      "revision": 1
+    },
+    {
+      "id": "src-ricoh-latent-action-model",
+      "revision": 1
+    },
+    {
+      "id": "clm-ricoh-latent-action-model-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-ricoh-latent-action-model-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-ricoh",
+      "revision": 1
+    },
+    {
+      "id": "ent-latent-action-model",
+      "revision": 1
+    },
+    {
+      "id": "rel-ricoh-uses-latent-action-model",
+      "revision": 1
+    },
+    {
+      "id": "evt-ricoh-latent-action-model",
+      "revision": 1
+    },
+    {
+      "id": "ins-202608-development",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202608-business-research",
+      "revision": 1
+    },
+    {
+      "id": "fig-202608-architecture",
+      "revision": 1
+    },
+    {
+      "id": "prd-202608-backfill-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-202608-backfill-research",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "0fa3b75cb7c167d5e7f42ca62a496689e413a5eaf43ed303d98b8730e13127ae",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-8dbac0a6c0988d032cd6",
+  "warnings": []
+}

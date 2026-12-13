@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "提供元のベンチマーク比較。実工場での成功率ではない。",
+  "evidence": [
+    {
+      "locator": "RoboCasa Kitchenの比較段落",
+      "source": {
+        "id": "src-rlwrld-gtc-taipei",
+        "revision": 1
+      },
+      "support": "同資料はRoboCasa Kitchenの評価値をRLDX-1が70.6、GR00T N1.6が66.2と報告している。"
+    }
+  ],
+  "id": "clm-rlwrld-gtc-taipei-02",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "同資料はRoboCasa Kitchenの評価値をRLDX-1が70.6、GR00T N1.6が66.2と報告している。",
+  "status": "verified",
+  "title": "RLDX-1のGTC Taipei展示：主張2",
+  "type": "claim"
+}

@@ -1,0 +1,36 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-gpt-55-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-gpt-55-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-gpt-5-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-openai",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-04-23:gpt-55",
+  "event_kind": "release",
+  "id": "evt-gpt-55",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-04-23",
+  "published_on": "2026-04-23",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "OpenAIはコード、知識業務、科学研究など複雑な実務を対象とするGPT-5.5を4月23日に発表した。",
+  "title": "GPT-5.5の発表",
+  "type": "event"
+}

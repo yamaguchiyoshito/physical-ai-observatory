@@ -1,0 +1,220 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202607-architecture",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202607-backfill-research",
+  "manifest_id": "run-1ec9c07f1ebd2c0b4b9a",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-07-31",
+    "start": "2026-07-01"
+  },
+  "profile": "research",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026-07の選択的遡及調査。観測日2026-12-13。対象イベント6件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202607-development",
+              "revision": 1
+            }
+          ],
+          "text": "Xiaomiの機体非依存データ学習、Gemini Robotics 2の全身制御、FRONTiaとNoetraの動きは、データ・機体適応・計算資源を個別に評価する必要性を示す。"
+        }
+      ],
+      "heading": "対象と研究上の論点"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-1-01",
+              "revision": 1
+            }
+          ],
+          "text": "Xiaomi-Robotics-1は1,700超の場面に及ぶ約100,000時間のUMI操作軌跡を事前学習に使用した。 評価条件：手持ち装置による操作軌跡。遠隔操作ロボットの稼働時間ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-1-02",
+              "revision": 1
+            }
+          ],
+          "text": "事後学習では実家庭で取得した7,200時間超の自社実機データを含む複数機体のデータを利用した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-1-03",
+              "revision": 1
+            }
+          ],
+          "text": "新規4タスクの平均10時間未満の実機データによる比較でXR-1は75%、π0.5は40%の総合成功率を報告した。 評価条件：同一提供元実験、4タスク、平均10時間未満/タスクのデモ予算。別ベンチマークとの比較不可。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-1-04",
+              "revision": 1
+            }
+          ],
+          "text": "平均40時間未満/タスクの比較ではXR-1は85%、π0.5は53%の総合成功率と報告された。 評価条件：同一4タスク、平均40時間未満/タスクのデモ予算。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-rynnbrain-11-01",
+              "revision": 1
+            }
+          ],
+          "text": "RynnBrain 1.1の2B、9B、122B-A10Bのチェックポイントと技術報告を7月16日に公開した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-rynnbrain-11-02",
+              "revision": 1
+            }
+          ],
+          "text": "1.1は3次元位置づけ、接触点予測、実機ロボット制御への転移を扱う構成を導入した。 評価条件：提供元の研究報告。一般的な3次元計測精度や実環境での安全性を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-frontia-project-01",
+              "revision": 1
+            }
+          ],
+          "text": "7月16日の政府の対外発信イベントで、国産マルチモーダル基盤モデル開発プロジェクト名FRONTiaが初めて公表された。 評価条件：名称公表の事実。モデルの提供開始とは別。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-frontia-project-02",
+              "revision": 1
+            }
+          ],
+          "text": "イベントではNoetraと産総研の取り組みと、GENIAC等の採択事業者との連携が紹介された。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-noetra-investors-01",
+              "revision": 1
+            }
+          ],
+          "text": "Noetraと出資中核企業は合計44社から出資を受け、国産マルチモーダル基盤モデルの研究開発を本格化すると発表した。 評価条件：出資社数。調達総額、実際の資金執行、モデル性能は確認していない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-noetra-investors-02",
+              "revision": 1
+            }
+          ],
+          "text": "ソニーグループ、ソフトバンク、日本電気、本田技研工業が中核の出資企業として記載されている。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-noetra-nvidia-infrastructure-01",
+              "revision": 1
+            }
+          ],
+          "text": "NVIDIAはNoetraと提携し、Vera RubinとDSXを利用するAIファクトリーの構築を発表した。 評価条件：発表時点の計画。施設の完成・稼働は未確認。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-noetra-nvidia-infrastructure-02",
+              "revision": 1
+            }
+          ],
+          "text": "計画ではVera CPU 13,750基超、Rubin GPU 27,500基超、容量140 MWを示している。 評価条件：計画値。実際の納入・稼働規模や消費電力とは区別。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gemini-robotics-2-01",
+              "revision": 1
+            }
+          ],
+          "text": "Google DeepMindは全身制御、巧緻性、協調作業を対象とするGemini Robotics 2を発表した。 評価条件：研究・モデル発表。すべての機体に共通する導入可能性を実証したものではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gemini-robotics-2-02",
+              "revision": 1
+            }
+          ],
+          "text": "異なる身体のロボットへの技能移植と、複雑なタスクの遂行を課題として掲げた。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        }
+      ],
+      "heading": "根拠・評価条件"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-202607-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "手持ち操作データの共通化は、実機稼働時間に依存した学習データ収集を部分的に代替できる可能性がある。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202607-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "同一タスクでロボット実演と手持ち実演の取得費用、適応費用、現場成功率を比較する。 反証条件：追加の機体適応が大きく、総費用または品質面で実機実演を下回る場合。"
+        },
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "VTLA等の個別コンソーシアム、企業別の導入実績は保留。"
+        }
+      ],
+      "heading": "検証すべき仮説"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-07｜学習規模と国内供給体制（研究版）",
+  "type": "product"
+}

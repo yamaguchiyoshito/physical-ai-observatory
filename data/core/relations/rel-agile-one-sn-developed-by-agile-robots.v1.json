@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-isaac-platform-berlin",
+        "revision": 1
+      },
+      "support": "Agile Robotsの参照機体として発表。"
+    }
+  ],
+  "id": "rel-agile-one-sn-developed-by-agile-robots",
+  "object": {
+    "id": "ent-agile-robots",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-agile-one-sn",
+    "revision": 1
+  },
+  "title": "Agile ONE SN — developed_by — Agile Robots",
+  "type": "relation"
+}

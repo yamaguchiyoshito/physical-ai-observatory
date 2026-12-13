@@ -1,0 +1,160 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202605-architecture",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202605-backfill-research",
+  "manifest_id": "run-ed5e3736dc05d138f268",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-05-31",
+    "start": "2026-05-01"
+  },
+  "profile": "research",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026-05の選択的遡及調査。観測日2026-12-13。対象イベント5件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202605-development",
+              "revision": 1
+            }
+          ],
+          "text": "GENE-26.5とRLDX-1は巧緻操作への取組を、MolmoAct 2は学習資産の再利用を示す。手の機構、データ取得、学習方式を分けて比較する。"
+        }
+      ],
+      "heading": "対象と研究上の論点"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-molmoact-2-01",
+              "revision": 1
+            }
+          ],
+          "text": "Ai2は実環境のロボットを対象とするオープンな基盤モデルMolmoAct 2を5月5日に発表した。 評価条件：5月28日のコード・学習データ追加公開とは区別。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-genesis-gene-265-01",
+              "revision": 1
+            }
+          ],
+          "text": "Genesis AIはロボット基盤モデルGENE-26.5を発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-genesis-gene-265-02",
+              "revision": 1
+            }
+          ],
+          "text": "学習データ生産のため、人間の手と対応する巧緻ロボットハンドとデータエンジンを組み合わせたシステムを発表した。 評価条件：企業のデモ・システム発表。人間同等の全般性能や無制限なデータ供給は実証されていない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-rldx-1-01",
+              "revision": 1
+            }
+          ],
+          "text": "RLWRLDは高自由度のロボットハンドによる精密作業を対象とするRLDX-1を発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-rldx-1-02",
+              "revision": 1
+            }
+          ],
+          "text": "RLDX-1の開発では作業記憶や力・接触情報の重要性を重視し、データ収集から実行までを一体として扱う。 評価条件：開発主体の技術説明。全ての接触作業への有効性は未確認。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-meti-ai-robotics-strategy-revision-01",
+              "revision": 1
+            }
+          ],
+          "text": "政府のAIロボティクスの社会実装に向けた方向性は5月27日に関係府省連絡会議で改訂されたと経済産業省が記載している。 評価条件：3月26日決定の方針の改訂。改訂前後の個別施策の差分はこの登録では未確認。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-molmoact-2-training-assets-01",
+              "revision": 1
+            }
+          ],
+          "text": "Ai2は5月28日の追記でMolmoAct 2の追加学習スクリプト、学習データ、評価ロールアウト、トークナイザー学習手順を公開したと発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-molmoact-2-training-assets-02",
+              "revision": 1
+            }
+          ],
+          "text": "MolmoAct 2の推論と学習をHugging FaceのLeRobotに統合したと発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        }
+      ],
+      "heading": "根拠・評価条件"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-202605-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "身体構造と収集方式の組合せを標準化すれば、複数の用途に学習資産を転用できる可能性がある。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202605-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "同じ作業対象で機構・データ収集法・事後学習条件を変え、工数、成功率、再利用率を比較。 反証条件：タスクごとの専用設計が不可欠で、共通化が品質を損なう場合。"
+        },
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "LG CNS PhysicalWorks、Qwen-VLA、その他のモデル・資本動向は未収録。"
+        }
+      ],
+      "heading": "検証すべき仮説"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-05｜身体と学習資産を同時に設計する（研究版）",
+  "type": "product"
+}

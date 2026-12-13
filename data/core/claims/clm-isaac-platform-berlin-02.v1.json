@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "参照機体の発表・統合計画。安全認証取得ではない。",
+  "evidence": [
+    {
+      "locator": "News Summary",
+      "source": {
+        "id": "src-isaac-platform-berlin",
+        "revision": 1
+      },
+      "support": "Agile RobotsはIsaac GR00TとJetson Thorを基盤とするAgile ONE SNを発表し、Halos安全スタックとの統合を計画している。"
+    }
+  ],
+  "id": "clm-isaac-platform-berlin-02",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Agile RobotsはIsaac GR00TとJetson Thorを基盤とするAgile ONE SNを発表し、Halos安全スタックとの統合を計画している。",
+  "status": "verified",
+  "title": "Isaacの拡張：Isaac OS・Isaac Lab 3.0：主張2",
+  "type": "claim"
+}

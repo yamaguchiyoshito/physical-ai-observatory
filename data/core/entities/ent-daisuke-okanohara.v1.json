@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "岡野原大輔",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "発表時点でPFNの代表取締役社長と記載された人物。",
+  "entity_type": "person",
+  "evidence": [
+    {
+      "locator": "企業紹介",
+      "source": {
+        "id": "src-plamo-semground",
+        "revision": 1
+      },
+      "support": "発表時点でPFNの代表取締役社長と記載された人物。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-daisuke-okanohara",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "岡野原大輔",
+  "type": "entity"
+}

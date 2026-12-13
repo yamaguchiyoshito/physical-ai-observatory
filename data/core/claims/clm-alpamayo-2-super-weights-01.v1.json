@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "5月末のモデル発表とは区別する。",
+  "evidence": [
+    {
+      "locator": "Release Date",
+      "source": {
+        "id": "src-alpamayo-2-super-weights",
+        "revision": 1
+      },
+      "support": "Alpamayo 2 SuperのHugging Faceモデルカードには重みのリリース日が8月4日と記載されている。"
+    }
+  ],
+  "id": "clm-alpamayo-2-super-weights-01",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Alpamayo 2 SuperのHugging Faceモデルカードには重みのリリース日が8月4日と記載されている。",
+  "status": "verified",
+  "title": "Alpamayo 2 Super：モデル重みの公開：主張1",
+  "type": "claim"
+}

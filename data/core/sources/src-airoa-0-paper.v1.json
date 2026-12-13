@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-airoa-0-paper",
+  "notes": "arXiv登録日時UTC。公式サイト発表日は2026-11-06。",
+  "published_on": "2026-11-02",
+  "publisher": "AIRoA研究チーム",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.03815"
+}

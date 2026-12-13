@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Isaac ROS 5.0",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "ROS上のGPU対応ロボット向けパッケージと開発ワークフロー。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-isaac-ros-5",
+        "revision": 1
+      },
+      "support": "ROS上のGPU対応ロボット向けパッケージと開発ワークフロー。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-isaac-ros-5-0",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Isaac ROS 5.0",
+  "type": "entity"
+}

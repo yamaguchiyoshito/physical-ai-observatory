@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "Figure AI"
+  ],
+  "canonical_name": "Figure",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "ヒューマノイド開発企業としてNVIDIAのGTC発表に記載された企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-nvidia-gtc-ecosystem",
+        "revision": 1
+      },
+      "support": "ヒューマノイド開発企業としてNVIDIAのGTC発表に記載された企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-figure-ai",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Figure",
+  "type": "entity"
+}

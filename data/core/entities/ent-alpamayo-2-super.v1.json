@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "Alpamayo2-Super"
+  ],
+  "canonical_name": "Alpamayo 2 Super",
+  "categories": [
+    "autonomous-driving"
+  ],
+  "classification": "public",
+  "definition": "自動運転向けの推論・軌跡予測等を扱うVLAモデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-alpamayo-2-super-weights",
+        "revision": 1
+      },
+      "support": "自動運転向けの推論・軌跡予測等を扱うVLAモデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-alpamayo-2-super",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Alpamayo 2 Super",
+  "type": "entity"
+}

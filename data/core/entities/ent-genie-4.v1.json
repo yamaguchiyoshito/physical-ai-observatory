@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Genie 4",
+  "categories": [
+    "world-models"
+  ],
+  "classification": "public",
+  "definition": "自然言語による状態変化・音声付きの対話型世界生成を対象とするGoogleの世界モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-genie-4-research",
+        "revision": 1
+      },
+      "support": "自然言語による状態変化・音声付きの対話型世界生成を対象とするGoogleの世界モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-genie-4",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Genie 4",
+  "type": "entity"
+}

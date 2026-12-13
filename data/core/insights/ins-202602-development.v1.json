@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-claude-opus-46",
+      "revision": 1
+    },
+    {
+      "id": "evt-rynnbrain-10",
+      "revision": 1
+    },
+    {
+      "id": "evt-xiaomi-robotics-0",
+      "revision": 1
+    },
+    {
+      "id": "evt-egoscale",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202602-development",
+  "interpretation": "EgoScaleの人間映像、RynnBrainの位置推論、Xiaomiの非同期実行は、異なる制約を対象とする。モデルの一括比較より、収集と認識と実行を分けて評価する必要がある。",
+  "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "経験の獲得・世界理解・実行時間を分ける",
+  "type": "insight"
+}

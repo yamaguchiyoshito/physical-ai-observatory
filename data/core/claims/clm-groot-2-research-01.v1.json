@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "研究発表の月のみ確認。重み・コードの公開日とは別。",
+  "evidence": [
+    {
+      "locator": "Introducing GR00T 2 / Model Architecture",
+      "source": {
+        "id": "src-groot-2-research",
+        "revision": 1
+      },
+      "support": "NVIDIAは2026年11月のGR00T 2研究で、将来の映像とロボットの行動系列を同時に予測するWAM方式を示した。"
+    }
+  ],
+  "id": "clm-groot-2-research-01",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAは2026年11月のGR00T 2研究で、将来の映像とロボットの行動系列を同時に予測するWAM方式を示した。",
+  "status": "verified",
+  "title": "GR00T 2：世界と行動の同時予測：主張1",
+  "type": "claim"
+}

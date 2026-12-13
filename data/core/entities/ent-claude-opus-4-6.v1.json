@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Claude Opus 4.6",
+  "categories": [
+    "agent-ai"
+  ],
+  "classification": "public",
+  "definition": "長時間のエージェント作業等を対象とするClaudeのモデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-claude-opus-46",
+        "revision": 1
+      },
+      "support": "長時間のエージェント作業等を対象とするClaudeのモデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-claude-opus-4-6",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Claude Opus 4.6",
+  "type": "entity"
+}

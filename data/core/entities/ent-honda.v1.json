@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "Honda"
+  ],
+  "canonical_name": "本田技研工業",
+  "categories": [
+    "market-and-policy"
+  ],
+  "classification": "public",
+  "definition": "Noetraへの出資中核企業として発表された企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-noetra-investors",
+        "revision": 1
+      },
+      "support": "Noetraへの出資中核企業として発表された企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-honda",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "本田技研工業",
+  "type": "entity"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "アトム フィジカルAIファウンドリ",
+  "categories": [
+    "data-and-simulation"
+  ],
+  "classification": "public",
+  "definition": "学習データ生産とモデル・機体の改善を一体化する開発拠点。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-atom-physical-ai-foundry",
+        "revision": 1
+      },
+      "support": "学習データ生産とモデル・機体の改善を一体化する開発拠点。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-atom-physical-ai-foundry",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "アトム フィジカルAIファウンドリ",
+  "type": "entity"
+}

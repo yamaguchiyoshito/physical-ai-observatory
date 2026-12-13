@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-rldx-1",
+        "revision": 1
+      },
+      "support": "RLWRLDによる技術発表。"
+    }
+  ],
+  "id": "rel-rldx-1-developed-by-rlwrld",
+  "object": {
+    "id": "ent-rlwrld",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-rldx-1",
+    "revision": 1
+  },
+  "title": "RLDX-1 — developed_by — RLWRLD",
+  "type": "relation"
+}

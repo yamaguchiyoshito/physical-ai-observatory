@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-gemini-robotics-er-16",
+        "revision": 1
+      },
+      "support": "Google DeepMindのモデル発表。"
+    }
+  ],
+  "id": "rel-gemini-robotics-er-1-6-developed-by-google-deepmind",
+  "object": {
+    "id": "ent-google-deepmind",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-gemini-robotics-er-1-6",
+    "revision": 1
+  },
+  "title": "Gemini Robotics-ER 1.6 — developed_by — Google DeepMind",
+  "type": "relation"
+}

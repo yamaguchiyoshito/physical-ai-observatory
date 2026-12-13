@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "拠点概要",
+      "source": {
+        "id": "src-atom-physical-ai-foundry",
+        "revision": 1
+      },
+      "support": "拠点では作業データの収集・生成、モデル学習・評価、実機検証、機体改良を一体的に扱うと説明した。"
+    }
+  ],
+  "id": "clm-atom-physical-ai-foundry-02",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "拠点では作業データの収集・生成、モデル学習・評価、実機検証、機体改良を一体的に扱うと説明した。",
+  "status": "verified",
+  "title": "アトム フィジカルAIファウンドリの開設：主張2",
+  "type": "claim"
+}

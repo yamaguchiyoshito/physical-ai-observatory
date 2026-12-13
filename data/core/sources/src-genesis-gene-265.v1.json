@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-genesis-gene-265",
+  "notes": "プレスリリース本文は米国5月6日、掲載ページは5月7日。企業のhuman-level表現を一般性能の証明としない。",
+  "published_on": "2026-05-07",
+  "publisher": "Genesis AI",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Press Release: GENE 26.5",
+  "type": "source",
+  "url": "https://www.genesis.ai/news/press-release-gene-265"
+}

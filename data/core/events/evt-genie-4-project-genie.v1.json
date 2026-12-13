@@ -1,0 +1,40 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-genie-4-project-genie-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-genie-4-project-genie-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-genie-4",
+      "revision": 1
+    },
+    {
+      "id": "ent-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "ent-google-deepmind",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-18:genie-4-project-genie",
+  "event_kind": "release",
+  "id": "evt-genie-4-project-genie",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-11-18",
+  "published_on": "2026-11-18",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "Googleは対象となるGoogle AI Ultra利用者へGenie 4をProject Genieで順次提供すると発表した。",
+  "title": "Genie 4：Project Genieで対象者への提供開始",
+  "type": "event"
+}

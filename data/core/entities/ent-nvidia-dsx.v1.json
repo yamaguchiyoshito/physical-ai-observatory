@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "NVIDIA DSX",
+  "categories": [
+    "edge-compute"
+  ],
+  "classification": "public",
+  "definition": "AIデータセンターの構築に利用されるNVIDIAのプラットフォーム。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-noetra-nvidia-infrastructure",
+        "revision": 1
+      },
+      "support": "AIデータセンターの構築に利用されるNVIDIAのプラットフォーム。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-nvidia-dsx",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "NVIDIA DSX",
+  "type": "entity"
+}

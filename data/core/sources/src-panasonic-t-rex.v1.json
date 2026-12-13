@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-panasonic-t-rex",
+  "notes": "検索取得された企業公式発表本文で冒頭を確認。直接openは失敗したため、詳細成功率・応答周期は未登録。",
+  "published_on": "2026-11-05",
+  "publisher": "パナソニック ホールディングス",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "T-Rex：触覚に即応するロボット操作AI",
+  "type": "source",
+  "url": "https://news.panasonic.com/jp/press/jn261105-1"
+}

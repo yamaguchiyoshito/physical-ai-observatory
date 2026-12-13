@@ -1,0 +1,1312 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-04 選択的な一次情報再検証。後日更新資料、提供計画、評価条件は注記。公開未承認。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-gemini-robotics-er-16",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-04-14",
+      "publisher": "Google DeepMind",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Gemini Robotics-ER 1.6: Powering real-world robotics tasks through enhanced embodied reasoning",
+      "type": "source",
+      "url": "https://deepmind.google/blog/gemini-robotics-er-1-6/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭のモデル説明",
+          "source": {
+            "id": "src-gemini-robotics-er-16",
+            "revision": 1
+          },
+          "support": "Google DeepMindは空間推論と複数視点の理解を強化した推論モデルGemini Robotics-ER 1.6を発表した。"
+        }
+      ],
+      "id": "clm-gemini-robotics-er-16-01",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Google DeepMindは空間推論と複数視点の理解を強化した推論モデルGemini Robotics-ER 1.6を発表した。",
+      "status": "verified",
+      "title": "Gemini Robotics-ER 1.6：物理環境の推論強化：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "推論モデルの能力。物理動作の自律制御や安全認証とは別。",
+      "evidence": [
+        {
+          "locator": "冒頭の計器読取りの説明",
+          "source": {
+            "id": "src-gemini-robotics-er-16",
+            "revision": 1
+          },
+          "support": "同モデルはゲージ等の計器の読取りなどロボット向けの視覚的・物理的推論を対象とする。"
+        }
+      ],
+      "id": "clm-gemini-robotics-er-16-02",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "同モデルはゲージ等の計器の読取りなどロボット向けの視覚的・物理的推論を対象とする。",
+      "status": "verified",
+      "title": "Gemini Robotics-ER 1.6：物理環境の推論強化：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Gemini Robotics-ER 1.6",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "ロボティクス向けの視覚・空間・物理推論モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gemini-robotics-er-16",
+            "revision": 1
+          },
+          "support": "ロボティクス向けの視覚・空間・物理推論モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-gemini-robotics-er-1-6",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Gemini Robotics-ER 1.6",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "身体性推論"
+      ],
+      "canonical_name": "Embodied Reasoning",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "物理的・空間的な状況をロボットの行動に必要な判断へ結び付ける推論。",
+      "entity_type": "concept",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gemini-robotics-er-16",
+            "revision": 1
+          },
+          "support": "物理的・空間的な状況をロボットの行動に必要な判断へ結び付ける推論。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-embodied-reasoning",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Embodied Reasoning",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Laura Graesser",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "Gemini Robotics-ER 1.6の公式記事の著者。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "著者欄",
+          "source": {
+            "id": "src-gemini-robotics-er-16",
+            "revision": 1
+          },
+          "support": "Gemini Robotics-ER 1.6の公式記事の著者。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-laura-graesser",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Laura Graesser",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Peng Xu",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "Gemini Robotics-ER 1.6の公式記事の著者。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "著者欄",
+          "source": {
+            "id": "src-gemini-robotics-er-16",
+            "revision": 1
+          },
+          "support": "Gemini Robotics-ER 1.6の公式記事の著者。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-peng-xu",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Peng Xu",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gemini-robotics-er-16",
+            "revision": 1
+          },
+          "support": "Google DeepMindのモデル発表。"
+        }
+      ],
+      "id": "rel-gemini-robotics-er-1-6-developed-by-google-deepmind",
+      "object": {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-gemini-robotics-er-1-6",
+        "revision": 1
+      },
+      "title": "Gemini Robotics-ER 1.6 — developed_by — Google DeepMind",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-gemini-robotics-er-16-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-gemini-robotics-er-16-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-gemini-robotics-er-1-6",
+          "revision": 1
+        },
+        {
+          "id": "ent-embodied-reasoning",
+          "revision": 1
+        },
+        {
+          "id": "ent-laura-graesser",
+          "revision": 1
+        },
+        {
+          "id": "ent-peng-xu",
+          "revision": 1
+        },
+        {
+          "id": "ent-google-deepmind",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-04-14:gemini-robotics-er-16",
+      "event_kind": "release",
+      "id": "evt-gemini-robotics-er-16",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-04-14",
+      "published_on": "2026-04-14",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Google DeepMindは空間推論と複数視点の理解を強化した推論モデルGemini Robotics-ER 1.6を発表した。",
+      "title": "Gemini Robotics-ER 1.6：物理環境の推論強化",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-pi-07",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-04-16",
+      "publisher": "Physical Intelligence",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "π0.7: a Steerable Model with Emergent Capabilities",
+      "type": "source",
+      "url": "https://www.pi.website/blog/pi07"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "研究チームの実験事例。あらゆる未知タスクへの汎化を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭のcompositional generalization",
+          "source": {
+            "id": "src-pi-07",
+            "revision": 1
+          },
+          "support": "π0.7では異なる作業で学習した技能を組み合わせ、新しい指示や用途に適応する構成的汎化の初期的な事例が示された。"
+        }
+      ],
+      "id": "clm-pi-07-01",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "π0.7では異なる作業で学習した技能を組み合わせ、新しい指示や用途に適応する構成的汎化の初期的な事例が示された。",
+      "status": "verified",
+      "title": "π0.7：多様な技能の構成的汎化：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "Leveraging more data with diverse conditioning",
+          "source": {
+            "id": "src-pi-07",
+            "revision": 1
+          },
+          "support": "学習・実行時の条件として言語、動作方法、品質や速度などのメタデータ、視覚的なサブゴールを利用する。"
+        }
+      ],
+      "id": "clm-pi-07-02",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "学習・実行時の条件として言語、動作方法、品質や速度などのメタデータ、視覚的なサブゴールを利用する。",
+      "status": "verified",
+      "title": "π0.7：多様な技能の構成的汎化：主張2",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "Leveraging more data with diverse conditioning",
+          "source": {
+            "id": "src-pi-07",
+            "revision": 1
+          },
+          "support": "視覚的サブゴールを軽量ワールドモデルから生成して実行時の指示に使えると説明されている。"
+        }
+      ],
+      "id": "clm-pi-07-03",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "視覚的サブゴールを軽量ワールドモデルから生成して実行時の指示に使えると説明されている。",
+      "status": "verified",
+      "title": "π0.7：多様な技能の構成的汎化：主張3",
+      "type": "claim"
+    },
+    {
+      "aliases": [
+        "pi0.7"
+      ],
+      "canonical_name": "π0.7",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "多様な条件付き入力と技能の再構成を扱うPhysical IntelligenceのVLAモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-pi-07",
+            "revision": 1
+          },
+          "support": "多様な条件付き入力と技能の再構成を扱うPhysical IntelligenceのVLAモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-pi-0-7",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "π0.7",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "構成的汎化"
+      ],
+      "canonical_name": "Compositional generalization",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "学習済みの部分的な技能・概念を新しい組み合わせで適用する汎化。",
+      "entity_type": "concept",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-pi-07",
+            "revision": 1
+          },
+          "support": "学習済みの部分的な技能・概念を新しい組み合わせで適用する汎化。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-compositional-generalization",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Compositional generalization",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "視覚的サブゴール"
+      ],
+      "canonical_name": "Visual subgoal",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "作業途中に達成すべき状態を画像として表現する条件入力。",
+      "entity_type": "concept",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-pi-07",
+            "revision": 1
+          },
+          "support": "作業途中に達成すべき状態を画像として表現する条件入力。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-visual-subgoal",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Visual subgoal",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-pi-07",
+            "revision": 1
+          },
+          "support": "同社の研究発表。"
+        }
+      ],
+      "id": "rel-pi-0-7-developed-by-physical-intelligence",
+      "object": {
+        "id": "ent-physical-intelligence",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-pi-0-7",
+        "revision": 1
+      },
+      "title": "π0.7 — developed_by — Physical Intelligence",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Leveraging more data with diverse conditioning",
+          "source": {
+            "id": "src-pi-07",
+            "revision": 1
+          },
+          "support": "画像でサブゴールを条件付ける。"
+        }
+      ],
+      "id": "rel-pi-0-7-uses-visual-subgoal",
+      "object": {
+        "id": "ent-visual-subgoal",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-pi-0-7",
+        "revision": 1
+      },
+      "title": "π0.7 — uses — Visual subgoal",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-pi-07",
+            "revision": 1
+          },
+          "support": "研究は技能の再構成による初期的な汎化事例を報告。"
+        }
+      ],
+      "id": "rel-pi-0-7-related-to-compositional-generalization",
+      "object": {
+        "id": "ent-compositional-generalization",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-pi-0-7",
+        "revision": 1
+      },
+      "title": "π0.7 — related_to — Compositional generalization",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-pi-07-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-pi-07-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-pi-07-03",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-pi-0-7",
+          "revision": 1
+        },
+        {
+          "id": "ent-compositional-generalization",
+          "revision": 1
+        },
+        {
+          "id": "ent-visual-subgoal",
+          "revision": 1
+        },
+        {
+          "id": "ent-physical-intelligence",
+          "revision": 1
+        },
+        {
+          "id": "ent-world-model",
+          "revision": 1
+        },
+        {
+          "id": "ent-vla",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-04-16:pi-07",
+      "event_kind": "research",
+      "id": "evt-pi-07",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-04-16",
+      "published_on": "2026-04-16",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "π0.7では異なる作業で学習した技能を組み合わせ、新しい指示や用途に適応する構成的汎化の初期的な事例が示された。",
+      "title": "π0.7：多様な技能の構成的汎化",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-gpt-55",
+      "notes": "4月24日の追記を発表日と区別して記録。",
+      "published_on": "2026-04-23",
+      "publisher": "OpenAI",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "GPT-5.5の発表",
+      "type": "source",
+      "url": "https://openai.com/ja-JP/index/introducing-gpt-5-5/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭およびモデルの能力",
+          "source": {
+            "id": "src-gpt-55",
+            "revision": 1
+          },
+          "support": "OpenAIはコード、知識業務、科学研究など複雑な実務を対象とするGPT-5.5を4月23日に発表した。"
+        }
+      ],
+      "id": "clm-gpt-55-01",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "OpenAIはコード、知識業務、科学研究など複雑な実務を対象とするGPT-5.5を4月23日に発表した。",
+      "status": "verified",
+      "title": "GPT-5.5の発表：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "4月23日の発表とAPI提供開始を区別。",
+      "evidence": [
+        {
+          "locator": "2026年4月24日更新",
+          "source": {
+            "id": "src-gpt-55",
+            "revision": 1
+          },
+          "support": "API提供は4月24日の追記で開始が告知されている。"
+        }
+      ],
+      "id": "clm-gpt-55-02",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "API提供は4月24日の追記で開始が告知されている。",
+      "status": "verified",
+      "title": "GPT-5.5の発表：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "GPT-5.5",
+      "categories": [
+        "agent-ai"
+      ],
+      "classification": "public",
+      "definition": "複雑なコーディング・調査・知識業務を対象とするOpenAIモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gpt-55",
+            "revision": 1
+          },
+          "support": "複雑なコーディング・調査・知識業務を対象とするOpenAIモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-gpt-5-5",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "GPT-5.5",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gpt-55",
+            "revision": 1
+          },
+          "support": "OpenAIの製品発表。"
+        }
+      ],
+      "id": "rel-gpt-5-5-developed-by-openai",
+      "object": {
+        "id": "ent-openai",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-gpt-5-5",
+        "revision": 1
+      },
+      "title": "GPT-5.5 — developed_by — OpenAI",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-gpt-55-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-gpt-55-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-gpt-5-5",
+          "revision": 1
+        },
+        {
+          "id": "ent-openai",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-04-23:gpt-55",
+      "event_kind": "release",
+      "id": "evt-gpt-55",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-04-23",
+      "published_on": "2026-04-23",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "OpenAIはコード、知識業務、科学研究など複雑な実務を対象とするGPT-5.5を4月23日に発表した。",
+      "title": "GPT-5.5の発表",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-xiaomi-robotics-0-posttrain",
+      "notes": "研究一覧は継続更新されるためページの初回公開日は未確認。4月27日の項目のみ参照。",
+      "published_on": null,
+      "publisher": "Xiaomi Robotics",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Xiaomi Robotics research index",
+      "type": "source",
+      "url": "https://robotics.xiaomi.com/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "Research / Apr 27, 2026",
+          "source": {
+            "id": "src-xiaomi-robotics-0-posttrain",
+            "revision": 1
+          },
+          "support": "Xiaomi RoboticsはXiaomi-Robotics-0の事後学習パイプラインのオープンソース化を4月27日の研究項目として掲載した。"
+        }
+      ],
+      "id": "clm-xiaomi-robotics-0-posttrain-01",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Xiaomi RoboticsはXiaomi-Robotics-0の事後学習パイプラインのオープンソース化を4月27日の研究項目として掲載した。",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "個別タスクの提供元報告。成功率や産業環境での性能を示さない。",
+      "evidence": [
+        {
+          "locator": "Research / Apr 27, 2026",
+          "source": {
+            "id": "src-xiaomi-robotics-0-posttrain",
+            "revision": 1
+          },
+          "support": "同研究項目ではイヤホンのケース挿入を20時間の事後学習データで実現したと説明している。"
+        }
+      ],
+      "id": "clm-xiaomi-robotics-0-posttrain-02",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "同研究項目ではイヤホンのケース挿入を20時間の事後学習データで実現したと説明している。",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張2",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-xiaomi-robotics-0-posttrain-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-xiaomi-robotics-0-posttrain-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-xiaomi-robotics",
+          "revision": 1
+        },
+        {
+          "id": "ent-xiaomi-robotics-0",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-04-27:xiaomi-robotics-0-posttrain",
+      "event_kind": "release",
+      "id": "evt-xiaomi-robotics-0-posttrain",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-04-27",
+      "published_on": null,
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Xiaomi RoboticsはXiaomi-Robotics-0の事後学習パイプラインのオープンソース化を4月27日の研究項目として掲載した。",
+      "title": "Xiaomi-Robotics-0の事後学習パイプライン公開",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-gemini-robotics-er-16",
+          "revision": 1
+        },
+        {
+          "id": "evt-pi-07",
+          "revision": 1
+        },
+        {
+          "id": "evt-gpt-55",
+          "revision": 1
+        },
+        {
+          "id": "evt-xiaomi-robotics-0-posttrain",
+          "revision": 1
+        }
+      ],
+      "id": "ins-202604-development",
+      "interpretation": "π0.7の構成的汎化とGemini Robotics-ER 1.6の身体性推論は、技能生成と状況理解を別々に改善する方向を示す。",
+      "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "技能合成と身体性推論の検証",
+      "type": "insight"
+    },
+    {
+      "classification": "public",
+      "counterevidence_refs": [],
+      "id": "hyp-202604-business-research",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "refutation_condition": "組合せ時の誤差累積が大きく、個別技能の評価から全体性能を予測できない場合。",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "既知技能の組合せを独立に評価すれば、新規業務の適応負荷を予測しやすくなる可能性がある。",
+      "status": "proposed",
+      "support_refs": [
+        {
+          "id": "ins-202604-development",
+          "revision": 1
+        },
+        {
+          "id": "evt-gemini-robotics-er-16",
+          "revision": 1
+        },
+        {
+          "id": "evt-pi-07",
+          "revision": 1
+        },
+        {
+          "id": "evt-gpt-55",
+          "revision": 1
+        },
+        {
+          "id": "evt-xiaomi-robotics-0-posttrain",
+          "revision": 1
+        }
+      ],
+      "test_plan": "単一技能と未経験の技能組合せで成功率、失敗の局所化、追加学習時間を比較する。",
+      "title": "既知技能の組合せを独立に評価すれば、新規業務の適応負荷を予測しやすくなる可能性がある。",
+      "type": "hypothesis"
+    },
+    {
+      "caption": "π0.7の研究内容を基にした構成的汎化の説明図。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "n0",
+          "label": "関連",
+          "relation": "association",
+          "to": "n1"
+        },
+        {
+          "from": "n1",
+          "label": "関連",
+          "relation": "association",
+          "to": "n2"
+        },
+        {
+          "from": "n2",
+          "label": "関連",
+          "relation": "association",
+          "to": "n3"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-202604-architecture",
+      "message": "技能合成と身体性推論の検証",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "n0",
+          "label": "言語による指示",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "n1",
+          "label": "視覚的なサブゴール",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "n2",
+          "label": "既知の操作技能",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 1,
+          "id": "n3",
+          "label": "新しい技能の組合せ",
+          "role": "insight",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "refs": [
+        {
+          "id": "clm-pi-07-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-pi-07-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-pi-07-03",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "技能合成と身体性推論の検証",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202604-architecture",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202604-backfill-standard",
+      "manifest_id": "run-1d18874413f2e7cf2c52",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-04-30",
+        "start": "2026-04-01"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-04の選択的遡及調査。観測日2026-12-13。対象イベント4件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202604-development",
+                  "revision": 1
+                }
+              ],
+              "text": "π0.7の構成的汎化とGemini Robotics-ER 1.6の身体性推論は、技能生成と状況理解を別々に改善する方向を示す。"
+            }
+          ],
+          "heading": "結論"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-er-16-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gemini-robotics-er-16-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-04-14｜Google DeepMindは空間推論と複数視点の理解を強化した推論モデルGemini Robotics-ER 1.6を発表した。 同モデルはゲージ等の計器の読取りなどロボット向けの視覚的・物理的推論を対象とする。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-pi-07-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pi-07-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pi-07-03",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-04-16｜π0.7では異なる作業で学習した技能を組み合わせ、新しい指示や用途に適応する構成的汎化の初期的な事例が示された。 学習・実行時の条件として言語、動作方法、品質や速度などのメタデータ、視覚的なサブゴールを利用する。 視覚的サブゴールを軽量ワールドモデルから生成して実行時の指示に使えると説明されている。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gpt-55-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gpt-55-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-04-23｜OpenAIはコード、知識業務、科学研究など複雑な実務を対象とするGPT-5.5を4月23日に発表した。 API提供は4月24日の追記で開始が告知されている。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-0-posttrain-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xiaomi-robotics-0-posttrain-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-04-27｜Xiaomi RoboticsはXiaomi-Robotics-0の事後学習パイプラインのオープンソース化を4月27日の研究項目として掲載した。 同研究項目ではイヤホンのケース挿入を20時間の事後学習データで実現したと説明している。"
+            }
+          ],
+          "heading": "主要動向"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202604-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "既知技能の組合せを独立に評価すれば、新規業務の適応負荷を予測しやすくなる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202604-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "単一技能と未経験の技能組合せで成功率、失敗の局所化、追加学習時間を比較する。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "社内需要・予算・合意は未確認。Gemma 4、Glasswing、DeepSeek V4、Sereact資金調達等は未収録。"
+            }
+          ],
+          "heading": "事業・研究仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-04｜技能合成と身体性推論の検証",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202604-architecture",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202604-backfill-research",
+      "manifest_id": "run-1d18874413f2e7cf2c52",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-04-30",
+        "start": "2026-04-01"
+      },
+      "profile": "research",
+      "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-04の選択的遡及調査。観測日2026-12-13。対象イベント4件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202604-development",
+                  "revision": 1
+                }
+              ],
+              "text": "π0.7の構成的汎化とGemini Robotics-ER 1.6の身体性推論は、技能生成と状況理解を別々に改善する方向を示す。"
+            }
+          ],
+          "heading": "対象と研究上の論点"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-er-16-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Google DeepMindは空間推論と複数視点の理解を強化した推論モデルGemini Robotics-ER 1.6を発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-er-16-02",
+                  "revision": 1
+                }
+              ],
+              "text": "同モデルはゲージ等の計器の読取りなどロボット向けの視覚的・物理的推論を対象とする。 評価条件：推論モデルの能力。物理動作の自律制御や安全認証とは別。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-pi-07-01",
+                  "revision": 1
+                }
+              ],
+              "text": "π0.7では異なる作業で学習した技能を組み合わせ、新しい指示や用途に適応する構成的汎化の初期的な事例が示された。 評価条件：研究チームの実験事例。あらゆる未知タスクへの汎化を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-pi-07-02",
+                  "revision": 1
+                }
+              ],
+              "text": "学習・実行時の条件として言語、動作方法、品質や速度などのメタデータ、視覚的なサブゴールを利用する。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-pi-07-03",
+                  "revision": 1
+                }
+              ],
+              "text": "視覚的サブゴールを軽量ワールドモデルから生成して実行時の指示に使えると説明されている。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gpt-55-01",
+                  "revision": 1
+                }
+              ],
+              "text": "OpenAIはコード、知識業務、科学研究など複雑な実務を対象とするGPT-5.5を4月23日に発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gpt-55-02",
+                  "revision": 1
+                }
+              ],
+              "text": "API提供は4月24日の追記で開始が告知されている。 評価条件：4月23日の発表とAPI提供開始を区別。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-0-posttrain-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Xiaomi RoboticsはXiaomi-Robotics-0の事後学習パイプラインのオープンソース化を4月27日の研究項目として掲載した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-0-posttrain-02",
+                  "revision": 1
+                }
+              ],
+              "text": "同研究項目ではイヤホンのケース挿入を20時間の事後学習データで実現したと説明している。 評価条件：個別タスクの提供元報告。成功率や産業環境での性能を示さない。"
+            }
+          ],
+          "heading": "根拠・評価条件"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202604-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "既知技能の組合せを独立に評価すれば、新規業務の適応負荷を予測しやすくなる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202604-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "単一技能と未経験の技能組合せで成功率、失敗の局所化、追加学習時間を比較する。 反証条件：組合せ時の誤差累積が大きく、個別技能の評価から全体性能を予測できない場合。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "Gemma 4、Glasswing、DeepSeek V4、Sereact資金調達等は未収録。"
+            }
+          ],
+          "heading": "検証すべき仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-04｜技能合成と身体性推論の検証（研究版）",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-1d18874413f2e7cf2c52",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "Update 5/28: Code release + LeRobot integration",
+      "source": {
+        "id": "src-molmoact-2",
+        "revision": 1
+      },
+      "support": "Ai2は5月28日の追記でMolmoAct 2の追加学習スクリプト、学習データ、評価ロールアウト、トークナイザー学習手順を公開したと発表した。"
+    }
+  ],
+  "id": "clm-molmoact-2-training-assets-01",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Ai2は5月28日の追記でMolmoAct 2の追加学習スクリプト、学習データ、評価ロールアウト、トークナイザー学習手順を公開したと発表した。",
+  "status": "verified",
+  "title": "MolmoAct 2の学習資産公開とLeRobot統合：主張1",
+  "type": "claim"
+}

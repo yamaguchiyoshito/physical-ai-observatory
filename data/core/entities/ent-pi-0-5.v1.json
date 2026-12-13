@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "pi0.5"
+  ],
+  "canonical_name": "π0.5",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "public",
+  "definition": "Xiaomi-Robotics-1の新規タスク適応比較で用いられたロボット基盤モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-xiaomi-robotics-1",
+        "revision": 1
+      },
+      "support": "Xiaomi-Robotics-1の新規タスク適応比較で用いられたロボット基盤モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-pi-0-5",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "π0.5",
+  "type": "entity"
+}

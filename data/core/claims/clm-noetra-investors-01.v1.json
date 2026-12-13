@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "出資社数。調達総額、実際の資金執行、モデル性能は確認していない。",
+  "evidence": [
+    {
+      "locator": "報道資料冒頭",
+      "source": {
+        "id": "src-noetra-investors",
+        "revision": 1
+      },
+      "support": "Noetraと出資中核企業は合計44社から出資を受け、国産マルチモーダル基盤モデルの研究開発を本格化すると発表した。"
+    }
+  ],
+  "id": "clm-noetra-investors-01",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Noetraと出資中核企業は合計44社から出資を受け、国産マルチモーダル基盤モデルの研究開発を本格化すると発表した。",
+  "status": "verified",
+  "title": "Noetra：国内44社からの出資を発表：主張1",
+  "type": "claim"
+}

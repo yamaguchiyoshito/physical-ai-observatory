@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "J-HRTI 関東データファクトリー",
+  "categories": [
+    "data-and-simulation"
+  ],
+  "classification": "public",
+  "definition": "ロボット学習データの収集、アノテーション、実機検証のための共同拠点。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-jhrti-kanto-factory",
+        "revision": 1
+      },
+      "support": "ロボット学習データの収集、アノテーション、実機検証のための共同拠点。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-jhrti-kanto-data-factory",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "J-HRTI 関東データファクトリー",
+  "type": "entity"
+}

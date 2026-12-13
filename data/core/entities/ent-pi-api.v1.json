@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "Pi API beta"
+  ],
+  "canonical_name": "Pi API",
+  "categories": [
+    "industrial-adoption"
+  ],
+  "classification": "public",
+  "definition": "Physical Intelligenceが提供するロボット基盤モデルのホスト型学習・推論API。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-pi-api-beta",
+        "revision": 1
+      },
+      "support": "Physical Intelligenceが提供するロボット基盤モデルのホスト型学習・推論API。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-pi-api",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Pi API",
+  "type": "entity"
+}

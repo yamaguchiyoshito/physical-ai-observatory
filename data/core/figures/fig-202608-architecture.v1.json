@@ -1,0 +1,74 @@
+{
+  "caption": "データファクトリーの価値を評価するための概念図。品質記録等は提案であり現行設備仕様の断定ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "関連",
+      "relation": "association",
+      "to": "n1"
+    },
+    {
+      "from": "n1",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "関連",
+      "relation": "association",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202608-architecture",
+  "message": "経験生産の共通インフラ化",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "現場に近い作業環境",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "操作データの収集",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "n2",
+      "label": "品質・権利・条件の記録",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "n3",
+      "label": "学習・適応への利用",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "refs": [
+    {
+      "id": "clm-jhrti-kanto-factory-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-jhrti-kanto-factory-02",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "経験生産の共通インフラ化",
+  "type": "figure"
+}

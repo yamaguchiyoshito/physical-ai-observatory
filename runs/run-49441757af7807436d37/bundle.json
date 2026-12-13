@@ -1,0 +1,2533 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-11 選択的な一次情報再検証。後日更新資料、提供計画、評価条件は注記。公開未承認。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-panasonic-t-rex",
+      "notes": "検索取得された企業公式発表本文で冒頭を確認。直接openは失敗したため、詳細成功率・応答周期は未登録。",
+      "published_on": "2026-11-05",
+      "publisher": "パナソニック ホールディングス",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "T-Rex：触覚に即応するロボット操作AI",
+      "type": "source",
+      "url": "https://news.panasonic.com/jp/press/jn261105-1"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "ニュースリリース冒頭",
+          "source": {
+            "id": "src-panasonic-t-rex",
+            "revision": 1
+          },
+          "support": "パナソニックHD等はVLAによる動作生成に指先の触覚を統合したTactile-Reactive Dexterous Manipulation（T-Rex）を共同開発したと発表した。"
+        }
+      ],
+      "id": "clm-panasonic-t-rex-01",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "パナソニックHD等はVLAによる動作生成に指先の触覚を統合したTactile-Reactive Dexterous Manipulation（T-Rex）を共同開発したと発表した。",
+      "status": "verified",
+      "title": "T-Rex：触覚に即応するロボット操作AI：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "提供元の研究発表。実機の安全性、汎用的な応答時間の保証ではない。",
+      "evidence": [
+        {
+          "locator": "ニュースリリース冒頭",
+          "source": {
+            "id": "src-panasonic-t-rex",
+            "revision": 1
+          },
+          "support": "接触状態の変化に応じてリアルタイムに動作を補正する方式を採用した。"
+        }
+      ],
+      "id": "clm-panasonic-t-rex-02",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "接触状態の変化に応じてリアルタイムに動作を補正する方式を採用した。",
+      "status": "verified",
+      "title": "T-Rex：触覚に即応するロボット操作AI：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [
+        "Panasonic HD",
+        "パナソニックHD"
+      ],
+      "canonical_name": "パナソニック ホールディングス",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "T-Rexの共同研究を発表した企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-panasonic-t-rex",
+            "revision": 1
+          },
+          "support": "T-Rexの共同研究を発表した企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-panasonic-hd",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "パナソニック ホールディングス",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "T-Rex"
+      ],
+      "canonical_name": "Tactile-Reactive Dexterous Manipulation",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "視覚・言語に基づく動作生成と触覚情報による補正を統合する巧緻操作技術。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-panasonic-t-rex",
+            "revision": 1
+          },
+          "support": "視覚・言語に基づく動作生成と触覚情報による補正を統合する巧緻操作技術。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-t-rex",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Tactile-Reactive Dexterous Manipulation",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "触覚フィードバック"
+      ],
+      "canonical_name": "Tactile feedback",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "接触状態を観測して動作へ反映するフィードバック。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-panasonic-t-rex",
+            "revision": 1
+          },
+          "support": "接触状態を観測して動作へ反映するフィードバック。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-tactile-feedback",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Tactile feedback",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-panasonic-t-rex",
+            "revision": 1
+          },
+          "support": "共同研究の発表主体。"
+        }
+      ],
+      "id": "rel-t-rex-developed-by-panasonic-hd",
+      "object": {
+        "id": "ent-panasonic-hd",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-t-rex",
+        "revision": 1
+      },
+      "title": "Tactile-Reactive Dexterous Manipulation — developed_by — パナソニック ホールディングス",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-panasonic-t-rex",
+            "revision": 1
+          },
+          "support": "触覚による動作補正。"
+        }
+      ],
+      "id": "rel-t-rex-uses-tactile-feedback",
+      "object": {
+        "id": "ent-tactile-feedback",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-t-rex",
+        "revision": 1
+      },
+      "title": "Tactile-Reactive Dexterous Manipulation — uses — Tactile feedback",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-panasonic-t-rex-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-panasonic-t-rex-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-panasonic-hd",
+          "revision": 1
+        },
+        {
+          "id": "ent-t-rex",
+          "revision": 1
+        },
+        {
+          "id": "ent-tactile-feedback",
+          "revision": 1
+        },
+        {
+          "id": "ent-vla",
+          "revision": 1
+        },
+        {
+          "id": "ent-nvidia",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-05:panasonic-t-rex",
+      "event_kind": "research",
+      "id": "evt-panasonic-t-rex",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-11-05",
+      "published_on": "2026-11-05",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "パナソニックHD等はVLAによる動作生成に指先の触覚を統合したTactile-Reactive Dexterous Manipulation（T-Rex）を共同開発したと発表した。",
+      "title": "T-Rex：触覚に即応するロボット操作AI",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-airoa-0",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-11-06",
+      "publisher": "AIRoA",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "AIRoA-0：ロボットを用いない操作データからの学習",
+      "type": "source",
+      "url": "https://airoa.org/ja/updates/20261106/845/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "ロボット遠隔操作や強化学習、実機での動作修正によるデータ収集なし。データ時間はYUBIによる人の操作記録。",
+      "evidence": [
+        {
+          "locator": "開発の背景",
+          "source": {
+            "id": "src-airoa-0",
+            "revision": 1
+          },
+          "support": "AIRoAは手持ちデバイスYUBIで取得した16,151時間の操作データを事前学習に用いたAIRoA-0を公開した。"
+        }
+      ],
+      "id": "clm-airoa-0-01",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "AIRoAは手持ちデバイスYUBIで取得した16,151時間の操作データを事前学習に用いたAIRoA-0を公開した。",
+      "status": "verified",
+      "title": "AIRoA-0：ロボットを用いない操作データからの学習：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "AIRoA自身の10作業での評価。比較対象は同じ事後学習データを使用した4つのモデル。",
+      "evidence": [
+        {
+          "locator": "発表冒頭の評価結果",
+          "source": {
+            "id": "src-airoa-0",
+            "revision": 1
+          },
+          "support": "学習データ収集環境とは異なる場所で実施した10種類の作業の平均成功率は78%で、同じデータで事後学習した4モデルの最高値は27%と報告された。"
+        }
+      ],
+      "id": "clm-airoa-0-02",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "学習データ収集環境とは異なる場所で実施した10種類の作業の平均成功率は78%で、同じデータで事後学習した4モデルの最高値は27%と報告された。",
+      "status": "verified",
+      "title": "AIRoA-0：ロボットを用いない操作データからの学習：主張2",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "実機4種の検証報告。すべての機体への移植性は未確認。",
+      "evidence": [
+        {
+          "locator": "発表冒頭",
+          "source": {
+            "id": "src-airoa-0",
+            "revision": 1
+          },
+          "support": "事前・事後学習済み重みと関連コードを公開し、保有する4種類のロボットで動作を検証したと発表した。"
+        }
+      ],
+      "id": "clm-airoa-0-03",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "事前・事後学習済み重みと関連コードを公開し、保有する4種類のロボットで動作を検証したと発表した。",
+      "status": "verified",
+      "title": "AIRoA-0：ロボットを用いない操作データからの学習：主張3",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "AIRoA",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "AIRoA-0の開発・公開主体。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-airoa-0",
+            "revision": 1
+          },
+          "support": "AIRoA-0の開発・公開主体。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-airoa",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "AIRoA",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "A-0"
+      ],
+      "canonical_name": "AIRoA-0",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "ロボットを用いずに収集した操作データで学習した双腕操作向けロボット基盤モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-airoa-0",
+            "revision": 1
+          },
+          "support": "ロボットを用いずに収集した操作データで学習した双腕操作向けロボット基盤モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-airoa-0",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "AIRoA-0",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "YUBI",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "Yielding Universal Bidigital Interface。手持ちグリッパー操作の映像・軌跡を記録する装置。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-airoa-0",
+            "revision": 1
+          },
+          "support": "Yielding Universal Bidigital Interface。手持ちグリッパー操作の映像・軌跡を記録する装置。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-yubi",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "YUBI",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-airoa-0",
+            "revision": 1
+          },
+          "support": "AIRoAの公式発表。"
+        }
+      ],
+      "id": "rel-airoa-0-developed-by-airoa",
+      "object": {
+        "id": "ent-airoa",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-airoa-0",
+        "revision": 1
+      },
+      "title": "AIRoA-0 — developed_by — AIRoA",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "開発の背景",
+          "source": {
+            "id": "src-airoa-0",
+            "revision": 1
+          },
+          "support": "YUBIの16,151時間の記録を利用。"
+        }
+      ],
+      "id": "rel-airoa-0-uses-yubi",
+      "object": {
+        "id": "ent-yubi",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-airoa-0",
+        "revision": 1
+      },
+      "title": "AIRoA-0 — uses — YUBI",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "開発の背景",
+          "source": {
+            "id": "src-airoa-0",
+            "revision": 1
+          },
+          "support": "π0.5 baseの重みを起点として開発。"
+        }
+      ],
+      "id": "rel-airoa-0-based-on-pi-0-5",
+      "object": {
+        "id": "ent-pi-0-5",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "based_on",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-airoa-0",
+        "revision": 1
+      },
+      "title": "AIRoA-0 — based_on — π0.5",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-airoa-0-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-airoa-0-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-airoa-0-03",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-airoa",
+          "revision": 1
+        },
+        {
+          "id": "ent-airoa-0",
+          "revision": 1
+        },
+        {
+          "id": "ent-yubi",
+          "revision": 1
+        },
+        {
+          "id": "ent-umi",
+          "revision": 1
+        },
+        {
+          "id": "ent-pi-0-5",
+          "revision": 1
+        },
+        {
+          "id": "ent-physical-intelligence",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-06:airoa-0",
+      "event_kind": "release",
+      "id": "evt-airoa-0",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-11-06",
+      "published_on": "2026-11-06",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "AIRoAは手持ちデバイスYUBIで取得した16,151時間の操作データを事前学習に用いたAIRoA-0を公開した。",
+      "title": "AIRoA-0：ロボットを用いない操作データからの学習",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-gemini-robotics-2-5",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-11-10",
+      "publisher": "Google DeepMind",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性",
+      "type": "source",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "提供元のタスク評価数。実案件数ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭のtested capabilities",
+          "source": {
+            "id": "src-gemini-robotics-2-5",
+            "revision": 1
+          },
+          "support": "Google DeepMindはGemini Robotics 2.5の200種類超のタスクにわたる評価を報告した。"
+        }
+      ],
+      "id": "clm-gemini-robotics-2-5-01",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Google DeepMindはGemini Robotics 2.5の200種類超のタスクにわたる評価を報告した。",
+      "status": "verified",
+      "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "特定PoCの提供元報告。全生産ラインでの量産実績ではない。",
+      "evidence": [
+        {
+          "locator": "Reliability",
+          "source": {
+            "id": "src-gemini-robotics-2-5",
+            "revision": 1
+          },
+          "support": "Mercedes-Benzの生産ラインでのPoCではApptronikのApollo 2を用いた自動車部品のピック・梱包で96%の成功率を報告した。"
+        }
+      ],
+      "id": "clm-gemini-robotics-2-5-02",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Mercedes-Benzの生産ラインでのPoCではApptronikのApollo 2を用いた自動車部品のピック・梱包で96%の成功率を報告した。",
+      "status": "verified",
+      "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張2",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "評価手法と限定的展開。安全認証や一般提供とは区別。",
+      "evidence": [
+        {
+          "locator": "Safety / rolling out",
+          "source": {
+            "id": "src-gemini-robotics-2-5",
+            "revision": 1
+          },
+          "support": "ロボット固有の敵対的入力に対する安全性の評価ベンチマークを導入したと説明し、ロボティクスパートナーへの展開を発表した。"
+        }
+      ],
+      "id": "clm-gemini-robotics-2-5-03",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "ロボット固有の敵対的入力に対する安全性の評価ベンチマークを導入したと説明し、ロボティクスパートナーへの展開を発表した。",
+      "status": "verified",
+      "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張3",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Gemini Robotics 2.5",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "タスク範囲、巧緻性、信頼性の改善を目的とするGoogle DeepMindのVLAモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gemini-robotics-2-5",
+            "revision": 1
+          },
+          "support": "タスク範囲、巧緻性、信頼性の改善を目的とするGoogle DeepMindのVLAモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-gemini-robotics-2-5",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Gemini Robotics 2.5",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Mercedes-Benz",
+      "categories": [
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "Gemini Robotics 2.5の生産ラインPoCで記載された企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gemini-robotics-2-5",
+            "revision": 1
+          },
+          "support": "Gemini Robotics 2.5の生産ラインPoCで記載された企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-mercedes-benz",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Mercedes-Benz",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Apptronik",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "Apollo 2ヒューマノイドの開発企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gemini-robotics-2-5",
+            "revision": 1
+          },
+          "support": "Apollo 2ヒューマノイドの開発企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-apptronik",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Apptronik",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Apollo 2",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "Gemini Robotics 2.5のPoCに使用されたApptronikのヒューマノイド。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gemini-robotics-2-5",
+            "revision": 1
+          },
+          "support": "Gemini Robotics 2.5のPoCに使用されたApptronikのヒューマノイド。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-apollo-2",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Apollo 2",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-gemini-robotics-2-5",
+            "revision": 1
+          },
+          "support": "Google DeepMindのモデル発表。"
+        }
+      ],
+      "id": "rel-gemini-robotics-2-5-developed-by-google-deepmind",
+      "object": {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-gemini-robotics-2-5",
+        "revision": 1
+      },
+      "title": "Gemini Robotics 2.5 — developed_by — Google DeepMind",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Reliability",
+          "source": {
+            "id": "src-gemini-robotics-2-5",
+            "revision": 1
+          },
+          "support": "生産ラインPoCで利用。"
+        }
+      ],
+      "id": "rel-gemini-robotics-2-5-related-to-apollo-2",
+      "object": {
+        "id": "ent-apollo-2",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-gemini-robotics-2-5",
+        "revision": 1
+      },
+      "title": "Gemini Robotics 2.5 — related_to — Apollo 2",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Reliability",
+          "source": {
+            "id": "src-gemini-robotics-2-5",
+            "revision": 1
+          },
+          "support": "ApptronikのApollo 2として記載。"
+        }
+      ],
+      "id": "rel-apollo-2-developed-by-apptronik",
+      "object": {
+        "id": "ent-apptronik",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-apollo-2",
+        "revision": 1
+      },
+      "title": "Apollo 2 — developed_by — Apptronik",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-gemini-robotics-2-5-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-gemini-robotics-2-5-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-gemini-robotics-2-5-03",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-gemini-robotics-2-5",
+          "revision": 1
+        },
+        {
+          "id": "ent-mercedes-benz",
+          "revision": 1
+        },
+        {
+          "id": "ent-apptronik",
+          "revision": 1
+        },
+        {
+          "id": "ent-apollo-2",
+          "revision": 1
+        },
+        {
+          "id": "ent-gemini-robotics-2",
+          "revision": 1
+        },
+        {
+          "id": "ent-google-deepmind",
+          "revision": 1
+        },
+        {
+          "id": "ent-carolina-parada",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-10:gemini-robotics-2-5",
+      "event_kind": "announcement",
+      "id": "evt-gemini-robotics-2-5",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-11-10",
+      "published_on": "2026-11-10",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Google DeepMindはGemini Robotics 2.5の200種類超のタスクにわたる評価を報告した。",
+      "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-groot-2-research",
+      "notes": "公式研究ページにNovember 2026と記載。日単位の発表日は確認できずnull。公開コードは同ページに12月予定と記載。",
+      "published_on": null,
+      "publisher": "NVIDIA Research",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "GR00T 2：世界と行動の同時予測",
+      "type": "source",
+      "url": "https://research.nvidia.com/labs/gear/gr00t-2/"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "研究発表の月のみ確認。重み・コードの公開日とは別。",
+      "evidence": [
+        {
+          "locator": "Introducing GR00T 2 / Model Architecture",
+          "source": {
+            "id": "src-groot-2-research",
+            "revision": 1
+          },
+          "support": "NVIDIAは2026年11月のGR00T 2研究で、将来の映像とロボットの行動系列を同時に予測するWAM方式を示した。"
+        }
+      ],
+      "id": "clm-groot-2-research-01",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAは2026年11月のGR00T 2研究で、将来の映像とロボットの行動系列を同時に予測するWAM方式を示した。",
+      "status": "verified",
+      "title": "GR00T 2：世界と行動の同時予測：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "異なる観測資源の時間。データ品質・重複・収集費用はこの数値から分からない。",
+      "evidence": [
+        {
+          "locator": "Pretraining Data: Humans, Handheld Grippers, and Robots",
+          "source": {
+            "id": "src-groot-2-research",
+            "revision": 1
+          },
+          "support": "事前学習には402,730時間の人間の一人称映像、10,184時間の手持ちUMI実演、23,500時間のロボット遠隔操作を用いたと報告した。"
+        }
+      ],
+      "id": "clm-groot-2-research-02",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "事前学習には402,730時間の人間の一人称映像、10,184時間の手持ちUMI実演、23,500時間のロボット遠隔操作を用いたと報告した。",
+      "status": "verified",
+      "title": "GR00T 2：世界と行動の同時予測：主張2",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "対象ロボットが未経験だが他機体や人間の映像には存在する50タスク。5実演は平均3分未満/タスク、LoRA追加学習30分・RTX 5090 1台との提供元報告。",
+      "evidence": [
+        {
+          "locator": "Zero-Shot Generalization, Few-Shot Mastery",
+          "source": {
+            "id": "src-groot-2-research",
+            "revision": 1
+          },
+          "support": "対象ロボットが未経験の50タスクの評価で、ゼロショットの成功率40%に対し5実演/タスクで95%と報告した。"
+        }
+      ],
+      "id": "clm-groot-2-research-03",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "対象ロボットが未経験の50タスクの評価で、ゼロショットの成功率40%に対し5実演/タスクで95%と報告した。",
+      "status": "verified",
+      "title": "GR00T 2：世界と行動の同時予測：主張3",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "指定モデル・機体・最適化済み推論の測定値。全制御周期や全用途の遅延ではない。",
+      "evidence": [
+        {
+          "locator": "Fast Enough to Run on the Robot",
+          "source": {
+            "id": "src-groot-2-research",
+            "revision": 1
+          },
+          "support": "GR00T 2 TurboのUnitree G1搭載Jetson Thorでの予測時間を124 msと報告した。"
+        }
+      ],
+      "id": "clm-groot-2-research-04",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "GR00T 2 TurboのUnitree G1搭載Jetson Thorでの予測時間を124 msと報告した。",
+      "status": "verified",
+      "title": "GR00T 2：世界と行動の同時予測：主張4",
+      "type": "claim"
+    },
+    {
+      "aliases": [
+        "Isaac GR00T 2"
+      ],
+      "canonical_name": "GR00T 2",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "未来映像とロボット行動を同時に予測するNVIDIAの世界・行動モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-groot-2-research",
+            "revision": 1
+          },
+          "support": "未来映像とロボット行動を同時に予測するNVIDIAの世界・行動モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-groot-2",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "GR00T 2",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "GR00T 2 Turbo",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "オンボード実行を目的として推論コストを低減したGR00T 2の変種。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-groot-2-research",
+            "revision": 1
+          },
+          "support": "オンボード実行を目的として推論コストを低減したGR00T 2の変種。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-groot-2-turbo",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "GR00T 2 Turbo",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "WAM",
+        "世界・行動モデル"
+      ],
+      "canonical_name": "World-Action Model",
+      "categories": [
+        "world-models"
+      ],
+      "classification": "public",
+      "definition": "行動系列とそれに対応する世界の状態変化を統合して予測するモデル群。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-groot-2-research",
+            "revision": 1
+          },
+          "support": "行動系列とそれに対応する世界の状態変化を統合して予測するモデル群。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-world-action-model",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "World-Action Model",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Human-1M",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "GR00T 2の事前学習に使用された人間の一人称視点行動映像のデータセット。",
+      "entity_type": "dataset",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-groot-2-research",
+            "revision": 1
+          },
+          "support": "GR00T 2の事前学習に使用された人間の一人称視点行動映像のデータセット。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-human-1m",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Human-1M",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-groot-2-research",
+            "revision": 1
+          },
+          "support": "NVIDIA Researchの研究発表。"
+        }
+      ],
+      "id": "rel-groot-2-developed-by-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-groot-2",
+        "revision": 1
+      },
+      "title": "GR00T 2 — developed_by — NVIDIA",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Pretraining Data",
+          "source": {
+            "id": "src-groot-2-research",
+            "revision": 1
+          },
+          "support": "人間の映像データを事前学習に使用。"
+        }
+      ],
+      "id": "rel-groot-2-uses-human-1m",
+      "object": {
+        "id": "ent-human-1m",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-groot-2",
+        "revision": 1
+      },
+      "title": "GR00T 2 — uses — Human-1M",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Introducing GR00T 2",
+          "source": {
+            "id": "src-groot-2-research",
+            "revision": 1
+          },
+          "support": "世界・行動の同時予測モデルとして紹介。"
+        }
+      ],
+      "id": "rel-groot-2-related-to-world-action-model",
+      "object": {
+        "id": "ent-world-action-model",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-groot-2",
+        "revision": 1
+      },
+      "title": "GR00T 2 — related_to — World-Action Model",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "GR00T 2 Turbo",
+          "source": {
+            "id": "src-groot-2-research",
+            "revision": 1
+          },
+          "support": "GR00T 2の高速版として説明。"
+        }
+      ],
+      "id": "rel-groot-2-turbo-based-on-groot-2",
+      "object": {
+        "id": "ent-groot-2",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "based_on",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-groot-2-turbo",
+        "revision": 1
+      },
+      "title": "GR00T 2 Turbo — based_on — GR00T 2",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-groot-2-research-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-research-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-research-03",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-research-04",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-groot-2",
+          "revision": 1
+        },
+        {
+          "id": "ent-groot-2-turbo",
+          "revision": 1
+        },
+        {
+          "id": "ent-world-action-model",
+          "revision": 1
+        },
+        {
+          "id": "ent-human-1m",
+          "revision": 1
+        },
+        {
+          "id": "ent-nvidia",
+          "revision": 1
+        },
+        {
+          "id": "ent-groot-n1-7",
+          "revision": 1
+        },
+        {
+          "id": "ent-umi",
+          "revision": 1
+        },
+        {
+          "id": "ent-jetson-thor",
+          "revision": 1
+        },
+        {
+          "id": "ent-world-model",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11:groot-2-research",
+      "event_kind": "research",
+      "id": "evt-groot-2-research",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": null,
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "NVIDIAは2026年11月のGR00T 2研究で、将来の映像とロボットの行動系列を同時に予測するWAM方式を示した。",
+      "title": "GR00T 2：世界と行動の同時予測",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-genie-4-project-genie",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-11-18",
+      "publisher": "Google",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Genie 4 is now available",
+      "type": "source",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "対象者限定・順次提供。10月研究発表と区別。",
+      "evidence": [
+        {
+          "locator": "冒頭のrollout",
+          "source": {
+            "id": "src-genie-4-project-genie",
+            "revision": 1
+          },
+          "support": "Googleは対象となるGoogle AI Ultra利用者へGenie 4をProject Genieで順次提供すると発表した。"
+        }
+      ],
+      "id": "clm-genie-4-project-genie-01",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Googleは対象となるGoogle AI Ultra利用者へGenie 4をProject Genieで順次提供すると発表した。",
+      "status": "verified",
+      "title": "Genie 4：Project Genieで対象者への提供開始：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "生成環境。産業ロボットの物理シミュレーションの忠実性を検証したものではない。",
+      "evidence": [
+        {
+          "locator": "Experience Genie 4 in Project Genie",
+          "source": {
+            "id": "src-genie-4-project-genie",
+            "revision": 1
+          },
+          "support": "自然言語による世界の変更と音声生成を提供すると説明した。"
+        }
+      ],
+      "id": "clm-genie-4-project-genie-02",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "自然言語による世界の変更と音声生成を提供すると説明した。",
+      "status": "verified",
+      "title": "Genie 4：Project Genieで対象者への提供開始：主張2",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-genie-4-project-genie-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-genie-4-project-genie-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-genie-4",
+          "revision": 1
+        },
+        {
+          "id": "ent-project-genie",
+          "revision": 1
+        },
+        {
+          "id": "ent-google-deepmind",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-18:genie-4-project-genie",
+      "event_kind": "release",
+      "id": "evt-genie-4-project-genie",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-11-18",
+      "published_on": "2026-11-18",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Googleは対象となるGoogle AI Ultra利用者へGenie 4をProject Genieで順次提供すると発表した。",
+      "title": "Genie 4：Project Genieで対象者への提供開始",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-genie-4-api",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-11-19",
+      "publisher": "Google",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Genie 4 now available through the Gemini API",
+      "type": "source",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/?trk=article-ssr-frontend-pulse_little-text-block"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭の提供状況",
+          "source": {
+            "id": "src-genie-4-api",
+            "revision": 1
+          },
+          "support": "GoogleはGenie 4をGemini APIのInteractions APIとGoogle AI Studioを通じて提供すると発表した。"
+        }
+      ],
+      "id": "clm-genie-4-api-01",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "GoogleはGenie 4をGemini APIのInteractions APIとGoogle AI Studioを通じて提供すると発表した。",
+      "status": "verified",
+      "title": "Genie 4：Gemini APIとAI Studioでの提供：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表時の生成仕様。長時間の物理状態保持・実環境との精密な一致を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭の生成機能",
+          "source": {
+            "id": "src-genie-4-api",
+            "revision": 1
+          },
+          "support": "入力となる指示・参照画像に基づき、720p、24fpsの世界と同期した音声を生成すると説明した。"
+        }
+      ],
+      "id": "clm-genie-4-api-02",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "入力となる指示・参照画像に基づき、720p、24fpsの世界と同期した音声を生成すると説明した。",
+      "status": "verified",
+      "title": "Genie 4：Gemini APIとAI Studioでの提供：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Gemini API",
+      "categories": [
+        "agent-ai"
+      ],
+      "classification": "public",
+      "definition": "GoogleのGeminiモデル等を開発者が利用するAPI。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-genie-4-api",
+            "revision": 1
+          },
+          "support": "GoogleのGeminiモデル等を開発者が利用するAPI。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-gemini-api",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Gemini API",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-genie-4-api",
+            "revision": 1
+          },
+          "support": "Interactions APIを通じた提供を発表。"
+        }
+      ],
+      "id": "rel-genie-4-related-to-gemini-api",
+      "object": {
+        "id": "ent-gemini-api",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-genie-4",
+        "revision": 1
+      },
+      "title": "Genie 4 — related_to — Gemini API",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-genie-4-api-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-genie-4-api-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-gemini-api",
+          "revision": 1
+        },
+        {
+          "id": "ent-genie-4",
+          "revision": 1
+        },
+        {
+          "id": "ent-google-deepmind",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-19:genie-4-api",
+      "event_kind": "release",
+      "id": "evt-genie-4-api",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-11-19",
+      "published_on": "2026-11-19",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "GoogleはGenie 4をGemini APIのInteractions APIとGoogle AI Studioを通じて提供すると発表した。",
+      "title": "Genie 4：Gemini APIとAI Studioでの提供",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-airoa-0-paper",
+      "notes": "arXiv登録日時UTC。公式サイト発表日は2026-11-06。",
+      "published_on": "2026-11-02",
+      "publisher": "AIRoA研究チーム",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data",
+      "type": "source",
+      "url": "https://arxiv.org/abs/2611.03815"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "arXivのUTC日付を採用。日本時間では11月3日。モデル公開日は別イベント。",
+      "evidence": [
+        {
+          "locator": "arXiv Date / Abstract",
+          "source": {
+            "id": "src-airoa-0-paper",
+            "revision": 1
+          },
+          "support": "AIRoA-0の研究論文はarXiv上で11月2日付（UTC）で登録され、11月6日の公式モデル公開発表に先行する。"
+        }
+      ],
+      "id": "clm-airoa-0-paper-01",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "AIRoA-0の研究論文はarXiv上で11月2日付（UTC）で登録され、11月6日の公式モデル公開発表に先行する。",
+      "status": "verified",
+      "title": "AIRoA-0技術論文：手持ち実演からの長期双腕操作：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者による研究結果。利用可能な機体とグリッパーの条件がある。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-airoa-0-paper",
+            "revision": 1
+          },
+          "support": "事前学習・事後学習の双方で手持ち実演を使用し、ロボットはテスト時にのみ登場する。手首カメラの観測から連続的な動作を生成する。"
+        }
+      ],
+      "id": "clm-airoa-0-paper-02",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "事前学習・事後学習の双方で手持ち実演を使用し、ロボットはテスト時にのみ登場する。手首カメラの観測から連続的な動作を生成する。",
+      "status": "verified",
+      "title": "AIRoA-0技術論文：手持ち実演からの長期双腕操作：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [
+        "Kris Wu"
+      ],
+      "canonical_name": "Yueh-Hua Wu",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "AIRoA-0技術報告の著者。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "Authors",
+          "source": {
+            "id": "src-airoa-0-paper",
+            "revision": 1
+          },
+          "support": "AIRoA-0技術報告の著者。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-yueh-hua-wu",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Yueh-Hua Wu",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Kei Ota",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "AIRoA-0技術報告の著者。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "Authors",
+          "source": {
+            "id": "src-airoa-0-paper",
+            "revision": 1
+          },
+          "support": "AIRoA-0技術報告の著者。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-kei-ota",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Kei Ota",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-airoa-0-paper-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-airoa-0-paper-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-airoa-0",
+          "revision": 1
+        },
+        {
+          "id": "ent-airoa",
+          "revision": 1
+        },
+        {
+          "id": "ent-yubi",
+          "revision": 1
+        },
+        {
+          "id": "ent-yueh-hua-wu",
+          "revision": 1
+        },
+        {
+          "id": "ent-kei-ota",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-02:airoa-0-paper",
+      "event_kind": "research",
+      "id": "evt-airoa-0-paper",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-11-02",
+      "published_on": "2026-11-02",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "AIRoA-0の研究論文はarXiv上で11月2日付（UTC）で登録され、11月6日の公式モデル公開発表に先行する。",
+      "title": "AIRoA-0技術論文：手持ち実演からの長期双腕操作",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-panasonic-t-rex",
+          "revision": 1
+        },
+        {
+          "id": "evt-airoa-0",
+          "revision": 1
+        },
+        {
+          "id": "evt-gemini-robotics-2-5",
+          "revision": 1
+        },
+        {
+          "id": "evt-groot-2-research",
+          "revision": 1
+        },
+        {
+          "id": "evt-genie-4-project-genie",
+          "revision": 1
+        },
+        {
+          "id": "evt-genie-4-api",
+          "revision": 1
+        },
+        {
+          "id": "evt-airoa-0-paper",
+          "revision": 1
+        }
+      ],
+      "id": "ins-202611-development",
+      "interpretation": "AIRoA-0の手持ち実演、GR00T 2の世界と行動の同時予測、T-Rexの触覚補正は異なる失敗要因を対象とする。数値を横断順位にしない。",
+      "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "経験の転移・触覚・閉ループ行動",
+      "type": "insight"
+    },
+    {
+      "classification": "public",
+      "counterevidence_refs": [],
+      "id": "hyp-202611-business-research",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "refutation_condition": "来歴が失敗要因の識別に寄与せず、記録・維持の負担が便益を超える場合。",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "データの取得方法と実機の適応条件を追跡する経験来歴管理が、技能移植の評価・再利用に役立つ可能性がある。",
+      "status": "proposed",
+      "support_refs": [
+        {
+          "id": "ins-202611-development",
+          "revision": 1
+        },
+        {
+          "id": "evt-panasonic-t-rex",
+          "revision": 1
+        },
+        {
+          "id": "evt-airoa-0",
+          "revision": 1
+        },
+        {
+          "id": "evt-gemini-robotics-2-5",
+          "revision": 1
+        },
+        {
+          "id": "evt-groot-2-research",
+          "revision": 1
+        },
+        {
+          "id": "evt-genie-4-project-genie",
+          "revision": 1
+        },
+        {
+          "id": "evt-genie-4-api",
+          "revision": 1
+        },
+        {
+          "id": "evt-airoa-0-paper",
+          "revision": 1
+        }
+      ],
+      "test_plan": "機体・グリッパー・観測条件・学習資源の来歴を記録し、変更後の性能低下の原因特定工数を比較。",
+      "title": "データの取得方法と実機の適応条件を追跡する経験来歴管理が、技能移植の評価・再利用に役立つ可能性がある。",
+      "type": "hypothesis"
+    },
+    {
+      "caption": "GR00T 2の学習資源と予測方式の概念図。データの比率を示さない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "n0",
+          "label": "関連",
+          "relation": "association",
+          "to": "n2"
+        },
+        {
+          "from": "n1",
+          "label": "関連",
+          "relation": "association",
+          "to": "n2"
+        },
+        {
+          "from": "n2",
+          "label": "関連",
+          "relation": "association",
+          "to": "n3"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-202611-architecture",
+      "message": "経験の転移・触覚・閉ループ行動",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "n0",
+          "label": "人間映像・手持ち実演",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "n1",
+          "label": "ロボット遠隔操作",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "n2",
+          "label": "世界・行動の同時予測",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 1,
+          "id": "n3",
+          "label": "実機の動作・評価",
+          "role": "insight",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "refs": [
+        {
+          "id": "clm-groot-2-research-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-research-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-research-03",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-research-04",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "経験の転移・触覚・閉ループ行動",
+      "type": "figure"
+    },
+    {
+      "caption": "AIRoA自身の未学習環境10作業における評価。一般的な性能順位ではない。",
+      "classification": "public",
+      "data": [
+        {
+          "label": "AIRoA-0",
+          "value": 78
+        },
+        {
+          "label": "比較4モデルの最高値",
+          "value": 27
+        }
+      ],
+      "evaluation_conditions": "AIRoAの10作業、学習データとは異なる環境、同じ事後学習データ。評価条件に依存。",
+      "evidence_type": "measured",
+      "figure_kind": "quantitative",
+      "id": "fig-202611-airoa-evaluation",
+      "message": "同じ事後学習データを利用した4モデルの最高値との比較。",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "refs": [
+        {
+          "id": "clm-airoa-0-02",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "AIRoA-0の評価：同一10作業の比較",
+      "type": "figure",
+      "unit": "%"
+    },
+    {
+      "caption": "他の機体・人間のデータに存在するタスク。全く未知の作業の汎化とは異なる。",
+      "classification": "public",
+      "data": [
+        {
+          "label": "ゼロショット",
+          "value": 40
+        },
+        {
+          "label": "5実演/タスク",
+          "value": 95
+        }
+      ],
+      "evaluation_conditions": "NVIDIA Researchの50タスク評価、対象機体にとって未経験、追加学習条件はClaim参照。",
+      "evidence_type": "measured",
+      "figure_kind": "quantitative",
+      "id": "fig-202611-groot2-adaptation",
+      "message": "同じ研究のゼロショットと5実演/タスクの比較。",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "refs": [
+        {
+          "id": "clm-groot-2-research-03",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "GR00T 2：対象機体が未経験の50タスク",
+      "type": "figure",
+      "unit": "%"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202611-architecture",
+          "revision": 1
+        },
+        {
+          "id": "fig-202611-airoa-evaluation",
+          "revision": 1
+        },
+        {
+          "id": "fig-202611-groot2-adaptation",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202611-backfill-standard",
+      "manifest_id": "run-49441757af7807436d37",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-30",
+        "start": "2026-11-01"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-11の選択的遡及調査。観測日2026-12-13。対象イベント7件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202611-development",
+                  "revision": 1
+                }
+              ],
+              "text": "AIRoA-0の手持ち実演、GR00T 2の世界と行動の同時予測、T-Rexの触覚補正は異なる失敗要因を対象とする。数値を横断順位にしない。"
+            }
+          ],
+          "heading": "結論"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-paper-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-paper-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-11-02｜AIRoA-0の研究論文はarXiv上で11月2日付（UTC）で登録され、11月6日の公式モデル公開発表に先行する。 事前学習・事後学習の双方で手持ち実演を使用し、ロボットはテスト時にのみ登場する。手首カメラの観測から連続的な動作を生成する。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-panasonic-t-rex-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-panasonic-t-rex-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-11-05｜パナソニックHD等はVLAによる動作生成に指先の触覚を統合したTactile-Reactive Dexterous Manipulation（T-Rex）を共同開発したと発表した。 接触状態の変化に応じてリアルタイムに動作を補正する方式を採用した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-03",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-11-06｜AIRoAは手持ちデバイスYUBIで取得した16,151時間の操作データを事前学習に用いたAIRoA-0を公開した。 学習データ収集環境とは異なる場所で実施した10種類の作業の平均成功率は78%で、同じデータで事後学習した4モデルの最高値は27%と報告された。 事前・事後学習済み重みと関連コードを公開し、保有する4種類のロボットで動作を検証したと発表した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-2-5-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gemini-robotics-2-5-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gemini-robotics-2-5-03",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-11-10｜Google DeepMindはGemini Robotics 2.5の200種類超のタスクにわたる評価を報告した。 Mercedes-Benzの生産ラインでのPoCではApptronikのApollo 2を用いた自動車部品のピック・梱包で96%の成功率を報告した。 ロボット固有の敵対的入力に対する安全性の評価ベンチマークを導入したと説明し、ロボティクスパートナーへの展開を発表した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-genie-4-project-genie-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-genie-4-project-genie-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-11-18｜Googleは対象となるGoogle AI Ultra利用者へGenie 4をProject Genieで順次提供すると発表した。 自然言語による世界の変更と音声生成を提供すると説明した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-genie-4-api-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-genie-4-api-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-11-19｜GoogleはGenie 4をGemini APIのInteractions APIとGoogle AI Studioを通じて提供すると発表した。 入力となる指示・参照画像に基づき、720p、24fpsの世界と同期した音声を生成すると説明した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-groot-2-research-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-04",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-11（日未確認）｜NVIDIAは2026年11月のGR00T 2研究で、将来の映像とロボットの行動系列を同時に予測するWAM方式を示した。 事前学習には402,730時間の人間の一人称映像、10,184時間の手持ちUMI実演、23,500時間のロボット遠隔操作を用いたと報告した。 対象ロボットが未経験の50タスクの評価で、ゼロショットの成功率40%に対し5実演/タスクで95%と報告した。 GR00T 2 TurboのUnitree G1搭載Jetson Thorでの予測時間を124 msと報告した。"
+            }
+          ],
+          "heading": "主要動向"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202611-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "データの取得方法と実機の適応条件を追跡する経験来歴管理が、技能移植の評価・再利用に役立つ可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202611-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "機体・グリッパー・観測条件・学習資源の来歴を記録し、変更後の性能低下の原因特定工数を比較。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "社内需要・予算・合意は未確認。NTT物理アダプタ、Agile Robots資金調達等は未収録。GR00T 2の発表日は月単位のみ。"
+            }
+          ],
+          "heading": "事業・研究仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11｜経験の転移・触覚・閉ループ行動",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202611-architecture",
+          "revision": 1
+        },
+        {
+          "id": "fig-202611-airoa-evaluation",
+          "revision": 1
+        },
+        {
+          "id": "fig-202611-groot2-adaptation",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202611-backfill-research",
+      "manifest_id": "run-49441757af7807436d37",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-30",
+        "start": "2026-11-01"
+      },
+      "profile": "research",
+      "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-11の選択的遡及調査。観測日2026-12-13。対象イベント7件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202611-development",
+                  "revision": 1
+                }
+              ],
+              "text": "AIRoA-0の手持ち実演、GR00T 2の世界と行動の同時予測、T-Rexの触覚補正は異なる失敗要因を対象とする。数値を横断順位にしない。"
+            }
+          ],
+          "heading": "対象と研究上の論点"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-paper-01",
+                  "revision": 1
+                }
+              ],
+              "text": "AIRoA-0の研究論文はarXiv上で11月2日付（UTC）で登録され、11月6日の公式モデル公開発表に先行する。 評価条件：arXivのUTC日付を採用。日本時間では11月3日。モデル公開日は別イベント。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-paper-02",
+                  "revision": 1
+                }
+              ],
+              "text": "事前学習・事後学習の双方で手持ち実演を使用し、ロボットはテスト時にのみ登場する。手首カメラの観測から連続的な動作を生成する。 評価条件：著者による研究結果。利用可能な機体とグリッパーの条件がある。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-panasonic-t-rex-01",
+                  "revision": 1
+                }
+              ],
+              "text": "パナソニックHD等はVLAによる動作生成に指先の触覚を統合したTactile-Reactive Dexterous Manipulation（T-Rex）を共同開発したと発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-panasonic-t-rex-02",
+                  "revision": 1
+                }
+              ],
+              "text": "接触状態の変化に応じてリアルタイムに動作を補正する方式を採用した。 評価条件：提供元の研究発表。実機の安全性、汎用的な応答時間の保証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-01",
+                  "revision": 1
+                }
+              ],
+              "text": "AIRoAは手持ちデバイスYUBIで取得した16,151時間の操作データを事前学習に用いたAIRoA-0を公開した。 評価条件：ロボット遠隔操作や強化学習、実機での動作修正によるデータ収集なし。データ時間はYUBIによる人の操作記録。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-02",
+                  "revision": 1
+                }
+              ],
+              "text": "学習データ収集環境とは異なる場所で実施した10種類の作業の平均成功率は78%で、同じデータで事後学習した4モデルの最高値は27%と報告された。 評価条件：AIRoA自身の10作業での評価。比較対象は同じ事後学習データを使用した4つのモデル。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-03",
+                  "revision": 1
+                }
+              ],
+              "text": "事前・事後学習済み重みと関連コードを公開し、保有する4種類のロボットで動作を検証したと発表した。 評価条件：実機4種の検証報告。すべての機体への移植性は未確認。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-2-5-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Google DeepMindはGemini Robotics 2.5の200種類超のタスクにわたる評価を報告した。 評価条件：提供元のタスク評価数。実案件数ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-2-5-02",
+                  "revision": 1
+                }
+              ],
+              "text": "Mercedes-Benzの生産ラインでのPoCではApptronikのApollo 2を用いた自動車部品のピック・梱包で96%の成功率を報告した。 評価条件：特定PoCの提供元報告。全生産ラインでの量産実績ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gemini-robotics-2-5-03",
+                  "revision": 1
+                }
+              ],
+              "text": "ロボット固有の敵対的入力に対する安全性の評価ベンチマークを導入したと説明し、ロボティクスパートナーへの展開を発表した。 評価条件：評価手法と限定的展開。安全認証や一般提供とは区別。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-genie-4-project-genie-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Googleは対象となるGoogle AI Ultra利用者へGenie 4をProject Genieで順次提供すると発表した。 評価条件：対象者限定・順次提供。10月研究発表と区別。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-genie-4-project-genie-02",
+                  "revision": 1
+                }
+              ],
+              "text": "自然言語による世界の変更と音声生成を提供すると説明した。 評価条件：生成環境。産業ロボットの物理シミュレーションの忠実性を検証したものではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-genie-4-api-01",
+                  "revision": 1
+                }
+              ],
+              "text": "GoogleはGenie 4をGemini APIのInteractions APIとGoogle AI Studioを通じて提供すると発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-genie-4-api-02",
+                  "revision": 1
+                }
+              ],
+              "text": "入力となる指示・参照画像に基づき、720p、24fpsの世界と同期した音声を生成すると説明した。 評価条件：発表時の生成仕様。長時間の物理状態保持・実環境との精密な一致を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-groot-2-research-01",
+                  "revision": 1
+                }
+              ],
+              "text": "NVIDIAは2026年11月のGR00T 2研究で、将来の映像とロボットの行動系列を同時に予測するWAM方式を示した。 評価条件：研究発表の月のみ確認。重み・コードの公開日とは別。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-groot-2-research-02",
+                  "revision": 1
+                }
+              ],
+              "text": "事前学習には402,730時間の人間の一人称映像、10,184時間の手持ちUMI実演、23,500時間のロボット遠隔操作を用いたと報告した。 評価条件：異なる観測資源の時間。データ品質・重複・収集費用はこの数値から分からない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                }
+              ],
+              "text": "対象ロボットが未経験の50タスクの評価で、ゼロショットの成功率40%に対し5実演/タスクで95%と報告した。 評価条件：対象ロボットが未経験だが他機体や人間の映像には存在する50タスク。5実演は平均3分未満/タスク、LoRA追加学習30分・RTX 5090 1台との提供元報告。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-groot-2-research-04",
+                  "revision": 1
+                }
+              ],
+              "text": "GR00T 2 TurboのUnitree G1搭載Jetson Thorでの予測時間を124 msと報告した。 評価条件：指定モデル・機体・最適化済み推論の測定値。全制御周期や全用途の遅延ではない。"
+            }
+          ],
+          "heading": "根拠・評価条件"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202611-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "データの取得方法と実機の適応条件を追跡する経験来歴管理が、技能移植の評価・再利用に役立つ可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202611-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "機体・グリッパー・観測条件・学習資源の来歴を記録し、変更後の性能低下の原因特定工数を比較。 反証条件：来歴が失敗要因の識別に寄与せず、記録・維持の負担が便益を超える場合。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "NTT物理アダプタ、Agile Robots資金調達等は未収録。GR00T 2の発表日は月単位のみ。"
+            }
+          ],
+          "heading": "検証すべき仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11｜経験の転移・触覚・閉ループ行動（研究版）",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-49441757af7807436d37",
+  "schema_version": "1.0"
+}

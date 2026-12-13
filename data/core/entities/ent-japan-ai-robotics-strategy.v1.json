@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "AIロボティクス戦略",
+  "categories": [
+    "market-and-policy"
+  ],
+  "classification": "public",
+  "definition": "日本政府がAIロボティクスの社会実装に向けて決定した政策方針。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-meti-ai-robotics-strategy",
+        "revision": 1
+      },
+      "support": "日本政府がAIロボティクスの社会実装に向けて決定した政策方針。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-japan-ai-robotics-strategy",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "AIロボティクス戦略",
+  "type": "entity"
+}

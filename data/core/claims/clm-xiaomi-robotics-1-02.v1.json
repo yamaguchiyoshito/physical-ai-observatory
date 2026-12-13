@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "Data / Post-training",
+      "source": {
+        "id": "src-xiaomi-robotics-1",
+        "revision": 1
+      },
+      "support": "事後学習では実家庭で取得した7,200時間超の自社実機データを含む複数機体のデータを利用した。"
+    }
+  ],
+  "id": "clm-xiaomi-robotics-1-02",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "事後学習では実家庭で取得した7,200時間超の自社実機データを含む複数機体のデータを利用した。",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張2",
+  "type": "claim"
+}

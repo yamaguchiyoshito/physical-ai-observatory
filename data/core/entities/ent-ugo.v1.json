@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "ｕｇｏ株式会社"
+  ],
+  "canonical_name": "ugo",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "フィジカルAIの社会実装を支援するロボット企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-ugo-physical-ai-fabric",
+        "revision": 1
+      },
+      "support": "フィジカルAIの社会実装を支援するロボット企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-ugo",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "ugo",
+  "type": "entity"
+}

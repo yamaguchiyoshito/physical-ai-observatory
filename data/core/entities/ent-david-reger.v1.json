@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "David Reger",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "同発表時のNEURA Robotics創業者兼CEO。",
+  "entity_type": "person",
+  "evidence": [
+    {
+      "locator": "CEOコメント",
+      "source": {
+        "id": "src-neura-tum-robogym",
+        "revision": 1
+      },
+      "support": "同発表時のNEURA Robotics創業者兼CEO。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-david-reger",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "David Reger",
+  "type": "entity"
+}

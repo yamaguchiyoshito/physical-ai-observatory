@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "シミュレーション結果。実機移植や商用利用の実績とは区別。",
+  "evidence": [
+    {
+      "locator": "ニュースリリース冒頭",
+      "source": {
+        "id": "src-ricoh-latent-action-model",
+        "revision": 1
+      },
+      "support": "有効性の確認はシミュレーション環境で行われ、実環境での評価は今後進めるとしている。"
+    }
+  ],
+  "id": "clm-ricoh-latent-action-model-02",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "有効性の確認はシミュレーション環境で行われ、実環境での評価は今後進めるとしている。",
+  "status": "verified",
+  "title": "リコー：潜在行動表現による機体非依存学習：主張2",
+  "type": "claim"
+}

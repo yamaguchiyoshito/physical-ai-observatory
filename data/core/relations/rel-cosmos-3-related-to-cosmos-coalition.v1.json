@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-cosmos-3-launch",
+        "revision": 1
+      },
+      "support": "Cosmos 3発表と同時に世界基盤モデル発展の連合を立ち上げ。"
+    }
+  ],
+  "id": "rel-cosmos-3-related-to-cosmos-coalition",
+  "object": {
+    "id": "ent-cosmos-coalition",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "relation_type": "related_to",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-cosmos-3",
+    "revision": 1
+  },
+  "title": "Cosmos 3 — related_to — NVIDIA Cosmos Coalition",
+  "type": "relation"
+}

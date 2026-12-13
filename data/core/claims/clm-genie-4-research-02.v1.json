@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "10月の限定提供。11月の対象利用者への提供開始とは別。",
+  "evidence": [
+    {
+      "locator": "提供状況の段落",
+      "source": {
+        "id": "src-genie-4-research",
+        "revision": 1
+      },
+      "support": "発表時には限定した信頼できるテスターへの提供を開始し、Ultra利用者やAPI早期アクセスへの展開は今後と説明した。"
+    }
+  ],
+  "id": "clm-genie-4-research-02",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "発表時には限定した信頼できるテスターへの提供を開始し、Ultra利用者やAPI早期アクセスへの展開は今後と説明した。",
+  "status": "verified",
+  "title": "Genie 4：リアルタイムに編集可能な世界生成：主張2",
+  "type": "claim"
+}

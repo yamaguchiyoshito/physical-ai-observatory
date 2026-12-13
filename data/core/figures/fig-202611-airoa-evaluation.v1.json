@@ -1,0 +1,32 @@
+{
+  "caption": "AIRoA自身の未学習環境10作業における評価。一般的な性能順位ではない。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "AIRoA-0",
+      "value": 78
+    },
+    {
+      "label": "比較4モデルの最高値",
+      "value": 27
+    }
+  ],
+  "evaluation_conditions": "AIRoAの10作業、学習データとは異なる環境、同じ事後学習データ。評価条件に依存。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-202611-airoa-evaluation",
+  "message": "同じ事後学習データを利用した4モデルの最高値との比較。",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "refs": [
+    {
+      "id": "clm-airoa-0-02",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "AIRoA-0の評価：同一10作業の比較",
+  "type": "figure",
+  "unit": "%"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "対象者限定・順次提供。10月研究発表と区別。",
+  "evidence": [
+    {
+      "locator": "冒頭のrollout",
+      "source": {
+        "id": "src-genie-4-project-genie",
+        "revision": 1
+      },
+      "support": "Googleは対象となるGoogle AI Ultra利用者へGenie 4をProject Genieで順次提供すると発表した。"
+    }
+  ],
+  "id": "clm-genie-4-project-genie-01",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Googleは対象となるGoogle AI Ultra利用者へGenie 4をProject Genieで順次提供すると発表した。",
+  "status": "verified",
+  "title": "Genie 4：Project Genieで対象者への提供開始：主張1",
+  "type": "claim"
+}

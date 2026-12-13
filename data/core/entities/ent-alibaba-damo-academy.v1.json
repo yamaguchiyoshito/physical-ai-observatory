@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Alibaba DAMO Academy",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "RynnBrainを公開する研究組織。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-rynnbrain-10",
+        "revision": 1
+      },
+      "support": "RynnBrainを公開する研究組織。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-alibaba-damo-academy",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Alibaba DAMO Academy",
+  "type": "entity"
+}

@@ -1,0 +1,33 @@
+{
+  "aliases": [
+    "Panasonic HD",
+    "パナソニックHD"
+  ],
+  "canonical_name": "パナソニック ホールディングス",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "T-Rexの共同研究を発表した企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-panasonic-t-rex",
+        "revision": 1
+      },
+      "support": "T-Rexの共同研究を発表した企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-panasonic-hd",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "パナソニック ホールディングス",
+  "type": "entity"
+}

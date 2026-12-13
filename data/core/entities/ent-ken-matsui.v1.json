@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "松井健",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "発表時点でugoの代表取締役CEOとして記載された人物。",
+  "entity_type": "person",
+  "evidence": [
+    {
+      "locator": "発表冒頭",
+      "source": {
+        "id": "src-ugo-physical-ai-fabric",
+        "revision": 1
+      },
+      "support": "発表時点でugoの代表取締役CEOとして記載された人物。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-ken-matsui",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "松井健",
+  "type": "entity"
+}

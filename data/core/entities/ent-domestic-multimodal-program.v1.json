@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "AIロボット・フィジカルAIを見据えたマルチモーダル基盤モデル開発事業"
+  ],
+  "canonical_name": "国産マルチモーダル基盤モデル開発事業",
+  "categories": [
+    "market-and-policy"
+  ],
+  "classification": "public",
+  "definition": "AIロボット・フィジカルAI向けの国産マルチモーダル基盤モデル開発を支援する研究開発事業。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-nedo-multimodal-call",
+        "revision": 1
+      },
+      "support": "AIロボット・フィジカルAI向けの国産マルチモーダル基盤モデル開発を支援する研究開発事業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-domestic-multimodal-program",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "国産マルチモーダル基盤モデル開発事業",
+  "type": "entity"
+}

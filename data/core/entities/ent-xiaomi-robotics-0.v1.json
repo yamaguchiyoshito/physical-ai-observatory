@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Xiaomi-Robotics-0",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "public",
+  "definition": "複数機体の軌跡による事前学習と非同期実行を用いるVLAモデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-xiaomi-robotics-0",
+        "revision": 1
+      },
+      "support": "複数機体の軌跡による事前学習と非同期実行を用いるVLAモデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-xiaomi-robotics-0",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-0",
+  "type": "entity"
+}

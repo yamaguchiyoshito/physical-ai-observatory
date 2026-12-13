@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "Allen Institute for AI"
+  ],
+  "canonical_name": "Ai2",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "Allen Institute for AI。オープンなAIモデル・研究資産を公開する研究組織。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-molmoact-2",
+        "revision": 1
+      },
+      "support": "Allen Institute for AI。オープンなAIモデル・研究資産を公開する研究組織。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-ai2",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Ai2",
+  "type": "entity"
+}

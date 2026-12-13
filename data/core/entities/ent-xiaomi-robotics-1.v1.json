@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Xiaomi-Robotics-1",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "public",
+  "definition": "機体非依存のUMI操作データで大規模事前学習し、実機データで適応するロボット基盤モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-xiaomi-robotics-1",
+        "revision": 1
+      },
+      "support": "機体非依存のUMI操作データで大規模事前学習し、実機データで適応するロボット基盤モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-xiaomi-robotics-1",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-1",
+  "type": "entity"
+}

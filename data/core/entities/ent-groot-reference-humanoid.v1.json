@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Isaac GR00T Reference Humanoid Robot",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "機体・ハンド・オンボード計算基盤・ソフトを組み合わせた研究用参照設計。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-isaac-reference-humanoid",
+        "revision": 1
+      },
+      "support": "機体・ハンド・オンボード計算基盤・ソフトを組み合わせた研究用参照設計。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-groot-reference-humanoid",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Isaac GR00T Reference Humanoid Robot",
+  "type": "entity"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "AGIBOT",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "NVIDIAのGTC発表に記載されたロボティクス企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-nvidia-gtc-ecosystem",
+        "revision": 1
+      },
+      "support": "NVIDIAのGTC発表に記載されたロボティクス企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-agibot",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "AGIBOT",
+  "type": "entity"
+}

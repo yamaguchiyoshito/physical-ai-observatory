@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "発表時点の計画。実際の発売日は未確認。",
+  "evidence": [
+    {
+      "locator": "提供時期",
+      "source": {
+        "id": "src-isaac-reference-humanoid",
+        "revision": 1
+      },
+      "support": "Unitreeによる参照機体の発売は2026年後半の予定として示された。"
+    }
+  ],
+  "id": "clm-isaac-reference-humanoid-02",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Unitreeによる参照機体の発売は2026年後半の予定として示された。",
+  "status": "verified",
+  "title": "GR00T Reference Humanoid Robot：研究用参照機体：主張2",
+  "type": "claim"
+}

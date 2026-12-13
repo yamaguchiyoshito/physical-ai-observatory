@@ -1,0 +1,202 @@
+{
+  "accepted_at": "2026-12-13T12:31:32.220839+09:00",
+  "added": [
+    {
+      "id": "src-plamo-semground",
+      "revision": 1
+    },
+    {
+      "id": "clm-plamo-semground-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-plamo-semground-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-preferred-networks",
+      "revision": 1
+    },
+    {
+      "id": "ent-preferred-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-plamo-semground",
+      "revision": 1
+    },
+    {
+      "id": "ent-daisuke-okanohara",
+      "revision": 1
+    },
+    {
+      "id": "rel-plamo-semground-developed-by-preferred-networks",
+      "revision": 1
+    },
+    {
+      "id": "rel-plamo-semground-developed-by-preferred-robotics",
+      "revision": 1
+    },
+    {
+      "id": "rel-preferred-networks-partners-with-preferred-robotics",
+      "revision": 1
+    },
+    {
+      "id": "rel-daisuke-okanohara-employed-by-preferred-networks",
+      "revision": 1
+    },
+    {
+      "id": "evt-plamo-semground",
+      "revision": 1
+    },
+    {
+      "id": "src-ugo-physical-ai-fabric",
+      "revision": 1
+    },
+    {
+      "id": "clm-ugo-physical-ai-fabric-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-ugo-physical-ai-fabric-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo-physical-ai-fabric",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo-nova",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo-data-factory",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo-model-lab",
+      "revision": 1
+    },
+    {
+      "id": "ent-ken-matsui",
+      "revision": 1
+    },
+    {
+      "id": "rel-ugo-physical-ai-fabric-developed-by-ugo",
+      "revision": 1
+    },
+    {
+      "id": "rel-ugo-physical-ai-fabric-uses-ugo-nova",
+      "revision": 1
+    },
+    {
+      "id": "rel-ugo-physical-ai-fabric-uses-ugo-data-factory",
+      "revision": 1
+    },
+    {
+      "id": "rel-ugo-physical-ai-fabric-uses-ugo-model-lab",
+      "revision": 1
+    },
+    {
+      "id": "rel-ken-matsui-employed-by-ugo",
+      "revision": 1
+    },
+    {
+      "id": "evt-ugo-physical-ai-fabric",
+      "revision": 1
+    },
+    {
+      "id": "src-figure-helix-2-5",
+      "revision": 1
+    },
+    {
+      "id": "clm-figure-helix-2-5-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-figure-helix-2-5-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-helix-2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-figure-index",
+      "revision": 1
+    },
+    {
+      "id": "rel-helix-2-5-developed-by-figure-ai",
+      "revision": 1
+    },
+    {
+      "id": "rel-helix-2-5-uses-figure-index",
+      "revision": 1
+    },
+    {
+      "id": "evt-figure-helix-2-5",
+      "revision": 1
+    },
+    {
+      "id": "src-isaac-ros-5",
+      "revision": 1
+    },
+    {
+      "id": "clm-isaac-ros-5-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-isaac-ros-5-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-isaac-ros-5-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-ros",
+      "revision": 1
+    },
+    {
+      "id": "rel-isaac-ros-5-0-developed-by-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-isaac-ros-5-0-based-on-ros",
+      "revision": 1
+    },
+    {
+      "id": "evt-isaac-ros-5",
+      "revision": 1
+    },
+    {
+      "id": "ins-202609-development",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202609-business-research",
+      "revision": 1
+    },
+    {
+      "id": "fig-202609-architecture",
+      "revision": 1
+    },
+    {
+      "id": "prd-202609-backfill-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-202609-backfill-research",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "97480d5489c8b734042c25ecfc71732e3422803e62da9a5e4cecc799487cd030",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-35a3beb615dae6676f87",
+  "warnings": []
+}

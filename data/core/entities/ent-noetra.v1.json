@@ -1,0 +1,33 @@
+{
+  "aliases": [
+    "Noetra株式会社",
+    "ノエトラ"
+  ],
+  "canonical_name": "Noetra",
+  "categories": [
+    "market-and-policy"
+  ],
+  "classification": "public",
+  "definition": "国産マルチモーダル基盤モデル開発事業の採択事業者。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-nedo-multimodal-selection",
+        "revision": 1
+      },
+      "support": "国産マルチモーダル基盤モデル開発事業の採択事業者。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-noetra",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Noetra",
+  "type": "entity"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭のIndex説明",
+      "source": {
+        "id": "src-figure-helix-2-5",
+        "revision": 1
+      },
+      "support": "Helix 2.5の事前学習には人間の行動データセットIndexを利用したと説明されている。"
+    }
+  ],
+  "id": "clm-figure-helix-2-5-02",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Helix 2.5の事前学習には人間の行動データセットIndexを利用したと説明されている。",
+  "status": "verified",
+  "title": "Figure Helix 2.5：未学習の家庭環境での評価：主張2",
+  "type": "claim"
+}

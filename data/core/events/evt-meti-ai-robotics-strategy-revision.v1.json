@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-meti-ai-robotics-strategy-revision-01",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-japan-ai-robotics-strategy",
+      "revision": 1
+    },
+    {
+      "id": "ent-meti",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-05-27:meti-ai-robotics-strategy-revision",
+  "event_kind": "policy",
+  "id": "evt-meti-ai-robotics-strategy-revision",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-05-27",
+  "published_on": null,
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "政府のAIロボティクスの社会実装に向けた方向性は5月27日に関係府省連絡会議で改訂されたと経済産業省が記載している。",
+  "title": "AIロボティクス戦略の改訂",
+  "type": "event"
+}

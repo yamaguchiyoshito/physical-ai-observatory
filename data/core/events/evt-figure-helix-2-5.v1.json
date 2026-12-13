@@ -1,0 +1,40 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-figure-helix-2-5-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-figure-helix-2-5-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-helix-2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-figure-index",
+      "revision": 1
+    },
+    {
+      "id": "ent-figure-ai",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-09-17:figure-helix-2-5",
+  "event_kind": "research",
+  "id": "evt-figure-helix-2-5",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-09-17",
+  "published_on": "2026-09-17",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "FigureはHelix 2.5を発表し、学習時に経験していない30の家庭環境での汎化を研究課題として評価した。",
+  "title": "Figure Helix 2.5：未学習の家庭環境での評価",
+  "type": "event"
+}

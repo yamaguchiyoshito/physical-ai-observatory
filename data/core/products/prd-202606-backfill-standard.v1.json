@@ -1,0 +1,140 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202606-architecture",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202606-backfill-standard",
+  "manifest_id": "run-857fea4f8f3d5056723b",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-06-30",
+    "start": "2026-06-01"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026-06の選択的遡及調査。観測日2026-12-13。対象イベント4件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202606-development",
+              "revision": 1
+            }
+          ],
+          "text": "Cosmos 3と参照ヒューマノイドは仮想世界・身体・学習環境の再利用に関わる。国産基盤モデル採択は別の国内供給能力形成の動きである。"
+        }
+      ],
+      "heading": "結論"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-cosmos-3-launch-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-cosmos-3-launch-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-cosmos-3-launch-03",
+              "revision": 1
+            }
+          ],
+          "text": "2026-06-01｜NVIDIAは台湾時間6月1日にCosmos 3を発表し、物理世界の推論・シミュレーション・行動生成を対象とするモデルとして説明した。 Cosmos 3はテキスト、画像、動画、環境音、行動を扱うと発表された。 NVIDIAはAgile Robots、Black Forest Labs、Generalist、LTX、Runway、Skild AIなどとCosmos Coalitionを立ち上げたと発表した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-isaac-reference-humanoid-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-isaac-reference-humanoid-02",
+              "revision": 1
+            }
+          ],
+          "text": "2026-06-01｜NVIDIAはUnitree H2 Plus、Sharpaの5本指ハンド、Jetson Thor、Isaac GR00Tソフトウェアを組み合わせた研究用参照機体を発表した。 Unitreeによる参照機体の発売は2026年後半の予定として示された。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-rlwrld-gtc-taipei-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-rlwrld-gtc-taipei-02",
+              "revision": 1
+            }
+          ],
+          "text": "2026-06-01｜RLWRLDは6月1〜4日のGTC TaipeiでRLDX-1とNVIDIA環境上の開発・運用パイプラインを展示すると公表した。 同資料はRoboCasa Kitchenの評価値をRLDX-1が70.6、GR00T N1.6が66.2と報告している。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-nedo-multimodal-selection-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-nedo-multimodal-selection-02",
+              "revision": 1
+            }
+          ],
+          "text": "2026-06-30｜経済産業省はNEDOの公募でNoetra株式会社と産業技術総合研究所が採択されたと6月30日に発表した。 同事業の事業期間は2026年度から2030年度と記載されている。"
+        }
+      ],
+      "heading": "主要動向"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-202606-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "参照機体・学習環境・評価データを共通化すると、研究から検証への移行工数が減る可能性がある。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202606-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "参照設計利用あり／なしで、同等タスクを検証可能にするまでの期間、統合作業、実機費用を比較。"
+        },
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "社内需要・予算・合意は未確認。Strands Robots、ABB等の個別協業と安全スタックの詳細は未収録。"
+        }
+      ],
+      "heading": "事業・研究仮説"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-06｜再利用可能な参照設計と国内基盤",
+  "type": "product"
+}

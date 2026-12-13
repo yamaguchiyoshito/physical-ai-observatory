@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "4NE1 Gen 4",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "RoboGym開設時にNEURA Roboticsが発表したヒューマノイド機体。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-neura-tum-robogym",
+        "revision": 1
+      },
+      "support": "RoboGym開設時にNEURA Roboticsが発表したヒューマノイド機体。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-4ne1-gen-4",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "4NE1 Gen 4",
+  "type": "entity"
+}

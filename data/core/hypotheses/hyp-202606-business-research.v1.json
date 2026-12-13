@@ -1,0 +1,36 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202606-business-research",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "refutation_condition": "個別機体への調整負担が変わらず、既存プロセスと比べて総費用が減らない場合。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "参照機体・学習環境・評価データを共通化すると、研究から検証への移行工数が減る可能性がある。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "ins-202606-development",
+      "revision": 1
+    },
+    {
+      "id": "evt-cosmos-3-launch",
+      "revision": 1
+    },
+    {
+      "id": "evt-isaac-reference-humanoid",
+      "revision": 1
+    },
+    {
+      "id": "evt-rlwrld-gtc-taipei",
+      "revision": 1
+    },
+    {
+      "id": "evt-nedo-multimodal-selection",
+      "revision": 1
+    }
+  ],
+  "test_plan": "参照設計利用あり／なしで、同等タスクを検証可能にするまでの期間、統合作業、実機費用を比較。",
+  "title": "参照機体・学習環境・評価データを共通化すると、研究から検証への移行工数が減る可能性がある。",
+  "type": "hypothesis"
+}

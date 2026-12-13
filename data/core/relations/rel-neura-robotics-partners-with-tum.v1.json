@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-neura-tum-robogym",
+        "revision": 1
+      },
+      "support": "RoboGymを共同で開設。"
+    }
+  ],
+  "id": "rel-neura-robotics-partners-with-tum",
+  "object": {
+    "id": "ent-tum",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "relation_type": "partners_with",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-neura-robotics",
+    "revision": 1
+  },
+  "title": "NEURA Robotics — partners_with — Technical University of Munich",
+  "type": "relation"
+}

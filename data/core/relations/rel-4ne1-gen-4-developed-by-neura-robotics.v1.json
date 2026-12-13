@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-neura-tum-robogym",
+        "revision": 1
+      },
+      "support": "NEURAが発表。"
+    }
+  ],
+  "id": "rel-4ne1-gen-4-developed-by-neura-robotics",
+  "object": {
+    "id": "ent-neura-robotics",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-4ne1-gen-4",
+    "revision": 1
+  },
+  "title": "4NE1 Gen 4 — developed_by — NEURA Robotics",
+  "type": "relation"
+}

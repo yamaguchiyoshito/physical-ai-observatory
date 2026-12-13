@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "2027年末の目標。現時点の台数・実績ではない。",
+  "evidence": [
+    {
+      "locator": "見出し・拠点概要",
+      "source": {
+        "id": "src-atom-physical-ai-foundry",
+        "revision": 1
+      },
+      "support": "2027年末に常時200台のヒューマノイドを稼働し、累計30万時間の学習データ生産を目指すと発表した。"
+    }
+  ],
+  "id": "clm-atom-physical-ai-foundry-03",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "2027年末に常時200台のヒューマノイドを稼働し、累計30万時間の学習データ生産を目指すと発表した。",
+  "status": "verified",
+  "title": "アトム フィジカルAIファウンドリの開設：主張3",
+  "type": "claim"
+}

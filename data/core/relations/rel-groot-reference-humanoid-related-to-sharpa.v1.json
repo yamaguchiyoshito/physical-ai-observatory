@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "ニュース概要",
+      "source": {
+        "id": "src-isaac-reference-humanoid",
+        "revision": 1
+      },
+      "support": "Sharpaのハンドを組み込む。"
+    }
+  ],
+  "id": "rel-groot-reference-humanoid-related-to-sharpa",
+  "object": {
+    "id": "ent-sharpa",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "relation_type": "related_to",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-groot-reference-humanoid",
+    "revision": 1
+  },
+  "title": "Isaac GR00T Reference Humanoid Robot — related_to — Sharpa",
+  "type": "relation"
+}

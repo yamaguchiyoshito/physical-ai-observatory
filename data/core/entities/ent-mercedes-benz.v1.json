@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Mercedes-Benz",
+  "categories": [
+    "industrial-adoption"
+  ],
+  "classification": "public",
+  "definition": "Gemini Robotics 2.5の生産ラインPoCで記載された企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-gemini-robotics-2-5",
+        "revision": 1
+      },
+      "support": "Gemini Robotics 2.5の生産ラインPoCで記載された企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-mercedes-benz",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Mercedes-Benz",
+  "type": "entity"
+}

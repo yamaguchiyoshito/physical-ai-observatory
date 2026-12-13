@@ -1,0 +1,23 @@
+{
+  "claim_kind": "policy",
+  "classification": "public",
+  "conditions": "後日改訂された政策ページで決定日を確認。初版と5月改訂版の差分は未確認。",
+  "evidence": [
+    {
+      "locator": "ロボット政策の方向性",
+      "source": {
+        "id": "src-meti-ai-robotics-strategy",
+        "revision": 1
+      },
+      "support": "経済産業省のロボット政策ページによれば、3月26日に関係府省連絡会議でAIロボティクスの社会実装に向けた政府の方向性を決定した。"
+    }
+  ],
+  "id": "clm-meti-ai-robotics-strategy-01",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "経済産業省のロボット政策ページによれば、3月26日に関係府省連絡会議でAIロボティクスの社会実装に向けた政府の方向性を決定した。",
+  "status": "verified",
+  "title": "日本政府のAIロボティクス戦略の決定：主張1",
+  "type": "claim"
+}

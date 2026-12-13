@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "計画値。実際の納入・稼働規模や消費電力とは区別。",
+  "evidence": [
+    {
+      "locator": "ニュース概要",
+      "source": {
+        "id": "src-noetra-nvidia-infrastructure",
+        "revision": 1
+      },
+      "support": "計画ではVera CPU 13,750基超、Rubin GPU 27,500基超、容量140 MWを示している。"
+    }
+  ],
+  "id": "clm-noetra-nvidia-infrastructure-02",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "計画ではVera CPU 13,750基超、Rubin GPU 27,500基超、容量140 MWを示している。",
+  "status": "verified",
+  "title": "NoetraとNVIDIAの計算基盤構築計画：主張2",
+  "type": "claim"
+}

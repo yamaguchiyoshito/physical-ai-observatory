@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "研究・モデル発表。すべての機体に共通する導入可能性を実証したものではない。",
+  "evidence": [
+    {
+      "locator": "冒頭のモデル説明",
+      "source": {
+        "id": "src-gemini-robotics-2",
+        "revision": 1
+      },
+      "support": "Google DeepMindは全身制御、巧緻性、協調作業を対象とするGemini Robotics 2を発表した。"
+    }
+  ],
+  "id": "clm-gemini-robotics-2-01",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Google DeepMindは全身制御、巧緻性、協調作業を対象とするGemini Robotics 2を発表した。",
+  "status": "verified",
+  "title": "Gemini Robotics 2：全身知能への拡張：主張1",
+  "type": "claim"
+}

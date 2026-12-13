@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "Human-to-Robot Learning Framework",
+      "source": {
+        "id": "src-egoscale",
+        "revision": 1
+      },
+      "support": "人間の一人称視点映像を事前学習に使用。"
+    }
+  ],
+  "id": "rel-egoscale-uses-egocentric-human-video",
+  "object": {
+    "id": "ent-egocentric-human-video",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "relation_type": "uses",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-egoscale",
+    "revision": 1
+  },
+  "title": "EgoScale — uses — Egocentric human video",
+  "type": "relation"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "対象4タスクの局所工程での最大値。全工程の3倍高速化ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭の実験結果",
+      "source": {
+        "id": "src-pi-rlt",
+        "revision": 1
+      },
+      "support": "4種類の精密操作の評価で、最も精度が要求される工程の速度が最大3倍になったと研究チームが報告した。"
+    }
+  ],
+  "id": "clm-pi-rlt-02",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "4種類の精密操作の評価で、最も精度が要求される工程の速度が最大3倍になったと研究チームが報告した。",
+  "status": "verified",
+  "title": "RL Tokens：精密操作の高速な追加学習：主張2",
+  "type": "claim"
+}

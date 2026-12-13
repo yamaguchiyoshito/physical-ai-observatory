@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "PFR"
+  ],
+  "canonical_name": "Preferred Robotics",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "屋内移動ロボット向け基盤モデルの共同開発を発表した企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-plamo-semground",
+        "revision": 1
+      },
+      "support": "屋内移動ロボット向け基盤モデルの共同開発を発表した企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-preferred-robotics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Preferred Robotics",
+  "type": "entity"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "提供元の研究報告。一般的な3次元計測精度や実環境での安全性を保証しない。",
+  "evidence": [
+    {
+      "locator": "What’s New in 1.1",
+      "source": {
+        "id": "src-rynnbrain-10",
+        "revision": 1
+      },
+      "support": "1.1は3次元位置づけ、接触点予測、実機ロボット制御への転移を扱う構成を導入した。"
+    }
+  ],
+  "id": "clm-rynnbrain-11-02",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "1.1は3次元位置づけ、接触点予測、実機ロボット制御への転移を扱う構成を導入した。",
+  "status": "verified",
+  "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張2",
+  "type": "claim"
+}

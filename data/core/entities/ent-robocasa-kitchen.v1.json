@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "RoboCasa Kitchen",
+  "categories": [
+    "safety"
+  ],
+  "classification": "public",
+  "definition": "ロボット操作モデルのキッチンタスク評価に用いられるベンチマーク。",
+  "entity_type": "benchmark",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-rlwrld-gtc-taipei",
+        "revision": 1
+      },
+      "support": "ロボット操作モデルのキッチンタスク評価に用いられるベンチマーク。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-robocasa-kitchen",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "RoboCasa Kitchen",
+  "type": "entity"
+}

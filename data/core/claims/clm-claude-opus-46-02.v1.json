@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表時のベータ提供。全利用者への一般提供ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭の1M token context window in beta",
+      "source": {
+        "id": "src-claude-opus-46",
+        "revision": 1
+      },
+      "support": "Opus 4.6は100万トークンのコンテキストウィンドウをベータとして導入した。"
+    }
+  ],
+  "id": "clm-claude-opus-46-02",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Opus 4.6は100万トークンのコンテキストウィンドウをベータとして導入した。",
+  "status": "verified",
+  "title": "Claude Opus 4.6の発表：主張2",
+  "type": "claim"
+}

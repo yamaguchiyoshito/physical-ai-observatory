@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-rynnbrain-10",
+  "notes": "公式READMEは7月の1.1公開後に更新されている。2月9日の公開記録を根拠とし、ページの初回公開日は未確認。",
+  "published_on": null,
+  "publisher": "Alibaba DAMO Academy",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "RynnBrain official repository",
+  "type": "source",
+  "url": "https://github.com/alibaba-damo-academy/RynnBrain"
+}

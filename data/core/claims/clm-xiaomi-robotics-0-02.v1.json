@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "研究モデルの実行方式。任意の機体での遅延保証ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭のdeployment strategy",
+      "source": {
+        "id": "src-xiaomi-robotics-0",
+        "revision": 1
+      },
+      "support": "事後学習・実行時の非同期処理によって、推論遅延による動作の中断を抑える方式を採用した。"
+    }
+  ],
+  "id": "clm-xiaomi-robotics-0-02",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "事後学習・実行時の非同期処理によって、推論遅延による動作の中断を抑える方式を採用した。",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-0の発表：主張2",
+  "type": "claim"
+}

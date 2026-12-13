@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-xiaomi-robotics-0-posttrain",
+  "notes": "研究一覧は継続更新されるためページの初回公開日は未確認。4月27日の項目のみ参照。",
+  "published_on": null,
+  "publisher": "Xiaomi Robotics",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Xiaomi Robotics research index",
+  "type": "source",
+  "url": "https://robotics.xiaomi.com/"
+}

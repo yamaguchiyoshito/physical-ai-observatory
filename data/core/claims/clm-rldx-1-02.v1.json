@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "開発主体の技術説明。全ての接触作業への有効性は未確認。",
+  "evidence": [
+    {
+      "locator": "Summary / Introduction",
+      "source": {
+        "id": "src-rldx-1",
+        "revision": 1
+      },
+      "support": "RLDX-1の開発では作業記憶や力・接触情報の重要性を重視し、データ収集から実行までを一体として扱う。"
+    }
+  ],
+  "id": "clm-rldx-1-02",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RLDX-1の開発では作業記憶や力・接触情報の重要性を重視し、データ収集から実行までを一体として扱う。",
+  "status": "verified",
+  "title": "RLDX-1：巧緻性を中心とする身体知能：主張2",
+  "type": "claim"
+}

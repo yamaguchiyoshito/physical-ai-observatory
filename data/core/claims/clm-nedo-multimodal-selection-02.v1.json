@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "公表された事業期間。",
+  "evidence": [
+    {
+      "locator": "2. 採択について",
+      "source": {
+        "id": "src-nedo-multimodal-selection",
+        "revision": 1
+      },
+      "support": "同事業の事業期間は2026年度から2030年度と記載されている。"
+    }
+  ],
+  "id": "clm-nedo-multimodal-selection-02",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "同事業の事業期間は2026年度から2030年度と記載されている。",
+  "status": "verified",
+  "title": "国産マルチモーダル基盤モデル事業の採択：主張2",
+  "type": "claim"
+}

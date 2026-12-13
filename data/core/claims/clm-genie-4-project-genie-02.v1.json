@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "生成環境。産業ロボットの物理シミュレーションの忠実性を検証したものではない。",
+  "evidence": [
+    {
+      "locator": "Experience Genie 4 in Project Genie",
+      "source": {
+        "id": "src-genie-4-project-genie",
+        "revision": 1
+      },
+      "support": "自然言語による世界の変更と音声生成を提供すると説明した。"
+    }
+  ],
+  "id": "clm-genie-4-project-genie-02",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "自然言語による世界の変更と音声生成を提供すると説明した。",
+  "status": "verified",
+  "title": "Genie 4：Project Genieで対象者への提供開始：主張2",
+  "type": "claim"
+}

@@ -1,0 +1,56 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-pi-07-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-07-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-07-03",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-pi-0-7",
+      "revision": 1
+    },
+    {
+      "id": "ent-compositional-generalization",
+      "revision": 1
+    },
+    {
+      "id": "ent-visual-subgoal",
+      "revision": 1
+    },
+    {
+      "id": "ent-physical-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "ent-world-model",
+      "revision": 1
+    },
+    {
+      "id": "ent-vla",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-04-16:pi-07",
+  "event_kind": "research",
+  "id": "evt-pi-07",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-04-16",
+  "published_on": "2026-04-16",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "π0.7では異なる作業で学習した技能を組み合わせ、新しい指示や用途に適応する構成的汎化の初期的な事例が示された。",
+  "title": "π0.7：多様な技能の構成的汎化",
+  "type": "event"
+}

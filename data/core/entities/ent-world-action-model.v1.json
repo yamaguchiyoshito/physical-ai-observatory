@@ -1,0 +1,33 @@
+{
+  "aliases": [
+    "WAM",
+    "世界・行動モデル"
+  ],
+  "canonical_name": "World-Action Model",
+  "categories": [
+    "world-models"
+  ],
+  "classification": "public",
+  "definition": "行動系列とそれに対応する世界の状態変化を統合して予測するモデル群。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-groot-2-research",
+        "revision": 1
+      },
+      "support": "行動系列とそれに対応する世界の状態変化を統合して予測するモデル群。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-world-action-model",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "World-Action Model",
+  "type": "entity"
+}

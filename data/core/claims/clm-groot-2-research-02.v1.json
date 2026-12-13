@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "異なる観測資源の時間。データ品質・重複・収集費用はこの数値から分からない。",
+  "evidence": [
+    {
+      "locator": "Pretraining Data: Humans, Handheld Grippers, and Robots",
+      "source": {
+        "id": "src-groot-2-research",
+        "revision": 1
+      },
+      "support": "事前学習には402,730時間の人間の一人称映像、10,184時間の手持ちUMI実演、23,500時間のロボット遠隔操作を用いたと報告した。"
+    }
+  ],
+  "id": "clm-groot-2-research-02",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "事前学習には402,730時間の人間の一人称映像、10,184時間の手持ちUMI実演、23,500時間のロボット遠隔操作を用いたと報告した。",
+  "status": "verified",
+  "title": "GR00T 2：世界と行動の同時予測：主張2",
+  "type": "claim"
+}

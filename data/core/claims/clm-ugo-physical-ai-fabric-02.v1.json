@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表されたサービス構成。現場ごとの導入効果や実稼働数は未確認。",
+  "evidence": [
+    {
+      "locator": "ニュースリリース冒頭",
+      "source": {
+        "id": "src-ugo-physical-ai-fabric",
+        "revision": 1
+      },
+      "support": "サービス群は作業現場のデータ収集、学習、実機評価、改善の循環を対象とする。"
+    }
+  ],
+  "id": "clm-ugo-physical-ai-fabric-02",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "サービス群は作業現場のデータ収集、学習、実機評価、改善の循環を対象とする。",
+  "status": "verified",
+  "title": "ugo Physical AI Fabricの発表：主張2",
+  "type": "claim"
+}

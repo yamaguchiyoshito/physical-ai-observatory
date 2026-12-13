@@ -1,0 +1,82 @@
+{
+  "caption": "GR00T 2の学習資源と予測方式の概念図。データの比率を示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n1",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "関連",
+      "relation": "association",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202611-architecture",
+  "message": "経験の転移・触覚・閉ループ行動",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "人間映像・手持ち実演",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "ロボット遠隔操作",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "n2",
+      "label": "世界・行動の同時予測",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "n3",
+      "label": "実機の動作・評価",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "refs": [
+    {
+      "id": "clm-groot-2-research-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-04",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "経験の転移・触覚・閉ループ行動",
+  "type": "figure"
+}

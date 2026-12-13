@@ -1,0 +1,40 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-genie-4-api-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-genie-4-api-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-gemini-api",
+      "revision": 1
+    },
+    {
+      "id": "ent-genie-4",
+      "revision": 1
+    },
+    {
+      "id": "ent-google-deepmind",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-19:genie-4-api",
+  "event_kind": "release",
+  "id": "evt-genie-4-api",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-11-19",
+  "published_on": "2026-11-19",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "GoogleはGenie 4をGemini APIのInteractions APIとGoogle AI Studioを通じて提供すると発表した。",
+  "title": "Genie 4：Gemini APIとAI Studioでの提供",
+  "type": "event"
+}

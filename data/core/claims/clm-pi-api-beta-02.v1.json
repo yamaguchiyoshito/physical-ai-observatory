@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "ベータの機能説明。任意のロボット・現場での遅延、価格、SLA、適用可能性は別途確認。",
+  "evidence": [
+    {
+      "locator": "The Pi API does that for you",
+      "source": {
+        "id": "src-pi-api-beta",
+        "revision": 1
+      },
+      "support": "ユーザーがデータをアップロードし、提供元管理の計算基盤で追加学習し、ホスト型ゲートウェイで推論する方式を示した。"
+    }
+  ],
+  "id": "clm-pi-api-beta-02",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "ユーザーがデータをアップロードし、提供元管理の計算基盤で追加学習し、ホスト型ゲートウェイで推論する方式を示した。",
+  "status": "verified",
+  "title": "Pi API beta：基盤モデルの学習・推論サービス：主張2",
+  "type": "claim"
+}

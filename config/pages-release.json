@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "request": "reading-focus-2026-12-13",
+  "request": "ui-relevance-v1.2-2026-12-13",
   "include_unapproved": true,
-  "reason": "Owner requested actual Pages update of reading UI; existing public Core scope retained."
+  "reason": "Owner requested Pages update for UI-31–34, including complete removal of diagnostic UI and unnecessary figure counts; existing public Core scope retained."
 }

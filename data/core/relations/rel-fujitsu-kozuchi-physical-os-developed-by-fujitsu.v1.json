@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "support": "富士通の開発発表。"
+    }
+  ],
+  "id": "rel-fujitsu-kozuchi-physical-os-developed-by-fujitsu",
+  "object": {
+    "id": "ent-fujitsu",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-fujitsu-kozuchi-physical-os",
+    "revision": 1
+  },
+  "title": "Fujitsu Kozuchi Physical OS V1.0 — developed_by — 富士通",
+  "type": "relation"
+}

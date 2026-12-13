@@ -1,0 +1,466 @@
+{
+  "accepted_at": "2026-12-13T12:39:33.699347+09:00",
+  "added": [
+    {
+      "id": "src-amazon-discovery-labs",
+      "revision": 1
+    },
+    {
+      "id": "clm-amazon-discovery-labs-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-amazon-discovery-labs-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-amazon",
+      "revision": 1
+    },
+    {
+      "id": "ent-amazon-discovery-labs",
+      "revision": 1
+    },
+    {
+      "id": "ent-lila-sciences",
+      "revision": 1
+    },
+    {
+      "id": "rel-amazon-discovery-labs-developed-by-amazon",
+      "revision": 1
+    },
+    {
+      "id": "rel-amazon-partners-with-lila-sciences",
+      "revision": 1
+    },
+    {
+      "id": "evt-amazon-discovery-labs",
+      "revision": 1
+    },
+    {
+      "id": "src-xiaomi-robotics-u1",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-u1-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-u1-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-u1-03",
+      "revision": 1
+    },
+    {
+      "id": "ent-xiaomi-robotics-u1",
+      "revision": 1
+    },
+    {
+      "id": "ent-scanar",
+      "revision": 1
+    },
+    {
+      "id": "rel-xiaomi-robotics-u1-developed-by-xiaomi-robotics",
+      "revision": 1
+    },
+    {
+      "id": "rel-xiaomi-robotics-u1-uses-scanar",
+      "revision": 1
+    },
+    {
+      "id": "rel-xiaomi-robotics-u1-related-to-xiaomi-robotics-1",
+      "revision": 1
+    },
+    {
+      "id": "evt-xiaomi-robotics-u1",
+      "revision": 1
+    },
+    {
+      "id": "src-amazon-far-1",
+      "revision": 1
+    },
+    {
+      "id": "clm-amazon-far-1-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-amazon-far-1-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-amazon-far",
+      "revision": 1
+    },
+    {
+      "id": "ent-far-1",
+      "revision": 1
+    },
+    {
+      "id": "rel-far-1-developed-by-amazon-far",
+      "revision": 1
+    },
+    {
+      "id": "rel-amazon-far-related-to-amazon",
+      "revision": 1
+    },
+    {
+      "id": "evt-amazon-far-1",
+      "revision": 1
+    },
+    {
+      "id": "src-amd-robotec-acquisition",
+      "revision": 1
+    },
+    {
+      "id": "clm-amd-robotec-acquisition-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-amd-robotec-acquisition-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-amd",
+      "revision": 1
+    },
+    {
+      "id": "ent-robotec-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-hardware-in-the-loop",
+      "revision": 1
+    },
+    {
+      "id": "ent-michal-niezgoda",
+      "revision": 1
+    },
+    {
+      "id": "rel-amd-acquired-robotec-ai",
+      "revision": 1
+    },
+    {
+      "id": "rel-robotec-ai-uses-hardware-in-the-loop",
+      "revision": 1
+    },
+    {
+      "id": "rel-michal-niezgoda-employed-by-robotec-ai",
+      "revision": 1
+    },
+    {
+      "id": "evt-amd-robotec-acquisition",
+      "revision": 1
+    },
+    {
+      "id": "src-niantic-vega",
+      "revision": 1
+    },
+    {
+      "id": "clm-niantic-vega-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-niantic-vega-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-niantic-vega-03",
+      "revision": 1
+    },
+    {
+      "id": "ent-niantic-spatial",
+      "revision": 1
+    },
+    {
+      "id": "ent-vega-spatial-model",
+      "revision": 1
+    },
+    {
+      "id": "ent-horizongs-benchmark",
+      "revision": 1
+    },
+    {
+      "id": "ent-gaussian-splatting",
+      "revision": 1
+    },
+    {
+      "id": "rel-vega-spatial-model-developed-by-niantic-spatial",
+      "revision": 1
+    },
+    {
+      "id": "rel-vega-spatial-model-evaluated-on-horizongs-benchmark",
+      "revision": 1
+    },
+    {
+      "id": "rel-vega-spatial-model-uses-gaussian-splatting",
+      "revision": 1
+    },
+    {
+      "id": "evt-niantic-vega",
+      "revision": 1
+    },
+    {
+      "id": "src-memories-replay",
+      "revision": 1
+    },
+    {
+      "id": "clm-memories-replay-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-memories-replay-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-memories-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-memories-replay",
+      "revision": 1
+    },
+    {
+      "id": "ent-memories-action0",
+      "revision": 1
+    },
+    {
+      "id": "rel-memories-replay-developed-by-memories-ai",
+      "revision": 1
+    },
+    {
+      "id": "rel-memories-replay-uses-memories-action0",
+      "revision": 1
+    },
+    {
+      "id": "rel-memories-replay-uses-egocentric-human-video",
+      "revision": 1
+    },
+    {
+      "id": "evt-memories-replay",
+      "revision": 1
+    },
+    {
+      "id": "src-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-04",
+      "revision": 1
+    },
+    {
+      "id": "ent-fujitsu",
+      "revision": 1
+    },
+    {
+      "id": "ent-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    },
+    {
+      "id": "ent-multi-robot-coordination",
+      "revision": 1
+    },
+    {
+      "id": "ent-digital-twin",
+      "revision": 1
+    },
+    {
+      "id": "rel-fujitsu-kozuchi-physical-os-developed-by-fujitsu",
+      "revision": 1
+    },
+    {
+      "id": "rel-fujitsu-kozuchi-physical-os-uses-multi-robot-coordination",
+      "revision": 1
+    },
+    {
+      "id": "rel-fujitsu-kozuchi-physical-os-uses-digital-twin",
+      "revision": 1
+    },
+    {
+      "id": "rel-fujitsu-kozuchi-physical-os-related-to-pi-0-5",
+      "revision": 1
+    },
+    {
+      "id": "rel-fujitsu-kozuchi-physical-os-uses-asynchronous-execution",
+      "revision": 1
+    },
+    {
+      "id": "evt-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    },
+    {
+      "id": "src-bfl-mimic-acquisition",
+      "revision": 1
+    },
+    {
+      "id": "clm-bfl-mimic-acquisition-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-bfl-mimic-acquisition-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-mimic-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-bfl-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-flux-mimic-x",
+      "revision": 1
+    },
+    {
+      "id": "ent-elvis-nava",
+      "revision": 1
+    },
+    {
+      "id": "rel-black-forest-labs-acquired-mimic-robotics",
+      "revision": 1
+    },
+    {
+      "id": "rel-bfl-robotics-related-to-black-forest-labs",
+      "revision": 1
+    },
+    {
+      "id": "rel-flux-mimic-x-developed-by-mimic-robotics",
+      "revision": 1
+    },
+    {
+      "id": "rel-elvis-nava-employed-by-mimic-robotics",
+      "revision": 1
+    },
+    {
+      "id": "evt-bfl-mimic-acquisition",
+      "revision": 1
+    },
+    {
+      "id": "src-far-1-navigation",
+      "revision": 1
+    },
+    {
+      "id": "clm-far-1-navigation-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-far-1-navigation-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-far-1-navigation",
+      "revision": 1
+    },
+    {
+      "id": "ent-rxr-ce",
+      "revision": 1
+    },
+    {
+      "id": "rel-far-1-navigation-based-on-far-1",
+      "revision": 1
+    },
+    {
+      "id": "rel-far-1-navigation-evaluated-on-rxr-ce",
+      "revision": 1
+    },
+    {
+      "id": "rel-far-1-navigation-developed-by-amazon-far",
+      "revision": 1
+    },
+    {
+      "id": "evt-far-1-navigation",
+      "revision": 1
+    },
+    {
+      "id": "src-serve-tmobile-partnership",
+      "revision": 1
+    },
+    {
+      "id": "clm-serve-tmobile-partnership-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-serve-tmobile-partnership-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-serve-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-t-mobile",
+      "revision": 1
+    },
+    {
+      "id": "ent-5g-advanced",
+      "revision": 1
+    },
+    {
+      "id": "ent-distributed-ai-compute",
+      "revision": 1
+    },
+    {
+      "id": "rel-serve-robotics-partners-with-t-mobile",
+      "revision": 1
+    },
+    {
+      "id": "rel-t-mobile-uses-5g-advanced",
+      "revision": 1
+    },
+    {
+      "id": "rel-serve-robotics-related-to-distributed-ai-compute",
+      "revision": 1
+    },
+    {
+      "id": "evt-serve-tmobile-partnership",
+      "revision": 1
+    },
+    {
+      "id": "ins-202612-development",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202612-business-research",
+      "revision": 1
+    },
+    {
+      "id": "fig-202612-architecture",
+      "revision": 1
+    },
+    {
+      "id": "fig-202612-u1-ood-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "fig-202612-fujitsu-coordination-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "prd-202612-backfill-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-202612-backfill-research",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "6057a701f35b0c051a2dba9ce0e3ddd7a784609486e199bdd7dbd28d506a71c3",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-0e1096388d574373a5dc",
+  "warnings": []
+}

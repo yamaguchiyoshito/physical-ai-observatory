@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "10ベンチマークからなる研究評価。任意の実機・環境での安全な動作を保証しない。",
+  "evidence": [
+    {
+      "locator": "Open-world and generalist navigation / benchmarks",
+      "source": {
+        "id": "src-far-1-navigation",
+        "revision": 1
+      },
+      "support": "FAR-1 NavigationはFAR-1を基盤とし、座標、画像、物体、人物追跡、言語指示による5種類の移動タスクを評価した。"
+    }
+  ],
+  "id": "clm-far-1-navigation-01",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FAR-1 NavigationはFAR-1を基盤とし、座標、画像、物体、人物追跡、言語指示による5種類の移動タスクを評価した。",
+  "status": "verified",
+  "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表：主張1",
+  "type": "claim"
+}

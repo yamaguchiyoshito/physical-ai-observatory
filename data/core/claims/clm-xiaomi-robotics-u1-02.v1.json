@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "研究チームの実機評価。対象物・ロボットを維持して背景、照明、妨害物を編集。各シナリオ・方策3試行。一般的な成功率ではない。",
+  "evidence": [
+    {
+      "locator": "Real-Robot Generalization / Success Rate",
+      "source": {
+        "id": "src-xiaomi-robotics-u1",
+        "revision": 1
+      },
+      "support": "U1による実演データの編集を用いてXR-1を事後学習した実験で、5種類の双腕作業の分布外成功率の平均が11.1%から82.2%に上がった。"
+    }
+  ],
+  "id": "clm-xiaomi-robotics-u1-02",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "U1による実演データの編集を用いてXR-1を事後学習した実験で、5種類の双腕作業の分布外成功率の平均が11.1%から82.2%に上がった。",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張2",
+  "type": "claim"
+}

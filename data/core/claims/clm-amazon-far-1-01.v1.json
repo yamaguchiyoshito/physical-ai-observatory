@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-amazon-far-1",
+        "revision": 1
+      },
+      "support": "FAR-1はテキスト、画像、深度、セグメンテーションマスク、ロボット行動を扱うany-to-any自己回帰モデルとして研究論文で紹介された。"
+    }
+  ],
+  "id": "clm-amazon-far-1-01",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FAR-1はテキスト、画像、深度、セグメンテーションマスク、ロボット行動を扱うany-to-any自己回帰モデルとして研究論文で紹介された。",
+  "status": "verified",
+  "title": "FAR-1：ロボティクス向け統合モデルの研究公開：主張1",
+  "type": "claim"
+}

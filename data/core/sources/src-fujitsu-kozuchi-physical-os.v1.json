@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-fujitsu-kozuchi-physical-os",
+  "notes": "検索取得した公式本文および注1〜3を照合。直接openは失敗した。",
+  "published_on": "2026-12-09",
+  "publisher": "富士通株式会社",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Fujitsu Kozuchi Physical OSのV1.0を開発",
+  "type": "source",
+  "url": "https://global.fujitsu/ja-jp/pr/news/2026/12/09-01"
+}

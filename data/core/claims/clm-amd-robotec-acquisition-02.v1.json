@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "統合技術の説明。導入費用削減の実測値ではない。",
+  "evidence": [
+    {
+      "locator": "Robotec.aiの技術紹介",
+      "source": {
+        "id": "src-amd-robotec-acquisition",
+        "revision": 1
+      },
+      "support": "Robotec.aiの技術にはデジタルツイン、物理シミュレーション、Hardware-in-the-loop試験を統合する構成が含まれると説明した。"
+    }
+  ],
+  "id": "clm-amd-robotec-acquisition-02",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Robotec.aiの技術にはデジタルツイン、物理シミュレーション、Hardware-in-the-loop試験を統合する構成が含まれると説明した。",
+  "status": "verified",
+  "title": "AMDによるRobotec.ai買収：主張2",
+  "type": "claim"
+}

@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-memories-replay",
+  "notes": "企業自身によるEIN Presswire配信文を確認。製品ページ直接取得には失敗。速度・費用・精度の比較条件を十分に確認できないため数値主張は未収録。",
+  "published_on": "2026-12-08",
+  "publisher": "Memories.ai",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Memories Replay Labels Robot Training Video at Frontier Accuracy, ~270x Cheaper",
+  "type": "source",
+  "url": "https://www.einpresswire.com/article/961163453/memories-replay-labels-robot-training-video-at-frontier-accuracy-270x-cheaper"
+}

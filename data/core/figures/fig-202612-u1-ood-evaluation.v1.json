@@ -1,0 +1,32 @@
+{
+  "caption": "5つの双腕作業の平均。各シナリオ・方策3試行。一般的な成功率ではない。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "XR-1",
+      "value": 11.1
+    },
+    {
+      "label": "XR-1 + U1",
+      "value": 82.2
+    }
+  ],
+  "evaluation_conditions": "Xiaomiの実機実験。背景・照明・妨害物の編集による事後学習。5作業、各シナリオ・方策3試行。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-202612-u1-ood-evaluation",
+  "message": "XR-1の事後学習にU1で編集した実演を利用した場合の研究評価。",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "refs": [
+    {
+      "id": "clm-xiaomi-robotics-u1-02",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "U1の編集データ利用前後の分布外作業成功率",
+  "type": "figure",
+  "unit": "%"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "論文概要の範囲。ロボット行動の商用実績やモデル重みの一般公開はこの資料から確定しない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-amazon-far-1",
+        "revision": 1
+      },
+      "support": "認識・理解・視覚生成に関する評価を報告し、ロボットの多様な能力の基盤として位置付けた。"
+    }
+  ],
+  "id": "clm-amazon-far-1-02",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "認識・理解・視覚生成に関する評価を報告し、ロボットの多様な能力の基盤として位置付けた。",
+  "status": "verified",
+  "title": "FAR-1：ロボティクス向け統合モデルの研究公開：主張2",
+  "type": "claim"
+}

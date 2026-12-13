@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "タスク割当と順序生成に関する自社ベンチマークでの完遂率。工場での稼働率ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭・特長3 / 注3",
+      "source": {
+        "id": "src-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "support": "協調タスクの自社ベンチマークで、従来技術の成功率81.3%に対し98.3%を報告した。"
+    }
+  ],
+  "id": "clm-fujitsu-kozuchi-physical-os-03",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "協調タスクの自社ベンチマークで、従来技術の成功率81.3%に対し98.3%を報告した。",
+  "status": "verified",
+  "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張3",
+  "type": "claim"
+}

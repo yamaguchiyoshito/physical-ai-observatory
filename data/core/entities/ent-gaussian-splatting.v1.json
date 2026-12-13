@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "3DGS"
+  ],
+  "canonical_name": "3D Gaussian Splatting",
+  "categories": [
+    "world-models"
+  ],
+  "classification": "public",
+  "definition": "3次元空間をガウス分布の集合として表現し、視点に応じた画像を描画する方式。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-niantic-vega",
+        "revision": 1
+      },
+      "support": "3次元空間をガウス分布の集合として表現し、視点に応じた画像を描画する方式。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-gaussian-splatting",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "3D Gaussian Splatting",
+  "type": "entity"
+}

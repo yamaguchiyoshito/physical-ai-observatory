@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-memories-replay",
+        "revision": 1
+      },
+      "support": "5モデル群に含まれる行動モデル。"
+    }
+  ],
+  "id": "rel-memories-replay-uses-memories-action0",
+  "object": {
+    "id": "ent-memories-action0",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "uses",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-memories-replay",
+    "revision": 1
+  },
+  "title": "Memories Replay — uses — Action0",
+  "type": "relation"
+}

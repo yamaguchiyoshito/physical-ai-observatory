@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "研究チームの比較表。英語のみ。全言語・全環境に一般化しない。",
+  "evidence": [
+    {
+      "locator": "Show the numbers / RxR-CE",
+      "source": {
+        "id": "src-far-1-navigation",
+        "revision": 1
+      },
+      "support": "RxR-CEの英語エピソードにおける成功率を82.6%と報告した。"
+    }
+  ],
+  "id": "clm-far-1-navigation-02",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RxR-CEの英語エピソードにおける成功率を82.6%と報告した。",
+  "status": "verified",
+  "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表：主張2",
+  "type": "claim"
+}

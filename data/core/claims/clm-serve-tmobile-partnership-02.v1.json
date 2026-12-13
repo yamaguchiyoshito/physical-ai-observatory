@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "契約に基づく初期対象台数。接続済み・稼働済みの実績ではない。",
+  "evidence": [
+    {
+      "locator": "Under the agreement",
+      "source": {
+        "id": "src-serve-tmobile-partnership",
+        "revision": 1
+      },
+      "support": "契約はまず配送ロボット1700台をT-Mobileのネットワークに接続する内容を含む。"
+    }
+  ],
+  "id": "clm-serve-tmobile-partnership-02",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "契約はまず配送ロボット1700台をT-Mobileのネットワークに接続する内容を含む。",
+  "status": "verified",
+  "title": "Serve Robotics・T-Mobile：通信と分散推論の連携：主張2",
+  "type": "claim"
+}

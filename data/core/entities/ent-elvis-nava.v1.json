@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Elvis Nava",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "発表時にmimic roboticsの共同創業者・CEOとして紹介された人物。",
+  "entity_type": "person",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-bfl-mimic-acquisition",
+        "revision": 1
+      },
+      "support": "発表時にmimic roboticsの共同創業者・CEOとして紹介された人物。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-elvis-nava",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Elvis Nava",
+  "type": "entity"
+}

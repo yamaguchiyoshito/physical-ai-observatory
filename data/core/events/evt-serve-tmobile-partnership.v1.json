@@ -1,0 +1,44 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-serve-tmobile-partnership-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-serve-tmobile-partnership-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-serve-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-t-mobile",
+      "revision": 1
+    },
+    {
+      "id": "ent-5g-advanced",
+      "revision": 1
+    },
+    {
+      "id": "ent-distributed-ai-compute",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-12-11:serve-tmobile-partnership",
+  "event_kind": "partnership",
+  "id": "evt-serve-tmobile-partnership",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-12-11",
+  "published_on": "2026-12-11",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "Serve RoboticsとT-Mobileは5G Advanced通信と分散AI計算を組み合わせる複数年の提携を発表した。",
+  "title": "Serve Robotics・T-Mobile：通信と分散推論の連携",
+  "type": "event"
+}

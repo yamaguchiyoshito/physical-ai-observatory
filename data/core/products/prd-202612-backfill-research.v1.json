@@ -1,0 +1,328 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202612-architecture",
+      "revision": 1
+    },
+    {
+      "id": "fig-202612-u1-ood-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "fig-202612-fujitsu-coordination-evaluation",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202612-backfill-research",
+  "manifest_id": "run-0e1096388d574373a5dc",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-13",
+    "start": "2026-12-01"
+  },
+  "profile": "research",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026-12の選択的遡及調査。観測日2026-12-13。対象イベント10件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202612-development",
+              "revision": 1
+            }
+          ],
+          "text": "U1とMemories Replayは学習経験の生産、Vegaは空間表現、FAR-1とFAR-1 Navigationは認識・方策、Kozuchi Physical OSは複数機体の業務実行、AMD・BFLの買収とServeの通信提携は供給体制を扱う。異なる層の統合が進むという分析であり、各社製品が相互接続済みという意味ではない。"
+        }
+      ],
+      "heading": "対象と研究上の論点"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-amazon-discovery-labs-01",
+              "revision": 1
+            }
+          ],
+          "text": "Amazonは材料研究を加速するDiscovery Labsを発表し、最大1億米ドルをコミットすると説明した。 評価条件：最大コミット額。実支出・研究成果・売上ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-amazon-discovery-labs-02",
+              "revision": 1
+            }
+          ],
+          "text": "Lila SciencesのAI・ロボット実験設備を使って、冷却材や燃料等の研究を行う計画である。 評価条件：協業と研究計画の発表。成果の実証ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-u1-01",
+              "revision": 1
+            }
+          ],
+          "text": "U1はロボット状態と視覚条件を用いて、複数カメラに対応する画像を生成・編集する自己回帰モデルである。 評価条件：発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-u1-02",
+              "revision": 1
+            }
+          ],
+          "text": "U1による実演データの編集を用いてXR-1を事後学習した実験で、5種類の双腕作業の分布外成功率の平均が11.1%から82.2%に上がった。 評価条件：研究チームの実機評価。対象物・ロボットを維持して背景、照明、妨害物を編集。各シナリオ・方策3試行。一般的な成功率ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-u1-03",
+              "revision": 1
+            }
+          ],
+          "text": "ScanARは512×512画像の生成で逐次的な自己回帰方式と比較し13.1倍の速度を報告した。 評価条件：同研究の画像生成速度の比較。ロボットの行動速度ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-amazon-far-1-01",
+              "revision": 1
+            }
+          ],
+          "text": "FAR-1はテキスト、画像、深度、セグメンテーションマスク、ロボット行動を扱うany-to-any自己回帰モデルとして研究論文で紹介された。 評価条件：発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-amazon-far-1-02",
+              "revision": 1
+            }
+          ],
+          "text": "認識・理解・視覚生成に関する評価を報告し、ロボットの多様な能力の基盤として位置付けた。 評価条件：論文概要の範囲。ロボット行動の商用実績やモデル重みの一般公開はこの資料から確定しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-amd-robotec-acquisition-01",
+              "revision": 1
+            }
+          ],
+          "text": "AMDはロボティクスシミュレーション技術を持つRobotec.aiを買収したと発表した。 評価条件：買収完了の企業発表。買収価格は資料に明記されていない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-amd-robotec-acquisition-02",
+              "revision": 1
+            }
+          ],
+          "text": "Robotec.aiの技術にはデジタルツイン、物理シミュレーション、Hardware-in-the-loop試験を統合する構成が含まれると説明した。 評価条件：統合技術の説明。導入費用削減の実測値ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-niantic-vega-01",
+              "revision": 1
+            }
+          ],
+          "text": "Niantic Spatialは実世界を実寸スケールで3D再構築し、機械の自己位置推定を支援するVegaを発表した。 評価条件：発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-niantic-vega-02",
+              "revision": 1
+            }
+          ],
+          "text": "HorizonGSの5大規模シーンを単一RTX PRO 6000で評価した比較では、Vega one-shotの平均再構築時間が約35分、Spirulaが約9時間23分と報告された。 評価条件：提供元による特定ベンチマーク。Spirulaは500k反復。一般の全環境における速度保証ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-niantic-vega-03",
+              "revision": 1
+            }
+          ],
+          "text": "発表時は個別統合による早期アクセスで、一般提供は2027年1月を予定している。 評価条件：一般提供の予定。実際の開始は未確認。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-memories-replay-01",
+              "revision": 1
+            }
+          ],
+          "text": "Memories.aiは一人称視点映像をラベル付け・索引化する5つの視覚モデル群Memories Replayを発表した。 評価条件：発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-memories-replay-02",
+              "revision": 1
+            }
+          ],
+          "text": "同社は索引化された映像データのライセンス提供と、モデルへのアクセス申請受付を案内した。 評価条件：提供元のプレスリリース。モデルの無条件の一般提供ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-01",
+              "revision": 1
+            }
+          ],
+          "text": "富士通は行動知能、空間知能、マルチロボット協調制御とセキュリティを組み合わせたKozuchi Physical OS V1.0の開発を発表した。 評価条件：開発発表。提供・量産・安全認証の完了ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-02",
+              "revision": 1
+            }
+          ],
+          "text": "π0.5を使った把持・移動の評価で、推論待ちを抑制する方式により動作時間を基に平均2.4倍の高速化を報告した。 評価条件：提供元の選定した物体把持・移動作業の比較。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-03",
+              "revision": 1
+            }
+          ],
+          "text": "協調タスクの自社ベンチマークで、従来技術の成功率81.3%に対し98.3%を報告した。 評価条件：タスク割当と順序生成に関する自社ベンチマークでの完遂率。工場での稼働率ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            }
+          ],
+          "text": "今後はパートナーや顧客と実環境で有効性を検証し、実用化要件を具体化する方針を示した。 評価条件：実用化計画。商用展開や顧客との契約の成立を意味しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-bfl-mimic-acquisition-01",
+              "revision": 1
+            }
+          ],
+          "text": "Black Forest Labsはロボット学習企業mimic roboticsを買収し、ロボティクス部門に組み込むと発表した。 評価条件：買収の発表。詳細契約条件はこの資料では未確認。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-bfl-mimic-acquisition-02",
+              "revision": 1
+            }
+          ],
+          "text": "新部門は製造業向けの統合ロボットシステムと、ロボット開発者向けのFLUX世界・行動モデルを提供する方針を示した。 評価条件：今後の提供方針。全製品の一般提供や性能保証ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-far-1-navigation-01",
+              "revision": 1
+            }
+          ],
+          "text": "FAR-1 NavigationはFAR-1を基盤とし、座標、画像、物体、人物追跡、言語指示による5種類の移動タスクを評価した。 評価条件：10ベンチマークからなる研究評価。任意の実機・環境での安全な動作を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-far-1-navigation-02",
+              "revision": 1
+            }
+          ],
+          "text": "RxR-CEの英語エピソードにおける成功率を82.6%と報告した。 評価条件：研究チームの比較表。英語のみ。全言語・全環境に一般化しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-serve-tmobile-partnership-01",
+              "revision": 1
+            }
+          ],
+          "text": "Serve RoboticsとT-Mobileは5G Advanced通信と分散AI計算を組み合わせる複数年の提携を発表した。 評価条件：発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-serve-tmobile-partnership-02",
+              "revision": 1
+            }
+          ],
+          "text": "契約はまず配送ロボット1700台をT-Mobileのネットワークに接続する内容を含む。 評価条件：契約に基づく初期対象台数。接続済み・稼働済みの実績ではない。"
+        }
+      ],
+      "heading": "根拠・評価条件"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-202612-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "学習データの生成・空間表現・機体の実行・評価を横断する変更来歴と接続契約が、フィジカルAI導入時の回帰検証負荷を下げる可能性がある。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202612-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "機体・モデル・空間表現の変更を含む2種類以上の実験で、共通の変更来歴と個別管理の比較を行う。回帰評価工数、障害の原因特定時間、品質を測る。 反証条件：共通契約の実装・維持費が個別管理より大きいか、評価工数や原因特定時間が改善しない場合。"
+        },
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "12月14〜31日は対象外。OpenAI等の汎用LLM、WeRide、その他の導入・提携・資本動向、およびMemories Replayの性能比較値は未収録。"
+        }
+      ],
+      "heading": "検証すべき仮説"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12（13日まで）｜学習・世界表現・実行・事業の統合（研究版）",
+  "type": "product"
+}

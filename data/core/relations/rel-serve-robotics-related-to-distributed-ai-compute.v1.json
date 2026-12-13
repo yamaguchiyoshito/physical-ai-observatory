@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-serve-tmobile-partnership",
+        "revision": 1
+      },
+      "support": "提携で分散AI計算を活用する計画。"
+    }
+  ],
+  "id": "rel-serve-robotics-related-to-distributed-ai-compute",
+  "object": {
+    "id": "ent-distributed-ai-compute",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "related_to",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-serve-robotics",
+    "revision": 1
+  },
+  "title": "Serve Robotics — related_to — Distributed AI compute",
+  "type": "relation"
+}

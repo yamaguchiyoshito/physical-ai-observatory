@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。",
+  "evidence": [
+    {
+      "locator": "Overview / Model",
+      "source": {
+        "id": "src-xiaomi-robotics-u1",
+        "revision": 1
+      },
+      "support": "U1はロボット状態と視覚条件を用いて、複数カメラに対応する画像を生成・編集する自己回帰モデルである。"
+    }
+  ],
+  "id": "clm-xiaomi-robotics-u1-01",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "U1はロボット状態と視覚条件を用いて、複数カメラに対応する画像を生成・編集する自己回帰モデルである。",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張1",
+  "type": "claim"
+}

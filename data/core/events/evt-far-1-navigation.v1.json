@@ -1,0 +1,44 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-far-1-navigation-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-far-1-navigation-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-far-1-navigation",
+      "revision": 1
+    },
+    {
+      "id": "ent-rxr-ce",
+      "revision": 1
+    },
+    {
+      "id": "ent-far-1",
+      "revision": 1
+    },
+    {
+      "id": "ent-amazon-far",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-12-11:far-1-navigation",
+  "event_kind": "research",
+  "id": "evt-far-1-navigation",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-12-11",
+  "published_on": "2026-12-11",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "FAR-1 NavigationはFAR-1を基盤とし、座標、画像、物体、人物追跡、言語指示による5種類の移動タスクを評価した。",
+  "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表",
+  "type": "event"
+}

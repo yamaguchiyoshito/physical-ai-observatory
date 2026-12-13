@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "5G Advanced",
+  "categories": [
+    "edge-compute"
+  ],
+  "classification": "public",
+  "definition": "5Gの拡張による通信機能・性能の高度化。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-serve-tmobile-partnership",
+        "revision": 1
+      },
+      "support": "5Gの拡張による通信機能・性能の高度化。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-5g-advanced",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "5G Advanced",
+  "type": "entity"
+}

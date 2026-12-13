@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "提供元の選定した物体把持・移動作業の比較。",
+  "evidence": [
+    {
+      "locator": "特長1 / 注1",
+      "source": {
+        "id": "src-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "support": "π0.5を使った把持・移動の評価で、推論待ちを抑制する方式により動作時間を基に平均2.4倍の高速化を報告した。"
+    }
+  ],
+  "id": "clm-fujitsu-kozuchi-physical-os-02",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "π0.5を使った把持・移動の評価で、推論待ちを抑制する方式により動作時間を基に平均2.4倍の高速化を報告した。",
+  "status": "verified",
+  "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張2",
+  "type": "claim"
+}

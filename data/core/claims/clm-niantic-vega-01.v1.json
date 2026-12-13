@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭 / Fast reconstruction",
+      "source": {
+        "id": "src-niantic-vega",
+        "revision": 1
+      },
+      "support": "Niantic Spatialは実世界を実寸スケールで3D再構築し、機械の自己位置推定を支援するVegaを発表した。"
+    }
+  ],
+  "id": "clm-niantic-vega-01",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Niantic Spatialは実世界を実寸スケールで3D再構築し、機械の自己位置推定を支援するVegaを発表した。",
+  "status": "verified",
+  "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張1",
+  "type": "claim"
+}

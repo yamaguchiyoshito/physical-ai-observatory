@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "同研究の画像生成速度の比較。ロボットの行動速度ではない。",
+  "evidence": [
+    {
+      "locator": "ScanAR: row-parallel autoregressive decoding",
+      "source": {
+        "id": "src-xiaomi-robotics-u1",
+        "revision": 1
+      },
+      "support": "ScanARは512×512画像の生成で逐次的な自己回帰方式と比較し13.1倍の速度を報告した。"
+    }
+  ],
+  "id": "clm-xiaomi-robotics-u1-03",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "ScanARは512×512画像の生成で逐次的な自己回帰方式と比較し13.1倍の速度を報告した。",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張3",
+  "type": "claim"
+}

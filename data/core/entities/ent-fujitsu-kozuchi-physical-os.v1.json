@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Fujitsu Kozuchi Physical OS V1.0",
+  "categories": [
+    "industrial-adoption"
+  ],
+  "classification": "public",
+  "definition": "ロボットの知能、空間認識、複数機体の協調とセキュリティを統合する開発済み基盤。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "support": "ロボットの知能、空間認識、複数機体の協調とセキュリティを統合する開発済み基盤。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-fujitsu-kozuchi-physical-os",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Fujitsu Kozuchi Physical OS V1.0",
+  "type": "entity"
+}

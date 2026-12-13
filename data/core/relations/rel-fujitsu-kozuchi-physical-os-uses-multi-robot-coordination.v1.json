@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "support": "3コア技術の一つ。"
+    }
+  ],
+  "id": "rel-fujitsu-kozuchi-physical-os-uses-multi-robot-coordination",
+  "object": {
+    "id": "ent-multi-robot-coordination",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "uses",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-fujitsu-kozuchi-physical-os",
+    "revision": 1
+  },
+  "title": "Fujitsu Kozuchi Physical OS V1.0 — uses — Multi-robot coordination",
+  "type": "relation"
+}

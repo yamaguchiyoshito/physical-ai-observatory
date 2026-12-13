@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "RxR-CE",
+  "categories": [
+    "safety"
+  ],
+  "classification": "public",
+  "definition": "連続空間で自然言語の経路指示に従う能力の評価。",
+  "entity_type": "benchmark",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-far-1-navigation",
+        "revision": 1
+      },
+      "support": "連続空間で自然言語の経路指示に従う能力の評価。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-rxr-ce",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "RxR-CE",
+  "type": "entity"
+}

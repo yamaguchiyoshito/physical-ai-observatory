@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "マルチロボット協調制御"
+  ],
+  "canonical_name": "Multi-robot coordination",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "複数機体の能力・制約・状態を用いて作業割当と順序を決める制御。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "support": "複数機体の能力・制約・状態を用いて作業割当と順序を決める制御。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-multi-robot-coordination",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Multi-robot coordination",
+  "type": "entity"
+}

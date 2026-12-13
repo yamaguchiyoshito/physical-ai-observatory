@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-memories-replay",
+        "revision": 1
+      },
+      "support": "同社配信の発表。"
+    }
+  ],
+  "id": "rel-memories-replay-developed-by-memories-ai",
+  "object": {
+    "id": "ent-memories-ai",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-memories-replay",
+    "revision": 1
+  },
+  "title": "Memories Replay — developed_by — Memories.ai",
+  "type": "relation"
+}

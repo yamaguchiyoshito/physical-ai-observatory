@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "協業と研究計画の発表。成果の実証ではない。",
+  "evidence": [
+    {
+      "locator": "本文冒頭",
+      "source": {
+        "id": "src-amazon-discovery-labs",
+        "revision": 1
+      },
+      "support": "Lila SciencesのAI・ロボット実験設備を使って、冷却材や燃料等の研究を行う計画である。"
+    }
+  ],
+  "id": "clm-amazon-discovery-labs-02",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Lila SciencesのAI・ロボット実験設備を使って、冷却材や燃料等の研究を行う計画である。",
+  "status": "verified",
+  "title": "Amazon Discovery Labs：AIとロボットによる材料研究：主張2",
+  "type": "claim"
+}

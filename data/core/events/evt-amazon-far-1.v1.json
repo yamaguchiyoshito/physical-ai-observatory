@@ -1,0 +1,40 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-amazon-far-1-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-amazon-far-1-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-amazon-far",
+      "revision": 1
+    },
+    {
+      "id": "ent-far-1",
+      "revision": 1
+    },
+    {
+      "id": "ent-amazon",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-12-03:amazon-far-1",
+  "event_kind": "research",
+  "id": "evt-amazon-far-1",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-12-03",
+  "published_on": "2026-12-03",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "FAR-1はテキスト、画像、深度、セグメンテーションマスク、ロボット行動を扱うany-to-any自己回帰モデルとして研究論文で紹介された。",
+  "title": "FAR-1：ロボティクス向け統合モデルの研究公開",
+  "type": "event"
+}

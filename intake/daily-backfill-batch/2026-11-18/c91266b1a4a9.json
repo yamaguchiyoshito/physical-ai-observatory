@@ -1,0 +1,4754 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "c91266b1a4a9df47ed6d2a17420706faac575520",
+  "period_type": "daily-backfill-batch",
+  "period": {
+    "start": "2026-11-02",
+    "end": "2026-11-18"
+  },
+  "as_of": "2026-12-13",
+  "packets": [
+    {
+      "schema_version": "1.0",
+      "base_commit": "c91266b1a4a9df47ed6d2a17420706faac575520",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-02"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-ugo-mini-g2-canon-ems",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "キヤノン電子にAIロボット「ugo mini G2」の生産を委託",
+          "type": "source",
+          "status": "verified",
+          "url": "https://ugo.plus/information/2026/11/02/canonems/",
+          "publisher": "ugo",
+          "source_kind": "primary",
+          "published_on": "2026-11-02",
+          "retrieved_on": "2026-12-13",
+          "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-ugo-mini-g2-canon-ems",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "生産委託と提供計画",
+          "type": "claim",
+          "status": "verified",
+          "statement": "ugoはキヤノン電子の美里事業所で2026年10月からugo mini G2をEMSで生産し、11月24日から順次提供する予定と発表した。",
+          "conditions": "発表日は11/2。生産開始は月単位。提供・出荷・稼働実績を未確認。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ugo-mini-g2-canon-ems",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "ugoはキヤノン電子の美里事業所で2026年10月からugo mini G2をEMSで生産し、11月24日から順次提供する予定と発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-ugo-mini-g1-shipments",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "従来機の累計出荷",
+          "type": "claim",
+          "status": "verified",
+          "statement": "ugoは従来型mini G1が2025年の発売後およそ1年で累計100台超の出荷に達したと報告した。",
+          "conditions": "メーカー累計出荷台数。稼働・継続利用・売上台数の内訳やG2実績ではない。",
+          "claim_kind": "commercial-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ugo-mini-g2-canon-ems",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "ugoは従来型mini G1が2025年の発売後およそ1年で累計100台超の出荷に達したと報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-canon-electronics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Canon Electronics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Canon Electronics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "精密機器の量産・受託製造を行いugo mini G2の生産を受託する企業。",
+          "identity_uris": [],
+          "categories": [
+            "manufacturing"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ugo-mini-g2-canon-ems",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "精密機器の量産・受託製造を行いugo mini G2の生産を受託する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-ugo-mini-g2",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "ugo mini G2",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "ugo mini G2",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "設備点検を支援するugoの次世代AIロボット。",
+          "identity_uris": [],
+          "categories": [
+            "inspection"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ugo-mini-g2-canon-ems",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "設備点検を支援するugoの次世代AIロボット。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-ugo-mini-g2-canon-ems",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "ugo：点検AIロボットの量産体制をEMSへ拡張",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-02:ugo-mini-g2-canon-ems",
+          "event_kind": "announcement",
+          "published_on": "2026-11-02",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "10月の生産開始と11/24の提供予定を11/2に公表。",
+          "claim_refs": [
+            {
+              "id": "clm-ugo-mini-g2-canon-ems",
+              "revision": 1
+            },
+            {
+              "id": "clm-ugo-mini-g1-shipments",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-ugo",
+              "revision": 1
+            },
+            {
+              "id": "ent-canon-electronics",
+              "revision": 1
+            },
+            {
+              "id": "ent-ugo-mini-g2",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261102-experience-and-supply",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "経験の生産と機体の生産を別の供給制約として扱う",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "AIRoA-0の人間実演による経験収集とugoの量産委託は、実機台数に依存する学習データ収集と、導入・検証に必要な機体供給をそれぞれ改善する異なる取り組み。",
+          "evidence_refs": [
+            {
+              "id": "evt-airoa-0-paper",
+              "revision": 1
+            },
+            {
+              "id": "evt-ugo-mini-g2-canon-ems",
+              "revision": 1
+            }
+          ],
+          "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261102-two-supply-chains",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "学習経験と機体の二つの供給経路",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "学習経験と機体の二つの供給経路",
+          "caption": "二つの事象から構成した設計上の整理。両社の連携構成ではない。",
+          "refs": [
+            {
+              "id": "ins-20261102-experience-and-supply",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "human",
+              "label": "人の操作記録",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "data",
+              "label": "学習経験",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "factory",
+              "label": "量産・品質管理",
+              "column": 0,
+              "row": 2,
+              "role": "observation"
+            },
+            {
+              "id": "hardware",
+              "label": "機体・保守部品",
+              "column": 1,
+              "row": 2,
+              "role": "knowledge"
+            },
+            {
+              "id": "field",
+              "label": "現場検証と運用",
+              "column": 2,
+              "row": 1,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "human",
+              "to": "data",
+              "relation": "information-flow",
+              "label": "実演"
+            },
+            {
+              "from": "factory",
+              "to": "hardware",
+              "relation": "sequence",
+              "label": "供給"
+            },
+            {
+              "from": "data",
+              "to": "field",
+              "relation": "association",
+              "label": "方策"
+            },
+            {
+              "from": "hardware",
+              "to": "field",
+              "relation": "association",
+              "label": "実行"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261102-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-02｜学習経験と機体供給のボトルネックを分ける",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-02",
+            "end": "2026-11-02"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/2 UTC（JST 11/3）のAIRoA-0論文は既存Claimを参照する。論文の初出と11/6のモデル公開を別事象とし、ugoの10月生産開始と11/2公表も区別した。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "AIRoA-0の研究は、事前学習にも事後学習にも手持ちデバイスで記録した実演を使用し、対象ロボットは評価時に用いる方式を示した。手首付近のカメラから得る観測と連続した行動を対応付けることで、機体の保有台数に依存する従来のデータ収集とは異なる条件で学習を進める。論文の公開は11月2日UTCであり、後続のモデル公開に先行する。",
+                  "refs": [
+                    {
+                      "id": "clm-airoa-0-paper-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-airoa-0-paper-02",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "ugoは点検向けmini G2の生産をキヤノン電子へ委託し、10月に生産を始めたと公表した。11月24日から順次提供する計画である。同社によれば従来機mini G1は発売後約1年で累計出荷100台を超えた。G2の量産・品質管理・部品調達を受託先と分担することで供給体制を拡張する方針だが、新機種の実際の出荷数や稼働状況は確認していない。",
+                  "refs": [
+                    {
+                      "id": "clm-ugo-mini-g2-canon-ems",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ugo-mini-g1-shipments",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "ロボット事業を学習モデルの改善だけで説明できない理由は、経験データと物理機体の供給制約が異なる点にある。人が装置を持って実演する方式では、ロボット本体の準備、操作端末への接続、機体ごとの調整を収集のたびに行う必要を減らせる可能性がある。ただし人の操作をそのままロボットの行動に置き換えられるわけではない。視点や把持位置、可動域、対象物への接触条件が変わるため、記録の品質と行動への変換条件を管理する必要がある。一方、量産された機体は実機評価と本番運用の基盤であり、その品質が不安定であれば同じ方策でも失敗条件が変わる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261102-experience-and-supply",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "供給能力を評価する際、設備点検ロボットの出荷台数だけでは現場の利用可能時間を把握できない。出荷、設置、運用開始、点検シナリオの作成、安定稼働を独立した状態とするべきである。例えば量産により調達期間が短くなっても、施設ごとに異なる経路や通信、点検対象の登録に時間を要すれば、導入期間は同じ割合で短縮されない。学習資産の再利用と機体供給の拡大を並行して進めながら、現場設定と再検証という第三の作業を計測する必要がある。",
+                  "refs": [
+                    {
+                      "id": "ins-20261102-experience-and-supply",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ugo-mini-g2-canon-ems",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ugo-mini-g1-shipments",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "開発上は、操作データの収集装置と実行機体の構成を別々に版管理し、どの組合せで学習・評価したかを記録する。量産時の部品変更や校正条件のばらつきがあれば、方策を変更せずに評価結果が変わる可能性がある。先に同一タスク・同一方策で機体差を測定し、次に学習データや追加学習の条件を変更することで、観測された差が経験の不足か機体条件かを判断しやすくなる。これはAIRoAとugoの個別成果を直接つなぐ因果ではなく、両方の供給制約を扱うための設計提案である。",
+                  "refs": [
+                    {
+                      "id": "ins-20261102-experience-and-supply",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-airoa-0-paper-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ugo-mini-g2-canon-ems",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "選択的再調査。AIRoA論文の直接openは失敗したため既存Claimを保持する。ugoは一次発表の検索本文を利用。全探索枠・独立評価は未完了。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "収集装置ごとの有効実演時間、機体変換の追加工数、量産品の校正・品質、出荷から稼働までの日数、点検の停止・復旧を個別に追う。11/6のAIRoA公開と後日のG2提供実績は別の観測で照合する。",
+                  "refs": [
+                    {
+                      "id": "ins-20261102-experience-and-supply",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ugo-mini-g2-canon-ems",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ugo-mini-g1-shipments",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-airoa-0-paper-02",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261102-two-supply-chains",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261102-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-02｜60秒 Brief：学習経験と機体供給のボトルネックを分ける",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-02",
+            "end": "2026-11-02"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "AIRoA-0は手持ち実演による学習を報告。ugoはmini G2の生産をキヤノン電子へ委託した。",
+                  "refs": [
+                    {
+                      "id": "clm-airoa-0-paper-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ugo-mini-g2-canon-ems",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "経験と機体供給の制約を独立に扱う。",
+                  "refs": [
+                    {
+                      "id": "ins-20261102-experience-and-supply",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "変換工数、校正、出荷から稼働までを追う。",
+                  "refs": [
+                    {
+                      "id": "clm-ugo-mini-g2-canon-ems",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ugo-mini-g1-shipments",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-airoa-0-paper-02",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13 JST選択的遡及調査。一次発表の検索取得本文、著者プロジェクト資料・要旨の転載、既存Claimに基づく。直接取得の失敗と改訂時点を明示。全探索枠・独立再現・全文検証は未完了。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "c91266b1a4a9df47ed6d2a17420706faac575520",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-03",
+        "end": "2026-11-03"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-rhoda-mobile-dva",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Mobile DVA: A Single Video-Action Policy for Manipulation and Mobility",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.rhoda.ai/research/mobile-dva",
+          "publisher": "Rhoda AI",
+          "source_kind": "primary",
+          "published_on": "2026-11-03",
+          "retrieved_on": "2026-12-13",
+          "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-boston-dynamics-stretch-gen2",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Boston Dynamics Launches Next Generation Stretch Robot",
+          "type": "source",
+          "status": "verified",
+          "url": "https://bostondynamics.com/news/boston-dynamics-launches-next-generation-stretch-robot/",
+          "publisher": "Boston Dynamics",
+          "source_kind": "primary",
+          "published_on": "2026-11-03",
+          "retrieved_on": "2026-12-13",
+          "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-pyrua-datafarm-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2611.05320",
+          "publisher": "Kewei Zhang et al.",
+          "source_kind": "primary",
+          "published_on": "2026-11-03",
+          "retrieved_on": "2026-12-13",
+          "notes": "arXiv直接openは失敗。著者論文要旨のHugging Face掲載 https://huggingface.co/papers/2611.05320 と著者資料 https://dagroup-pku.github.io/PyRUA-Lean/docs/papers/datafarm/ の評価表で照合。11/3 UTC初回。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-openai-physical-engineering",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Accelerating engineering for the physical world",
+          "type": "source",
+          "status": "verified",
+          "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/",
+          "publisher": "OpenAI",
+          "source_kind": "primary",
+          "published_on": "2026-11-03",
+          "retrieved_on": "2026-12-13",
+          "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-rhoda-mobile-dva-policy",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "移動と操作の統合方策",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Rhodaは動画予測に基づき腕と台車を単一方策で制御するMobile DVAを発表し、新規移動課題を最少15分の追加ロボットデータで学習できたと報告した。",
+          "conditions": "著者の特定課題の報告。一般的な移動性能・安全性ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-rhoda-mobile-dva",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "Rhodaは動画予測に基づき腕と台車を単一方策で制御するMobile DVAを発表し、新規移動課題を最少15分の追加ロボットデータで学習できたと報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-stretch-gen2-uptime",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "運用データを利用した機体改良",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Boston Dynamicsは従来Stretchの10万時間超の運用データを分析し、耐久性とモジュール部品の交換性を重視したGen 2を発表した。",
+          "conditions": "10万時間は従来世代の分析データ。新機種の稼働時間・MTBF改善値は未確認。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-boston-dynamics-stretch-gen2",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "Boston Dynamicsは従来Stretchの10万時間超の運用データを分析し、耐久性とモジュール部品の交換性を重視したGen 2を発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-pyrua-datafarm-method",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "実演から合成データ生産工程を構成",
+          "type": "claim",
+          "status": "verified",
+          "statement": "DataFarmは1回の較正実演を起点にコーディングエージェントが仮想環境、制御器、成功判定器を作り、同期した複数視点の動画と行動ラベルを生成する。",
+          "conditions": "著者による研究方法。生成された全データの精度・安全性を保証しない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-pyrua-datafarm-paper",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "DataFarmは1回の較正実演を起点にコーディングエージェントが仮想環境、制御器、成功判定器を作り、同期した複数視点の動画と行動ラベルを生成する。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-pyrua-datafarm-evaluation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "実機タスクの比較評価",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者はPiPERの実機5タスク、各条件100試行で遠隔操作データ学習84成功対DataFarm学習93成功、未経験の布・照明では46対87成功と報告した。",
+          "conditions": "π0.5、各データ源100学習エピソード、5課題×20試行/条件。著者評価で独立再現なし。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-pyrua-datafarm-paper",
+                "revision": 1
+              },
+              "locator": "著者要旨／Results: Real Robot",
+              "support": "著者はPiPERの実機5タスク、各条件100試行で遠隔操作データ学習84成功対DataFarm学習93成功、未経験の布・照明では46対87成功と報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-pyrua-datafarm-cost",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "合成データ生産費用の報告",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者は追加1エピソード平均0.80ドル、3視点データ1時間平均107ドルと報告した。",
+          "conditions": "著者見積。設定・計算・描画・レビューの条件に依存し、全現場の人件費や実機試験コストを含む総費用とは異なる。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-pyrua-datafarm-paper",
+                "revision": 1
+              },
+              "locator": "著者要旨／Cost",
+              "support": "著者は追加1エピソード平均0.80ドル、3視点データ1時間平均107ドルと報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-openai-physical-engineering-scope",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "物理製品設計へのモデル利用",
+          "type": "claim",
+          "status": "verified",
+          "statement": "OpenAIは機械・電気・システム設計、図面準備、シミュレーション設定、分野間の変更調整をモデルで支援する研究・事例を公表した。",
+          "conditions": "提供主体の進展報告。無人製造・設計検証の完了・一般的な削減率を意味しない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-openai-physical-engineering",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "OpenAIは機械・電気・システム設計、図面準備、シミュレーション設定、分野間の変更調整をモデルで支援する研究・事例を公表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-rhoda-ai",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Rhoda AI",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Rhoda AI",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "動画・行動予測によるロボット方策を開発する企業。",
+          "identity_uris": [],
+          "categories": [
+            "robot-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-rhoda-mobile-dva",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "動画・行動予測によるロボット方策を開発する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-mobile-dva",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Mobile DVA",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Mobile DVA",
+          "entity_type": "model",
+          "aliases": [],
+          "definition": "台車移動と操作を単一方策で扱うRhodaの動画行動モデル。",
+          "identity_uris": [],
+          "categories": [
+            "world-action-model"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-rhoda-mobile-dva",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "台車移動と操作を単一方策で扱うRhodaの動画行動モデル。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-stretch-gen2",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Stretch Gen 2",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Stretch Gen 2",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "トレーラー荷下ろし向けのBoston Dynamics第2世代ロボット。",
+          "identity_uris": [],
+          "categories": [
+            "logistics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-boston-dynamics-stretch-gen2",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "トレーラー荷下ろし向けのBoston Dynamics第2世代ロボット。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-pyrua-datafarm",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "PyRUA-DataFarm",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "PyRUA-DataFarm",
+          "entity_type": "technology",
+          "aliases": [],
+          "definition": "実演で較正された仮想環境から行動ラベル付き動画を生産する研究手法。",
+          "identity_uris": [],
+          "categories": [
+            "data-generation"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-pyrua-datafarm-paper",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "実演で較正された仮想環境から行動ラベル付き動画を生産する研究手法。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-rhoda-mobile-dva",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Rhoda：移動と操作を統合するMobile DVA",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-03:rhoda-mobile-dva",
+          "event_kind": "research",
+          "published_on": "2026-11-03",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "少量の追加データで移動動作を学習する方式を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-rhoda-mobile-dva-policy",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-rhoda-ai",
+              "revision": 1
+            },
+            {
+              "id": "ent-mobile-dva",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-stretch-gen2",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Boston Dynamics：保守性を重視したStretch Gen 2",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-03:stretch-gen2",
+          "event_kind": "announcement",
+          "published_on": "2026-11-03",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "従来機の稼働データを利用した次世代機の発表。",
+          "claim_refs": [
+            {
+              "id": "clm-stretch-gen2-uptime",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-boston-dynamics",
+              "revision": 1
+            },
+            {
+              "id": "ent-stretch-gen2",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-pyrua-datafarm-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "PyRUA-DataFarm：実機向け学習データの合成",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-03:pyrua-datafarm-paper",
+          "event_kind": "research",
+          "published_on": "2026-11-03",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "較正実演から仮想環境・評価・映像データを生成する研究。",
+          "claim_refs": [
+            {
+              "id": "clm-pyrua-datafarm-method",
+              "revision": 1
+            },
+            {
+              "id": "clm-pyrua-datafarm-evaluation",
+              "revision": 1
+            },
+            {
+              "id": "clm-pyrua-datafarm-cost",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-pyrua-datafarm",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-openai-physical-engineering",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "OpenAI：物理製品エンジニアリングへのAI支援",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-03:openai-physical-engineering",
+          "event_kind": "announcement",
+          "published_on": "2026-11-03",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "図面、シミュレーション、機械・電気・ソフトの設計調整を支援する研究を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-openai-physical-engineering-scope",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-openai",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261103-design-lifecycle",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "データ生産、方策、機体の保守、設計変更を一つの開発ライフサイクルとして捉える",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "Mobile DVAの方策拡張、DataFarmの学習経験生成、Stretchの運用データによる改良、設計業務支援を異なる改善対象として扱う。",
+          "evidence_refs": [
+            {
+              "id": "evt-rhoda-mobile-dva",
+              "revision": 1
+            },
+            {
+              "id": "evt-stretch-gen2",
+              "revision": 1
+            },
+            {
+              "id": "evt-pyrua-datafarm-paper",
+              "revision": 1
+            },
+            {
+              "id": "evt-openai-physical-engineering",
+              "revision": 1
+            }
+          ],
+          "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261103-datafarm-trials",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "実機5タスクのデータ源別成功試行数",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "quantitative",
+          "evidence_type": "measured",
+          "message": "実機5タスクのデータ源別成功試行数",
+          "caption": "著者・企業報告に基づく。同一評価条件内の値であり独立再現ではない。",
+          "refs": [
+            {
+              "id": "clm-pyrua-datafarm-evaluation",
+              "revision": 1
+            }
+          ],
+          "data": [
+            {
+              "label": "既知・遠隔操作",
+              "value": 84
+            },
+            {
+              "label": "既知・DataFarm",
+              "value": 93
+            },
+            {
+              "label": "外観変更・遠隔操作",
+              "value": 46
+            },
+            {
+              "label": "外観変更・DataFarm",
+              "value": 87
+            }
+          ],
+          "unit": "成功/100試行",
+          "evaluation_conditions": "各データ源100学習エピソードで学習したπ0.5、PiPER、5実機タスク×20試行。既知シーンと未見の布・照明を別条件として表示。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261103-datafarm-process",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "較正実演から実機用の学習データを生成する",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "較正実演から実機用の学習データを生成する",
+          "caption": "著者の方法を整理した概念図。具体的なネットワーク構造や費用保証ではない。",
+          "refs": [
+            {
+              "id": "clm-pyrua-datafarm-method",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "demo",
+              "label": "較正実演",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "sim",
+              "label": "環境と制御器",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "rollout",
+              "label": "仮想軌跡と判定",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "video",
+              "label": "同期動画・行動",
+              "column": 2,
+              "row": 1,
+              "role": "knowledge"
+            },
+            {
+              "id": "policy",
+              "label": "学習・実機評価",
+              "column": 3,
+              "row": 1,
+              "role": "observation"
+            }
+          ],
+          "edges": [
+            {
+              "from": "demo",
+              "to": "sim",
+              "relation": "information-flow",
+              "label": "較正"
+            },
+            {
+              "from": "sim",
+              "to": "rollout",
+              "relation": "sequence",
+              "label": "実行"
+            },
+            {
+              "from": "rollout",
+              "to": "video",
+              "relation": "sequence",
+              "label": "描画・選別"
+            },
+            {
+              "from": "video",
+              "to": "policy",
+              "relation": "information-flow",
+              "label": "学習"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261103-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-03｜学習・機体保守・エンジニアリングを反復する開発",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-03",
+            "end": "2026-11-03"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11月3日の選択的遡及観測。PyRUAは論文初回UTC日付を用い、著者のプロジェクト文書で評価分母を補強した。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "RhodaのMobile DVAは、動画から場面の変化を予測して腕と台車の行動を決める方式を拡張した。著者は新たな移動課題に最少15分の追加データで適応できたと述べる。別のナビゲーション計画器を必要としない構成は特定の実験における特徴であり、一般的な障害物回避性能や実運用の安全性を保証するものではない。",
+                  "refs": [
+                    {
+                      "id": "clm-rhoda-mobile-dva-policy",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Stretch Gen 2は従来世代の10万時間超の運用データを分析し、停止要因に対処するための機体構造と交換部品の設計を改めた。新型の性能評価ではなく従来機の現場経験が設計入力になった点が重要である。OpenAIも機械・電気・システム設計をまたいで図面作成、シミュレーション設定、変更調整を支援する研究を公表した。いずれも製品設計を無人化したという発表ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-stretch-gen2-uptime",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-openai-physical-engineering-scope",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "PyRUA-DataFarmは較正実演1件から仮想環境と制御器・成功判定器を構成し、同期した複数視点の映像と行動ラベルを生産する。著者報告では同数の学習エピソードを使った比較で実機の既知シーン93/100対84/100、未見の布と照明87/100対46/100とした。追加1エピソード平均0.80ドル、3視点の1時間107ドルという費用も報告した。実機5作業の限定評価であり、すべての現場で遠隔操作より安いという結論にはならない。",
+                  "refs": [
+                    {
+                      "id": "clm-pyrua-datafarm-method",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pyrua-datafarm-evaluation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pyrua-datafarm-cost",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "方策改善、データ作成、機体の構造変更は異なる反復である。Mobile DVAは対象にする行動空間を拡大し、DataFarmは方策を学習させるための経験の生産方法を変える。Stretchの事例では現場で故障・停止した経験を機械部品の改良に使う。学習された方策が改善されても、物理部品が摩耗して動作できない時間が残れば工程の処理量は増えない。逆に機体の稼働率が向上しても、未知の荷物や配置への適応が不足する場合には人の例外処理が残る。この二つの失敗を同一の性能指標へまとめると、必要な投資を判断しにくくなる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261103-design-lifecycle",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "DataFarmで独立した成功判定器を使う構成は、合成データの生産と採用を分ける設計として重要である。生成された映像が自然であっても行動ラベルがその映像と整合しない場合は誤った学習を引き起こす。仮想環境で動作が成立したという判定に加え、視点間の整合、物理的に実行可能な軌跡、実機評価への転移を別々に検査する必要がある。費用比較にも較正・判定器の整備・学習・実機確認を含める。論文の費用は特定工程を対象としており、量産導入の総費用を表すものではない。",
+                  "refs": [
+                    {
+                      "id": "clm-pyrua-datafarm-method",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pyrua-datafarm-evaluation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pyrua-datafarm-cost",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "設計変更の支援技術をロボット開発に応用する場合は、方策、機構設計、部品表、制御ソフト、試験条件の依存を管理することが重要になる。例えば部品の交換性を改善するための機構変更がカメラの取り付け位置や質量分布へ影響するなら、学習済み方策の評価も必要になる。設計変更時に影響を受ける検証項目を明示し、結果と変更を一緒に保存する仕組みが、反復の速度と再現性の両方に関係する。",
+                  "refs": [
+                    {
+                      "id": "clm-stretch-gen2-uptime",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-openai-physical-engineering-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261103-design-lifecycle",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "研究者の自己報告と企業発表に依拠。全文・全試験条件、独立再現、量産稼働実績は未確認。費用や成功率を異なる方式・条件へ外挿しない。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "追加データの有効量、合成エピソードの採用率、実機との差、故障の平均復旧時間、部品交換による停止時間、設計変更後の再試験工数を別々に測る。",
+                  "refs": [
+                    {
+                      "id": "clm-rhoda-mobile-dva-policy",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-stretch-gen2-uptime",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pyrua-datafarm-evaluation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pyrua-datafarm-cost",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-openai-physical-engineering-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261103-datafarm-trials",
+              "revision": 1
+            },
+            {
+              "id": "fig-20261103-datafarm-process",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261103-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-03｜60秒 Brief：学習・機体保守・エンジニアリングを反復する開発",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-03",
+            "end": "2026-11-03"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "Mobile DVAは移動と操作を統合。DataFarmは実機5タスクの比較を報告し、Stretch Gen 2は従来機10万時間超のデータを設計に活用した。",
+                  "refs": [
+                    {
+                      "id": "clm-rhoda-mobile-dva-policy",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pyrua-datafarm-evaluation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-stretch-gen2-uptime",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "経験、方策、機体の改良を独立した反復として管理する。",
+                  "refs": [
+                    {
+                      "id": "ins-20261103-design-lifecycle",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "転移性能、データ単価、停止・復旧、再試験を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-pyrua-datafarm-evaluation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pyrua-datafarm-cost",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-stretch-gen2-uptime",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13 JST選択的遡及調査。一次発表の検索取得本文、著者プロジェクト資料・要旨の転載、既存Claimに基づく。直接取得の失敗と改訂時点を明示。全探索枠・独立再現・全文検証は未完了。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "c91266b1a4a9df47ed6d2a17420706faac575520",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-04",
+        "end": "2026-11-04"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-xpeng-groundingpi",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "XPENG Researchers and Academic Partners Introduce GroundingPI, an Open-Source Visual Perception Model for Physical AI",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.xpeng.com/pressroom/news/01a1a60de92ba181a8f48a02aa970133",
+          "publisher": "XPENG",
+          "source_kind": "primary",
+          "published_on": "2026-11-04",
+          "retrieved_on": "2026-12-13",
+          "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-pudu-european-summit-20261104",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Pudu Robotics Unveils One Brain, Multiple Embodiments Strategy",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.pudurobotics.com/en/news/pudu-robotics-european-partner-summit-2026",
+          "publisher": "Pudu Robotics",
+          "source_kind": "primary",
+          "published_on": "2026-11-06",
+          "retrieved_on": "2026-12-13",
+          "notes": "記事掲載11/6、本文11/5の前日開催（11/4）。公表記事と事象日を分ける。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-groundingpi-perception",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "視覚位置特定モデルの評価",
+          "type": "claim",
+          "status": "verified",
+          "statement": "XPENG等の研究チームは4BのGroundingPIを発表し、34の認識ベンチマークの平均スコア73.68と報告した。",
+          "conditions": "著者による認識評価。実機タスク成功率ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-xpeng-groundingpi",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "XPENG等の研究チームは4BのGroundingPIを発表し、34の認識ベンチマークの平均スコア73.68と報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-groundingpi-sim",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "操作学習への適用",
+          "type": "claim",
+          "status": "verified",
+          "statement": "発表はGroundingPIによるシミュレーション操作の改善と学習データ効率の向上、コードと重みの公開を説明する。",
+          "conditions": "シミュレーション評価。実機での改善量、配布ファイル・ライセンスは追加確認。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-xpeng-groundingpi",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "発表はGroundingPIによるシミュレーション操作の改善と学習データ効率の向上、コードと重みの公開を説明する。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-pudu-one-brain-strategy",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "共通技術基盤と機体別の設計",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Puduは11月4日の欧州サミットでPuduFMとPuduAgent OSを軸にAI・ソフト・技能を再利用し、機体のハードと運動制御を用途別に設計する戦略を説明した。",
+          "conditions": "事業戦略。全機体の技能移植や実機性能を独立検証していない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-pudu-european-summit-20261104",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "Puduは11月4日の欧州サミットでPuduFMとPuduAgent OSを軸にAI・ソフト・技能を再利用し、機体のハードと運動制御を用途別に設計する戦略を説明した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-pudu-six-product-lines",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "用途別の製品群",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Puduは配送・清掃・産業搬送・汎用身体知能・業務用芝刈り・家庭芝刈りの6製品ラインを同サミットで紹介した。",
+          "conditions": "製品群の紹介。全製品の共通モデル利用や出荷・稼働実績とは別。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-pudu-european-summit-20261104",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "Puduは配送・清掃・産業搬送・汎用身体知能・業務用芝刈り・家庭芝刈りの6製品ラインを同サミットで紹介した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-xpeng",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "XPENG",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "XPENG",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "車両とPhysical AIを開発する企業。",
+          "identity_uris": [],
+          "categories": [
+            "physical-ai"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-xpeng-groundingpi",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "車両とPhysical AIを開発する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-groundingpi",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "GroundingPI",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "GroundingPI",
+          "entity_type": "model",
+          "aliases": [],
+          "definition": "物理AI向けの視覚的な認識・位置特定を扱うモデル。",
+          "identity_uris": [],
+          "categories": [
+            "perception"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-xpeng-groundingpi",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "物理AI向けの視覚的な認識・位置特定を扱うモデル。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-pudu-robotics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Pudu Robotics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Pudu Robotics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "用途別の商用・家庭向けロボットを展開する企業。",
+          "identity_uris": [],
+          "categories": [
+            "robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-pudu-european-summit-20261104",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "用途別の商用・家庭向けロボットを展開する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-xpeng-groundingpi",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "XPENG等：物理世界の視覚認識モデルGroundingPI",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-04:xpeng-groundingpi",
+          "event_kind": "research",
+          "published_on": "2026-11-04",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "認識モデルとシミュレーションへの適用を発表。",
+          "claim_refs": [
+            {
+              "id": "clm-groundingpi-perception",
+              "revision": 1
+            },
+            {
+              "id": "clm-groundingpi-sim",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-xpeng",
+              "revision": 1
+            },
+            {
+              "id": "ent-groundingpi",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-pudu-european-summit",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Pudu：共通知能と用途別機体の戦略",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-04:pudu-european-summit",
+          "event_kind": "announcement",
+          "published_on": "2026-11-06",
+          "occurred_on": "2026-11-04",
+          "observed_on": "2026-12-13",
+          "summary": "11/4欧州サミットで共通技術基盤・6製品ラインを紹介。",
+          "claim_refs": [
+            {
+              "id": "clm-pudu-one-brain-strategy",
+              "revision": 1
+            },
+            {
+              "id": "clm-pudu-six-product-lines",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-pudu-robotics",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261104-perception-and-embodiment",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "知覚の共通化と機体別の実行能力を分ける",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "物体・位置の認識は複数の身体に再利用できる可能性があるが、運動制約、駆動、接触、作業仕様は機体と用途ごとに検証する必要がある。",
+          "evidence_refs": [
+            {
+              "id": "evt-xpeng-groundingpi",
+              "revision": 1
+            },
+            {
+              "id": "evt-pudu-european-summit",
+              "revision": 1
+            }
+          ],
+          "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261104-shared-intelligence",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "共通認識・技能と機体固有の制御",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "共通認識・技能と機体固有の制御",
+          "caption": "編集上の抽象図。PuduとGroundingPIの製品統合や実装仕様を示さない。",
+          "refs": [
+            {
+              "id": "ins-20261104-perception-and-embodiment",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "sensor",
+              "label": "観測",
+              "column": 0,
+              "row": 1,
+              "role": "observation"
+            },
+            {
+              "id": "shared",
+              "label": "共通認識・技能",
+              "column": 1,
+              "row": 1,
+              "role": "knowledge"
+            },
+            {
+              "id": "a",
+              "label": "清掃機体の制御",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "b",
+              "label": "搬送機体の制御",
+              "column": 2,
+              "row": 1,
+              "role": "knowledge"
+            },
+            {
+              "id": "c",
+              "label": "操作機体の制御",
+              "column": 2,
+              "row": 2,
+              "role": "knowledge"
+            }
+          ],
+          "edges": [
+            {
+              "from": "sensor",
+              "to": "shared",
+              "relation": "information-flow",
+              "label": "状態"
+            },
+            {
+              "from": "shared",
+              "to": "a",
+              "relation": "association",
+              "label": "用途別"
+            },
+            {
+              "from": "shared",
+              "to": "b",
+              "relation": "association",
+              "label": "用途別"
+            },
+            {
+              "from": "shared",
+              "to": "c",
+              "relation": "association",
+              "label": "用途別"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261104-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-04｜共通知能と用途ごとの身体制約を切り分ける",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-04",
+            "end": "2026-11-04"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/4の研究・事業戦略を選択的に観測。Puduは11/6掲載の資料で11/4の事象を確認した。Liber-0は初回公表日の根拠不足のため日次の確定候補から除いた。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "XPENGと大学研究者のGroundingPIは物理世界の視覚認識に焦点を当てる4Bのモデルで、34の認識ベンチマークの平均73.68を報告した。シミュレーション操作とデータ効率への適用も発表したが、認識の平均スコアをロボットの実機操作成功率に読み替えてはならない。モデルとコードの公開は発表主体の説明であり、配布物や利用条件の独立確認は別途必要である。",
+                  "refs": [
+                    {
+                      "id": "clm-groundingpi-perception",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-groundingpi-sim",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Puduは欧州パートナー向けの会合で複数の身体へ知能を再利用する戦略を公表した。配送、清掃、工場搬送、汎用身体知能、商用芝刈り、家庭芝刈りの6製品群を対象にし、共通のAI・OS・技能と、用途別のハードウェア・運動制御を組み合わせる方向である。実際に一つの学習済みモデルが全製品のタスクをこなすことを確認した発表ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-pudu-one-brain-strategy",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pudu-six-product-lines",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "認識、行動の選択、機体制御を分けると、何を複数のロボットで共有できるかを評価しやすい。例えば通路と障害物の位置、操作対象の識別、言語による目的の理解は異なる用途に共通する場合がある。しかし清掃の経路計画、荷物の搬送、手による把持では出力する行動と機体の制約が違う。共通認識で同じ物体を識別できても、機体固有の到達可能性や動作時間、接触条件が変われば成功条件は変わる。共通化する知能のインターフェースを明示し、その下の身体固有制御を検証することが重要になる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261104-perception-and-embodiment",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "GroundingPIの認識評価は、空間のどの位置に対象があるかを判断する前段に関する根拠となる。操作に移るには位置や姿勢の推定誤差が許容されるかを評価する必要がある。例えば認識結果が数センチずれても問題のない搬送ルートの選択と、小さな部品への接触位置決めでは、同じ誤差が異なる失敗をもたらす。認識精度に加え、行動側の許容誤差、再観測や修正の回数を測ると、どの認識能力を共通部品にできるか判断しやすくなる。",
+                  "refs": [
+                    {
+                      "id": "clm-groundingpi-perception",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-groundingpi-sim",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "事業上、共通知能を整備することで各製品の開発工数を減らせる可能性がある一方、共通部品の変更が複数機体に及ぶため検証範囲が広がる。共通モデルの版を更新した際は、機体別アダプタとタスク別の安全・性能試験を独立して管理し、共通化による再利用効果と回帰評価コストの両方を計測する必要がある。製品群の多さをそのまま知能の再利用率や運用成果と評価しないことが、この戦略を追跡する上で重要である。",
+                  "refs": [
+                    {
+                      "id": "clm-pudu-one-brain-strategy",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pudu-six-product-lines",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261104-perception-and-embodiment",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "提供元の発表範囲。研究の評価条件・独立再現・機体間の実際の技能再利用率は未確認。Puduの事象日と掲載日は区別。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "認識誤差と操作失敗の関係、機体別アダプタ工数、共通技能の再利用率、モデル更新時の全機体回帰試験の負荷、用途別の稼働実績を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-groundingpi-perception",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-groundingpi-sim",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pudu-one-brain-strategy",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pudu-six-product-lines",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261104-shared-intelligence",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261104-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-04｜60秒 Brief：共通知能と用途ごとの身体制約を切り分ける",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-04",
+            "end": "2026-11-04"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "GroundingPIは4Bの視覚認識モデル。Puduは共通知能と用途別機体を組み合わせる戦略を発表した。",
+                  "refs": [
+                    {
+                      "id": "clm-groundingpi-perception",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pudu-one-brain-strategy",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "認識の共通化と身体固有の制御は別々に評価する。",
+                  "refs": [
+                    {
+                      "id": "ins-20261104-perception-and-embodiment",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "誤差許容、技能再利用、機体別回帰を確認。",
+                  "refs": [
+                    {
+                      "id": "clm-groundingpi-sim",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pudu-one-brain-strategy",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13 JST選択的遡及調査。一次発表の検索取得本文、著者プロジェクト資料・要旨の転載、既存Claimに基づく。直接取得の失敗と改訂時点を明示。全探索枠・独立再現・全文検証は未完了。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "c91266b1a4a9df47ed6d2a17420706faac575520",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-13",
+        "end": "2026-11-13"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-pear-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2611.18562",
+          "publisher": "Jiaming Tang et al.",
+          "source_kind": "primary",
+          "published_on": "2026-11-13",
+          "retrieved_on": "2026-12-13",
+          "notes": "初回11/13 UTC（JST 11/14）。直接open失敗。著者要旨のミラー https://borowiecki.dev/abs/2611.18562 でv2（11/20）の要旨と初回投稿メタデータを確認。評価値は調査時点の版でありv1の数値と断定しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-xnova-genbaken-expo",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "XNOVA、建設現場向けロボット基盤「現場犬」の展示と提供体制を公表",
+          "type": "source",
+          "status": "verified",
+          "url": "https://prtimes.jp/main/html/rd/p/000000008.000086773.html",
+          "publisher": "XNOVA",
+          "source_kind": "primary",
+          "published_on": "2026-11-13",
+          "retrieved_on": "2026-12-13",
+          "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-ntt-west-kyoto-physical-ai-training",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "NTT西日本がフィジカルAIの発展・振興に向け京都大学と連携を強化",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.ntt-west.co.jp/news/2611/261113a.html",
+          "publisher": "NTT西日本",
+          "source_kind": "primary",
+          "published_on": "2026-11-13",
+          "retrieved_on": "2026-12-13",
+          "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-pear-simulation-rl",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "実演なしの事後学習",
+          "type": "claim",
+          "status": "verified",
+          "statement": "PEARは公開重み27B推論モデルを実演なしのシミュレーション強化学習で事後学習し、実機の行動を生成する方式を提案した。",
+          "conditions": "事後学習の条件。基盤モデルの事前学習に実演データがないという主張ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-pear-paper",
+                "revision": 1
+              },
+              "locator": "調査時点v2 Abstract",
+              "support": "PEARは公開重み27B推論モデルを実演なしのシミュレーション強化学習で事後学習し、実機の行動を生成する方式を提案した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-pear-libero-real",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "仮想・実機評価の著者報告",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者はLIBEROで1.6%から74.4%への改善、学習に使わなかった双腕実機で学習前0%・学習後60%を報告した。",
+          "conditions": "調査時点のv2要旨。実機とLIBEROは評価環境が異なる。試行分母等の詳細とv1との差は未精査。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-pear-paper",
+                "revision": 1
+              },
+              "locator": "v2 Abstract",
+              "support": "著者はLIBEROで1.6%から74.4%への改善、学習に使わなかった双腕実機で学習前0%・学習後60%を報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-xnova-genbaken-demo",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "現場向け巡回と施工ロボット",
+          "type": "claim",
+          "status": "verified",
+          "statement": "XNOVAは11月11〜13日の展示会で四足歩行向けナビゲーション現場犬と電動工具を使う双腕機を実演したと公表した。",
+          "conditions": "展示デモ。建設現場の長期自律運用・安全性・省力化実績ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-xnova-genbaken-expo",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "XNOVAは11月11〜13日の展示会で四足歩行向けナビゲーション現場犬と電動工具を使う双腕機を実演したと公表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-xnova-genbaken-provision",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "建設向け提供計画",
+          "type": "claim",
+          "status": "verified",
+          "statement": "XNOVAは既存機体への後付けまたは機体込みの提供を想定し、2027年1月に一部先行提供、4月に本格提供を予定するとした。",
+          "conditions": "計画。契約数、価格確定、提供開始実績は未確認。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-xnova-genbaken-expo",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "XNOVAは既存機体への後付けまたは機体込みの提供を想定し、2027年1月に一部先行提供、4月に本格提供を予定するとした。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-ntt-west-kyoto-training",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "実機演習を含む人材育成計画",
+          "type": "claim",
+          "status": "verified",
+          "statement": "NTT西日本は京都大学成長戦略本部との連携強化とXPACとの共同プログラム開発を発表し、理論・技術動向の学習と実機演習を組み合わせるとした。",
+          "conditions": "開発計画。研修実施人数・技能向上・事業効果は未確認。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ntt-west-kyoto-physical-ai-training",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "NTT西日本は京都大学成長戦略本部との連携強化とXPACとの共同プログラム開発を発表し、理論・技術動向の学習と実機演習を組み合わせるとした。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-pear-robot-use-rl",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "PEAR",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "PEAR",
+          "entity_type": "technology",
+          "aliases": [],
+          "definition": "推論モデルのロボット使用能力をシミュレーションで事後学習する基盤。",
+          "identity_uris": [],
+          "categories": [
+            "reinforcement-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-pear-paper",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "推論モデルのロボット使用能力をシミュレーションで事後学習する基盤。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-xnova",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "XNOVA",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "XNOVA",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "建設・インフラ向けロボット基盤を開発する企業。",
+          "identity_uris": [],
+          "categories": [
+            "construction"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-xnova-genbaken-expo",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "建設・インフラ向けロボット基盤を開発する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-genbaken",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "現場犬 (GENBA-KEN)",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "現場犬 (GENBA-KEN)",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "市販の四足機体等へ付加する現場巡回ナビゲーション基盤。",
+          "identity_uris": [],
+          "categories": [
+            "inspection"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-xnova-genbaken-expo",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "市販の四足機体等へ付加する現場巡回ナビゲーション基盤。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-ntt-west",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "NTT West",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "NTT West",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "電気通信・ICTと施設管理等の社会実装を支援する企業。",
+          "identity_uris": [],
+          "categories": [
+            "system-integration"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ntt-west-kyoto-physical-ai-training",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "電気通信・ICTと施設管理等の社会実装を支援する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-kyoto-university",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Kyoto University",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Kyoto University",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "Physical AI人材育成に関する連携を進める大学。",
+          "identity_uris": [],
+          "categories": [
+            "education"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ntt-west-kyoto-physical-ai-training",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "Physical AI人材育成に関する連携を進める大学。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-pear-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "PEAR：仮想強化学習によるロボット使用推論",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-13:pear-paper",
+          "event_kind": "research",
+          "published_on": "2026-11-13",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "27Bモデルの事後学習と実機転移の報告。",
+          "claim_refs": [
+            {
+              "id": "clm-pear-simulation-rl",
+              "revision": 1
+            },
+            {
+              "id": "clm-pear-libero-real",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-pear-robot-use-rl",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-xnova-genbaken-expo",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "XNOVA：建設現場向け自律巡回の展示・提供計画",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-13:xnova-genbaken-expo",
+          "event_kind": "announcement",
+          "published_on": "2026-11-13",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "複数機体対応の巡回基盤と提供予定を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-xnova-genbaken-demo",
+              "revision": 1
+            },
+            {
+              "id": "clm-xnova-genbaken-provision",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-xnova",
+              "revision": 1
+            },
+            {
+              "id": "ent-genbaken",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-ntt-west-kyoto-physical-ai-training",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "NTT西日本・京都大学：Physical AI人材育成",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-13:ntt-west-kyoto-physical-ai-training",
+          "event_kind": "announcement",
+          "published_on": "2026-11-13",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "座学と実機演習を組み合わせる人材育成プログラムの開発を発表。",
+          "claim_refs": [
+            {
+              "id": "clm-ntt-west-kyoto-training",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-ntt-west",
+              "revision": 1
+            },
+            {
+              "id": "ent-kyoto-university",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261113-implementation-capacity",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "事後学習・現場適応・実装人材という三つの供給能力",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "PEARは仮想経験から行動を獲得する手法、XNOVAは現場への適応と提供方式、NTT西日本等は実機開発を担う人材育成の計画を扱う。",
+          "evidence_refs": [
+            {
+              "id": "evt-pear-paper",
+              "revision": 1
+            },
+            {
+              "id": "evt-xnova-genbaken-expo",
+              "revision": 1
+            },
+            {
+              "id": "evt-ntt-west-kyoto-physical-ai-training",
+              "revision": 1
+            }
+          ],
+          "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261113-adoption-capacity",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "学習能力を現場で使うための三つの条件",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "学習能力を現場で使うための三つの条件",
+          "caption": "三つの公表を別々の導入条件として整理した概念図。",
+          "refs": [
+            {
+              "id": "ins-20261113-implementation-capacity",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "learn",
+              "label": "仮想学習・評価",
+              "column": 0,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "field",
+              "label": "現場固有の適応",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "people",
+              "label": "実機開発・運用人材",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "use",
+              "label": "持続的な業務利用",
+              "column": 1,
+              "row": 1,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "learn",
+              "to": "use",
+              "relation": "association",
+              "label": "能力"
+            },
+            {
+              "from": "field",
+              "to": "use",
+              "relation": "association",
+              "label": "適合"
+            },
+            {
+              "from": "people",
+              "to": "use",
+              "relation": "association",
+              "label": "監督"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261113-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-13｜仮想学習・現場適応・実機人材を独立に設計する",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-13",
+            "end": "2026-11-13"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/13付事象を遡及観測。PEARは11/13 UTC初回投稿だが評価は11/20改訂要旨の調査時点の記述。改訂前から同じ数値だったとは断定しない。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "PEARの研究は27Bの推論モデルをロボット使用能力へ適応させるため、実演なしで仮想環境の強化学習を行う。調査時点のv2要旨ではLIBEROで1.6%から74.4%、未学習の双腕実機で学習前0%に対して学習後60%という結果を報告した。仮想と実機の成功率は条件が違うため一つのグラフで順位化しない。事後学習のデータ条件であって基盤モデルの全学習履歴の説明ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-pear-simulation-rl",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pear-libero-real",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "XNOVAは建設現場向け巡回ナビゲーションの現場犬と電動工具を扱う双腕機を展示し、既存の機体への後付けと機体込みの提供方法を説明した。一部の先行導入は2027年1月、本格提供は4月の予定である。会場での動作デモは建設現場の地形・通信・安全条件を含む長期稼働の実証ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-xnova-genbaken-demo",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xnova-genbaken-provision",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "NTT西日本は京都大学成長戦略本部との連携を強化し、XPACと共同でPhysical AIの教育プログラムを開発していると発表した。理論の学習と実機演習を組み合わせる構想であり、既に一定数の人材育成や導入効果が達成されたという報告ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-ntt-west-kyoto-training",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "仮想環境の強化学習は人がロボットを直接操作して見本を作る作業を減らす可能性を持つ。だが実際の建設現場に投入する際には、現場ごとに異なる配置や障害物、日々の進捗による地図の変化、作業員との共存、通信や停止条件を検証する必要がある。仮想環境で学んだ推論能力と、現場に適合した運用設定を分離して扱えば、課題の失敗が方策の能力不足なのか、環境のモデル化や機体接続の不足なのかを調べられる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261113-implementation-capacity",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pear-simulation-rl",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xnova-genbaken-demo",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "現場犬のように既存機体へ知能を付加する製品では、機体を製造する能力と現場の要件を動作へ変換する能力を分けて検討できる。機体の移動性能が成立していても、点検地点の定義、撮影・記録、報告先との接続、例外処理が不足すれば仕事としては完結しない。導入者が変更できる設定、提供者が管理するソフトウェア、現場で安全を確認する責任を分け、同じ型の機体を他の現場へ移す場合に何を再設定・再評価するかを記録する。",
+                  "refs": [
+                    {
+                      "id": "clm-xnova-genbaken-demo",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xnova-genbaken-provision",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261113-implementation-capacity",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "人材育成はモデル学習や機体調達とは異なる供給制約に対する投資である。単にAIの使い方を教えるだけではなく、実際のセンサー・制御・学習・業務要件をつなげ、仮想と実機の評価差を確認し、失敗時に安全に復旧できる人材が必要になる。教育の成果は受講者数だけではなく、同一課題を自力で検証できる割合や、現場の条件を正しく試験計画へ変換できるかによって評価したい。これは発表されたカリキュラムの成果ではなく、今後の評価指標の提案である。",
+                  "refs": [
+                    {
+                      "id": "clm-ntt-west-kyoto-training",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261113-implementation-capacity",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "PEARの直接arXiv取得は失敗したため著者要旨のミラーを確認した。原版の全評価条件は未精査。展示・提供計画・教育計画は実績と区別。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "実機試行数、仮想環境の追加学習費用、現場固有の設定と検証工数、対応機体・安全停止、人材教育での自立的な試験実施能力を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-pear-simulation-rl",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pear-libero-real",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xnova-genbaken-provision",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ntt-west-kyoto-training",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261113-adoption-capacity",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261113-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-13｜60秒 Brief：仮想学習・現場適応・実機人材を独立に設計する",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-13",
+            "end": "2026-11-13"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "PEARは仮想強化学習から実機へ転移を報告。XNOVAは巡回基盤を展示、NTT西日本等は実機演習を含む人材育成を計画。",
+                  "refs": [
+                    {
+                      "id": "clm-pear-simulation-rl",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-pear-libero-real",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xnova-genbaken-demo",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ntt-west-kyoto-training",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "学習・現場適応・人材は別の供給能力。",
+                  "refs": [
+                    {
+                      "id": "ins-20261113-implementation-capacity",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "実機評価・導入工数・技能獲得を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-pear-libero-real",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-xnova-genbaken-provision",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ntt-west-kyoto-training",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13 JST選択的遡及調査。一次発表の検索取得本文、著者プロジェクト資料・要旨の転載、既存Claimに基づく。直接取得の失敗と改訂時点を明示。全探索枠・独立再現・全文検証は未完了。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "c91266b1a4a9df47ed6d2a17420706faac575520",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-16"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-iris-ntt-west-multi-robot",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "アイリスオーヤマとNTT西日本：マルチロボティクスプラットフォーム共同実証成果",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.ntt-west.co.jp/news/2611/261116a.html",
+          "publisher": "アイリスオーヤマ・NTT西日本",
+          "source_kind": "primary",
+          "published_on": "2026-11-16",
+          "retrieved_on": "2026-12-13",
+          "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-iris-jilby-unidy",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "DX清掃ロボットJILBYをホームセンターのユニディ2店舗に納入",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.irisohyama.co.jp/news/2026/?date=1116_2",
+          "publisher": "アイリスオーヤマ",
+          "source_kind": "primary",
+          "published_on": "2026-11-16",
+          "retrieved_on": "2026-12-13",
+          "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-ugo-nova-ntt-west",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "NTT西日本にugo Novaを導入、NTT R&D FORUM 2026で公開",
+          "type": "source",
+          "status": "verified",
+          "url": "https://ugo.plus/information/2026/11/16/nttwest_nova/",
+          "publisher": "ugo",
+          "source_kind": "primary",
+          "published_on": "2026-11-16",
+          "retrieved_on": "2026-12-13",
+          "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-iris-ntt-west-platform",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "施設情報を統合する構成",
+          "type": "claim",
+          "status": "verified",
+          "statement": "共同実証は施設内情報をクラウドで管理し、VLMで状況を把握、LLMで設備・ロボットへの指示を作り、VLAによる自律行動を検証する構成を示した。",
+          "conditions": "技術成立性の検証。全設備・全施設で運用できるという結果ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-iris-ntt-west-multi-robot",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "共同実証は施設内情報をクラウドで管理し、VLMで状況を把握、LLMで設備・ロボットへの指示を作り、VLAによる自律行動を検証する構成を示した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-iris-ntt-west-camera-robot",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "カメラから清掃ロボットへの指示",
+          "type": "claim",
+          "status": "verified",
+          "statement": "両社はセキュリティカメラ画像のAI解析からJILBYに指示を出す連携の技術的成立性を確認したと発表した。",
+          "conditions": "共同実証。自律清掃の品質・省力化率は未確認。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-iris-ntt-west-multi-robot",
+                "revision": 1
+              },
+              "locator": "共同実証概要",
+              "support": "両社はセキュリティカメラ画像のAI解析からJILBYに指示を出す連携の技術的成立性を確認したと発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-iris-ntt-west-heterogeneous",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "異種ロボット間の情報共有",
+          "type": "claim",
+          "status": "verified",
+          "statement": "両社はJILBYとugo Novaが情報を共有し、作業を分担・連携する技術を検証したと発表した。",
+          "conditions": "技術検証。全メーカーへの対応、商用稼働、障害時復旧は未確認。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-iris-ntt-west-multi-robot",
+                "revision": 1
+              },
+              "locator": "共同実証概要",
+              "support": "両社はJILBYとugo Novaが情報を共有し、作業を分担・連携する技術を検証したと発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-iris-jilby-unidy-delivery",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "清掃ロボットの店舗事例",
+          "type": "claim",
+          "status": "verified",
+          "statement": "アイリスオーヤマはユニディ2店舗へのJILBY納入を公表した。松戸店の稼働写真はデモ機との注記があり、菅野店は1台と記載した。",
+          "conditions": "納入・デモを区別する。2店舗で同一の商用構成が稼働しているとは断定しない。",
+          "claim_kind": "deployment",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-iris-jilby-unidy",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "アイリスオーヤマはユニディ2店舗へのJILBY納入を公表した。松戸店の稼働写真はデモ機との注記があり、菅野店は1台と記載した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-ugo-nova-ntt-west-introduction",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "ugo Novaの導入と展示予定",
+          "type": "claim",
+          "status": "verified",
+          "statement": "ugoはNTT西日本へのugo Nova導入を公表し、11/18からの研究フォーラム等での展示を予定した。",
+          "conditions": "導入の公表。工場での作業・稼働実績を示さない。",
+          "claim_kind": "deployment",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ugo-nova-ntt-west",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "ugoはNTT西日本へのugo Nova導入を公表し、11/18からの研究フォーラム等での展示を予定した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-iris-ohyama",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Iris Ohyama",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Iris Ohyama",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "清掃ロボット等を提供し施設管理の共同検証を進める企業。",
+          "identity_uris": [],
+          "categories": [
+            "facility-management"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-iris-ntt-west-multi-robot",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "清掃ロボット等を提供し施設管理の共同検証を進める企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-jilby",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "JILBY",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "JILBY",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "法人向けの床面清掃ロボット。",
+          "identity_uris": [],
+          "categories": [
+            "cleaning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-iris-jilby-unidy",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "法人向けの床面清掃ロボット。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-ntt-west-multi-robot-platform",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "マルチロボティクスプラットフォーム (NTT West)",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "マルチロボティクスプラットフォーム (NTT West)",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "施設設備と異種ロボットを統合管理するプラットフォーム。",
+          "identity_uris": [],
+          "categories": [
+            "multi-robot-coordination"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-iris-ntt-west-multi-robot",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "施設設備と異種ロボットを統合管理するプラットフォーム。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-iris-ntt-west-multi-robot",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "アイリス・NTT西日本：設備・異種ロボットの連携実証",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-16:iris-ntt-west-multi-robot",
+          "event_kind": "research",
+          "published_on": "2026-11-16",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "施設の認識と指示、異種ロボットの役割分担の技術成立性を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-iris-ntt-west-platform",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-camera-robot",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-heterogeneous",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-iris-ohyama",
+              "revision": 1
+            },
+            {
+              "id": "ent-jilby",
+              "revision": 1
+            },
+            {
+              "id": "ent-ntt-west-multi-robot-platform",
+              "revision": 1
+            },
+            {
+              "id": "ent-ntt-west",
+              "revision": 1
+            },
+            {
+              "id": "ent-ugo-nova",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-iris-jilby-unidy",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "アイリス：ユニディの清掃ロボット事例",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-16:iris-jilby-unidy",
+          "event_kind": "deployment",
+          "published_on": "2026-11-16",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "2店舗への納入とデモ機の注記を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-iris-jilby-unidy-delivery",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-iris-ohyama",
+              "revision": 1
+            },
+            {
+              "id": "ent-jilby",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-ugo-nova-ntt-west",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "ugo：NTT西日本へのNova導入",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-16:ugo-nova-ntt-west",
+          "event_kind": "deployment",
+          "published_on": "2026-11-16",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "共同実証に関連する機体導入と展示予定を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-ugo-nova-ntt-west-introduction",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-ugo",
+              "revision": 1
+            },
+            {
+              "id": "ent-ugo-nova",
+              "revision": 1
+            },
+            {
+              "id": "ent-ntt-west",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261116-facility-orchestration",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "施設全体の状態管理と機体固有の行動を分離する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "複数機体を統合するには施設の観測、業務指示、機体への割当、実行結果、例外時の権限と復旧を分けて管理する必要がある。",
+          "evidence_refs": [
+            {
+              "id": "evt-iris-ntt-west-multi-robot",
+              "revision": 1
+            },
+            {
+              "id": "evt-iris-jilby-unidy",
+              "revision": 1
+            },
+            {
+              "id": "evt-ugo-nova-ntt-west",
+              "revision": 1
+            }
+          ],
+          "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261116-facility-architecture",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "施設全体の観測から異種機体の作業分担へ",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "施設全体の観測から異種機体の作業分担へ",
+          "caption": "共同発表に基づく概念図。具体的な通信仕様や安全制御の境界は未確認。",
+          "refs": [
+            {
+              "id": "clm-iris-ntt-west-platform",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-camera-robot",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-heterogeneous",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "sensor",
+              "label": "施設カメラ・設備",
+              "column": 0,
+              "row": 1,
+              "role": "observation"
+            },
+            {
+              "id": "vlm",
+              "label": "施設状況の認識",
+              "column": 1,
+              "row": 1,
+              "role": "knowledge"
+            },
+            {
+              "id": "llm",
+              "label": "業務指示・割当",
+              "column": 2,
+              "row": 1,
+              "role": "knowledge"
+            },
+            {
+              "id": "jilby",
+              "label": "JILBY",
+              "column": 3,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "nova",
+              "label": "ugo Nova",
+              "column": 3,
+              "row": 2,
+              "role": "observation"
+            }
+          ],
+          "edges": [
+            {
+              "from": "sensor",
+              "to": "vlm",
+              "relation": "information-flow",
+              "label": "施設情報"
+            },
+            {
+              "from": "vlm",
+              "to": "llm",
+              "relation": "information-flow",
+              "label": "状態"
+            },
+            {
+              "from": "llm",
+              "to": "jilby",
+              "relation": "command-flow",
+              "label": "清掃等"
+            },
+            {
+              "from": "llm",
+              "to": "nova",
+              "relation": "command-flow",
+              "label": "作業等"
+            },
+            {
+              "from": "jilby",
+              "to": "nova",
+              "relation": "association",
+              "label": "情報共有"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261116-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-16｜異種ロボットと施設設備を業務として統合する",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-16",
+            "end": "2026-11-16"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/16の共同実証・機体導入・店舗事例を別の事象として扱う。同一の実証に関する重複発表は統合し、ugoの機体導入は実証の技術成果とは区別した。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "アイリスオーヤマとNTT西日本は施設の設備情報と異種ロボットを統合管理する共同実証の成果を発表した。カメラや設備の情報をクラウドへ集め、VLMによる状況把握、LLMによる指示、VLAによる動作という構成を説明している。セキュリティカメラ画像の解析を起点に清掃ロボットJILBYへ指示する連携と、JILBY・ugo Novaが情報を共有して作業を分担する技術を検証した。業務全体の省人効果を計測した結果とは区別する。",
+                  "refs": [
+                    {
+                      "id": "clm-iris-ntt-west-platform",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-iris-ntt-west-camera-robot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-iris-ntt-west-heterogeneous",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "同日、アイリスオーヤマはユニディの松戸ときわ平店・菅野店へのJILBY納入を公表した。松戸店の写真についてはデモ機と注記され、菅野店には1台との記載がある。企業が示す清掃業務の事例を、共同実証で試した全機能が商用運用されている証拠としない。ugoもNTT西日本へのNova導入と研究フォーラムでの展示予定を別に公表した。",
+                  "refs": [
+                    {
+                      "id": "clm-iris-jilby-unidy-delivery",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ugo-nova-ntt-west-introduction",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "施設管理では個々のロボットが持つセンサーだけでなく、建物側のカメラ、通路、扉やエレベーターの状態、人の利用状況が作業の可否を決める。単体の清掃方策が優れていても、清掃に適した時間帯を選べなかったり他の設備と動作が競合したりすれば、施設全体の成果は限定される。施設全体の状況認識と、実行先の機体が局所観測に基づいて判断する役割を分けることで、何が共通基盤の責任かを明示できる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261116-facility-orchestration",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "異種ロボットの連携はAPIを接続することだけでは成立しない。業務の開始・終了条件、担当する物理領域、作業の優先度、他機体に引き継ぐ状態、失敗時の再割当を共有する必要がある。清掃後に別機体が物品を運ぶ例では、清掃完了をどのように判定し、移動可能な領域を誰が保証するかが連携の条件となる。共通基盤が高水準の指示を出す場合も、実機の安全停止、局所制御、通信断時の責任まで共通LLMに委譲する設計でよいとは限らない。",
+                  "refs": [
+                    {
+                      "id": "clm-iris-ntt-west-platform",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-iris-ntt-west-camera-robot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-iris-ntt-west-heterogeneous",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261116-facility-orchestration",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "店舗納入のような事例では、導入した機体の台数、実際に利用した機能、業務上の効果を分けて観測する。例えば清掃ルートの提案が可能でも、人が提案を採用した回数、実際に清掃した面積、品質の維持、例外処理に要する時間が変わらなければ効果を定量化できない。研究実証で成立した連携機能を商用運用に移す際は、施設の既存設備への接続、操作権限、障害時の復旧、保守費用が新しい検証項目になる。実証結果と納入事例を結び付けるためには、どの機能を実際に使用しているかという中間状態を記録する必要がある。",
+                  "refs": [
+                    {
+                      "id": "clm-iris-jilby-unidy-delivery",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ugo-nova-ntt-west-introduction",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261116-facility-orchestration",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "企業発表の技術成立性・納入状況の確認。全設備の相互運用性、商用化条件、施設管理の削減工数、費用、独立再現は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "設備・機体別の接続条件、業務指示から完了までの所要時間、競合時の再計画、通信断時の停止・復旧、清掃品質、作業者の介入時間、導入機能の実使用率を測る。",
+                  "refs": [
+                    {
+                      "id": "clm-iris-ntt-west-platform",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-iris-ntt-west-camera-robot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-iris-ntt-west-heterogeneous",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-iris-jilby-unidy-delivery",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261116-facility-architecture",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261116-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-16｜60秒 Brief：異種ロボットと施設設備を業務として統合する",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-16",
+            "end": "2026-11-16"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "アイリス・NTT西日本はカメラとJILBY、JILBYとugo Novaの連携を検証。同日には納入・機体導入事例も公表された。",
+                  "refs": [
+                    {
+                      "id": "clm-iris-ntt-west-camera-robot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-iris-ntt-west-heterogeneous",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-iris-jilby-unidy-delivery",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ugo-nova-ntt-west-introduction",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "施設全体の状態管理と機体固有の実行を分ける。",
+                  "refs": [
+                    {
+                      "id": "ins-20261116-facility-orchestration",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "接続、復旧、品質、業務削減を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-iris-ntt-west-platform",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-iris-ntt-west-heterogeneous",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-iris-jilby-unidy-delivery",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13 JST選択的遡及調査。一次発表の検索取得本文、著者プロジェクト資料・要旨の転載、既存Claimに基づく。直接取得の失敗と改訂時点を明示。全探索枠・独立再現・全文検証は未完了。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "c91266b1a4a9df47ed6d2a17420706faac575520",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-17",
+        "end": "2026-11-17"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-boston-dynamics-globalfoundries",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Boston Dynamics and GlobalFoundries Expand Robotics Collaboration",
+          "type": "source",
+          "status": "verified",
+          "url": "https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/",
+          "publisher": "Boston Dynamics・GlobalFoundries",
+          "source_kind": "primary",
+          "published_on": "2026-11-17",
+          "retrieved_on": "2026-12-13",
+          "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-bd-gf-spot-expansion",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "半導体工場への点検機体展開",
+          "type": "claim",
+          "status": "verified",
+          "statement": "GlobalFoundriesとBoston DynamicsはSpotの設備管理への展開を米国2拠点、ドイツ、シンガポールへ拡大すると発表した。",
+          "conditions": "展開計画。全拠点で導入完了したという報告ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-boston-dynamics-globalfoundries",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "GlobalFoundriesとBoston DynamicsはSpotの設備管理への展開を米国2拠点、ドイツ、シンガポールへ拡大すると発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-bd-gf-singapore-missions",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "シンガポールの運用実績",
+          "type": "claim",
+          "status": "verified",
+          "statement": "両社はシンガポールの2台のSpotが4月以降に約900km移動、9万件超の点検を行い、ミッション成功率99%を記録したと報告した。",
+          "conditions": "会社報告。点検件数とミッション分母は異なる。異常検知精度・事故率・全工場の稼働率ではない。",
+          "claim_kind": "commercial-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-boston-dynamics-globalfoundries",
+                "revision": 1
+              },
+              "locator": "既存運用の説明",
+              "support": "両社はシンガポールの2台のSpotが4月以降に約900km移動、9万件超の点検を行い、ミッション成功率99%を記録したと報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-bd-gf-atlas-pilot",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Atlasの工場試験予定",
+          "type": "claim",
+          "status": "verified",
+          "statement": "GlobalFoundriesは半導体製造でAtlasのearly adopter programを利用し、2027年初頭から現地試験を始める予定と発表した。",
+          "conditions": "実証予定。既存Spotの99%をAtlasの評価として扱わない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-boston-dynamics-globalfoundries",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "GlobalFoundriesは半導体製造でAtlasのearly adopter programを利用し、2027年初頭から現地試験を始める予定と発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-globalfoundries",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "GlobalFoundries",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "GlobalFoundries",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "複数地域で半導体製造拠点を運用する企業。",
+          "identity_uris": [],
+          "categories": [
+            "semiconductor"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-boston-dynamics-globalfoundries",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "複数地域で半導体製造拠点を運用する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-boston-dynamics-spot",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Spot",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Spot",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "移動しながら点検・観測を行うBoston Dynamicsの四足歩行ロボット。",
+          "identity_uris": [],
+          "categories": [
+            "inspection"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-boston-dynamics-globalfoundries",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "移動しながら点検・観測を行うBoston Dynamicsの四足歩行ロボット。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-boston-dynamics-globalfoundries",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "Boston Dynamics・GlobalFoundries：点検の展開拡大とAtlas試験計画",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-17:boston-dynamics-globalfoundries",
+          "event_kind": "partnership",
+          "published_on": "2026-11-17",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "Spotの既存運用結果、拠点拡大とAtlas試験予定を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-bd-gf-spot-expansion",
+              "revision": 1
+            },
+            {
+              "id": "clm-bd-gf-singapore-missions",
+              "revision": 1
+            },
+            {
+              "id": "clm-bd-gf-atlas-pilot",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-boston-dynamics",
+              "revision": 1
+            },
+            {
+              "id": "ent-atlas",
+              "revision": 1
+            },
+            {
+              "id": "ent-globalfoundries",
+              "revision": 1
+            },
+            {
+              "id": "ent-boston-dynamics-spot",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261117-inspection-maturity",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "点検の継続運用と新しい身体による作業の成熟度を分ける",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "Spotでの施設点検の反復実績は対象業務を絞った運用能力を観測する根拠。Atlasの新規作業評価は別の機体・行動・安全条件として扱う。",
+          "evidence_refs": [
+            {
+              "id": "evt-boston-dynamics-globalfoundries",
+              "revision": 1
+            }
+          ],
+          "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261117-fab-inspection",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "点検記録から保全判断に至る業務境界",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "点検記録から保全判断に至る業務境界",
+          "caption": "運用実績から整理した評価境界。保全システムの実装仕様や故障防止の因果を示さない。",
+          "refs": [
+            {
+              "id": "clm-bd-gf-singapore-missions",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261117-inspection-maturity",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "mission",
+              "label": "巡回ミッション",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "measure",
+              "label": "点検点のデータ",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "judge",
+              "label": "異常・傾向の判断",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "maintenance",
+              "label": "保全計画・対応",
+              "column": 3,
+              "row": 0,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "mission",
+              "to": "measure",
+              "relation": "information-flow",
+              "label": "観測"
+            },
+            {
+              "from": "measure",
+              "to": "judge",
+              "relation": "information-flow",
+              "label": "比較"
+            },
+            {
+              "from": "judge",
+              "to": "maintenance",
+              "relation": "association",
+              "label": "判断材料"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261117-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-17｜半導体工場における点検実績と新機体の試験を分ける",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-17",
+            "end": "2026-11-17"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/17付のBoston Dynamics・GlobalFoundries共同発表を対象とする。既存Spot運用、展開計画、Atlas試験予定を一事象の中で区分する。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "GlobalFoundriesとBoston DynamicsはSpotによる設備管理の適用範囲を米国2拠点、ドイツ、シンガポールに広げると発表した。既存のバーモント州拠点で4年以上運用した経験があると説明する。シンガポールでは2台が4月以降に約900kmを移動し、9万件超の点検を実施、ミッション成功率99%と報告した。点検点の件数とミッション数は別の単位であり、99%を点検対象の異常検知精度として扱わない。",
+                  "refs": [
+                    {
+                      "id": "clm-bd-gf-spot-expansion",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-bd-gf-singapore-missions",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "同じ発表でGlobalFoundriesはAtlasを半導体製造で試験する初期利用プログラムへの参加を説明し、2027年初頭から現地試験を始める予定を示した。Spotに関する既存の稼働経験と、Atlasに関する新しい機体・作業の検証は別である。Spotで得られた点検ミッションの成功率はAtlasの操作性能を示すものではない。",
+                  "refs": [
+                    {
+                      "id": "clm-bd-gf-atlas-pilot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-bd-gf-singapore-missions",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "半導体工場の点検業務では、ロボットが指定地点に到達して観測を取得できること、観測が品質基準を満たすこと、異常を正しく判定できること、実際に保全対応を行うことを分ける必要がある。ミッション成功は点検経路と作業の実行に関する指標になるが、測定値の誤差、異常の見逃し、設備停止時間の変化を直接表すわけではない。9万件の点検が同じ種類の設備で繰り返されたか、異なる地点を網羅しているかによっても評価の意味が変わる。異なる拠点へ展開する際には、機体単体だけでなく、各拠点の地図、観測位置、設備の識別、点検頻度、保全記録との接続を移植する必要がある。",
+                  "refs": [
+                    {
+                      "id": "ins-20261117-inspection-maturity",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-bd-gf-spot-expansion",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-bd-gf-singapore-missions",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "移動観測を中心とするSpotの利用と、人型のAtlasによる作業検証は、同じ施設内であっても異なるリスクと運用要件を持つ。観測対象へ接近するだけの場合と、部品や設備に力を加える場合では、身体制御、接触の許容範囲、停止と復旧の方式が異なる。既存機体で蓄積された施設の地図や点検点の情報は新しい作業の検討材料になる可能性があるが、実行する動作を検証せずに知識や安全性がそのまま移転できるとは考えない。",
+                  "refs": [
+                    {
+                      "id": "clm-bd-gf-atlas-pilot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261117-inspection-maturity",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "産業化の指標としては、導入台数、計測した設備数、継続稼働時間、ミッション成功率を個別に記録する。実際の経済性は人による巡回時間の削減、異常の早期発見、復旧時の負担、ロボット自体の保守費用によって変わる。約900kmや9万件という反復の規模は運用データの蓄積を示す材料だが、これらから設備故障の削減率や顧客の投資回収額を計算する根拠はない。次の拠点で同じ計測方法を使うことが、機体と施設の差を比較する前提になる。",
+                  "refs": [
+                    {
+                      "id": "clm-bd-gf-singapore-missions",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-bd-gf-spot-expansion",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261117-inspection-maturity",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "企業の共同発表。ミッションの正確な試行数、点検品質、停止理由、保全改善の独立評価は未確認。Atlasの試験予定は実績と区別。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "ミッション分母、点検点別の成功・未達、異常検知の精度、再計画・復旧時間、拠点別の接続工数と保全成果を測る。Atlasの試験では対象作業・接触・停止条件を別に設定する。",
+                  "refs": [
+                    {
+                      "id": "clm-bd-gf-spot-expansion",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-bd-gf-singapore-missions",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-bd-gf-atlas-pilot",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261117-fab-inspection",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261117-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-17｜60秒 Brief：半導体工場における点検実績と新機体の試験を分ける",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-17",
+            "end": "2026-11-17"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "GlobalFoundriesのシンガポール拠点でSpot2台が9万件超の点検とミッション成功率99%を報告。Atlasは2027年初頭に試験予定。",
+                  "refs": [
+                    {
+                      "id": "clm-bd-gf-singapore-missions",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-bd-gf-atlas-pilot",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "点検の稼働実績と新機体の操作試験を分ける。",
+                  "refs": [
+                    {
+                      "id": "ins-20261117-inspection-maturity",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "点検品質、復旧、拠点適応、Atlasの評価条件を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-bd-gf-spot-expansion",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-bd-gf-singapore-missions",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-bd-gf-atlas-pilot",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13 JST選択的遡及調査。一次発表の検索取得本文、著者プロジェクト資料・要旨の転載、既存Claimに基づく。直接取得の失敗と改訂時点を明示。全探索枠・独立再現・全文検証は未完了。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "c91266b1a4a9df47ed6d2a17420706faac575520",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-18",
+        "end": "2026-11-18"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-jepa-dots-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2611.24062",
+          "publisher": "Xianhao Pan et al.",
+          "source_kind": "primary",
+          "published_on": "2026-11-18",
+          "retrieved_on": "2026-12-13",
+          "notes": "直接open失敗。著者要旨のミラー https://searcharxiv.org/abs/2611.24062 と既存再調査台帳で初出・内容を照合。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-3dtouch-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2611.23961",
+          "publisher": "Xin Zhang et al.",
+          "source_kind": "primary",
+          "published_on": "2026-11-18",
+          "retrieved_on": "2026-12-13",
+          "notes": "直接open失敗。著者要旨・初回メタデータを https://borowiecki.dev/abs/2611.23961 で確認。11/18 UTC。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-jepa-dots-dual-latent",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "指示と物理予測の潜在表現分離",
+          "type": "claim",
+          "status": "verified",
+          "statement": "JEPA Dotsは言語条件付きのタスク表現と、観測・行動に基づく物理変化の予測表現を分離し、固定された観測と行動に対して指示だけが変わっても予測を不変にする設計を提案した。",
+          "conditions": "著者の研究方法。あらゆる物理条件で予測が正しいことを保証しない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-jepa-dots-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "JEPA Dotsは言語条件付きのタスク表現と、観測・行動に基づく物理変化の予測表現を分離し、固定された観測と行動に対して指示だけが変わっても予測を不変にする設計を提案した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-jepa-dots-libero",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "学習済みLIBERO課題での評価",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者は約39.1Mパラメータで学習済みLIBERO40課題の閉ループ評価における総成功率84.9%を報告した。",
+          "conditions": "学習済み課題のシミュレーション評価。未学習課題、実機、他論文の異なるプロトコルとの比較は別。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-jepa-dots-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "著者は約39.1Mパラメータで学習済みLIBERO40課題の閉ループ評価における総成功率84.9%を報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-3dtouch-shared-geometry",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "視覚と触覚の共有座標表現",
+          "type": "claim",
+          "status": "verified",
+          "statement": "3DTouchはRGB-Dの点群と五指の触覚位置・力ベクトルを機体の基準座標で表し、物体・手の相対関係をVLAの行動生成へ使う。",
+          "conditions": "著者の方法。触覚センサ・機体校正に依存する。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-3dtouch-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "3DTouchはRGB-Dの点群と五指の触覚位置・力ベクトルを機体の基準座標で表し、物体・手の相対関係をVLAの行動生成へ使う。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-3dtouch-real-evaluation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "接触操作の比較評価",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者はUR7eとXHandの実機5作業で平均成功率が対応するVLA基準に対し42ポイント、最良の比較方式に対し20ポイント改善したと報告した。",
+          "conditions": "著者報告の同研究内比較。絶対成功率、試行分母、他機体への転移は要旨だけでは確定しない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-3dtouch-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "著者はUR7eとXHandの実機5作業で平均成功率が対応するVLA基準に対し42ポイント、最良の比較方式に対し20ポイント改善したと報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-jepa-dots",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "JEPA Dots",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "JEPA Dots",
+          "entity_type": "model",
+          "aliases": [],
+          "definition": "タスク条件と物理予測の潜在表現を分離する世界モデル。",
+          "identity_uris": [],
+          "categories": [
+            "world-model"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-jepa-dots-paper",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "タスク条件と物理予測の潜在表現を分離する世界モデル。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-3dtouch",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "3DTouch",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "3DTouch",
+          "entity_type": "model",
+          "aliases": [],
+          "definition": "視覚と触覚の共有3D表現をVLAへ利用する操作モデル。",
+          "identity_uris": [],
+          "categories": [
+            "tactile-feedback"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-3dtouch-paper",
+                "revision": 1
+              },
+              "locator": "発表本文・要旨",
+              "support": "視覚と触覚の共有3D表現をVLAへ利用する操作モデル。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-jepa-dots-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "JEPA Dots：タスク表現と物理予測を分ける世界モデル",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-18:jepa-dots-paper",
+          "event_kind": "research",
+          "published_on": "2026-11-18",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "指示で物理結果が変わらない予測構造と閉ループ評価を報告。",
+          "claim_refs": [
+            {
+              "id": "clm-jepa-dots-dual-latent",
+              "revision": 1
+            },
+            {
+              "id": "clm-jepa-dots-libero",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-jepa-dots",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-3dtouch-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "3DTouch：視覚・触覚を3D空間で接続する操作モデル",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-18:3dtouch-paper",
+          "event_kind": "research",
+          "published_on": "2026-11-18",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "共有座標の触覚と幾何関係をVLAへ組み込む研究。",
+          "claim_refs": [
+            {
+              "id": "clm-3dtouch-shared-geometry",
+              "revision": 1
+            },
+            {
+              "id": "clm-3dtouch-real-evaluation",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-3dtouch",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261118-world-state-and-task",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "目的、物理状態、観測の表現を分離する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "Genieの対話的世界生成、JEPA Dotsのタスクと動力学の表現分離、3DTouchの接触情報の統合は異なる目的を扱う。目的を変更したことと物理状態が変化したことを区別する。",
+          "evidence_refs": [
+            {
+              "id": "evt-genie-4-project-genie",
+              "revision": 1
+            },
+            {
+              "id": "evt-jepa-dots-paper",
+              "revision": 1
+            },
+            {
+              "id": "evt-3dtouch-paper",
+              "revision": 1
+            }
+          ],
+          "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261118-task-dynamics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "タスクの選択と物理変化の予測を分離する",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "タスクの選択と物理変化の予測を分離する",
+          "caption": "JEPA Dotsの要旨に基づく考え方の説明。ネットワーク構造の正確な再現ではない。",
+          "refs": [
+            {
+              "id": "clm-jepa-dots-dual-latent",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "language",
+              "label": "言語の目的",
+              "column": 0,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "obs",
+              "label": "現在の観測",
+              "column": 0,
+              "row": 2,
+              "role": "observation"
+            },
+            {
+              "id": "task",
+              "label": "タスク表現",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "dyn",
+              "label": "物理状態の表現",
+              "column": 1,
+              "row": 2,
+              "role": "knowledge"
+            },
+            {
+              "id": "action",
+              "label": "候補行動",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "predict",
+              "label": "行動後の状態予測",
+              "column": 3,
+              "row": 2,
+              "role": "knowledge"
+            }
+          ],
+          "edges": [
+            {
+              "from": "language",
+              "to": "task",
+              "relation": "information-flow",
+              "label": "指示"
+            },
+            {
+              "from": "obs",
+              "to": "dyn",
+              "relation": "information-flow",
+              "label": "観測"
+            },
+            {
+              "from": "task",
+              "to": "action",
+              "relation": "information-flow",
+              "label": "選択"
+            },
+            {
+              "from": "dyn",
+              "to": "predict",
+              "relation": "information-flow",
+              "label": "状態"
+            },
+            {
+              "from": "action",
+              "to": "predict",
+              "relation": "information-flow",
+              "label": "固定行動"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261118-visuotactile-geometry",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "視覚・触覚の共有3D座標を行動生成へ使う",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "視覚・触覚の共有3D座標を行動生成へ使う",
+          "caption": "3DTouchの要旨を整理した概念図。個別の制御・校正手順は示さない。",
+          "refs": [
+            {
+              "id": "clm-3dtouch-shared-geometry",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "rgbd",
+              "label": "RGB-D点群",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "touch",
+              "label": "指先の位置・力",
+              "column": 0,
+              "row": 2,
+              "role": "observation"
+            },
+            {
+              "id": "frame",
+              "label": "機体基準の3D座標",
+              "column": 1,
+              "row": 1,
+              "role": "knowledge"
+            },
+            {
+              "id": "relation",
+              "label": "手と物体の幾何関係",
+              "column": 2,
+              "row": 1,
+              "role": "knowledge"
+            },
+            {
+              "id": "action",
+              "label": "VLAの行動生成",
+              "column": 3,
+              "row": 1,
+              "role": "knowledge"
+            }
+          ],
+          "edges": [
+            {
+              "from": "rgbd",
+              "to": "frame",
+              "relation": "information-flow",
+              "label": "位置"
+            },
+            {
+              "from": "touch",
+              "to": "frame",
+              "relation": "information-flow",
+              "label": "接触"
+            },
+            {
+              "from": "frame",
+              "to": "relation",
+              "relation": "sequence",
+              "label": "相対関係"
+            },
+            {
+              "from": "relation",
+              "to": "action",
+              "relation": "information-flow",
+              "label": "条件"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261118-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-18｜世界状態・目的・接触情報の表現を分ける",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-18",
+            "end": "2026-11-18"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/18のGenie 4提供開始は既存Event。11/19のAPI提供を重複計上しない。JEPA Dotsと3DTouchは原論文の直接openに失敗したため著者要旨のミラーと初回日付を照合した。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "Googleは対象となるGoogle AI Ultra利用者へProject GenieでGenie 4を順次提供すること、自然言語による世界の変更と音声生成を扱うことを発表した。これは利用体験・提供範囲の変化であり、生成された世界を産業ロボットの物理試験にそのまま利用できるという評価ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-genie-4-project-genie-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-genie-4-project-genie-02",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "JEPA Dotsは指示に依存するタスク表現と、観測と行動から物理的な結果を予測する表現を分離するモデルである。観測と実行する行動が固定されているなら、指示文だけを変えても予測される物理結果は変わるべきではないという問題設定を持つ。著者は学習済みLIBERO40課題で84.9%を報告した。対象は特定のシミュレーション評価であり、実機や未学習課題での成功率ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-jepa-dots-dual-latent",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-jepa-dots-libero",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "3DTouchは視覚点群と五指の触覚を機体の基準座標にそろえ、力ベクトル、接触位置、手と物体の幾何関係をVLAへ与える方式を提案した。UR7eとXHandを使った5実機作業で対応VLA基準比42ポイント、最良比較方式比20ポイント改善したと報告した。数値は著者の同研究内の差であり、絶対成功率や全機体への適用範囲は要旨から確定できない。",
+                  "refs": [
+                    {
+                      "id": "clm-3dtouch-shared-geometry",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-3dtouch-real-evaluation",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "物理AIの世界モデルには、何を実現したいかという目的と、ある行動が現実にどのような変化を起こすかという動力学を区別する課題がある。自然言語によって場面を自由に変える対話的生成は利用体験として有用な場合があるが、物理操作の評価では目的を言い換えただけで物体の質量、摩擦、接触状態が変わってしまっては困る。JEPA Dotsはこの条件を表現の分離によって扱う研究であり、生成世界の映像品質とは異なる評価軸を示す。",
+                  "refs": [
+                    {
+                      "id": "clm-jepa-dots-dual-latent",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261118-world-state-and-task",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "接触を伴う作業では、視覚から直接見えない状態を補う必要がある。指が対象物を隠したり、外観がほぼ同じでも接触位置が変わったりすると、画像だけで次の行動を選ぶことが難しくなる。触覚の値を機体の3D座標に置くことで、何がどの位置でどの方向の力を受けているかを、視覚の幾何情報と対応付けられる可能性がある。しかしセンサーの取り付け・校正・時刻同期がずれると、共有座標そのものが誤差を持つ。センサーの精度、座標変換の精度、方策の修正能力を分けて試験するべきである。",
+                  "refs": [
+                    {
+                      "id": "clm-3dtouch-shared-geometry",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-3dtouch-real-evaluation",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "11月5日のT-Rexも接触の変化に応じる制御を扱っており、触覚を行動選択へ取り込むという研究テーマを時系列で比較できる。比較すべきは異なるタスクの成功率の順位ではなく、入力の表現、制御の更新周期、接触状態の変化に対する応答、実機での評価範囲である。世界モデルの予測と実行中の感覚補正は別の役割を持つので、予測が外れた場合に何を観測して行動を修正するかも設計に含めたい。",
+                  "refs": [
+                    {
+                      "id": "clm-jepa-dots-dual-latent",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-3dtouch-shared-geometry",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-panasonic-t-rex-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261118-world-state-and-task",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "既存Genie Claimと論文要旨の再調査。論文本文・全評価条件、独立再現、長時間物理整合性、安全性は未確認。別研究の性能数値を横断順位にしない。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "同じ観測と行動に対する指示変更時の予測差、未知課題での転移、接触センサーの校正・時刻同期、力の推定誤差、実行中の補正と安全停止を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-jepa-dots-dual-latent",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-jepa-dots-libero",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-3dtouch-shared-geometry",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-3dtouch-real-evaluation",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261118-task-dynamics",
+              "revision": 1
+            },
+            {
+              "id": "fig-20261118-visuotactile-geometry",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261118-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:14:42+09:00",
+          "classification": "public",
+          "title": "2026-11-18｜60秒 Brief：世界状態・目的・接触情報の表現を分ける",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-18",
+            "end": "2026-11-18"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "Genie 4の限定提供、JEPA Dotsの目的と物理予測の分離、3DTouchの共有3D触覚表現を観測。",
+                  "refs": [
+                    {
+                      "id": "clm-genie-4-project-genie-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-jepa-dots-dual-latent",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-3dtouch-shared-geometry",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "目的の変更と物理状態の変化、観測の誤差を分ける。",
+                  "refs": [
+                    {
+                      "id": "ins-20261118-world-state-and-task",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "予測整合、触覚校正、実機評価を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-jepa-dots-dual-latent",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-3dtouch-shared-geometry",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-3dtouch-real-evaluation",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13 JST選択的遡及調査。一次発表の検索取得本文、著者プロジェクト資料・要旨の転載、既存Claimに基づく。直接取得の失敗と改訂時点を明示。全探索枠・独立再現・全文検証は未完了。"
+    }
+  ],
+  "notes": "7日の非連続バッチ。研究の初回UTC日、事象日・資料掲載日、改訂版での評価値を区別。既存AIRoA・Genie・T-Rexを参照。Liber-0の日付は未確定のため保留。未承認・未公開。"
+}

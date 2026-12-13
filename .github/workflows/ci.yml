@@ -44,6 +44,35 @@ jobs:
       - run: python -m pip install 'playwright>=1.50,<2'
       - run: python -m playwright install --with-deps chromium
       - run: python -m scripts.check_experience_ui --site build/knowledge-experience --approved-site build/knowledge-experience-approved
+      - name: Build identical-scope public UI comparison
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          mkdir -p build/ui-comparison
+          if git diff --quiet "$BASE_SHA" HEAD -- design/experience observatory/experience.py observatory/design_theme.py config/presentation-contracts.json scripts/capture_experience_review.py; then
+            echo '{"status":"skipped","reason":"no UI changes"}' > build/ui-comparison/metrics.json
+            exit 0
+          fi
+          if ! git diff --quiet "$BASE_SHA" HEAD -- data config/pages-release.json; then
+            echo '{"status":"skipped","reason":"data or release scope changed"}' > build/ui-comparison/metrics.json
+            exit 0
+          fi
+          git worktree add --detach "$RUNNER_TEMP/ui-baseline" "$BASE_SHA"
+          scope=()
+          if python -c 'import json,sys; sys.exit(not json.load(open("config/pages-release.json"))["include_unapproved"])'; then
+            scope+=(--include-unapproved)
+          fi
+          (cd "$RUNNER_TEMP/ui-baseline" && python -m observatory.pages --out "$GITHUB_WORKSPACE/build/ui-baseline" "${scope[@]}")
+          python -m observatory.pages --out build/ui-review-site "${scope[@]}"
+          python -m scripts.capture_experience_review --baseline build/ui-baseline --site build/ui-review-site --out build/ui-comparison
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'pull_request'
+        with:
+          name: ui-visual-comparison
+          path: build/ui-comparison/
+          retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
           name: knowledge-experience-private-preview

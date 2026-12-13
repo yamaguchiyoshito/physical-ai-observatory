@@ -16,17 +16,17 @@
 .timeline-entry { display: grid; grid-template-columns: minmax(108px, .23fr) minmax(0,1fr); gap: var(--space-m); padding: var(--space-m) 0; border-bottom: 1px solid var(--ui-border); }
 .timeline-date { font-variant-numeric: tabular-nums; color: var(--ui-text); }
 .timeline-date strong { display: block; font-weight: 600; }
-.timeline-entry-body { min-width: 0; display: grid; gap: var(--space-s); padding-left: var(--space-m); border-left: 2px solid var(--ui-border); }
+.timeline-entry-body { min-width: 0; display: grid; gap: var(--space-s); }
 .timeline-entry-body p { max-width: var(--layout-reader-max-width); }
 .event-dates { color: var(--ui-text-secondary); }
-.dictionary-list { display: grid; background: var(--ui-surface); border-top: 1px solid var(--ui-border); border-bottom: 1px solid var(--ui-border); }
-.dictionary-entry { display: grid; gap: var(--space-s); padding: var(--space-m) var(--space-l); border-bottom: 1px solid var(--ui-border); min-width: 0; }
+.dictionary-list { display: grid; background: var(--ui-surface); }
+.dictionary-entry { display: grid; gap: var(--space-s); padding: var(--space-m) 0; border-bottom: 1px solid var(--ui-border); min-width: 0; }
 .dictionary-entry:last-child { border-bottom: 0; }
 .dictionary-definition { max-width: var(--layout-reader-max-width); font-size: var(--type-reading-body-size); line-height: var(--type-reading-body-line); }
 .dictionary-name-ja { color: var(--ui-text-secondary); font-size: var(--type-ui-body-size); }
-.player-directory { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(290px,100%),1fr)); gap: var(--space-m); }
-.player-entry { display: flex; flex-direction: column; gap: var(--space-sm); padding: var(--space-m); border: 1px solid var(--ui-border); border-radius: var(--radius-medium); background: var(--ui-surface); min-width: 0; }
-.player-recent { display: grid; gap: var(--space-xs); padding-top: var(--space-s); border-top: 1px solid var(--ui-border); }
+.player-directory { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(290px,100%),1fr)); column-gap: var(--space-l); row-gap: 0; }
+.player-entry { display: flex; flex-direction: column; gap: var(--space-s); padding: var(--space-m) 0; border-bottom: 1px solid var(--ui-border); min-width: 0; }
+.player-recent { display: grid; gap: var(--space-xs); padding-top: var(--space-s); }
 .player-entry > .explore-related { margin-top: auto; padding-top: var(--space-s); }
 .atlas-history { display: grid; gap: var(--space-xs); }
 .atlas-trail { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-s); min-width: 0; }
@@ -61,14 +61,14 @@
 @media (max-width: 860px) {
   .timeline-entry { grid-template-columns: minmax(0,1fr); gap: var(--space-s); }
   .timeline-date { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--space-s); }
-  .timeline-entry-body { padding-left: var(--space-sm); }
-  .dictionary-entry { padding-inline: var(--space-m); }
+  .timeline-entry-body { padding-left: 0; }
+  .dictionary-entry { padding-inline: 0; }
   .atlas-center { padding: var(--space-m); }
 }
 @media (max-width: 480px) {
   .explore-search, .explore-choice { flex-basis: 100%; }
   .player-directory, .atlas-lanes, .figure-catalog { grid-template-columns: minmax(0,1fr); }
-  .dictionary-entry { padding-inline: var(--space-sm); }
+  .dictionary-entry { padding-inline: 0; }
 }
 .atlas-neighborhood { display: grid; gap: var(--space-m); min-width: 0; }
 .atlas-map-panel { display: grid; gap: var(--space-sm); padding: var(--space-m); border: 1px solid var(--ui-border); border-radius: var(--radius-medium); background: var(--ui-surface); min-width: 0; }

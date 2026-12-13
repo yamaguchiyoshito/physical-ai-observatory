@@ -26,6 +26,8 @@ def main():
         expect(page.locator('#content h1')).to_have_text('概要')
         assert page.locator('.metric, .month-chart, .rail-foot').count() == 0
         assert '件' not in page.locator('#snapshot').inner_text()
+        assert page.locator('#breadcrumb').count() == 0
+        assert page.locator('.edition-item').evaluate_all('(nodes)=>nodes.every(n=>getComputedStyle(n).borderTopWidth==="0px"&&getComputedStyle(n).borderRightWidth==="0px")')
         data = page.evaluate('JSON.parse(document.getElementById("knowledge").textContent)')
         build = data['presentation'].get('build_revision')
         def no_diagnostics(p):
@@ -92,12 +94,21 @@ def main():
             page.get_by_role('button', name='高密度', exact=True).click()
             expect(page.locator('.report-list')).to_have_attribute('data-density','compact')
             page.get_by_role('button', name='標準', exact=True).click()
+            chosen_key = page.locator('.report-title').first.get_attribute('data-record')
             page.locator('.report-title').first.click()
             expect(page.locator('.reader-article h1')).to_be_visible()
             expect(page.locator('.reader-toolbar')).to_be_visible()
             no_diagnostics(page)
             expect(page.locator('.reader-toolbar .ui-glyph').first).to_be_visible()
             expect(page.locator('.reader-kind').first).to_be_visible()
+            chosen = next(r for r in data['records'] if r['id']+'.v'+str(r['revision'])==chosen_key)
+            expected_kinds = [b['kind'] for section in chosen['sections'] for b in section['blocks']]
+            expected_runs = [b['kind'] for section in chosen['sections'] for i,b in enumerate(section['blocks']) if i==0 or b['kind']!=section['blocks'][i-1]['kind']]
+            assert page.locator('.reader-block').evaluate_all('(nodes)=>nodes.map(n=>n.dataset.kind)') == expected_kinds
+            assert page.locator('.reader-kind-group').evaluate_all('(nodes)=>nodes.map(n=>n.dataset.kind)') == expected_runs
+            assert page.locator('.reader-kind').count() == len(expected_runs)
+            assert page.locator('.reader-paragraph').evaluate_all('(nodes)=>nodes.map(n=>n.firstChild?.nodeValue||"")') == [b['text'] for section in chosen['sections'] for b in section['blocks']]
+            assert page.locator('.reader-kind-group').evaluate_all('(nodes)=>nodes.every(n=>document.getElementById(n.getAttribute("aria-labelledby"))&&Array.from(n.querySelectorAll(".reader-block")).every(b=>b.dataset.kind===n.dataset.kind))')
             assert page.locator('.reader-meta').count() == 1
             assert '字' not in page.locator('.reader-meta').inner_text()
             if data['preview']:

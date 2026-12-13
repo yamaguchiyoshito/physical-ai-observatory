@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic, sans-serif">
+<title id="title">Visual economy</title><desc id="desc">カードの境界を行と余白に置き換え、同じ知識種別の連続段落をグループ化する模式図。</desc>
+<rect x="0" y="0" width="960" height="500" fill="#FFFFFF"/>
+<text x="32" y="34" font-size="14" font-weight="600" fill="#53617A">PHYSICAL AI OBSERVATORY / UI DESIGN GUIDE</text>
+<text x="32" y="73" font-size="26" font-weight="600" fill="#253047">Fig.14  Visual economy</text>
+<line x1="32" y1="90" x2="928" y2="90" stroke="#DCE1EA"/>
+<text x="32" y="128" font-size="19" font-weight="600" fill="#253047">枠ではなく、余白と意味の階層で認識する。</text>
+<text x="32" y="163" font-size="16" font-weight="600" fill="#53617A">Before</text>
+<text x="508" y="163" font-size="16" font-weight="600" fill="#355BB5">After</text>
+<rect x="32" y="176" width="420" height="208" rx="6" fill="#F7F8FC" stroke="#DCE1EA"/>
+<rect x="48" y="192" width="388" height="52" rx="6" fill="#FFFFFF" stroke="#DCE1EA"/>
+<text x="64" y="224" font-size="17" fill="#253047">目的別のカード</text>
+<rect x="48" y="254" width="388" height="52" rx="6" fill="#FFFFFF" stroke="#DCE1EA"/>
+<text x="64" y="286" font-size="17" fill="#253047">事実　段落 A</text>
+<rect x="48" y="316" width="388" height="52" rx="6" fill="#FFFFFF" stroke="#DCE1EA"/>
+<text x="64" y="348" font-size="17" fill="#253047">事実　段落 B</text>
+<path d="M464 280H490M482 272L490 280L482 288" stroke="#53617A" stroke-width="1.75" fill="none"/>
+<text x="508" y="205" font-size="18" font-weight="600" fill="#253047">目的別の目次</text>
+<line x1="508" y1="222" x2="928" y2="222" stroke="#DCE1EA"/>
+<text x="508" y="262" font-size="15" font-weight="600" fill="#355BB5">事実</text>
+<text x="508" y="293" font-size="19" fill="#253047">段落 A</text>
+<text x="508" y="330" font-size="19" fill="#253047">段落 B</text>
+<text x="508" y="369" font-size="15" fill="#53617A">同種の区間は一つのラベル。段落・根拠は保持。</text>
+<text x="32" y="424" font-size="16" font-weight="600" fill="#6C559C">UI-43〜46 — 表示の静けさと知識の完全性を両立</text>
+<line x1="32" y1="455" x2="928" y2="455" stroke="#DCE1EA"/>
+<text x="32" y="480" font-size="14" fill="#53617A">QUIET INTELLIGENCE  ·  ONE VISUAL LANGUAGE</text>
+</svg>

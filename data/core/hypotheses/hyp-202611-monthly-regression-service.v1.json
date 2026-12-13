@@ -1,0 +1,40 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202611-monthly-regression-service",
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "refutation_condition": "複数の導入主体で変更来歴の問題が反復的に発生していない、既存手順より負担が増える、削減した試験が重大な見逃しを生む、または利用できるデータ・実機・運営主体が得られない場合は対象を縮小または停止する。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "異種ロボットを導入するSIerや設備運用者に、機体・センサー・方策・仮想環境の変更を追跡し、影響する試験を選び直す支援を提供すると、現場条件に適合する検証の準備・原因特定・再実行にかかる工数を削減できる可能性がある。顧客需要と支払意思は未確認。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "clm-tutor-trace-closed-loop",
+      "revision": 1
+    },
+    {
+      "id": "clm-mujoco-v401-regression",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-ntt-west-heterogeneous",
+      "revision": 1
+    },
+    {
+      "id": "clm-regharness-governance",
+      "revision": 1
+    },
+    {
+      "id": "clm-forcesteed-leivor-adapters",
+      "revision": 1
+    },
+    {
+      "id": "clm-robodojo-agent-track-separate-mixed",
+      "revision": 1
+    }
+  ],
+  "test_plan": "異なる機体または環境構成を持つ導入関係者を探索し、既存の検証手順と問題をヒアリングする。公開可能な2構成×12課題を用意し、機体・センサー設定、方策、シミュレーターの変更を1要素ずつ加える。手動の現行手順と来歴付き回帰支援を同じ変更・課題で比較し、影響特定人時、試験準備人時、見逃し、失敗復旧、安全関連試験の欠落を測る。30%人時削減は提案するPoC判定値であり実測ではない。実機安全試験の権限は現場責任者に残す。",
+  "title": "実機と仮想の回帰評価・変更来歴を共有するサービスの需要仮説",
+  "type": "hypothesis"
+}

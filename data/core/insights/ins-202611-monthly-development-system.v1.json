@@ -1,0 +1,34 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "ins-202611-monthly-experience-learning",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-skill-control",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-evaluation-development",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-industrial-operation",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-institutions-economics",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202611-monthly-development-system",
+  "interpretation": "経験を獲得・生成する工程、身体に対応する方策と制御、仮想・実機の検証基盤、施設と業務を接続する運用、これらを持続させるデータ契約・人材・資本を独立した開発対象として整理できる。11月の67件は、この各層に関する異なる発展を示す。AIによる自動学習が進んでも、物理評価の正しさ、変更の承認、現場の安全・復旧、事業採算の条件を独立に満たす必要がある。実験結果と現場成果を連結するための変更来歴・試験資産の管理を、今後の重要な検証課題とする。",
+  "limitations": "この構造は観測事象を横断する解釈であり、67件の企業間の連携や業界全体の因果を証明しない。発表・計画・研究・商用実績を区別する。11/7・21は根拠不足。全日30探索枠・独立再現・全資料の精読は未完了。",
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "Physical AIの開発対象は方策から反復可能な開発・運用システムへ広がる",
+  "type": "insight"
+}

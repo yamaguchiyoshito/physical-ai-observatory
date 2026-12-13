@@ -90,6 +90,24 @@
     "title": "GR00T 2：対象機体が未経験の50タスク"
   },
   {
+    "id": "fig-202611-monthly-adoption-gates",
+    "revision": 1,
+    "status": "draft",
+    "title": "技術実証から事業継続までの判断ゲート"
+  },
+  {
+    "id": "fig-202611-monthly-development-loop",
+    "revision": 1,
+    "status": "draft",
+    "title": "経験・技能・検証・運用を反復する開発システム"
+  },
+  {
+    "id": "fig-202611-monthly-three-contracts",
+    "revision": 1,
+    "status": "draft",
+    "title": "データ・実行・評価の契約を独立させる"
+  },
+  {
     "id": "fig-20261101-warehouse-pilot-gates",
     "revision": 1,
     "status": "draft",
@@ -340,17 +358,5 @@
     "revision": 1,
     "status": "draft",
     "title": "研究投資から事業化判断までのゲート"
-  },
-  {
-    "id": "fig-special-20261213-learning-loop",
-    "revision": 1,
-    "status": "draft",
-    "title": "経験を技能に変える4つの工程"
-  },
-  {
-    "id": "fig-special-20261213-testing-offer",
-    "revision": 1,
-    "status": "draft",
-    "title": "変更履歴を回帰評価につなぐ事業仮説"
   }
 ]

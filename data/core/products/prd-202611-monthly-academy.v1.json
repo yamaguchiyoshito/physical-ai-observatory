@@ -1,0 +1,294 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202611-monthly-development-loop",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-monthly-three-contracts",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-airoa-evaluation",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202611-monthly-academy",
+  "manifest_id": "run-d9d56d82f5c2930c0006",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-30",
+    "start": "2026-11-01"
+  },
+  "profile": "academy",
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "ロボットにAIを搭載すれば、直ちに人間の仕事を代行できるのだろうか。11月の観測を通じて、AIが身体を使って仕事をするために何を学び、どこで動作を検証し、どう現場へ接続するかを理解する。既存のソフトウェア開発と異なる点は、実行した行動が周囲の物理状態を変え、その変化が次の判断の入力になることである。"
+        },
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026年12月13日に遡及整理した11月1〜30日の観測。日別の事象日または公表日で重複を除いた67件、参照する版付きClaimは144件、観測事象が配置された日は28日である。11/7・21は一次根拠不足の限定形式。月全体を探索したが毎日の全探索枠を消化したものではなく、研究者・企業による報告、一部の原論文要旨・公式資料取得本文に依拠する。後日入手した資料と当時の発表を区別し、製品・投資・計画を実績へ置き換えない。"
+        },
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "説明のための主分類は経験データ・学習10件、技能・機体・制御17件、仮想環境・開発・評価16件、産業実装・現場運用17件、標準・人材・資本7件。これは記事を理解するための整理であり、同じ事象に含まれる複数の意味を否定しない。"
+        }
+      ],
+      "heading": "何を学ぶか"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-airoa-0-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-airoa-0-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-scale",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-metric",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-distribution",
+              "revision": 1
+            }
+          ],
+          "text": "まず仕事を覚えるための経験が必要である。AIRoA-0は人が手持ち装置YUBIで記録した16,151時間の操作データを事前学習に使い、別環境の10作業で平均78%の成功率と、同じ事後学習データを用いた4比較モデルの最高27%を報告した。RoboCap-10kは11か国の職業作業を一人称映像・頭部や手の3D姿勢・言語注釈で記録し、調査時点のカードで10,008時間と説明する。人の動作を学習へ利用する事例だが、時間数の多さはロボットができる作業数を表さない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202611-monthly-experience-learning",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            }
+          ],
+          "text": "経験を集める工程には、実機遠隔操作、人の実演、仮想環境での試行、合成データの生成などの選択肢がある。録画を増やすだけでは機体が使える行動にはならない。対象物の位置、視点、身体の可動範囲、接触する部位、記録された時刻を対応させ、実機への変換と品質の確認を行う。データの利用条件も把握する。異なる身体で同じ仕事を学ばせるには、経験に含まれる仕事の意味と身体固有の動きを区別する必要がある。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-groot-2-research-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-one-shot-adaptation",
+              "revision": 1
+            },
+            {
+              "id": "clm-jepa-dots-dual-latent",
+              "revision": 1
+            },
+            {
+              "id": "clm-3dtouch-shared-geometry",
+              "revision": 1
+            }
+          ],
+          "text": "次に行動を生成するモデルがある。GR00T 2は映像と行動を同時に扱い、対象機体が未経験の同一50課題で追加実演なし40%、1実演71%、5実演95%の成功率を報告した。JEPA Dotsは目的の表現と物理変化の予測を分け、3DTouchは視覚点群と五指の触覚を共通座標で扱う方式を提案した。これらの成功率や方法はそれぞれの条件内の研究であり、共通の性能順位ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202611-monthly-skill-control",
+              "revision": 1
+            },
+            {
+              "id": "clm-panasonic-t-rex-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-foveawam-latency",
+              "revision": 1
+            },
+            {
+              "id": "clm-3dtouch-shared-geometry",
+              "revision": 1
+            }
+          ],
+          "text": "方策とは、観測と目的から行動を選ぶ規則やモデルのことである。カップを取る仕事を考えると、カップがどこにあるかを認識し、手をどこまで伸ばせるかを判断し、接触したときに力を調整する必要がある。手が物体を隠してしまえば視覚だけでは状態を確認できない。そこで触覚や関節状態を使う。また、対象が動く間に計算が終わらなければ、正しい予測であっても実行時点では古くなる。認識、判断、制御、再観測を別の責任として扱う理由である。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-tutor-trace-reconstruction",
+              "revision": 1
+            },
+            {
+              "id": "clm-tutor-trace-closed-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujoco-v400-speculative-contact",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujoco-v401-regression",
+              "revision": 1
+            },
+            {
+              "id": "clm-regharness-governance",
+              "revision": 1
+            }
+          ],
+          "text": "行動の試験には仮想環境も使われる。TutorのTRACEは同期画像と実機状態から仮想環境を較正し、学習と実機評価を反復する。MuJoCoは11月6日の4.0.0で予測接触などを追加し、11日の4.0.1でソルバー等の不具合を修正した。RegHarnessの研究では実行時のステップの統制と、失敗から技能を改訂する工程を分けている。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202611-monthly-evaluation-development",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            }
+          ],
+          "text": "仮想世界は、実機を何度も動かす前に失敗条件を探す手段になる。一方、見た目が現実に似ていても摩擦、重量、接触の計算が正しいとは限らない。試験環境自体が更新されると同じ方策の結果も変わるため、何を使って学習し、何を使って評価したかを残す必要がある。仮想環境で行った動作の巻き戻しは、現実の物理状態を元に戻せるという意味ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-iris-ntt-west-camera-robot",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-heterogeneous",
+              "revision": 1
+            },
+            {
+              "id": "clm-bd-gf-singapore-missions",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            }
+          ],
+          "text": "現場では複数の設備や人と作業を分担する。アイリス・NTT西日本は施設カメラからJILBYへ指示する連携と、JILBY・ugo Novaの情報共有を検証した。GlobalFoundriesとBoston Dynamicsはシンガポール拠点のSpot2台で9万件超の点検、ミッション成功率99%と報告した。Forcesteed-LEIVORは作業プログラムと機種固有の接続をAdapterで分け、対応425機種には試験提供中や実機未検証も含むと説明した。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202611-monthly-industrial-operation",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-physical-handoff",
+              "revision": 1
+            }
+          ],
+          "text": "一つの機体が仕事をできることと、施設全体の仕事が成立することは違う。先に物品を移動した機体が完了を報告しても、後続機体が使える位置に置けたかを検査する必要がある。加えて停止・再開、人との分担、保守、継続的な運用を設計する。これらがモデルの能力を現場の価値へ変換する工程である。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-kats-robot-dataset-consultation",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-lifecycle",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-synchronization",
+              "revision": 1
+            },
+            {
+              "id": "clm-ictu-physical-ai-hub-launch",
+              "revision": 1
+            },
+            {
+              "id": "clm-ictu-physical-ai-workshop-20261115",
+              "revision": 1
+            }
+          ],
+          "text": "その工程を支える基盤も整備されている。韓国KATSはロボット操作学習データの国家標準案を11/27に公表し、60日間の意見募集を開始した。ICTUでは研究拠点開設と実機演習が事後報告された。標準案は確定規格ではなく、教育の実施は技能向上の測定ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202611-monthly-development-system",
+              "revision": 1
+            },
+            {
+              "id": "ins-202611-monthly-institutions-economics",
+              "revision": 1
+            }
+          ],
+          "text": "経験の記録、技能と機体の接続、評価条件を共通化すれば知識や実験を再利用しやすくなる可能性がある。変更に伴う試験や安全管理はなくならない。Physical AIを一つのAIモデルではなく、人・データ・計算・機械・業務を組み合わせて反復的に改善するシステムとして捉えることが重要である。"
+        }
+      ],
+      "heading": "仕組みと具体例"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "VLAは視覚・言語・行動を扱う方策モデル。世界行動モデルは将来の世界状態と行動を関連付けて予測する方式。Sim2Realは仮想で得た能力を実機へ移す工程。Adapterは機体固有の接続や変換を担う層。回帰評価は変更後に既存の要件を満たしているか確認する試験である。モデルごとの定義と対象範囲は各出典で確認する。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "ins-202611-monthly-development-system",
+              "revision": 1
+            },
+            {
+              "id": "clm-bd-gf-singapore-missions",
+              "revision": 1
+            },
+            {
+              "id": "clm-pear-libero-real",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            }
+          ],
+          "text": "理解確認：①点検ミッション成功率99%は異常検知精度99%を意味するか。②仮想で学習した方策の成功率が高くても実機で再評価が必要なのはなぜか。③対応機種数と実機で検証した機種数をどう分けるか。答えは順に、別の指標である、身体と環境・観測・接触条件に差がある、接続・基本動作・業務試験・継続稼働を別状態として数える、である。"
+        }
+      ],
+      "heading": "用語と理解の確認"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11｜ロボットはどのように経験から仕事を覚え、現場で使えるようになるか",
+  "type": "product"
+}

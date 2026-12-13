@@ -1,0 +1,82 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-3dtouch-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-dexlink-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-fluent-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-foveawam-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-franka-fr3-duo-gemini",
+      "revision": 1
+    },
+    {
+      "id": "evt-jepa-dots-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-ntt-physical-control-adapter",
+      "revision": 1
+    },
+    {
+      "id": "evt-panasonic-t-rex",
+      "revision": 1
+    },
+    {
+      "id": "evt-pudu-european-summit",
+      "revision": 1
+    },
+    {
+      "id": "evt-renesas-rzt2n",
+      "revision": 1
+    },
+    {
+      "id": "evt-sensenova-roborsi-full-release",
+      "revision": 1
+    },
+    {
+      "id": "evt-xpeng-groundingpi",
+      "revision": 1
+    },
+    {
+      "id": "evt-xpeng-turing-physical-ai",
+      "revision": 1
+    },
+    {
+      "id": "evt-forcesteed-leivor-release",
+      "revision": 1
+    },
+    {
+      "id": "evt-vstone-airzero-release",
+      "revision": 1
+    },
+    {
+      "id": "evt-arcadian-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-kawasaki-beckhoff-mou",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202611-monthly-skill-control",
+  "interpretation": "67件を主論点で排他的に整理したうち17件。認識と目的表現、接触情報、候補行動の選択、推論時間、機体の運動制約を分離する技術と、作業技能を機体アダプタから切り離す製品・構想が並行して進む。身体間の再利用は接続・制御・停止・復旧・機体別試験の代替ではない。",
+  "limitations": "今回の編集上の主分類であり、事象の複数の意味や既存Entity taxonomyを変更しない。選択的遡及観測の件数であり、技術市場のシェア・研究の優劣・発表の全数ではない。",
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "技能・機体・制御：11月の観測構造",
+  "type": "insight"
+}

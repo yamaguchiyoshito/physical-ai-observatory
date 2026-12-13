@@ -1,0 +1,82 @@
+{
+  "caption": "月次の分類提案を概念化した図。既存の標準案の条文や採用済みのシステム規格ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "data",
+      "label": "収集・変換",
+      "relation": "association",
+      "to": "change"
+    },
+    {
+      "from": "execution",
+      "label": "機体・技能",
+      "relation": "association",
+      "to": "change"
+    },
+    {
+      "from": "evaluation",
+      "label": "条件・結果",
+      "relation": "association",
+      "to": "change"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202611-monthly-three-contracts",
+  "message": "データ・実行・評価の契約を独立させる",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "data",
+      "label": "データ契約",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "execution",
+      "label": "実行契約",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "evaluation",
+      "label": "評価契約",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "change",
+      "label": "変更と来歴の管理",
+      "role": "insight",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "refs": [
+    {
+      "id": "ins-202611-monthly-development-system",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202611-monthly-regression-service",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202611-monthly-data-contract",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202611-monthly-physical-handoff",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "データ・実行・評価の契約を独立させる",
+  "type": "figure"
+}

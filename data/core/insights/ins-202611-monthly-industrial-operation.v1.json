@@ -1,0 +1,82 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-boston-dynamics-globalfoundries",
+      "revision": 1
+    },
+    {
+      "id": "evt-familymart-tx-ghost-20261119",
+      "revision": 1
+    },
+    {
+      "id": "evt-gemini-robotics-2-5",
+      "revision": 1
+    },
+    {
+      "id": "evt-gxo-apptronik-loi",
+      "revision": 1
+    },
+    {
+      "id": "evt-id-logistics-terra-partnership",
+      "revision": 1
+    },
+    {
+      "id": "evt-iris-jilby-unidy",
+      "revision": 1
+    },
+    {
+      "id": "evt-iris-ntt-west-multi-robot",
+      "revision": 1
+    },
+    {
+      "id": "evt-jpower-hitachi-macnica-physical-ai",
+      "revision": 1
+    },
+    {
+      "id": "evt-mujin-green-logistics-20261119",
+      "revision": 1
+    },
+    {
+      "id": "evt-nvidia-korea-physical-ai-ecosystem",
+      "revision": 1
+    },
+    {
+      "id": "evt-robotera-china-post-test",
+      "revision": 1
+    },
+    {
+      "id": "evt-sompo-ntt-care-agreement",
+      "revision": 1
+    },
+    {
+      "id": "evt-stretch-gen2",
+      "revision": 1
+    },
+    {
+      "id": "evt-tges-macnica-inspection",
+      "revision": 1
+    },
+    {
+      "id": "evt-ugo-mini-g2-canon-ems",
+      "revision": 1
+    },
+    {
+      "id": "evt-ugo-nova-ntt-west",
+      "revision": 1
+    },
+    {
+      "id": "evt-xnova-genbaken-expo",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202611-monthly-industrial-operation",
+  "interpretation": "67件を主論点で排他的に整理したうち17件。製造、物流、店舗、インフラ、介護、建設への導入では、機体の単体能力から施設設備との連携、作業標準、例外処理、保守、持続稼働へ評価対象が広がる。提携、発注意向、試験、納入、稼働、収益を別状態として扱う。",
+  "limitations": "今回の編集上の主分類であり、事象の複数の意味や既存Entity taxonomyを変更しない。選択的遡及観測の件数であり、技術市場のシェア・研究の優劣・発表の全数ではない。",
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "産業実装・現場運用：11月の観測構造",
+  "type": "insight"
+}

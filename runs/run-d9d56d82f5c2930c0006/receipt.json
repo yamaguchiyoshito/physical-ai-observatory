@@ -1,0 +1,74 @@
+{
+  "accepted_at": "2026-12-13T19:48:46.426661+09:00",
+  "added": [
+    {
+      "id": "ins-202611-monthly-experience-learning",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-skill-control",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-evaluation-development",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-industrial-operation",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-institutions-economics",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-development-system",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202611-monthly-regression-service",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202611-monthly-data-contract",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202611-monthly-physical-handoff",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-monthly-development-loop",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-monthly-three-contracts",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-monthly-adoption-gates",
+      "revision": 1
+    },
+    {
+      "id": "prd-202611-monthly-academy",
+      "revision": 1
+    },
+    {
+      "id": "prd-202611-backfill-research",
+      "revision": 2
+    },
+    {
+      "id": "prd-202611-monthly-executive",
+      "revision": 1
+    },
+    {
+      "id": "prd-202611-monthly-business",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "e2ab1c8b4c0148e7504593d45fe94dd661058afe65a49085611a1499a4bbd1c9",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-d9d56d82f5c2930c0006",
+  "warnings": []
+}

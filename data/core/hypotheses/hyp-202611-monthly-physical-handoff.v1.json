@@ -1,0 +1,36 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202611-monthly-physical-handoff",
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "refutation_condition": "条件記述の追加工数・誤検知・待ち時間が利点を上回る、実測可能な状態が得られない、または引き渡し失敗が主要因ではない場合は方式を見直す。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "複数ロボットの作業を単なる開始・終了通知で連携する方式に対し、後続機体の作業開始に必要な物理状態を観測可能な条件として記述し、条件未達時の復旧を定義すれば、引き渡し失敗の原因特定と例外処理を改善できる可能性がある。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "clm-deconav-act-handoff-metrics",
+      "revision": 1
+    },
+    {
+      "id": "clm-deconav-act-evaluation-gap",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-ntt-west-platform",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-ntt-west-heterogeneous",
+      "revision": 1
+    },
+    {
+      "id": "clm-mujin-green-logistics-cells",
+      "revision": 1
+    }
+  ],
+  "test_plan": "仮想の異種機体2構成で、物品受渡しや共有領域を含む12課題を設定し、完了通知のみの基準方式と、物体姿勢・占有領域・引き渡し条件を検査する方式を比較する。到達率、引き渡し成功率、全体所要時間、再試行、介入時間、条件検査の誤判定を測る。現実に不可逆な作業を巻き戻せるとは仮定しない。安全に実施できる実機確認は別の許可・試験とする。",
+  "title": "物理状態の引き渡し契約による異種機体連携の改善仮説",
+  "type": "hypothesis"
+}

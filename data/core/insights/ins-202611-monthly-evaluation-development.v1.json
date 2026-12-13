@@ -1,0 +1,78 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-deconav-act-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-ff-omnimind-robocoliseum",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-api",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "evt-hololab-robot-simulation-kit",
+      "revision": 1
+    },
+    {
+      "id": "evt-lerobot-v070",
+      "revision": 1
+    },
+    {
+      "id": "evt-mujoco-v400",
+      "revision": 1
+    },
+    {
+      "id": "evt-mujoco-v401",
+      "revision": 1
+    },
+    {
+      "id": "evt-openai-physical-engineering",
+      "revision": 1
+    },
+    {
+      "id": "evt-regharness-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-rlwrld-dexbench",
+      "revision": 1
+    },
+    {
+      "id": "evt-robodojo-agent-rules-20261114",
+      "revision": 1
+    },
+    {
+      "id": "evt-robodojo-agent-track-update-20261128",
+      "revision": 1
+    },
+    {
+      "id": "evt-robouniverse-10k-release",
+      "revision": 1
+    },
+    {
+      "id": "evt-tutor-ti01",
+      "revision": 1
+    },
+    {
+      "id": "evt-weride-wrd3-competition",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202611-monthly-evaluation-development",
+  "interpretation": "67件を主論点で排他的に整理したうち16件。シミュレーションと試験環境の生成、実機からの較正、評価規則の更新、技能の改訂管理を独立した開発対象として観測できる。生成世界の視覚品質は物理忠実度ではなく、ベンチマークの順位・条件成立率は業務全体の稼働実績や安全性ではない。",
+  "limitations": "今回の編集上の主分類であり、事象の複数の意味や既存Entity taxonomyを変更しない。選択的遡及観測の件数であり、技術市場のシェア・研究の優劣・発表の全数ではない。",
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "仮想環境・開発・評価：11月の観測構造",
+  "type": "insight"
+}

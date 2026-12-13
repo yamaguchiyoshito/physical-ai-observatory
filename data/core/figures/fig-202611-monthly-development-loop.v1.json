@@ -1,0 +1,109 @@
+{
+  "caption": "67事象を横断して抽出した編集上の概念図。特定企業の実装済み構成・因果・実測効果ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "experience",
+      "label": "計測・変換",
+      "relation": "information-flow",
+      "to": "assets"
+    },
+    {
+      "from": "assets",
+      "label": "学習",
+      "relation": "information-flow",
+      "to": "skill"
+    },
+    {
+      "from": "skill",
+      "label": "検証",
+      "relation": "sequence",
+      "to": "test"
+    },
+    {
+      "from": "test",
+      "label": "導入条件",
+      "relation": "dependency",
+      "to": "operation"
+    },
+    {
+      "from": "operation",
+      "label": "運用結果",
+      "relation": "feedback",
+      "to": "experience"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202611-monthly-development-loop",
+  "message": "経験・技能・検証・運用を反復する開発システム",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "experience",
+      "label": "実世界の経験",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "assets",
+      "label": "学習・環境資産",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "skill",
+      "label": "方策・技能",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "test",
+      "label": "仮想・実機試験",
+      "role": "knowledge",
+      "row": 2
+    },
+    {
+      "column": 0,
+      "id": "operation",
+      "label": "現場の実行",
+      "role": "observation",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "refs": [
+    {
+      "id": "ins-202611-monthly-development-system",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-experience-learning",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-skill-control",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-evaluation-development",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-industrial-operation",
+      "revision": 1
+    },
+    {
+      "id": "ins-202611-monthly-institutions-economics",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "経験・技能・検証・運用を反復する開発システム",
+  "type": "figure"
+}

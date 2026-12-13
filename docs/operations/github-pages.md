@@ -2,20 +2,18 @@
 
 ## Scope
 This is a public distribution path, not a private preview host.
-The personal repository remains private. Pages from a private personal repository may be publicly readable; repository visibility is not site access control. Do not publish private preview artifacts.
+The repository is public by owner decision (2026-12-13). Repository source, Core records including drafts, and CI artifacts are therefore readable by anyone; the Pages site is still the only curated distribution and stays approved-only. Never commit organization overlay, CRM data or confidential material to this repository. Do not publish preview builds to Pages.
 
 - Root: approved current Product records and the allowed exact-revision evidence closure only.
 - `/demo/`: existing explicitly synthetic demo fixture only, visibly marked as fictional.
 - No drafts from Core, unapproved Figure IR, organization overlay, private preview ZIP, repository source or raw store in the Pages artifact. No review state is changed.
-- Manual workflow_dispatch on main only; no PR, schedule, or push-triggered publication. A human chooses to run the workflow. No repository visibility change.
+- Manual workflow_dispatch on main only; no PR, schedule, or push-triggered publication. A human chooses to run the workflow.
 
 ## One-time setup
 1. Open Settings → Pages in this repository.
-2. Under Build and deployment, set Source to GitHub Actions. Do not change repository visibility. A private personal repository needs a GitHub plan that supports Pages.
+2. Under Build and deployment, set Source to GitHub Actions. A public repository can use Pages on any GitHub plan.
 3. In Actions → Publish Knowledge Experience, select Run workflow, branch main.
 4. Confirm success of both build and deploy and open the URL reported by the github-pages environment. Root may have zero approved records. The demo link allows UI inspection without exposing actual draft knowledge.
-
-If Pages is not available on your plan, retain private preview artifacts; do not make the repository public as a workaround.
 
 ## Local build
 ```bash

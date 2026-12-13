@@ -6,7 +6,7 @@
   "properties": {
     "schema_version": {"const": "1.0"},
     "base_commit": {"type": "string", "pattern": "^[a-f0-9]{40}$"},
-    "period_type": {"enum": ["daily", "weekly", "monthly"]},
+    "period_type": {"enum": ["daily", "weekly", "monthly", "daily-backfill"]},
     "period": {
       "type": "object", "additionalProperties": false, "required": ["start", "end"],
       "properties": {"start": {"type": "string", "format": "date"}, "end": {"type": "string", "format": "date"}}

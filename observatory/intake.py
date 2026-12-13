@@ -36,9 +36,15 @@ def validate_packet(packet, expected_base, today, profiles=None):
     as_of = date.fromisoformat(packet['as_of'])
     if as_of > today:
         raise ContractError('intake cutoff is in the future')
-    start, end, _ = period_dates(packet['period_type'], as_of)
-    if packet['period'] != {'start': start, 'end': end}:
-        raise ContractError('intake must cover the completed JST calendar period')
+    if packet['period_type'] == 'daily-backfill':
+        start = date.fromisoformat(packet['period']['start'])
+        end = date.fromisoformat(packet['period']['end'])
+        if start != end or end >= as_of:
+            raise ContractError('daily backfill must cover one completed calendar day before actual cutoff')
+    else:
+        start, end, _ = period_dates(packet['period_type'], as_of)
+        if packet['period'] != {'start': start, 'end': end}:
+            raise ContractError('intake must cover the completed JST calendar period')
     if profiles is None:
         profiles = read_json(ROOT / 'pipelines' / (packet['period_type'] + '.json'))['profiles']
     product_profiles = []

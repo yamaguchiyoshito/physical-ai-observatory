@@ -1,5 +1,5 @@
 {
-  "version": "0.8.6",
+  "version": "0.8.7",
   "rules": [
     {
       "id": "security",
@@ -113,7 +113,7 @@
     },
     {
       "id": "editions",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "priority": 62,
       "scope": [
         "all"

@@ -20,7 +20,7 @@ def main(argv=None):
     v=sub.add_parser('validate',help='validate schema and references');store_args(v)
     v.add_argument('--core-store',type=Path,help='optional public store references for overlay validation')
     p=sub.add_parser('prepare',help='generate manifest and AI request');store_args(p)
-    p.add_argument('--period',choices=['daily','weekly','monthly','backfill','policy-change','regenerate'],required=True)
+    p.add_argument('--period',choices=['daily','weekly','monthly','backfill','daily-backfill','policy-change','regenerate'],required=True)
     for opt in ('start','end','as-of'):p.add_argument('--'+opt,required=True)
     p.add_argument('--out',type=Path,required=True)
     i=sub.add_parser('ingest',help='validate and stage candidate bundle');store_args(i)

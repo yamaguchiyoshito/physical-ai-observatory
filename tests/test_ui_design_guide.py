@@ -15,7 +15,7 @@ def test_ui_rule_registry_and_manifest():
     rule = [r for r in registry["rules"] if r["id"] == "ui-design"]
     assert len(rule) == 1 and rule[0]["path"] == RULE
     assert rule[0]["severity"] == "mandatory"
-    assert rule[0]["version"] == "1.1.0"
+    assert rule[0]["version"] == "1.2.0"
     text = (ROOT / RULE).read_text(encoding="utf-8")
     assert re.findall(r"^- (UI-\d{2}) (?:MUST|SHOULD|MAY):", text, re.M) == [
         f"UI-{i:02d}" for i in range(1, 35)]
@@ -49,3 +49,6 @@ def test_information_visibility_rule_is_explicit():
         assert label in rule and label in guide
     assert "Relevance before visibility" in rule
     assert "UI-31〜34" in guide
+
+    assert "閲覧UIには一切描画しない" in rule
+    assert "図版目録の根拠件数・参照レポート件数は表示しない" in rule

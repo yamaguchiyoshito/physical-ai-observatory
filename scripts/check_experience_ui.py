@@ -5,6 +5,7 @@ checks the static document as content; it does not certify hosting or browsers.
 """
 from __future__ import annotations
 import argparse
+import re
 from pathlib import Path
 
 
@@ -27,14 +28,15 @@ def main():
         assert '件' not in page.locator('#snapshot').inner_text()
         data = page.evaluate('JSON.parse(document.getElementById("knowledge").textContent)')
         build = data['presentation'].get('build_revision')
-        if build:
-            diagnostics = page.locator('.site-diagnostics')
-            assert not diagnostics.evaluate('(el)=>el.open')
-            assert build not in page.locator('body').inner_text()
-            diagnostics.locator('summary').click()
-            expect(diagnostics).to_contain_text(build)
-            assert build in diagnostics.inner_text()
-            diagnostics.locator('summary').click()
+        def no_diagnostics(p):
+            assert p.locator('.site-diagnostics, .detail-audit, .reader-audit').count() == 0
+            text = p.locator('#main').text_content() or ''
+            for label in ('記録の版・生成情報', '記録の版・技術情報', '配信build ID：', '生成モデル：', 'Manifest：', '記録時刻：'):
+                assert label not in text
+            if build:
+                assert build not in text
+
+        no_diagnostics(page)
         assert page.locator(".nav-group").count() == 4
         assert page.locator("#nav button").count() == 10
         for route, title in [('reports','レポート'), ('timeline','タイムライン'),
@@ -45,6 +47,10 @@ def main():
             page.locator(f'#nav button[data-view="{route}"]').click()
             expect(page.locator('#content h1')).to_have_text(title)
             expect(page.locator(f'#nav button[data-view="{route}"]')).to_have_attribute('aria-current','page')
+            no_diagnostics(page)
+            if route == 'figures':
+                for entry in page.locator('.figure-entry').all():
+                    assert not entry.get_by_text(re.compile(r'根拠\s*\d+件|参照レポート\s*\d+本')).count()
         page.locator('#nav button[data-view="today"]').click()
         expect(page.locator('#content h1')).to_have_text('概要')
         data = page.evaluate('JSON.parse(document.getElementById("knowledge").textContent)')
@@ -54,12 +60,9 @@ def main():
             page.get_by_label('知識の種類').select_option('entity')
             page.get_by_role('button',name='Vision-Language-Action',exact=True).click()
             expect(page.locator('#detail h2')).to_have_text('Vision-Language-Action')
-            audit = page.locator('#detail .detail-audit')
-            assert not audit.evaluate('(el)=>el.open')
-            assert 'ent-vla.v1' not in page.locator('#detail').inner_text()
-            audit.locator('summary').click()
-            assert 'ent-vla.v1' in audit.inner_text()
-            audit.locator('summary').click()
+            no_diagnostics(page)
+            assert 'ent-vla.v1' not in page.locator('#detail').text_content()
+            expect(page.locator('#detail .detail-title')).to_contain_text('第1版')
             page.get_by_role('button',name='関係図で探索').click()
             expect(page.locator('#content h1')).to_have_text('知識アトラス')
             expect(page.get_by_label('中心語彙')).to_have_value('ent-vla')
@@ -81,6 +84,7 @@ def main():
             page.locator('.report-title').first.click()
             expect(page.locator('.reader-article h1')).to_be_visible()
             expect(page.locator('.reader-toolbar')).to_be_visible()
+            no_diagnostics(page)
             assert page.locator('.reader-meta').count() == 1
             assert '字' not in page.locator('.reader-meta').inner_text()
             if data['preview']:
@@ -106,6 +110,7 @@ def main():
                 page.evaluate('window.readerTestNode=document.querySelector(".reader-article")')
                 marker.click()
                 expect(page.locator('#detail')).to_be_visible()
+                no_diagnostics(page)
                 assert page.evaluate('document.querySelector(".reader-article")===window.readerTestNode')
                 assert abs(page.evaluate('window.scrollY')-before) <= 2
                 page.keyboard.press('Escape')
@@ -158,12 +163,7 @@ def main():
             mobile.set_content(html)
             expect(mobile.locator('#content h1')).to_have_text('概要')
             assert mobile.locator('.metric, .month-chart, .rail-foot').count() == 0
-            if build:
-                assert build not in mobile.locator('body').inner_text()
-                mobile.locator('.site-diagnostics summary').click()
-                assert build in mobile.locator('.site-diagnostics').inner_text()
-                assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth')
-                mobile.locator('.site-diagnostics summary').click()
+            no_diagnostics(mobile)
             assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth')
             assert mobile.locator('.rail').evaluate('(el) => getComputedStyle(el).backgroundColor') == 'rgb(255, 255, 255)'
             if width <= 860:
@@ -179,6 +179,7 @@ def main():
                 r = products[0]
                 mobile.evaluate("(key)=>location.hash='#view=reports&record='+key",r['id']+'.v'+str(r['revision']))
                 expect(mobile.locator('.reader-article h1')).to_be_visible()
+                no_diagnostics(mobile)
                 assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth')
             for route in ('timeline','lexicon','players','atlas','figures'):
                 mobile.evaluate("(view)=>location.hash='#view='+view",route)

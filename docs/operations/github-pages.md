@@ -29,4 +29,4 @@ The builder compares the embedded JSON payload against the exact permitted recor
 For public knowledge release, obtain the separate human review and approval required by the existing Product/Figure contracts and rerun Pages. Do not promote drafts solely to populate a website; the opt-in build shows them as drafts instead.
 
 ## Release identity
-The public HTML displays the short build SHA in the sidebar/footer. Verify the deployment's head SHA and success in Actions. A Pages release marker change requests deployment of that main commit, using its boolean include_unapproved value; changing any other file alone does not deploy.
+The public HTML retains the full build SHA in its inert JSON payload; the reader UI never displays it. Verify the deployment's head SHA and success in Actions and compare the served document's `JSON.parse(document.getElementById('knowledge').textContent).presentation.build_revision` via developer tools. Inspect the actual page separately. A Pages release marker change requests deployment of that main commit, using its boolean include_unapproved value; changing any other file alone does not deploy.

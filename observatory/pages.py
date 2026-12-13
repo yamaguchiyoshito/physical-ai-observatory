@@ -1,8 +1,9 @@
-"""Build the Pages distribution, never the private knowledge preview.
+"""Build the Pages distribution.
 
-The root is the existing approved-only release closure. The separate /demo/
-contains only the explicitly synthetic demo store. Neither the repository nor
-private preview artifacts are copied into the Pages artifact.
+The root is the approved-only release closure by default. With the explicit
+include_unapproved opt-in it is the full public-classified Core, labelled as
+containing unapproved records; no review state is changed. The synthetic demo store
+is not distributed.
 """
 from __future__ import annotations
 
@@ -14,9 +15,10 @@ from pathlib import Path
 from .experience import build_experience, select_records
 from .store import CORE, ROOT, ContractError, key, read_store, validate_store
 
-DEMO = ROOT / "examples/demo/data"
 KNOWLEDGE = re.compile(r'<script id="knowledge" type="application/json">(.*?)</script>', re.S)
-NAV = '<nav id="nav" aria-label="ビュー" data-open="false"></nav>'
+UNAPPROVED_NOTICE = "公開プレビュー・未承認を含む"
+# Views not offered to public readers (owner decision 2026-12-13).
+PUBLIC_HIDDEN_VIEWS = ("atlas", "radar", "figures", "business", "evidence")
 
 
 def _payload(path):
@@ -46,58 +48,51 @@ def _verify(path, expected, mode, preview):
         raise ContractError("unexpected Pages placement metadata")
 
 
-def _link(path, link):
-    html = path.read_text(encoding="utf-8")
-    if html.count(NAV) != 1:
-        raise ContractError("Pages navigation anchor changed")
-    path.write_text(html.replace(NAV, link + "\n" + NAV), encoding="utf-8")
-
-
-def build_pages(out: Path, *, core=CORE, demo=DEMO, png=True):
+def build_pages(out: Path, *, core=CORE, png=True, include_unapproved=False):
     # Only accept a fresh output directory. Never stage the repo itself.
     out = Path(out)
     if (out.is_symlink() or out.resolve() == ROOT.resolve()
-            or any(out.resolve().is_relative_to(p.resolve()) for p in (core, demo))
+            or any(out.resolve().is_relative_to(p.resolve()) for p in (core,))
             or (out.exists() and (not out.is_dir() or any(out.iterdir())))):
         raise ContractError("Pages output must be new or empty and outside stores")
     records = read_store(core)
     validate_store(records, "core")
-    demo_records = read_store(demo)
-    validate_store(demo_records, "demo")
-    if any(r["classification"] != "demo" for r in demo_records.values()):
-        raise ContractError("public demo may contain only synthetic demo records")
 
-    approved = select_records(records, False)
-    build_experience(core, "core", out, png=png)
-    build_experience(demo, "demo", out / "demo", preview=True, png=png)
-    _link(out / "index.html",
-          '<a class="source-link" href="./demo/">架空データでUIを試す</a>')
-    _link(out / "demo/index.html",
-          '<a class="source-link" href="../">承認済み知識の公開版へ</a>')
-    _verify(out / "index.html", approved, "core", False)
-    _verify(out / "demo/index.html", demo_records, "demo", True)
+    approved = select_records(records, include_unapproved)
+    if include_unapproved:
+        # Status stays as recorded; only public-classified Core may be shown.
+        if any(r["classification"] != "public" for r in approved.values()):
+            raise ContractError("unapproved Pages build may contain only public records")
+        build_experience(core, "core", out, preview=True, png=png, notice=UNAPPROVED_NOTICE,
+                         hidden_views=PUBLIC_HIDDEN_VIEWS)
+    else:
+        build_experience(core, "core", out, png=png, hidden_views=PUBLIC_HIDDEN_VIEWS)
+    _verify(out / "index.html", approved, "core", include_unapproved)
 
-    # Permit exactly the two generated HTML files and their own generated PNGs.
-    expected_files = {"index.html", "demo/index.html"}
+    # Permit exactly the generated HTML file and its own generated PNGs.
+    expected_files = {"index.html"}
     if png:
-        for prefix, selected in (("", approved), ("demo/", demo_records)):
-            expected_files.update(
-                prefix + f"figures/{r['id']}.v{r['revision']}.png"
-                for r in selected.values() if r["type"] == "figure")
+        expected_files.update(f"figures/{r['id']}.v{r['revision']}.png"
+                              for r in approved.values() if r["type"] == "figure")
     actual_files = {p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file()}
     if any(p.is_symlink() for p in out.rglob("*")) or actual_files != expected_files:
         raise ContractError("unexpected files in Pages artifact")
-    return {"approved_records": len(approved),
-            "approved_products": sum(r["type"] == "product" for r in approved.values()),
-            "demo_records": len(demo_records), "files": len(actual_files)}
+    released = select_records(records, False)
+    return {"include_unapproved": include_unapproved, "root_records": len(approved),
+            "approved_records": len(released),
+            "approved_products": sum(r["type"] == "product" for r in released.values()),
+            "files": len(actual_files)}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--no-png", action="store_true")
+    parser.add_argument("--include-unapproved", action="store_true",
+                        help="show the full public Core, labelled as unapproved")
     args = parser.parse_args()
-    print(json.dumps(build_pages(args.out, png=not args.no_png), ensure_ascii=False))
+    print(json.dumps(build_pages(args.out, png=not args.no_png,
+                                 include_unapproved=args.include_unapproved), ensure_ascii=False))
 
 
 if __name__ == "__main__":

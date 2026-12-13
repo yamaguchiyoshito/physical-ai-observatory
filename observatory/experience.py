@@ -57,7 +57,7 @@ def csp_hash(s):
     return 'sha256-' + base64.b64encode(hashlib.sha256(s.encode('utf-8')).digest()).decode('ascii')
 
 
-def build_experience(store: Path, mode: str, out: Path, *, preview=False, png=False):
+def build_experience(store: Path, mode: str, out: Path, *, preview=False, png=False, notice=None, hidden_views=()):
     if mode not in {'core', 'demo'} or (mode == 'demo' and not preview):
         raise ContractError('experience requires core or explicit demo preview; overlay export is disabled')
     if out.resolve().is_relative_to(store.resolve()) or out.resolve() == ROOT.resolve():
@@ -87,10 +87,19 @@ def build_experience(store: Path, mode: str, out: Path, *, preview=False, png=Fa
             folder = out / 'figures'; folder.mkdir(exist_ok=True)
             cairosvg.svg2png(bytestring=svg.encode('utf-8'), write_to=str(folder / f'{name}.png'), scale=1.5)
             figures[name]['png'] = f'figures/{name}.png'
+    presentation = dict(theme['presentation'])
+    if hidden_views:
+        # Navigation only: records, states and evidence in the payload are unchanged.
+        known = {v['id'] for g in presentation['navigation'] for v in g['views']}
+        if not set(hidden_views) < known:
+            raise ContractError('unknown or all views hidden')
+        presentation['navigation'] = [
+            {**g, 'views': kept} for g in presentation['navigation']
+            if (kept := [v for v in g['views'] if v['id'] not in hidden_views])]
     data = {
         'schema_version': '1.0', 'mode': mode, 'preview': preview,
         'as_of': max((datetime.fromisoformat(r['recorded_at'].replace('Z','+00:00')).astimezone(JST).date().isoformat() for r in visible.values()), default=None),
-        'presentation': {**theme['presentation'], 'figure_placements': figure_placements(visible)},
+        'presentation': {**presentation, 'figure_placements': figure_placements(visible)},
         'counts': dict(sorted(Counter(r['type'] for r in current.values()).items())),
         'record_count': len(visible), 'latest': [rid(r) for r in sorted(current.values(), key=lambda r:r['id'])],
         'records': [r for k, r in sorted(visible.items())],
@@ -101,7 +110,7 @@ def build_experience(store: Path, mode: str, out: Path, *, preview=False, png=Fa
     js = (ASSETS/'app.js').read_text(encoding='utf-8')
     if '</script' in js.lower() or '</style' in css.lower():
         raise ContractError('unsafe trusted template terminator')
-    notice = ('架空データ・検証専用' if mode=='demo' else '非公開プレビュー・未承認を含む' if preview else '承認済みの知識のみ')
+    notice = notice or ('架空データ・検証専用' if mode=='demo' else '非公開プレビュー・未承認を含む' if preview else '承認済みの知識のみ')
     policy = (f"default-src 'none'; script-src '{csp_hash(js)}'; style-src '{csp_hash(css)}'; "
               "img-src data: file: 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'")
     # The JSON script is inert; the only executable script is the hash-pinned local app.

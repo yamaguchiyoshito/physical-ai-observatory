@@ -1,6 +1,11 @@
 name: Publish Knowledge Experience
 on:
   workflow_dispatch:
+    inputs:
+      include_unapproved:
+        description: 未承認を含む実データ（public分類のCore全体）を表示する
+        type: boolean
+        default: true
 permissions:
   contents: read
 concurrency:
@@ -23,7 +28,7 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
       - run: python -m pytest -q
       - run: python -m observatory validate
-      - run: python -m observatory.pages --out build/pages
+      - run: python -m observatory.pages --out build/pages ${{ inputs.include_unapproved && '--include-unapproved' || '' }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -40,6 +45,6 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy approved-only site and isolated synthetic demo
+      - name: Deploy knowledge site
         id: deployment
         uses: actions/deploy-pages@v4

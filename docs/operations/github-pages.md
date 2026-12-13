@@ -2,26 +2,28 @@
 
 ## Scope
 This is a public distribution path, not a private preview host.
-The repository is public by owner decision (2026-12-13). Repository source, Core records including drafts, and CI artifacts are therefore readable by anyone; the Pages site is still the only curated distribution and stays approved-only. Never commit organization overlay, CRM data or confidential material to this repository. Do not publish preview builds to Pages.
+The repository is public by owner decision (2026-12-13). Repository source, Core records including drafts, and CI artifacts are therefore readable by anyone; the Pages site shows either the approved-only closure or, by explicit opt-in, the full public Core labelled as unapproved. Never commit organization overlay, CRM data or confidential material to this repository. Do not publish preview builds to Pages.
 
-- Root: approved current Product records and the allowed exact-revision evidence closure only.
-- `/demo/`: existing explicitly synthetic demo fixture only, visibly marked as fictional.
-- No drafts from Core, unapproved Figure IR, organization overlay, private preview ZIP, repository source or raw store in the Pages artifact. No review state is changed.
+- Root, default build: approved current Product records and the allowed exact-revision evidence closure only.
+- Root, `--include-unapproved` (workflow input `include_unapproved`, default on by owner decision 2026-12-13): every public-classified Core record, with the visible notice 「公開プレビュー・未承認を含む」. Record status is shown as recorded; nothing is promoted or approved by publishing.
+- The synthetic demo fixture is not distributed.
+- Public navigation offers 概要・タイムライン・レポート・用語集・プレイヤー only. 知識アトラス・観測分布・図解ライブラリ・事業機会・根拠資料 are hidden from navigation (`PUBLIC_HIDDEN_VIEWS`); record detail, citations and figures inside reports are unchanged.
+- No organization overlay, non-public classification, private preview ZIP, repository source or raw store in the Pages artifact. No review state is changed.
 - Manual workflow_dispatch on main only; no PR, schedule, or push-triggered publication. A human chooses to run the workflow.
 
 ## One-time setup
 1. Open Settings → Pages in this repository.
 2. Under Build and deployment, set Source to GitHub Actions. A public repository can use Pages on any GitHub plan.
 3. In Actions → Publish Knowledge Experience, select Run workflow, branch main.
-4. Confirm success of both build and deploy and open the URL reported by the github-pages environment. Root may have zero approved records. The demo link allows UI inspection without exposing actual draft knowledge.
+4. Confirm success of both build and deploy and open the URL reported by the github-pages environment. With `include_unapproved` off, root may have zero approved records.
 
 ## Local build
 ```bash
-python -m observatory.pages --out build/pages
+python -m observatory.pages --out build/pages --include-unapproved
 python -m http.server 8000 --directory build/pages
 ```
 
-Root uses the existing approved-only experience renderer. The builder compares both embedded JSON payloads against the exact permitted records and verifies the output file allowlist. The demo does not use Core. CI verifies draft exclusion, approved closure, and file boundary.
+The builder compares the embedded JSON payload against the exact permitted records and verifies the output file allowlist. Tests verify draft exclusion in the default build, the label and public-only rule in the opt-in build, and the file boundary.
 
 ## Release policy
-For public knowledge release, obtain the separate human review and approval required by the existing Product/Figure contracts and rerun Pages. Do not relax release selection or promote drafts solely to populate a website. Privately viewing the full archive remains a distinct operation.
+For public knowledge release, obtain the separate human review and approval required by the existing Product/Figure contracts and rerun Pages. Do not promote drafts solely to populate a website; the opt-in build shows them as drafts instead.

@@ -40,4 +40,11 @@ python -m scripts.check_experience_ui --site build/knowledge-experience --chromi
 ```
 
 ## Design Foundation v1.0（規範の更新）
-[Design System](../design-system/README.md) を今後のUI・Fig・レポート表現の設計正本とする。白/青/紫のQuiet Intelligenceと拡張palette、読者別表示、Typography/Spacing/Visual Grammarを統一した。上記v0.7の実装記述は現行runtimeの説明として残す。現在は規格のみを反映し、renderer・画面・既存Figure IRを変更していない。後続のGlobal Shell → Reader → Exploration → Decisionの移行PRで適用する。
+[Design System](../design-system/README.md) を今後のUI・Fig・レポート表現の設計正本とする。白/青/紫のQuiet Intelligenceと拡張palette、読者別表示、Typography/Spacing/Visual Grammarを統一した。上記v0.7の実装記述は移行前の説明として残す。Global Shellの移行内容を次に記録する。
+
+## Global Shell / Quiet Intelligence
+- observatory/design_theme.py がPrimitive/Semantic/Visualization/Typography/Geometryを検証・解決し、CSPハッシュ付きCSSとFig palette、表示契約のナビ/Atlas分類を生成する。
+- 白い224pxのサイドバー、観測/読む/探索/判断・行動、56px目標の検索ヘッダー。狭幅はメニューの開閉と単列表示。日本語ラベル、focus、deep link、検索クリアで元のビューへの復帰。
+- 概要は発生・発表日順の最新Event、5読者向けの最新収録Product、最近の出来事、補助的な登録件数の順。重要度の推定や特集ID固定を行わない。未収録はそのまま示す。
+- Experience SVGは共通semantic色（単一系列は青）を利用する。Atlasでは既存Entity型を明示的な5グループへ割り当て、色と型ラベル・凡例を併用する。距離の意味を変えない。旧standalone renderは互換維持し、Figure IRや数値を変更しない。
+- Reader専用レイアウト、Fig配置、個別ビューの構造、図の幾何・縮小表示、色覚・WCAGの全面評価は後続。公開境界、既存ルートID、外部通信禁止、知識正本は維持。

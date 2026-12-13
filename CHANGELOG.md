@@ -1,4 +1,8 @@
 # Changelog
+## 0.6.0 — 2026-12-13
+- Role-specific edition contracts and new-ingest editorial checks.
+- Evidence-grounded multi-audience special issue (draft, not publication).
+
 ## 0.5.0 — 2026-12-13
 - Pinned data-only candidate intake for daily/weekly/monthly; trusted-main GitHub materialization, audit and preview.
 - Compact Git-managed connector catalog; freshness and intake integrity checks.

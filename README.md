@@ -4,7 +4,7 @@ Observe the world. Reveal its structure. Enable action.
 
 外部技術の観測から知識の形成・認識伝播・事業成立条件の探索までを支援する、Gitベースの知識生産基盤。
 
-**現在の状態: v0.5.0 / Automated Production bridge**。2026年1月〜12月13日の初期知識資産を収録。`examples/demo/` は架空の検証データ。社内機密情報の格納・公開、GitHub Pages配信、CRM連携は未有効化。定期実行の実績は運用記録を参照。
+**現在の状態: v0.6.0 / Knowledge Products bridge**。2026年1月〜12月13日の初期知識資産を収録。`examples/demo/` は架空の検証データ。社内機密情報の格納・公開、GitHub Pages配信、CRM連携は未有効化。定期実行の実績は運用記録を参照。
 
 ## まず動かす
 
@@ -75,3 +75,6 @@ python -m observatory.intake --check
 ## 保存境界
 
 `data/core/` は公開情報ベースの知識だけを置く（リポジトリを公開するという意味ではない）。`examples/demo/data/` は架空データ。`extensions/bizdev/` は汎用の契約・Skill・テンプレートのみ。会社固有データは承認済みの別ストレージ/リポジトリに置き、許可された実行環境でのみOverlayとして合成する。秘密・顧客名・未公開予算・個人情報を個人リポジトリへ置かない。
+
+## Knowledge Products
+5種類の読者別編集契約と日次標準版を `config/edition-contracts.json` に定義。新規Core生成物はingest時に検証する。詳細は [Knowledge Products設計](docs/architecture/knowledge-products.md)。既存データの承認・公開は自動化しない。

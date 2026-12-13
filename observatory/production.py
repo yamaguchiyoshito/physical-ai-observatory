@@ -7,6 +7,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 from .lexicon import export_lexicon, guard_ai_lexicon
+from .editions import validate_edition_group
 from .store import (ROOT, CORE, JST, ContractError, canonical, sha, read_json, write_json,
                     schema, validate_schema, validate_record, read_store, validate_store,
                     key, ref, latest, ancestors, digest, record_path, ingest_lock)
@@ -30,7 +31,8 @@ def _config_paths(period):
              'design/tokens.json','contracts/schemas/record.schema.json',
              'contracts/schemas/bundle.schema.json','contracts/schemas/manifest.schema.json',
              'AGENTS.md','config/lexicon.json','contracts/schemas/lexicon-mentions.schema.json',
-             'observatory/lexicon.py','observatory/production.py']
+             'observatory/lexicon.py','observatory/production.py',
+             'config/edition-contracts.json','observatory/editions.py']
     paths += [r['path'] for r in rules if 'all' in r['scope'] or period in r['scope']]
     paths += [f'profiles/{n}.json' for n in pipeline['profiles']]
     paths += [f'skills/{n}/SKILL.md' for n in pipeline['steps']]
@@ -113,6 +115,7 @@ def prepare(store: Path, mode, period, start, end, as_of, out: Path):
            'bundle.run_idはmanifest.run_idと一致させる。modelには実際に使用したモデル名（取得できない場合はunknownと明記）。',
            '新規recordはrevision=1、訂正は現在のrevision+1。既存データを上書きしない。すべての参照をIDとrevisionで記述する。',
            '生成物はdraft。未確認の名称・主張はcandidate/draft。内部の資金・需要・合意を推測しない。',
+           '新規Productはconfig/edition-contracts.jsonの見出し・kind・本文文字数・Fig数に従う。根拠不足時は限定形式を利用し、情報を水増ししない。',
            '同名異義、既存ID、改訂の確認には必要に応じてリポジトリの全recordを参照する。contextが切り詰められている場合は不足情報を確認する。',
            '出力はJSONの候補bundleのみ。人の承認・公開・外部送信は行わない。',
            ('架空のDEMO専用。実在の外部事象として扱わず、新たな実ニュースを混ぜない。' if mode=='demo' else
@@ -175,6 +178,8 @@ def ingest(store: Path, mode, manifest_path: Path, bundle_path: Path, runs: Path
         if any(k in current and current[k] != r for k,r in candidates.items()):
             raise ContractError('immutable record revision conflict')
         guard_ai_lexicon(current, candidates)
+        if mode=='core':
+            validate_edition_group([r for k,r in candidates.items() if k not in current and r['type']=='product'])
         combined=current|candidates
         warnings=validate_store(combined,mode)
         new = [r for k,r in candidates.items() if k not in current]

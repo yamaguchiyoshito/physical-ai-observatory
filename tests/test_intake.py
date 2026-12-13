@@ -25,7 +25,7 @@ def packet(period='daily'):
                  'revision':1,'recorded_at':as_of+'T09:00:00+09:00','classification':'public',
                  'title':'候補取り込み動作試験','type':'product','status':'draft','profile':profile,
                  'period':{'start':start,'end':end},'manifest_id':intake.PLACEHOLDER,'model':'test-fixture',
-                 'sections':[{'heading':'検証','blocks':[{'kind':'context','text':'テストデータ。実ニュースではない。','refs':[]}]}],
+                 'sections':[{'heading':'観測範囲と根拠の不足','blocks':[{'kind':'context','text':'テストデータ。実ニュースではない。','refs':[]}]}],
                  'figure_refs':[]} for profile in profiles]}
 
 

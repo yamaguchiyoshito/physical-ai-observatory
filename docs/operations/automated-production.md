@@ -39,3 +39,6 @@ python -m observatory.intake --packet /path/to/packet.json --base "$(git rev-par
 ```
 
 The local command materializes records and audit; the worker additionally copies the original packet, rebuilds catalog, verifies all intake audits and commits. A local test should use a temporary checkout and not merge fixtures into production. Acceptance: valid daily/weekly/monthly packets generate matching drafts and receipts; stale base, private classification, approved product, incomplete profile, unprocessed intake, altered packet, stale catalog, executable diff rejected. Remote acceptance requires a real candidate PR, successful trusted worker action, exact generated head status, and correct draft state. Unattended scheduled access must be verified separately; setting a schedule alone is not an execution result.
+
+## v0.6 editorial contract
+候補生成前に `config/edition-contracts.json` と `rules/editions.md` を参照する。新規Core ingestは編集契約違反を拒否する。Schema検証のほか、読者別の必須見出し・kind、本文長、Fig数、行動案の参照を確認。根拠不足の場合は限定形式とし、水増ししない。旧packetの監査は当時の内容の整合性を確認し、過去版に新契約を遡及適用しない。

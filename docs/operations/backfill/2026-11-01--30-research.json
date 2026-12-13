@@ -10,11 +10,11 @@
   "counts": {
     "existing": 6,
     "amend-existing": 1,
-    "new-candidate": 31,
+    "new-candidate": 52,
     "date-pending": 1,
-    "days_with_dated_items": 17,
-    "days_with_new_candidates": 16,
-    "days_insufficient": 13
+    "days_with_dated_items": 22,
+    "days_with_new_candidates": 22,
+    "days_insufficient": 8
   },
   "days": [
     {
@@ -24,7 +24,8 @@
       "analysis": "11月初日の二次報道は、中国ロボット企業の競争軸が機体から身体知能へ移るという見立てを提示する。個々の出資・製品・導入の新規事象をこの記事だけから登録しない。",
       "next": "中国企業の研究発表、モデルカード、資金調達元の一次開示、実稼働条件を確認する。",
       "leads": [
-        "Reuters 11/1の概況 https://www.reuters.com/world/china/chinas-robot-makers-have-mastered-moves-now-comes-race-brains-2026-11-01/ 。二次情報であり企業別Eventの根拠にしない。"
+        "Reuters 11/1の概況 https://www.reuters.com/world/china/chinas-robot-makers-have-mastered-moves-now-comes-race-brains-2026-11-01/ 。二次情報であり企業別Eventの根拠にしない。",
+        "川崎重工Home LEO試作機の公式初出は2026-10-06。https://www.khi.co.jp/pressrelease/detail/20261006_2.html 11/1二次掲載の新規登録を排除。"
       ]
     },
     {
@@ -84,6 +85,15 @@
           "fact": "機械・電気・システム設計、図面作成、シミュレーション設定、分野間変更調整の支援について研究・事例を公開。",
           "limit": "開発支援の報告であり、無人設計・製造・品質保証を達成したとは解釈しない。",
           "kind": "研究"
+        },
+        {
+          "state": "new-candidate",
+          "name": "PyRUA-DataFarm",
+          "date": "11/3 UTC（JST 11/4）",
+          "url": "https://arxiv.org/abs/2611.05320",
+          "fact": "1回の較正実演を起点にエージェントが仮想環境・制御器・成功判定を作り、映像生成で学習データを合成。著者は実機5タスクで元の環境93/100対84/100、外観変更87/100対46/100を報告。",
+          "limit": "arXiv要旨の著者報告。対照は同数の遠隔操作実演。コスト・性能を他環境へ外挿しない。",
+          "kind": "研究"
         }
       ],
       "analysis": "動作を生成するモデル、故障しにくい機体、設計変更を扱うエンジニアリングは別の開発対象。能力拡張と運用停止時間の低下を同時に設計することで、実利用できる時間を増やせる可能性がある。",
@@ -92,7 +102,7 @@
     },
     {
       "day": 4,
-      "title": "人間経験の規模と難しい作業の成功率",
+      "title": "視覚グラウンディング、共通知能、難しい作業の評価",
       "items": [
         {
           "state": "date-pending",
@@ -102,10 +112,28 @@
           "fact": "著者は人間経験220万時間を用いたWAMについて、60タスク×10試行で36.0%、難しい多段階群で10.5%と報告。",
           "limit": "一次ページの結果は取得済みだが公開日が取得範囲で確認できない。11/4への確定登録を保留。",
           "kind": "研究"
+        },
+        {
+          "state": "new-candidate",
+          "name": "XPENG GroundingPI",
+          "date": "11/4公表",
+          "url": "https://www.xpeng.com/pressroom/news/01a1a60de92ba181a8f48a02aa970133",
+          "fact": "4Bの視覚グラウンディングモデルを発表。開発チームの34認識ベンチマーク平均スコア73.68。シミュレーションでの操作改善も報告。",
+          "limit": "認識スコアは実機の成功率ではない。原文検索取得範囲の自社評価。直接open再取得は失敗。",
+          "kind": "研究"
+        },
+        {
+          "state": "new-candidate",
+          "name": "Pudu Robotics One Brain, Multiple Embodiments",
+          "date": "11/4イベント・11/6公式ページ公開（本文11/5）",
+          "url": "https://www.pudurobotics.com/en/news/pudu-robotics-european-partner-summit-2026",
+          "fact": "欧州パートナーサミットで、複数機体の共通知能という戦略と6製品ラインを紹介。",
+          "limit": "公式記事ヘッダー11/6、本文11/5の昨日＝11/4。戦略発表を全機種での共通知能の実証とみなさない。",
+          "kind": "製品戦略"
         }
       ],
-      "analysis": "学習データ量と作業難度に対する性能を分ける。総平均は長期の接触操作での弱さを隠すため、難度別分布を残すべきである。",
-      "next": "公式の発表日・論文版、事前学習データ定義、タスク選定、成功判定を確認。",
+      "analysis": "ロボットの知覚精度、汎用方策、複数機体への適用可能性は別の変数である。GroundingPIの認識評価は操作精度に至る前段。Puduの戦略は製品構成の方向性であって全機種の相互運用実証ではない。Liber-0の日付は保留する。",
+      "next": "認識誤差が操作失敗へ伝播する条件、機体別アダプタ、難度別評価と一次公開日を確認。",
       "leads": [
         "日付補足（二次） https://physical-ai-times.com/en/news/?company=org-554ed517bbf0"
       ]
@@ -149,6 +177,24 @@
           "fact": "公式プレス一覧でサイバーセキュリティを強化した産業用ロボットコントローラの発売を確認。",
           "limit": "一覧による発売確認。個別の認証・仕様・対象機種は詳細記事で再確認する。",
           "kind": "制御・安全"
+        },
+        {
+          "state": "new-candidate",
+          "name": "Social Humanoid",
+          "date": "11/5 UTC（JST 11/6）",
+          "url": "https://arxiv.org/abs/2611.08407",
+          "fact": "著者は人間同士の動きを260時間の人間・ヒューマノイド相互作用ベンチマークへ変換し、G1上で相手の動きに応じた全身行動を評価。",
+          "limit": "研究デモ。安全な人との接触、任意場面の汎化、データ配布状況は別確認。",
+          "kind": "研究"
+        },
+        {
+          "state": "new-candidate",
+          "name": "Renesas RZ/T2N",
+          "date": "11/5発売・量産開始",
+          "url": "https://www.renesas.com/ja/about/newsroom/new-rzt2n-mpu-integrates-motor-control-industrial-ethernet-and-application-processing-robots-and",
+          "fact": "最大4軸のモータ制御、産業イーサネット、Linuxアプリケーション処理を64ビットMPUへ統合。",
+          "limit": "製品発表上の仕様。特定のロボットでの電力・コスト・安全性能の改善は未確認。",
+          "kind": "半導体・制御"
         }
       ],
       "analysis": "学習した動作を実機で安全に実行するためには、低遅延の感覚補正、再現可能な学習環境、接続とアクセス管理、現場別の検証が必要。触覚モデルだけでは運用基盤は成立しない。",
@@ -189,7 +235,8 @@
       "analysis": "選択的検索で日付と一次資料の両方を確認できた新規事象はない。単眼ナビゲーション等の二次掲載を当日発表とみなさない。",
       "next": "発表主体の技術報告、リリース履歴とモデルの初出日を再確認する。",
       "leads": [
-        "Robostral Navigateの公式モデル一覧では2026年7月8日 https://legal.mistral.ai/ai-governance/models/ 。11/7の再掲は新規リリースにしない。"
+        "Robostral Navigateの公式モデル一覧では2026年7月8日 https://legal.mistral.ai/ai-governance/models/ 。11/7の再掲は新規リリースにしない。",
+        "NVIDIA開発者フォーラムの11/7付CoRL紹介 https://forums.developer.nvidia.com/t/news-nvidia-at-corl-2026-advancing-robot-learning/388260 は11/9公式発表と内容が重なる。予告と正式発表を同じEventに紐付ける候補。PyRUAは初回投稿11/3 UTC。"
       ]
     },
     {
@@ -199,7 +246,8 @@
       "analysis": "MuJoCo 4.0.0の二次集約の日付は11/8だが公式変更履歴は11/6。再掲を独立Eventにしない。",
       "next": "リリースタグ、コミット、公開日時を確認する。",
       "leads": [
-        "MuJoCo公式 https://mujoco.readthedocs.io/en/4.0.0/changelog.html"
+        "MuJoCo公式 https://mujoco.readthedocs.io/en/4.0.0/changelog.html",
+        "Renesas RZ/T2Nの公式発売日は11/5。11/8二次掲載を別Eventにしない。"
       ]
     },
     {
@@ -358,6 +406,15 @@
           "fact": "企業が自律巡回ナビと電動工具を扱う双腕ロボの展示、2027年4月の本格提供に向けたパートナー募集を発表。",
           "limit": "展示と提供計画。建設現場での長期稼働や安全性能は未確定。",
           "kind": "製品計画"
+        },
+        {
+          "state": "new-candidate",
+          "name": "PEAR / Robot-use reinforcement learning",
+          "date": "11/13 UTC（JST 11/14 03:59）",
+          "url": "https://arxiv.org/abs/2611.18562",
+          "fact": "27B推論モデルを実演なしでシミュレーション強化学習。著者は実機双腕試験で学習後60%、元モデル0%、LIBEROで1.6%→74.4%を報告。",
+          "limit": "著者の特定条件での評価。事前学習データ全体が実演なしとは意味しない。実機試行数等は全文照合後に確定。",
+          "kind": "研究"
         }
       ],
       "analysis": "現場ナビの価値は機体自体ではなく、変化する経路と点検手順を管理し、事故につながる状態を回避する能力にある。",
@@ -371,7 +428,8 @@
       "analysis": "Ropediaの二次紹介と初回投稿を分ける。11/14を新規公開日として登録しない。",
       "next": "データセットの実ファイル、ライセンス、バージョン、公開範囲の確認。",
       "leads": [
-        "Ropedia初回投稿 https://arxiv.org/abs/2611.17060"
+        "Ropedia初回投稿 https://arxiv.org/abs/2611.17060",
+        "PEARの原論文初回投稿は11/13 UTC、11/14 JST。UTC論文日付を主表示とするため11/13へ配置し重複登録しない。https://arxiv.org/abs/2611.18562"
       ]
     },
     {
@@ -381,7 +439,8 @@
       "analysis": "PEARの公式リポジトリには11月中の更新が記載されているが、今回の取得範囲では個別の更新日を確定できない。",
       "next": "コミット・タグ履歴と研究報告を照合し、日付未確認は月単位候補に残す。",
       "leads": [
-        "PEAR https://github.com/mit-han-lab/pear 。11/15付の二次紹介を初出日としない。"
+        "PEAR https://github.com/mit-han-lab/pear 。11/15付の二次紹介を初出日としない。",
+        "PEARは11/13 UTCへ配置。RoboCap-10kは11/20付原論文と日付未確認の配布ページを確認したが、11/15の配布開始日は未確定。"
       ]
     },
     {
@@ -432,6 +491,24 @@
           "fact": "対象となるGoogle AI Ultra利用者向けの順次提供。世界の編集と音声生成。既存 evt-genie-4-project-genie。",
           "limit": "既存カタログ参照。API提供は11/19の別Event。生成世界は物理保証ではない。",
           "kind": "世界モデル"
+        },
+        {
+          "state": "new-candidate",
+          "name": "JEPA Dots",
+          "date": "11/18 UTC",
+          "url": "https://arxiv.org/abs/2611.24062",
+          "fact": "タスク表現と行動結果の予測表現を分け、指示が変わっても同一観測・行動の物理予測を不変に保つ設計。著者は学習済みLIBERO 40タスクで84.9%成功を報告。",
+          "limit": "シミュレーション閉ループ評価。異なるプロトコルの他モデルとの比較を厳密な順位付けに使わない。",
+          "kind": "研究"
+        },
+        {
+          "state": "new-candidate",
+          "name": "3DTouch",
+          "date": "11/18 UTC",
+          "url": "https://arxiv.org/abs/2611.23961",
+          "fact": "RGB-Dと五指の触覚計測をロボット基準座標で統合し、接触位置・力・物体相対配置をVLAへ入力。著者は実機5タスクで対応するVLA基準比42ポイント改善を報告。",
+          "limit": "特定のUR7e・XHandでの著者評価。一般的な安全性や全機体への転移ではない。",
+          "kind": "研究"
         }
       ],
       "analysis": "人間が対話的に生成世界を操作できることと、シミュレーションで学習・評価に使えることは同義ではない。モデルの物理状態の持続性・計測可能性を別途検証する。",
@@ -485,12 +562,32 @@
     },
     {
       "day": 20,
-      "title": "観測の不足：現場適応とセキュリティ",
-      "items": [],
-      "analysis": "今回の取得範囲では独立した重要新規事象の一次日付を確定できなかった。川崎重工S-typeとStretch Gen 2の二次報道は11/5・11/3の既報へ関連付ける。",
-      "next": "実行時適応・コントローラ安全機能・実機評価の著者ページを再取得する。",
+      "title": "データの生産・検証と商用化の経済性",
+      "items": [
+        {
+          "state": "new-candidate",
+          "name": "WeRide 2026年Q3決算",
+          "date": "11/20公表（対象は9/30終了四半期）",
+          "url": "https://ir.weride.ai/news-releases/news-release-details/overseas-revenue-1715-yoy-contributing-nearly-half-total-revenue",
+          "fact": "未監査決算で売上3億2150万元（前年同期比88%増）、粗利率43%、Robotaxi売上1億元超を公表。",
+          "limit": "会社の未監査連結結果。粗利率は全社でRobotaxi単体の粗利率ではない。検索取得本文・SEC開示 https://www.sec.gov/Archives/edgar/data/1867729/000110465926130438/tm2630019d1_ex99-1.htm を照合。",
+          "kind": "商用実績"
+        },
+        {
+          "state": "new-candidate",
+          "name": "RoboCap-10k 技術論文",
+          "date": "11/20 UTC",
+          "url": "https://arxiv.org/abs/2611.26916",
+          "fact": "11か国の職業作業を記録した約1万時間の一人称データ。6同期カメラとIMUで頭部・手の3D計測、言語注釈を提供。配布ページは10,008時間・1,378,462エピソード、約127TBと記載。",
+          "limit": "配布開始日は未確認。配布ページ https://huggingface.co/datasets/groundedsi/RoboCap-10k はCC BY 4.0だがアクセス申請が必要。実機性能改善や権利処理の独立監査ではない。",
+          "kind": "データ"
+        }
+      ],
+      "analysis": "実運用から得るデータ、学習向けに整形したデータ、収益を計上する運用を別の資産とみる。WeRideの全社収益・粗利は運用の経済性の観測材料になるが、運用自体の採算を単独では証明しない。RoboCapは労働現場の動画を計測可能な学習資産へ変換する工程の事例。",
+      "next": "部門別収益、運用費用、データの利用条件、タスク分布、学習による追加効果を追う。",
       "leads": [
-        "ECHO全身制御 https://mwondering.github.io/echo-bfm/ は候補。今回一次本文の取得に失敗し、論文ID 2611.25778 の初回日・数値を保留。"
+        "ECHO全身制御 https://mwondering.github.io/echo-bfm/ は候補。今回一次本文の取得に失敗し、論文ID 2611.25778 の初回日・数値を保留。",
+        "ECHOは原論文メタデータでは11/19初回・11/20更新。初回日と版更新を分け、原論文直接確認まで未確定とする。https://arxiv.org/abs/2611.25778"
       ]
     },
     {
@@ -499,24 +596,64 @@
       "items": [],
       "analysis": "選択的検索で当日発表の一次根拠を確認できなかった。週内の実証・契約・実機試験と重複するニュースを増やさない。",
       "next": "研究会・企業の公式アーカイブとarXiv初回公開日を再探索する。",
-      "leads": []
+      "leads": [
+        "WeRide Q3発表日は11/20。JEPA Dots・3DTouchの原論文は11/18 UTC。週末二次掲載を再計上しない。"
+      ]
     },
     {
       "day": 22,
-      "title": "週末：現場運用と開発資産",
-      "items": [],
-      "analysis": "11/16〜22の週は現場データ、ロボットと設備連携、RaaS等を追う必要があるが、週次まとめは当日の新規事象ではない。",
-      "next": "週次二次情報から発表主体へ遡り、個々の発表日・契約日を確定する。",
+      "title": "競技評価と実運用を切り分ける",
+      "items": [
+        {
+          "state": "new-candidate",
+          "name": "WeRide WRD 3.0 中国都市智能運転競技",
+          "date": "11/22公表",
+          "url": "https://ir.weride.ai/news-releases/news-release-details/wrd-30-secures-ninth-championship-title-making-weride-china",
+          "fact": "WeRideはWRD 3.0搭載車が南昌ラウンドで優勝し、当該競技で介入なしの結果だったと発表。",
+          "limit": "競技での会社報告。一般道路の安全性・完全自動運転・無介入運行率を意味しない。ADAS評価とL4運行を区別。",
+          "kind": "評価"
+        }
+      ],
+      "analysis": "競技条件での成功は比較可能な評価の一部であり、一般道路における連続稼働、事故率、責任分界とは別である。",
+      "next": "競技ルール、第三者結果、テストシナリオと運用上の安全指標を確認。",
       "leads": [
         "https://physicalaiwire.com/weekly/week-2026-11-22 （二次、週次索引）"
       ]
     },
     {
       "day": 23,
-      "title": "観測不足：展示予定と新規発表を分ける",
-      "items": [],
-      "analysis": "展示の事前告知と当日実施・新製品公開は別。今回の取得範囲では独立した重要新規事象を確定できなかった。",
-      "next": "展示主催者・出展企業・研究発表の一次資料を探索する。",
+      "title": "汎用方策、計算時間、実機検証資産",
+      "items": [
+        {
+          "state": "new-candidate",
+          "name": "WALL-OSS-1.0",
+          "date": "11/23公表",
+          "url": "https://www.globenewswire.com/fr/news-release/2026/11/23/3408046/0/en/x-square-robot-introduces-wall-oss-1-0-understand-more-act-better-a-native-foundation-model-for-the-physical-world.html",
+          "fact": "X Square RobotはVLA統一事前学習の単一方策で312実機タスクのゼロショット成功率55.1%と報告。XR HarnessとWALL-API-1.0も発表。",
+          "limit": "会社配信の一次資料。独立再現、試行分母の詳細、主モデル重み・コードの当日入手可能性は未確認。直接open再取得に失敗。",
+          "kind": "研究・開発基盤"
+        },
+        {
+          "state": "new-candidate",
+          "name": "Arcadian",
+          "date": "11/23 UTC",
+          "url": "https://arxiv.org/abs/2611.29868",
+          "fact": "著者は約1m・組立費約6800ドルの研究教育用ヒューマノイドを提案。金属埋め込み3D印刷、CAD・BOM・組立資料・学習コードの公開と実機への歩行方策転移を報告。",
+          "limit": "著者見積の組立費で市販価格や運用総費用ではない。耐久性・安全性・実配布物を独立検証していない。",
+          "kind": "機体・開発基盤"
+        },
+        {
+          "state": "new-candidate",
+          "name": "FoveaWAM",
+          "date": "11/23 UTC（JST 11/24）",
+          "url": "https://arxiv.org/abs/2611.31705",
+          "fact": "対象物の高精度姿勢予測と周辺物の疎な動き表現を分離。RTX 5090上15.1ms、動作計算中の世界変化を含むOnTimeBenchで82.1%と報告。",
+          "limit": "著者報告の推論時間とシミュレーション評価。実機の端から端までの遅延・安全性とは別。",
+          "kind": "研究"
+        }
+      ],
+      "analysis": "WALL-OSSは未知課題への適応、FoveaWAMは予測計算中に世界が変わる問題、Arcadianは実機評価環境へのアクセスを扱う。学習済みの能力を、所定時間内に物理世界で実行できる能力へ変換するには三つの要件を別々に評価する必要がある。",
+      "next": "ゼロショット課題の分布、計算・通信・制御を含む遅延、機体の組立・保守・再現性を追う。",
       "leads": []
     },
     {
@@ -551,6 +688,51 @@
           "fact": "Turing Physical AI Architecture (VLA 3.0)とIRONを公表。店舗支援の訓練を2027年Q1、公開リリースをQ2目標とし、Robotaxi YOYO-01は2027年予定。",
           "limit": "発表・目標。実稼働・量産数・全タスクの自律性ではない。",
           "kind": "製品計画"
+        },
+        {
+          "state": "new-candidate",
+          "name": "RegHarness",
+          "date": "11/25 UTC",
+          "url": "https://arxiv.org/abs/2611.33739",
+          "fact": "生成コードの実行ステップを検証して採否を決める仕組みと、失敗履歴からスキルを改訂する仕組みを分離。著者は対になるLIBERO-PRO試行で158/180対71/180を報告。",
+          "limit": "シミュレーションの著者評価。実機の有意な優位や異なるモデル条件への一般化は証明しない。",
+          "kind": "研究"
+        },
+        {
+          "state": "new-candidate",
+          "name": "RoboUniverse-10K",
+          "date": "11/25公表",
+          "url": "https://www.prnewswire.com/news-releases/einsia-ai-open-source-robouniverse-10k-the-first-10k-scale-rl-environment-suite-for-agential-robotics-302950545.html",
+          "fact": "Einsia AIは10,807の仮想物理環境と500タスク評価セットを公開と発表。著者はSFTによる0.8%→21.2%の評価改善を報告。",
+          "limit": "企業配信。改善はSFTによる同評価内の値でRL成果とは異なる。実物の環境数・ライセンス・独立再現を別確認。",
+          "kind": "データ・評価"
+        },
+        {
+          "state": "new-candidate",
+          "name": "SenseNova-RoboRSI-27B Full Release",
+          "date": "11/25公式記事日付（URL内11/26）",
+          "url": "https://www.sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138",
+          "fact": "VLAとコード制御を選択する方策を発表。著者は同じシミュレーション学習済み重みで実機Piper Xの積み木9/10、Piperの物体移動6/10と報告。",
+          "limit": "公式記事の表示日とURL内の日付差を保持。異なる作業を合算せず、全般的な自律性の証明にしない。",
+          "kind": "研究"
+        },
+        {
+          "state": "new-candidate",
+          "name": "FLUENT",
+          "date": "11/25 UTC",
+          "url": "https://arxiv.org/abs/2611.33722",
+          "fact": "反復モデルの早期出力を蒸留し、必要な反復数を適応的に選ぶ。著者は特定実機試験で成功率62.3%→74.6%、成功試行の平均時間69秒→31秒を報告。",
+          "limit": "成功試行のみの時間統計で全試行の期待時間ではない。",
+          "kind": "研究"
+        },
+        {
+          "state": "new-candidate",
+          "name": "DexLink",
+          "date": "11/25 UTC（JST 11/26）",
+          "url": "https://arxiv.org/abs/2611.34936",
+          "fact": "再利用可能な手と物体の相互作用テンプレートを目標物へ移し、残差強化学習で閉ループ方策を生成する研究。",
+          "limit": "著者による研究。実機評価の試行数・対象物等の詳細は全文照合後に確定。",
+          "kind": "研究"
         }
       ],
       "analysis": "移動体と操作ロボットの知能を共通化するには、観測表現だけでなく、車両と全身操作で異なる制御周期・物理制約・安全責任を扱う必要がある。",
@@ -578,6 +760,15 @@
           "fact": "EtherCAT・TwinCAT等のPCベース制御を使った産業用ロボットのオープン制御技術を共同検討。",
           "limit": "SPSでのMOU。署名の正確な暦日は未確認。製品提供や対応完了ではない。",
           "kind": "制御"
+        },
+        {
+          "state": "new-candidate",
+          "name": "ROBOTERA 中国郵政の試験運用",
+          "date": "11/26公表（試験開始4月）",
+          "url": "https://www.prnewswire.com/news-releases/robotera-puts-45-humanoid-robots-into-large-scale-fleet-operations-at-china-post-302951216.html",
+          "fact": "企業発表では杭州の郵便拠点に45台を配置し、特定試験期間の荷物投入処理が初期毎時500〜600件から約1200件へ増えた。",
+          "limit": "特定の試験時点・企業報告。単体処理能力、全日平均、事故率、収益性、無人稼働を示さない。",
+          "kind": "導入実績"
         }
       ],
       "analysis": "仮想検証の導入障壁を下げることと、実機の制御インターフェースを共通化することは別の補完能力。現場のスキャンから実機制御までの接続仕様・責任分界を明確にする。",
@@ -591,7 +782,8 @@
       "analysis": "川崎重工の11/27公式一覧はBeckhoffの11/26発表と同じMOUへの補足。別の独立契約として数えない。",
       "next": "日本語・英語の共同発表の整合、製品化ロードマップと実機検証を確認。",
       "leads": [
-        "川崎重工の公式一覧 https://www.khi.co.jp/pressrelease/robot/"
+        "川崎重工の公式一覧 https://www.khi.co.jp/pressrelease/robot/",
+        "Unitree Embodied Avatar V3.0 Guardianの公式チャンネル掲載を確認 https://www.youtube.com/channel/UCsMbp4V8oxzHCMdOUP-3oWw 。11/27とする二次索引 https://roboradar.io/watch/QfGNLCojRvM があるが、個別公式動画 https://www.youtube.com/watch?v=QfGNLCojRvM の直接取得に失敗。確定登録保留。RoboUniverseとRegHarnessは11/25初出。"
       ]
     },
     {
@@ -600,14 +792,26 @@
       "items": [],
       "analysis": "今回の選択的調査では当日付の独立した一次事象を確認できなかった。",
       "next": "各社の公式告知、展示会後の実証結果、研究公開を再調査する。",
-      "leads": []
+      "leads": [
+        "ROBOTERAの一次公表日は11/26、DexLink・FLUENTの原論文は11/25 UTC、SenseTime記事は11/25表示。11/28の二次掲載を新規事象にしない。"
+      ]
     },
     {
       "day": 29,
-      "title": "週末：月末前の未確認情報",
-      "items": [],
-      "analysis": "新規重要事象の一次日付を確認できなかった。デモの再掲載や先の予定を実績として登録しない。",
-      "next": "翌日以降の論文・製品公表と当日初出を区別する。",
+      "title": "ベンチマーク結果と事業導入の境界",
+      "items": [
+        {
+          "state": "new-candidate",
+          "name": "FF EAI Robotics Ecosystem OmniMind 評価発表",
+          "date": "11/29公表（Form 8-K署名11/30）",
+          "url": "https://investors.ff.com/news-releases/news-release-details/ff-eai-robotics-ecosystem-announces-ff-omnimind-ranks-no-1-overall-robocoliseum/",
+          "fact": "企業はRoboColiseum Season IIの4トラック50タスク950シナリオにおける総合首位を発表。12/2の学校向けロボット納入・提携行事の予定にも言及。",
+          "limit": "企業発表および8-K https://www.sec.gov/Archives/edgar/data/1460702/000149315226054587/form8-k.htm 。主催者スコアの独立照合と実機運用効果は未確認。納入予定と実績を分離。",
+          "kind": "評価"
+        }
+      ],
+      "analysis": "企業が自社モデルの評価結果を商品・サービスの普及へ結び付けようとしている。評価環境内の順位や得点はそのまま顧客の継続的利用を証明しない。",
+      "next": "主催者の評価結果、実機・仮想の評価範囲、学校向け導入の実施、運用条件を確認。",
       "leads": []
     },
     {

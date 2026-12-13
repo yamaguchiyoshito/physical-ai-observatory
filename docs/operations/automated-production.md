@@ -47,3 +47,8 @@ The local command materializes records and audit; the worker additionally copies
 ## Explicit historical daily backfill
 
 Use the separate `daily-backfill` pipeline only for explicitly requested historical daily reconstruction; never substitute it for scheduled daily production. The target is one completed calendar day strictly before the actual JST research cutoff. The packet and manifest retain the actual cutoff and two daily profiles. Branch and packet path use the distinct daily-backfill namespace. The same owner-only command, single regular JSON data-only diff, pinned main, draft state, immutable revisions, receipt verification and human review apply. See [backfill operations](backfill.md). Do not reinterpret a missed scheduled run as having been executed at its old cutoff.
+
+
+## Historical daily backfill batch
+
+For explicitly requested historical reconstruction only, a data-only envelope with period_type daily-backfill-batch may carry 2–7 chronological, distinct daily-backfill packets under the same main SHA and actual JST research cutoff. Read contracts/schemas/intake-batch.schema.json and docs/operations/backfill.md. The entire submission remains one regular JSON file and at most 2 MB / 500 records. The trusted worker stages all child materializations before installing outputs, emits independent single-day manifests/receipts plus a batch receipt, validates the entire set, renders once, builds the catalog once and pushes one commit. No partial push, automatic approval, merge or publication. Daily scheduled processing and single-day intake remain unchanged. Audit validation detects an unmaterialized or changed batch envelope, missing or changed child packets and unmatched batch receipts.

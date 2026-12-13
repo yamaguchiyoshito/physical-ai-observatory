@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-amazon-discovery-labs",
+        "revision": 1
+      },
+      "support": "材料研究を共同で実施する計画。"
+    }
+  ],
+  "id": "rel-amazon-partners-with-lila-sciences",
+  "object": {
+    "id": "ent-lila-sciences",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "partners_with",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-amazon",
+    "revision": 1
+  },
+  "title": "Amazon — partners_with — Lila Sciences",
+  "type": "relation"
+}

@@ -1,0 +1,60 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202612-business-research",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "refutation_condition": "共通契約の実装・維持費が個別管理より大きいか、評価工数や原因特定時間が改善しない場合。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "学習データの生成・空間表現・機体の実行・評価を横断する変更来歴と接続契約が、フィジカルAI導入時の回帰検証負荷を下げる可能性がある。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "ins-202612-development",
+      "revision": 1
+    },
+    {
+      "id": "evt-amazon-discovery-labs",
+      "revision": 1
+    },
+    {
+      "id": "evt-xiaomi-robotics-u1",
+      "revision": 1
+    },
+    {
+      "id": "evt-amazon-far-1",
+      "revision": 1
+    },
+    {
+      "id": "evt-amd-robotec-acquisition",
+      "revision": 1
+    },
+    {
+      "id": "evt-niantic-vega",
+      "revision": 1
+    },
+    {
+      "id": "evt-memories-replay",
+      "revision": 1
+    },
+    {
+      "id": "evt-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    },
+    {
+      "id": "evt-bfl-mimic-acquisition",
+      "revision": 1
+    },
+    {
+      "id": "evt-far-1-navigation",
+      "revision": 1
+    },
+    {
+      "id": "evt-serve-tmobile-partnership",
+      "revision": 1
+    }
+  ],
+  "test_plan": "機体・モデル・空間表現の変更を含む2種類以上の実験で、共通の変更来歴と個別管理の比較を行う。回帰評価工数、障害の原因特定時間、品質を測る。",
+  "title": "学習データの生成・空間表現・機体の実行・評価を横断する変更来歴と接続契約が、フィジカルAI導入時の回帰検証負荷を下げる可能性がある。",
+  "type": "hypothesis"
+}

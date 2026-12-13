@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-amd-robotec-acquisition",
+        "revision": 1
+      },
+      "support": "AMDが買収を発表。"
+    }
+  ],
+  "id": "rel-amd-acquired-robotec-ai",
+  "object": {
+    "id": "ent-robotec-ai",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "acquired",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-amd",
+    "revision": 1
+  },
+  "title": "AMD — acquired — Robotec.ai",
+  "type": "relation"
+}

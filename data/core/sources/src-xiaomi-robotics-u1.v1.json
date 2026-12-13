@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-xiaomi-robotics-u1",
+  "notes": "発表日は公式Research一覧（https://robotics.xiaomi.com/）の12月2日。技術本文と評価条件を研究ページで照合。",
+  "published_on": "2026-12-02",
+  "publisher": "Xiaomi Robotics",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集",
+  "type": "source",
+  "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+}

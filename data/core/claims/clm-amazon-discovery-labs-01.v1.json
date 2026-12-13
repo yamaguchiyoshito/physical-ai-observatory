@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "最大コミット額。実支出・研究成果・売上ではない。",
+  "evidence": [
+    {
+      "locator": "Key takeaways / 本文冒頭",
+      "source": {
+        "id": "src-amazon-discovery-labs",
+        "revision": 1
+      },
+      "support": "Amazonは材料研究を加速するDiscovery Labsを発表し、最大1億米ドルをコミットすると説明した。"
+    }
+  ],
+  "id": "clm-amazon-discovery-labs-01",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Amazonは材料研究を加速するDiscovery Labsを発表し、最大1億米ドルをコミットすると説明した。",
+  "status": "verified",
+  "title": "Amazon Discovery Labs：AIとロボットによる材料研究：主張1",
+  "type": "claim"
+}

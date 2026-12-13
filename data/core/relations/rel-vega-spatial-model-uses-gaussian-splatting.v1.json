@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-niantic-vega",
+        "revision": 1
+      },
+      "support": "Vegaは3D Gaussian splatを構成。"
+    }
+  ],
+  "id": "rel-vega-spatial-model-uses-gaussian-splatting",
+  "object": {
+    "id": "ent-gaussian-splatting",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "uses",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-vega-spatial-model",
+    "revision": 1
+  },
+  "title": "Vega — uses — 3D Gaussian Splatting",
+  "type": "relation"
+}

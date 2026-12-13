@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Vega",
+  "categories": [
+    "world-models"
+  ],
+  "classification": "public",
+  "definition": "現実空間の3D再構築と位置推定に利用する空間知能モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-niantic-vega",
+        "revision": 1
+      },
+      "support": "現実空間の3D再構築と位置推定に利用する空間知能モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-vega-spatial-model",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Vega",
+  "type": "entity"
+}

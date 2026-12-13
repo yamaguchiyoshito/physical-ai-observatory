@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "提供元による特定ベンチマーク。Spirulaは500k反復。一般の全環境における速度保証ではない。",
+  "evidence": [
+    {
+      "locator": "Vega beats per-scene optimizers",
+      "source": {
+        "id": "src-niantic-vega",
+        "revision": 1
+      },
+      "support": "HorizonGSの5大規模シーンを単一RTX PRO 6000で評価した比較では、Vega one-shotの平均再構築時間が約35分、Spirulaが約9時間23分と報告された。"
+    }
+  ],
+  "id": "clm-niantic-vega-02",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "HorizonGSの5大規模シーンを単一RTX PRO 6000で評価した比較では、Vega one-shotの平均再構築時間が約35分、Spirulaが約9時間23分と報告された。",
+  "status": "verified",
+  "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張2",
+  "type": "claim"
+}

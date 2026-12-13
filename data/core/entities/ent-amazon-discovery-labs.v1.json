@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Amazon Discovery Labs",
+  "categories": [
+    "industrial-adoption"
+  ],
+  "classification": "public",
+  "definition": "AIとロボット実験設備を利用する材料・分子研究プログラム。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-amazon-discovery-labs",
+        "revision": 1
+      },
+      "support": "AIとロボット実験設備を利用する材料・分子研究プログラム。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-amazon-discovery-labs",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Amazon Discovery Labs",
+  "type": "entity"
+}

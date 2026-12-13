@@ -1,0 +1,82 @@
+{
+  "caption": "富士通発表の技術要素の関連図。矢印は分析上の関連であり、必須の処理順序ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n1",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "関連",
+      "relation": "association",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202612-architecture",
+  "message": "学習・世界表現・実行・事業の統合",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "行動知能",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "空間知能",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "n2",
+      "label": "複数ロボットの協調制御",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "n3",
+      "label": "現場全体の実行・安全性",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "refs": [
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-04",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "学習・世界表現・実行・事業の統合",
+  "type": "figure"
+}

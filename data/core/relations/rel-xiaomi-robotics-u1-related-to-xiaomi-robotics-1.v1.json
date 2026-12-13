@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-xiaomi-robotics-u1",
+        "revision": 1
+      },
+      "support": "XR-1の事後学習に編集した実演を活用。"
+    }
+  ],
+  "id": "rel-xiaomi-robotics-u1-related-to-xiaomi-robotics-1",
+  "object": {
+    "id": "ent-xiaomi-robotics-1",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "related_to",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-xiaomi-robotics-u1",
+    "revision": 1
+  },
+  "title": "Xiaomi-Robotics-U1 — related_to — Xiaomi-Robotics-1",
+  "type": "relation"
+}

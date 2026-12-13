@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "FAR-1 Navigation",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "FAR-1を利用した未経験環境の移動向けモデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-far-1-navigation",
+        "revision": 1
+      },
+      "support": "FAR-1を利用した未経験環境の移動向けモデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-far-1-navigation",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "FAR-1 Navigation",
+  "type": "entity"
+}

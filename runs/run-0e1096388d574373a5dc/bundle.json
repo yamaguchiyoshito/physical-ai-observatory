@@ -1,0 +1,3951 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-12 選択的な一次情報再検証。後日更新資料、提供計画、評価条件は注記。公開未承認。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-amazon-discovery-labs",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-12-01",
+      "publisher": "Amazon",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Amazon Launches Discovery Labs to Find New Materials Faster",
+      "type": "source",
+      "url": "https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "最大コミット額。実支出・研究成果・売上ではない。",
+      "evidence": [
+        {
+          "locator": "Key takeaways / 本文冒頭",
+          "source": {
+            "id": "src-amazon-discovery-labs",
+            "revision": 1
+          },
+          "support": "Amazonは材料研究を加速するDiscovery Labsを発表し、最大1億米ドルをコミットすると説明した。"
+        }
+      ],
+      "id": "clm-amazon-discovery-labs-01",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Amazonは材料研究を加速するDiscovery Labsを発表し、最大1億米ドルをコミットすると説明した。",
+      "status": "verified",
+      "title": "Amazon Discovery Labs：AIとロボットによる材料研究：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "協業と研究計画の発表。成果の実証ではない。",
+      "evidence": [
+        {
+          "locator": "本文冒頭",
+          "source": {
+            "id": "src-amazon-discovery-labs",
+            "revision": 1
+          },
+          "support": "Lila SciencesのAI・ロボット実験設備を使って、冷却材や燃料等の研究を行う計画である。"
+        }
+      ],
+      "id": "clm-amazon-discovery-labs-02",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Lila SciencesのAI・ロボット実験設備を使って、冷却材や燃料等の研究を行う計画である。",
+      "status": "verified",
+      "title": "Amazon Discovery Labs：AIとロボットによる材料研究：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Amazon",
+      "categories": [
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "Discovery Labsの発表主体。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amazon-discovery-labs",
+            "revision": 1
+          },
+          "support": "Discovery Labsの発表主体。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-amazon",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Amazon",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Amazon Discovery Labs",
+      "categories": [
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "AIとロボット実験設備を利用する材料・分子研究プログラム。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amazon-discovery-labs",
+            "revision": 1
+          },
+          "support": "AIとロボット実験設備を利用する材料・分子研究プログラム。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-amazon-discovery-labs",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Amazon Discovery Labs",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Lila Sciences",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "AIとロボット実験設備を提供する研究企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amazon-discovery-labs",
+            "revision": 1
+          },
+          "support": "AIとロボット実験設備を提供する研究企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-lila-sciences",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Lila Sciences",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amazon-discovery-labs",
+            "revision": 1
+          },
+          "support": "Amazonが研究プログラムを発表。"
+        }
+      ],
+      "id": "rel-amazon-discovery-labs-developed-by-amazon",
+      "object": {
+        "id": "ent-amazon",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-amazon-discovery-labs",
+        "revision": 1
+      },
+      "title": "Amazon Discovery Labs — developed_by — Amazon",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amazon-discovery-labs",
+            "revision": 1
+          },
+          "support": "材料研究を共同で実施する計画。"
+        }
+      ],
+      "id": "rel-amazon-partners-with-lila-sciences",
+      "object": {
+        "id": "ent-lila-sciences",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "partners_with",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-amazon",
+        "revision": 1
+      },
+      "title": "Amazon — partners_with — Lila Sciences",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-amazon-discovery-labs-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-amazon-discovery-labs-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-amazon",
+          "revision": 1
+        },
+        {
+          "id": "ent-amazon-discovery-labs",
+          "revision": 1
+        },
+        {
+          "id": "ent-lila-sciences",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-01:amazon-discovery-labs",
+      "event_kind": "announcement",
+      "id": "evt-amazon-discovery-labs",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-12-01",
+      "published_on": "2026-12-01",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Amazonは材料研究を加速するDiscovery Labsを発表し、最大1億米ドルをコミットすると説明した。",
+      "title": "Amazon Discovery Labs：AIとロボットによる材料研究",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-xiaomi-robotics-u1",
+      "notes": "発表日は公式Research一覧（https://robotics.xiaomi.com/）の12月2日。技術本文と評価条件を研究ページで照合。",
+      "published_on": "2026-12-02",
+      "publisher": "Xiaomi Robotics",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集",
+      "type": "source",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。",
+      "evidence": [
+        {
+          "locator": "Overview / Model",
+          "source": {
+            "id": "src-xiaomi-robotics-u1",
+            "revision": 1
+          },
+          "support": "U1はロボット状態と視覚条件を用いて、複数カメラに対応する画像を生成・編集する自己回帰モデルである。"
+        }
+      ],
+      "id": "clm-xiaomi-robotics-u1-01",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "U1はロボット状態と視覚条件を用いて、複数カメラに対応する画像を生成・編集する自己回帰モデルである。",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "研究チームの実機評価。対象物・ロボットを維持して背景、照明、妨害物を編集。各シナリオ・方策3試行。一般的な成功率ではない。",
+      "evidence": [
+        {
+          "locator": "Real-Robot Generalization / Success Rate",
+          "source": {
+            "id": "src-xiaomi-robotics-u1",
+            "revision": 1
+          },
+          "support": "U1による実演データの編集を用いてXR-1を事後学習した実験で、5種類の双腕作業の分布外成功率の平均が11.1%から82.2%に上がった。"
+        }
+      ],
+      "id": "clm-xiaomi-robotics-u1-02",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "U1による実演データの編集を用いてXR-1を事後学習した実験で、5種類の双腕作業の分布外成功率の平均が11.1%から82.2%に上がった。",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張2",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "同研究の画像生成速度の比較。ロボットの行動速度ではない。",
+      "evidence": [
+        {
+          "locator": "ScanAR: row-parallel autoregressive decoding",
+          "source": {
+            "id": "src-xiaomi-robotics-u1",
+            "revision": 1
+          },
+          "support": "ScanARは512×512画像の生成で逐次的な自己回帰方式と比較し13.1倍の速度を報告した。"
+        }
+      ],
+      "id": "clm-xiaomi-robotics-u1-03",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "ScanARは512×512画像の生成で逐次的な自己回帰方式と比較し13.1倍の速度を報告した。",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張3",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Xiaomi-Robotics-U1",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "身体知能向けに複数視点の画像を制御可能な条件で生成・編集するモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-u1",
+            "revision": 1
+          },
+          "support": "身体知能向けに複数視点の画像を制御可能な条件で生成・編集するモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-xiaomi-robotics-u1",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Xiaomi-Robotics-U1",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "ScanAR",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "先頭行と後続行の予測を分け、後続行を並列に処理する自己回帰画像生成方式。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-u1",
+            "revision": 1
+          },
+          "support": "先頭行と後続行の予測を分け、後続行を並列に処理する自己回帰画像生成方式。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-scanar",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "ScanAR",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-u1",
+            "revision": 1
+          },
+          "support": "公式研究ページの発表主体。"
+        }
+      ],
+      "id": "rel-xiaomi-robotics-u1-developed-by-xiaomi-robotics",
+      "object": {
+        "id": "ent-xiaomi-robotics",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-xiaomi-robotics-u1",
+        "revision": 1
+      },
+      "title": "Xiaomi-Robotics-U1 — developed_by — Xiaomi Robotics",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-u1",
+            "revision": 1
+          },
+          "support": "行並列デコードを採用。"
+        }
+      ],
+      "id": "rel-xiaomi-robotics-u1-uses-scanar",
+      "object": {
+        "id": "ent-scanar",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-xiaomi-robotics-u1",
+        "revision": 1
+      },
+      "title": "Xiaomi-Robotics-U1 — uses — ScanAR",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-xiaomi-robotics-u1",
+            "revision": 1
+          },
+          "support": "XR-1の事後学習に編集した実演を活用。"
+        }
+      ],
+      "id": "rel-xiaomi-robotics-u1-related-to-xiaomi-robotics-1",
+      "object": {
+        "id": "ent-xiaomi-robotics-1",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-xiaomi-robotics-u1",
+        "revision": 1
+      },
+      "title": "Xiaomi-Robotics-U1 — related_to — Xiaomi-Robotics-1",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-xiaomi-robotics-u1-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-xiaomi-robotics-u1-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-xiaomi-robotics-u1-03",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-xiaomi-robotics-u1",
+          "revision": 1
+        },
+        {
+          "id": "ent-scanar",
+          "revision": 1
+        },
+        {
+          "id": "ent-xiaomi-robotics",
+          "revision": 1
+        },
+        {
+          "id": "ent-xiaomi-robotics-1",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-02:xiaomi-robotics-u1",
+      "event_kind": "research",
+      "id": "evt-xiaomi-robotics-u1",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-12-02",
+      "published_on": "2026-12-02",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "U1はロボット状態と視覚条件を用いて、複数カメラに対応する画像を生成・編集する自己回帰モデルである。",
+      "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-amazon-far-1",
+      "notes": "arXivの初回投稿は12月3日UTC（日本時間12月4日）。公式ブログ一覧の発表日12月4日とは区別。日付は資料に表示されたUTC日を採用。",
+      "published_on": "2026-12-03",
+      "publisher": "Amazon FAR Technical Staff",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "FAR-1: a robotics-native omni-model",
+      "type": "source",
+      "url": "https://arxiv.org/abs/2612.06623"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-amazon-far-1",
+            "revision": 1
+          },
+          "support": "FAR-1はテキスト、画像、深度、セグメンテーションマスク、ロボット行動を扱うany-to-any自己回帰モデルとして研究論文で紹介された。"
+        }
+      ],
+      "id": "clm-amazon-far-1-01",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "FAR-1はテキスト、画像、深度、セグメンテーションマスク、ロボット行動を扱うany-to-any自己回帰モデルとして研究論文で紹介された。",
+      "status": "verified",
+      "title": "FAR-1：ロボティクス向け統合モデルの研究公開：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "論文概要の範囲。ロボット行動の商用実績やモデル重みの一般公開はこの資料から確定しない。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-amazon-far-1",
+            "revision": 1
+          },
+          "support": "認識・理解・視覚生成に関する評価を報告し、ロボットの多様な能力の基盤として位置付けた。"
+        }
+      ],
+      "id": "clm-amazon-far-1-02",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "認識・理解・視覚生成に関する評価を報告し、ロボットの多様な能力の基盤として位置付けた。",
+      "status": "verified",
+      "title": "FAR-1：ロボティクス向け統合モデルの研究公開：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [
+        "Amazon FAR"
+      ],
+      "canonical_name": "Amazon Frontier AI & Robotics",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "Amazonの汎用ロボティクス研究開発チーム。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amazon-far-1",
+            "revision": 1
+          },
+          "support": "Amazonの汎用ロボティクス研究開発チーム。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-amazon-far",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Amazon Frontier AI & Robotics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "FAR-1",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "視覚、言語、幾何情報、行動等を統合するロボティクス向け基盤モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amazon-far-1",
+            "revision": 1
+          },
+          "support": "視覚、言語、幾何情報、行動等を統合するロボティクス向け基盤モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-far-1",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "FAR-1",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amazon-far-1",
+            "revision": 1
+          },
+          "support": "論文著者はFAR Technical Staff。"
+        }
+      ],
+      "id": "rel-far-1-developed-by-amazon-far",
+      "object": {
+        "id": "ent-amazon-far",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-far-1",
+        "revision": 1
+      },
+      "title": "FAR-1 — developed_by — Amazon Frontier AI & Robotics",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amazon-far-1",
+            "revision": 1
+          },
+          "support": "Amazonの研究チーム。"
+        }
+      ],
+      "id": "rel-amazon-far-related-to-amazon",
+      "object": {
+        "id": "ent-amazon",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-amazon-far",
+        "revision": 1
+      },
+      "title": "Amazon Frontier AI & Robotics — related_to — Amazon",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-amazon-far-1-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-amazon-far-1-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-amazon-far",
+          "revision": 1
+        },
+        {
+          "id": "ent-far-1",
+          "revision": 1
+        },
+        {
+          "id": "ent-amazon",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-03:amazon-far-1",
+      "event_kind": "research",
+      "id": "evt-amazon-far-1",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-12-03",
+      "published_on": "2026-12-03",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "FAR-1はテキスト、画像、深度、セグメンテーションマスク、ロボット行動を扱うany-to-any自己回帰モデルとして研究論文で紹介された。",
+      "title": "FAR-1：ロボティクス向け統合モデルの研究公開",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-amd-robotec-acquisition",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-12-07",
+      "publisher": "AMD",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation",
+      "type": "source",
+      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "買収完了の企業発表。買収価格は資料に明記されていない。",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-amd-robotec-acquisition",
+            "revision": 1
+          },
+          "support": "AMDはロボティクスシミュレーション技術を持つRobotec.aiを買収したと発表した。"
+        }
+      ],
+      "id": "clm-amd-robotec-acquisition-01",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "AMDはロボティクスシミュレーション技術を持つRobotec.aiを買収したと発表した。",
+      "status": "verified",
+      "title": "AMDによるRobotec.ai買収：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "統合技術の説明。導入費用削減の実測値ではない。",
+      "evidence": [
+        {
+          "locator": "Robotec.aiの技術紹介",
+          "source": {
+            "id": "src-amd-robotec-acquisition",
+            "revision": 1
+          },
+          "support": "Robotec.aiの技術にはデジタルツイン、物理シミュレーション、Hardware-in-the-loop試験を統合する構成が含まれると説明した。"
+        }
+      ],
+      "id": "clm-amd-robotec-acquisition-02",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Robotec.aiの技術にはデジタルツイン、物理シミュレーション、Hardware-in-the-loop試験を統合する構成が含まれると説明した。",
+      "status": "verified",
+      "title": "AMDによるRobotec.ai買収：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "AMD",
+      "categories": [
+        "edge-compute"
+      ],
+      "classification": "public",
+      "definition": "計算基盤を提供する半導体企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amd-robotec-acquisition",
+            "revision": 1
+          },
+          "support": "計算基盤を提供する半導体企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-amd",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "AMD",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Robotec.ai",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "ロボット・自律システム向けシミュレーション技術の開発企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amd-robotec-acquisition",
+            "revision": 1
+          },
+          "support": "ロボット・自律システム向けシミュレーション技術の開発企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-robotec-ai",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Robotec.ai",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "HIL"
+      ],
+      "canonical_name": "Hardware-in-the-loop",
+      "categories": [
+        "safety"
+      ],
+      "classification": "public",
+      "definition": "仮想環境と実際のハードウェアを接続して制御等を試験する方式。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amd-robotec-acquisition",
+            "revision": 1
+          },
+          "support": "仮想環境と実際のハードウェアを接続して制御等を試験する方式。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-hardware-in-the-loop",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Hardware-in-the-loop",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Michał Niezgoda",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "買収発表でRobotec.aiのCEO・共同創業者として紹介された人物。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amd-robotec-acquisition",
+            "revision": 1
+          },
+          "support": "買収発表でRobotec.aiのCEO・共同創業者として紹介された人物。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-michal-niezgoda",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Michał Niezgoda",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-amd-robotec-acquisition",
+            "revision": 1
+          },
+          "support": "AMDが買収を発表。"
+        }
+      ],
+      "id": "rel-amd-acquired-robotec-ai",
+      "object": {
+        "id": "ent-robotec-ai",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "acquired",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-amd",
+        "revision": 1
+      },
+      "title": "AMD — acquired — Robotec.ai",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amd-robotec-acquisition",
+            "revision": 1
+          },
+          "support": "統合シミュレーションの機能にHILを含む。"
+        }
+      ],
+      "id": "rel-robotec-ai-uses-hardware-in-the-loop",
+      "object": {
+        "id": "ent-hardware-in-the-loop",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-robotec-ai",
+        "revision": 1
+      },
+      "title": "Robotec.ai — uses — Hardware-in-the-loop",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-amd-robotec-acquisition",
+            "revision": 1
+          },
+          "support": "発表時のCEO・共同創業者。"
+        }
+      ],
+      "id": "rel-michal-niezgoda-employed-by-robotec-ai",
+      "object": {
+        "id": "ent-robotec-ai",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "employed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-michal-niezgoda",
+        "revision": 1
+      },
+      "title": "Michał Niezgoda — employed_by — Robotec.ai",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-amd-robotec-acquisition-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-amd-robotec-acquisition-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-amd",
+          "revision": 1
+        },
+        {
+          "id": "ent-robotec-ai",
+          "revision": 1
+        },
+        {
+          "id": "ent-hardware-in-the-loop",
+          "revision": 1
+        },
+        {
+          "id": "ent-michal-niezgoda",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-07:amd-robotec-acquisition",
+      "event_kind": "acquisition",
+      "id": "evt-amd-robotec-acquisition",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-12-07",
+      "published_on": "2026-12-07",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "AMDはロボティクスシミュレーション技術を持つRobotec.aiを買収したと発表した。",
+      "title": "AMDによるRobotec.ai買収",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-niantic-vega",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-12-08",
+      "publisher": "Niantic Spatial",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Introducing Vega",
+      "type": "source",
+      "url": "https://www.nianticspatial.com/blog/vega"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭 / Fast reconstruction",
+          "source": {
+            "id": "src-niantic-vega",
+            "revision": 1
+          },
+          "support": "Niantic Spatialは実世界を実寸スケールで3D再構築し、機械の自己位置推定を支援するVegaを発表した。"
+        }
+      ],
+      "id": "clm-niantic-vega-01",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Niantic Spatialは実世界を実寸スケールで3D再構築し、機械の自己位置推定を支援するVegaを発表した。",
+      "status": "verified",
+      "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "提供元による特定ベンチマーク。Spirulaは500k反復。一般の全環境における速度保証ではない。",
+      "evidence": [
+        {
+          "locator": "Vega beats per-scene optimizers",
+          "source": {
+            "id": "src-niantic-vega",
+            "revision": 1
+          },
+          "support": "HorizonGSの5大規模シーンを単一RTX PRO 6000で評価した比較では、Vega one-shotの平均再構築時間が約35分、Spirulaが約9時間23分と報告された。"
+        }
+      ],
+      "id": "clm-niantic-vega-02",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "HorizonGSの5大規模シーンを単一RTX PRO 6000で評価した比較では、Vega one-shotの平均再構築時間が約35分、Spirulaが約9時間23分と報告された。",
+      "status": "verified",
+      "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張2",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "一般提供の予定。実際の開始は未確認。",
+      "evidence": [
+        {
+          "locator": "Early access",
+          "source": {
+            "id": "src-niantic-vega",
+            "revision": 1
+          },
+          "support": "発表時は個別統合による早期アクセスで、一般提供は2027年1月を予定している。"
+        }
+      ],
+      "id": "clm-niantic-vega-03",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "発表時は個別統合による早期アクセスで、一般提供は2027年1月を予定している。",
+      "status": "verified",
+      "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張3",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Niantic Spatial",
+      "categories": [
+        "world-models"
+      ],
+      "classification": "public",
+      "definition": "空間認識・再構築技術を開発する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-niantic-vega",
+            "revision": 1
+          },
+          "support": "空間認識・再構築技術を開発する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-niantic-spatial",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Niantic Spatial",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Vega",
+      "categories": [
+        "world-models"
+      ],
+      "classification": "public",
+      "definition": "現実空間の3D再構築と位置推定に利用する空間知能モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-niantic-vega",
+            "revision": 1
+          },
+          "support": "現実空間の3D再構築と位置推定に利用する空間知能モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-vega-spatial-model",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Vega",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "HorizonGS",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "Vegaの大規模シーン再構築の比較に用いられた評価データ。",
+      "entity_type": "benchmark",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-niantic-vega",
+            "revision": 1
+          },
+          "support": "Vegaの大規模シーン再構築の比較に用いられた評価データ。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-horizongs-benchmark",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "HorizonGS",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "3DGS"
+      ],
+      "canonical_name": "3D Gaussian Splatting",
+      "categories": [
+        "world-models"
+      ],
+      "classification": "public",
+      "definition": "3次元空間をガウス分布の集合として表現し、視点に応じた画像を描画する方式。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-niantic-vega",
+            "revision": 1
+          },
+          "support": "3次元空間をガウス分布の集合として表現し、視点に応じた画像を描画する方式。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-gaussian-splatting",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "3D Gaussian Splatting",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-niantic-vega",
+            "revision": 1
+          },
+          "support": "Niantic Spatialの発表。"
+        }
+      ],
+      "id": "rel-vega-spatial-model-developed-by-niantic-spatial",
+      "object": {
+        "id": "ent-niantic-spatial",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-vega-spatial-model",
+        "revision": 1
+      },
+      "title": "Vega — developed_by — Niantic Spatial",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-niantic-vega",
+            "revision": 1
+          },
+          "support": "HorizonGSの5シーンで比較。"
+        }
+      ],
+      "id": "rel-vega-spatial-model-evaluated-on-horizongs-benchmark",
+      "object": {
+        "id": "ent-horizongs-benchmark",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "evaluated_on",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-vega-spatial-model",
+        "revision": 1
+      },
+      "title": "Vega — evaluated_on — HorizonGS",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-niantic-vega",
+            "revision": 1
+          },
+          "support": "Vegaは3D Gaussian splatを構成。"
+        }
+      ],
+      "id": "rel-vega-spatial-model-uses-gaussian-splatting",
+      "object": {
+        "id": "ent-gaussian-splatting",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-vega-spatial-model",
+        "revision": 1
+      },
+      "title": "Vega — uses — 3D Gaussian Splatting",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-niantic-vega-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-niantic-vega-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-niantic-vega-03",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-niantic-spatial",
+          "revision": 1
+        },
+        {
+          "id": "ent-vega-spatial-model",
+          "revision": 1
+        },
+        {
+          "id": "ent-horizongs-benchmark",
+          "revision": 1
+        },
+        {
+          "id": "ent-gaussian-splatting",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-08:niantic-vega",
+      "event_kind": "announcement",
+      "id": "evt-niantic-vega",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-12-08",
+      "published_on": "2026-12-08",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Niantic Spatialは実世界を実寸スケールで3D再構築し、機械の自己位置推定を支援するVegaを発表した。",
+      "title": "Niantic Spatial Vega：空間の再構築と自己位置推定",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-memories-replay",
+      "notes": "企業自身によるEIN Presswire配信文を確認。製品ページ直接取得には失敗。速度・費用・精度の比較条件を十分に確認できないため数値主張は未収録。",
+      "published_on": "2026-12-08",
+      "publisher": "Memories.ai",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Memories Replay Labels Robot Training Video at Frontier Accuracy, ~270x Cheaper",
+      "type": "source",
+      "url": "https://www.einpresswire.com/article/961163453/memories-replay-labels-robot-training-video-at-frontier-accuracy-270x-cheaper"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。",
+      "evidence": [
+        {
+          "locator": "本文冒頭",
+          "source": {
+            "id": "src-memories-replay",
+            "revision": 1
+          },
+          "support": "Memories.aiは一人称視点映像をラベル付け・索引化する5つの視覚モデル群Memories Replayを発表した。"
+        }
+      ],
+      "id": "clm-memories-replay-01",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Memories.aiは一人称視点映像をラベル付け・索引化する5つの視覚モデル群Memories Replayを発表した。",
+      "status": "verified",
+      "title": "Memories Replay：人間の作業映像のアノテーション：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "提供元のプレスリリース。モデルの無条件の一般提供ではない。",
+      "evidence": [
+        {
+          "locator": "Labs can license...",
+          "source": {
+            "id": "src-memories-replay",
+            "revision": 1
+          },
+          "support": "同社は索引化された映像データのライセンス提供と、モデルへのアクセス申請受付を案内した。"
+        }
+      ],
+      "id": "clm-memories-replay-02",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "同社は索引化された映像データのライセンス提供と、モデルへのアクセス申請受付を案内した。",
+      "status": "verified",
+      "title": "Memories Replay：人間の作業映像のアノテーション：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Memories.ai",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "映像データと映像理解技術を提供する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-memories-replay",
+            "revision": 1
+          },
+          "support": "映像データと映像理解技術を提供する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-memories-ai",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Memories.ai",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Memories Replay",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "ロボット学習用の一人称映像の索引化・ラベル付けを扱うモデル群。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-memories-replay",
+            "revision": 1
+          },
+          "support": "ロボット学習用の一人称映像の索引化・ラベル付けを扱うモデル群。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-memories-replay",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Memories Replay",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Action0",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "Memories Replayの行動ラベル付けモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-memories-replay",
+            "revision": 1
+          },
+          "support": "Memories Replayの行動ラベル付けモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-memories-action0",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Action0",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-memories-replay",
+            "revision": 1
+          },
+          "support": "同社配信の発表。"
+        }
+      ],
+      "id": "rel-memories-replay-developed-by-memories-ai",
+      "object": {
+        "id": "ent-memories-ai",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-memories-replay",
+        "revision": 1
+      },
+      "title": "Memories Replay — developed_by — Memories.ai",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-memories-replay",
+            "revision": 1
+          },
+          "support": "5モデル群に含まれる行動モデル。"
+        }
+      ],
+      "id": "rel-memories-replay-uses-memories-action0",
+      "object": {
+        "id": "ent-memories-action0",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-memories-replay",
+        "revision": 1
+      },
+      "title": "Memories Replay — uses — Action0",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-memories-replay",
+            "revision": 1
+          },
+          "support": "一人称映像を処理対象とする。"
+        }
+      ],
+      "id": "rel-memories-replay-uses-egocentric-human-video",
+      "object": {
+        "id": "ent-egocentric-human-video",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-memories-replay",
+        "revision": 1
+      },
+      "title": "Memories Replay — uses — Egocentric human video",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-memories-replay-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-memories-replay-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-memories-ai",
+          "revision": 1
+        },
+        {
+          "id": "ent-memories-replay",
+          "revision": 1
+        },
+        {
+          "id": "ent-memories-action0",
+          "revision": 1
+        },
+        {
+          "id": "ent-egocentric-human-video",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-08:memories-replay",
+      "event_kind": "announcement",
+      "id": "evt-memories-replay",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-12-08",
+      "published_on": "2026-12-08",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Memories.aiは一人称視点映像をラベル付け・索引化する5つの視覚モデル群Memories Replayを発表した。",
+      "title": "Memories Replay：人間の作業映像のアノテーション",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-fujitsu-kozuchi-physical-os",
+      "notes": "検索取得した公式本文および注1〜3を照合。直接openは失敗した。",
+      "published_on": "2026-12-09",
+      "publisher": "富士通株式会社",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Fujitsu Kozuchi Physical OSのV1.0を開発",
+      "type": "source",
+      "url": "https://global.fujitsu/ja-jp/pr/news/2026/12/09-01"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "開発発表。提供・量産・安全認証の完了ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "富士通は行動知能、空間知能、マルチロボット協調制御とセキュリティを組み合わせたKozuchi Physical OS V1.0の開発を発表した。"
+        }
+      ],
+      "id": "clm-fujitsu-kozuchi-physical-os-01",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "富士通は行動知能、空間知能、マルチロボット協調制御とセキュリティを組み合わせたKozuchi Physical OS V1.0の開発を発表した。",
+      "status": "verified",
+      "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "提供元の選定した物体把持・移動作業の比較。",
+      "evidence": [
+        {
+          "locator": "特長1 / 注1",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "π0.5を使った把持・移動の評価で、推論待ちを抑制する方式により動作時間を基に平均2.4倍の高速化を報告した。"
+        }
+      ],
+      "id": "clm-fujitsu-kozuchi-physical-os-02",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "π0.5を使った把持・移動の評価で、推論待ちを抑制する方式により動作時間を基に平均2.4倍の高速化を報告した。",
+      "status": "verified",
+      "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張2",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "タスク割当と順序生成に関する自社ベンチマークでの完遂率。工場での稼働率ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭・特長3 / 注3",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "協調タスクの自社ベンチマークで、従来技術の成功率81.3%に対し98.3%を報告した。"
+        }
+      ],
+      "id": "clm-fujitsu-kozuchi-physical-os-03",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "協調タスクの自社ベンチマークで、従来技術の成功率81.3%に対し98.3%を報告した。",
+      "status": "verified",
+      "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張3",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "実用化計画。商用展開や顧客との契約の成立を意味しない。",
+      "evidence": [
+        {
+          "locator": "今後について",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "今後はパートナーや顧客と実環境で有効性を検証し、実用化要件を具体化する方針を示した。"
+        }
+      ],
+      "id": "clm-fujitsu-kozuchi-physical-os-04",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "今後はパートナーや顧客と実環境で有効性を検証し、実用化要件を具体化する方針を示した。",
+      "status": "verified",
+      "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張4",
+      "type": "claim"
+    },
+    {
+      "aliases": [
+        "Fujitsu"
+      ],
+      "canonical_name": "富士通",
+      "categories": [
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "Kozuchi Physical OSを開発するIT企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "Kozuchi Physical OSを開発するIT企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-fujitsu",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "富士通",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Fujitsu Kozuchi Physical OS V1.0",
+      "categories": [
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "ロボットの知能、空間認識、複数機体の協調とセキュリティを統合する開発済み基盤。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "ロボットの知能、空間認識、複数機体の協調とセキュリティを統合する開発済み基盤。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-fujitsu-kozuchi-physical-os",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Fujitsu Kozuchi Physical OS V1.0",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "マルチロボット協調制御"
+      ],
+      "canonical_name": "Multi-robot coordination",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "複数機体の能力・制約・状態を用いて作業割当と順序を決める制御。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "複数機体の能力・制約・状態を用いて作業割当と順序を決める制御。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-multi-robot-coordination",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Multi-robot coordination",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "デジタルツイン"
+      ],
+      "canonical_name": "Digital twin",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "現実の対象や環境をデジタル空間で表現する技術。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "現実の対象や環境をデジタル空間で表現する技術。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-digital-twin",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Digital twin",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "富士通の開発発表。"
+        }
+      ],
+      "id": "rel-fujitsu-kozuchi-physical-os-developed-by-fujitsu",
+      "object": {
+        "id": "ent-fujitsu",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "title": "Fujitsu Kozuchi Physical OS V1.0 — developed_by — 富士通",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "3コア技術の一つ。"
+        }
+      ],
+      "id": "rel-fujitsu-kozuchi-physical-os-uses-multi-robot-coordination",
+      "object": {
+        "id": "ent-multi-robot-coordination",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "title": "Fujitsu Kozuchi Physical OS V1.0 — uses — Multi-robot coordination",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "空間知能による環境表現。"
+        }
+      ],
+      "id": "rel-fujitsu-kozuchi-physical-os-uses-digital-twin",
+      "object": {
+        "id": "ent-digital-twin",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "title": "Fujitsu Kozuchi Physical OS V1.0 — uses — Digital twin",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "行動知能の評価にπ0.5を用いた。"
+        }
+      ],
+      "id": "rel-fujitsu-kozuchi-physical-os-related-to-pi-0-5",
+      "object": {
+        "id": "ent-pi-0-5",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "title": "Fujitsu Kozuchi Physical OS V1.0 — related_to — π0.5",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-fujitsu-kozuchi-physical-os",
+            "revision": 1
+          },
+          "support": "次の動作推論と現動作を重ねる方式。"
+        }
+      ],
+      "id": "rel-fujitsu-kozuchi-physical-os-uses-asynchronous-execution",
+      "object": {
+        "id": "ent-asynchronous-execution",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "title": "Fujitsu Kozuchi Physical OS V1.0 — uses — Asynchronous execution",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-03",
+          "revision": 1
+        },
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-04",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-fujitsu",
+          "revision": 1
+        },
+        {
+          "id": "ent-fujitsu-kozuchi-physical-os",
+          "revision": 1
+        },
+        {
+          "id": "ent-multi-robot-coordination",
+          "revision": 1
+        },
+        {
+          "id": "ent-digital-twin",
+          "revision": 1
+        },
+        {
+          "id": "ent-pi-0-5",
+          "revision": 1
+        },
+        {
+          "id": "ent-asynchronous-execution",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-09:fujitsu-kozuchi-physical-os",
+      "event_kind": "announcement",
+      "id": "evt-fujitsu-kozuchi-physical-os",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-12-09",
+      "published_on": "2026-12-09",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "富士通は行動知能、空間知能、マルチロボット協調制御とセキュリティを組み合わせたKozuchi Physical OS V1.0の開発を発表した。",
+      "title": "Fujitsu Kozuchi Physical OS V1.0の開発",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-bfl-mimic-acquisition",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-12-10",
+      "publisher": "Black Forest Labs",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "A note from the team: Black Forest Labs acquires mimic robotics",
+      "type": "source",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "買収の発表。詳細契約条件はこの資料では未確認。",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-bfl-mimic-acquisition",
+            "revision": 1
+          },
+          "support": "Black Forest Labsはロボット学習企業mimic roboticsを買収し、ロボティクス部門に組み込むと発表した。"
+        }
+      ],
+      "id": "clm-bfl-mimic-acquisition-01",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Black Forest Labsはロボット学習企業mimic roboticsを買収し、ロボティクス部門に組み込むと発表した。",
+      "status": "verified",
+      "title": "Black Forest Labsによるmimic robotics買収：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "今後の提供方針。全製品の一般提供や性能保証ではない。",
+      "evidence": [
+        {
+          "locator": "新部門の説明",
+          "source": {
+            "id": "src-bfl-mimic-acquisition",
+            "revision": 1
+          },
+          "support": "新部門は製造業向けの統合ロボットシステムと、ロボット開発者向けのFLUX世界・行動モデルを提供する方針を示した。"
+        }
+      ],
+      "id": "clm-bfl-mimic-acquisition-02",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "新部門は製造業向けの統合ロボットシステムと、ロボット開発者向けのFLUX世界・行動モデルを提供する方針を示した。",
+      "status": "verified",
+      "title": "Black Forest Labsによるmimic robotics買収：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "mimic robotics",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "ロボットの巧緻操作、学習モデル、機構、実演データ取得機器を開発する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-bfl-mimic-acquisition",
+            "revision": 1
+          },
+          "support": "ロボットの巧緻操作、学習モデル、機構、実演データ取得機器を開発する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-mimic-robotics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "mimic robotics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Black Forest Labs Robotics",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "買収に伴い編成されるBlack Forest Labsのロボティクス部門。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-bfl-mimic-acquisition",
+            "revision": 1
+          },
+          "support": "買収に伴い編成されるBlack Forest Labsのロボティクス部門。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-bfl-robotics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Black Forest Labs Robotics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "FLUX-mimic-x",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "mimicが開発する映像と行動を扱うロボットモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-bfl-mimic-acquisition",
+            "revision": 1
+          },
+          "support": "mimicが開発する映像と行動を扱うロボットモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-flux-mimic-x",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "FLUX-mimic-x",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Elvis Nava",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "発表時にmimic roboticsの共同創業者・CEOとして紹介された人物。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-bfl-mimic-acquisition",
+            "revision": 1
+          },
+          "support": "発表時にmimic roboticsの共同創業者・CEOとして紹介された人物。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-elvis-nava",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Elvis Nava",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-bfl-mimic-acquisition",
+            "revision": 1
+          },
+          "support": "買収を公式ブログで発表。"
+        }
+      ],
+      "id": "rel-black-forest-labs-acquired-mimic-robotics",
+      "object": {
+        "id": "ent-mimic-robotics",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "acquired",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-black-forest-labs",
+        "revision": 1
+      },
+      "title": "Black Forest Labs — acquired — mimic robotics",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-bfl-mimic-acquisition",
+            "revision": 1
+          },
+          "support": "買収後の専任部門。"
+        }
+      ],
+      "id": "rel-bfl-robotics-related-to-black-forest-labs",
+      "object": {
+        "id": "ent-black-forest-labs",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-bfl-robotics",
+        "revision": 1
+      },
+      "title": "Black Forest Labs Robotics — related_to — Black Forest Labs",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-bfl-mimic-acquisition",
+            "revision": 1
+          },
+          "support": "mimicによる開発と説明。"
+        }
+      ],
+      "id": "rel-flux-mimic-x-developed-by-mimic-robotics",
+      "object": {
+        "id": "ent-mimic-robotics",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-flux-mimic-x",
+        "revision": 1
+      },
+      "title": "FLUX-mimic-x — developed_by — mimic robotics",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-bfl-mimic-acquisition",
+            "revision": 1
+          },
+          "support": "発表時のCEO・共同創業者。"
+        }
+      ],
+      "id": "rel-elvis-nava-employed-by-mimic-robotics",
+      "object": {
+        "id": "ent-mimic-robotics",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "employed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-elvis-nava",
+        "revision": 1
+      },
+      "title": "Elvis Nava — employed_by — mimic robotics",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-bfl-mimic-acquisition-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-bfl-mimic-acquisition-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-black-forest-labs",
+          "revision": 1
+        },
+        {
+          "id": "ent-mimic-robotics",
+          "revision": 1
+        },
+        {
+          "id": "ent-bfl-robotics",
+          "revision": 1
+        },
+        {
+          "id": "ent-flux-mimic-x",
+          "revision": 1
+        },
+        {
+          "id": "ent-world-action-model",
+          "revision": 1
+        },
+        {
+          "id": "ent-elvis-nava",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-10:bfl-mimic-acquisition",
+      "event_kind": "acquisition",
+      "id": "evt-bfl-mimic-acquisition",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-12-10",
+      "published_on": "2026-12-10",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Black Forest Labsはロボット学習企業mimic roboticsを買収し、ロボティクス部門に組み込むと発表した。",
+      "title": "Black Forest Labsによるmimic robotics買収",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-far-1-navigation",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-12-11",
+      "publisher": "Amazon FAR",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "FAR-1 Navigation: an open-world generalist navigator",
+      "type": "source",
+      "url": "https://far.amazon/blog/far-1-navigation/"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "10ベンチマークからなる研究評価。任意の実機・環境での安全な動作を保証しない。",
+      "evidence": [
+        {
+          "locator": "Open-world and generalist navigation / benchmarks",
+          "source": {
+            "id": "src-far-1-navigation",
+            "revision": 1
+          },
+          "support": "FAR-1 NavigationはFAR-1を基盤とし、座標、画像、物体、人物追跡、言語指示による5種類の移動タスクを評価した。"
+        }
+      ],
+      "id": "clm-far-1-navigation-01",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "FAR-1 NavigationはFAR-1を基盤とし、座標、画像、物体、人物追跡、言語指示による5種類の移動タスクを評価した。",
+      "status": "verified",
+      "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "研究チームの比較表。英語のみ。全言語・全環境に一般化しない。",
+      "evidence": [
+        {
+          "locator": "Show the numbers / RxR-CE",
+          "source": {
+            "id": "src-far-1-navigation",
+            "revision": 1
+          },
+          "support": "RxR-CEの英語エピソードにおける成功率を82.6%と報告した。"
+        }
+      ],
+      "id": "clm-far-1-navigation-02",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "RxR-CEの英語エピソードにおける成功率を82.6%と報告した。",
+      "status": "verified",
+      "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "FAR-1 Navigation",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "FAR-1を利用した未経験環境の移動向けモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-far-1-navigation",
+            "revision": 1
+          },
+          "support": "FAR-1を利用した未経験環境の移動向けモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-far-1-navigation",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "FAR-1 Navigation",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "RxR-CE",
+      "categories": [
+        "safety"
+      ],
+      "classification": "public",
+      "definition": "連続空間で自然言語の経路指示に従う能力の評価。",
+      "entity_type": "benchmark",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-far-1-navigation",
+            "revision": 1
+          },
+          "support": "連続空間で自然言語の経路指示に従う能力の評価。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-rxr-ce",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "RxR-CE",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-far-1-navigation",
+            "revision": 1
+          },
+          "support": "FAR-1を基盤とする。"
+        }
+      ],
+      "id": "rel-far-1-navigation-based-on-far-1",
+      "object": {
+        "id": "ent-far-1",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "based_on",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-far-1-navigation",
+        "revision": 1
+      },
+      "title": "FAR-1 Navigation — based_on — FAR-1",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-far-1-navigation",
+            "revision": 1
+          },
+          "support": "評価ベンチマークに採用。"
+        }
+      ],
+      "id": "rel-far-1-navigation-evaluated-on-rxr-ce",
+      "object": {
+        "id": "ent-rxr-ce",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "evaluated_on",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-far-1-navigation",
+        "revision": 1
+      },
+      "title": "FAR-1 Navigation — evaluated_on — RxR-CE",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-far-1-navigation",
+            "revision": 1
+          },
+          "support": "Amazon FARの公式発表。"
+        }
+      ],
+      "id": "rel-far-1-navigation-developed-by-amazon-far",
+      "object": {
+        "id": "ent-amazon-far",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-far-1-navigation",
+        "revision": 1
+      },
+      "title": "FAR-1 Navigation — developed_by — Amazon Frontier AI & Robotics",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-far-1-navigation-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-far-1-navigation-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-far-1-navigation",
+          "revision": 1
+        },
+        {
+          "id": "ent-rxr-ce",
+          "revision": 1
+        },
+        {
+          "id": "ent-far-1",
+          "revision": 1
+        },
+        {
+          "id": "ent-amazon-far",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-11:far-1-navigation",
+      "event_kind": "research",
+      "id": "evt-far-1-navigation",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-12-11",
+      "published_on": "2026-12-11",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "FAR-1 NavigationはFAR-1を基盤とし、座標、画像、物体、人物追跡、言語指示による5種類の移動タスクを評価した。",
+      "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-serve-tmobile-partnership",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-12-11",
+      "publisher": "Serve Robotics",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Serve Robotics and T-Mobile Announce Strategic Partnership to Advance Physical AI with 5G-Advanced Connectivity",
+      "type": "source",
+      "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-and-t-mobile-announce-strategic-partnership"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-serve-tmobile-partnership",
+            "revision": 1
+          },
+          "support": "Serve RoboticsとT-Mobileは5G Advanced通信と分散AI計算を組み合わせる複数年の提携を発表した。"
+        }
+      ],
+      "id": "clm-serve-tmobile-partnership-01",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Serve RoboticsとT-Mobileは5G Advanced通信と分散AI計算を組み合わせる複数年の提携を発表した。",
+      "status": "verified",
+      "title": "Serve Robotics・T-Mobile：通信と分散推論の連携：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "契約に基づく初期対象台数。接続済み・稼働済みの実績ではない。",
+      "evidence": [
+        {
+          "locator": "Under the agreement",
+          "source": {
+            "id": "src-serve-tmobile-partnership",
+            "revision": 1
+          },
+          "support": "契約はまず配送ロボット1700台をT-Mobileのネットワークに接続する内容を含む。"
+        }
+      ],
+      "id": "clm-serve-tmobile-partnership-02",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "契約はまず配送ロボット1700台をT-Mobileのネットワークに接続する内容を含む。",
+      "status": "verified",
+      "title": "Serve Robotics・T-Mobile：通信と分散推論の連携：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Serve Robotics",
+      "categories": [
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "自律配送ロボットを開発・運用する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-serve-tmobile-partnership",
+            "revision": 1
+          },
+          "support": "自律配送ロボットを開発・運用する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-serve-robotics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Serve Robotics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "T-Mobile",
+      "categories": [
+        "edge-compute"
+      ],
+      "classification": "public",
+      "definition": "通信ネットワークを提供する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-serve-tmobile-partnership",
+            "revision": 1
+          },
+          "support": "通信ネットワークを提供する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-t-mobile",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "T-Mobile",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "5G Advanced",
+      "categories": [
+        "edge-compute"
+      ],
+      "classification": "public",
+      "definition": "5Gの拡張による通信機能・性能の高度化。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-serve-tmobile-partnership",
+            "revision": 1
+          },
+          "support": "5Gの拡張による通信機能・性能の高度化。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-5g-advanced",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "5G Advanced",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "分散AI計算"
+      ],
+      "canonical_name": "Distributed AI compute",
+      "categories": [
+        "edge-compute"
+      ],
+      "classification": "public",
+      "definition": "AIの処理を機体・エッジ・クラウドなど複数の計算資源へ配置する構成。",
+      "entity_type": "concept",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-serve-tmobile-partnership",
+            "revision": 1
+          },
+          "support": "AIの処理を機体・エッジ・クラウドなど複数の計算資源へ配置する構成。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-distributed-ai-compute",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Distributed AI compute",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-serve-tmobile-partnership",
+            "revision": 1
+          },
+          "support": "複数年の提携を発表。"
+        }
+      ],
+      "id": "rel-serve-robotics-partners-with-t-mobile",
+      "object": {
+        "id": "ent-t-mobile",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "partners_with",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-serve-robotics",
+        "revision": 1
+      },
+      "title": "Serve Robotics — partners_with — T-Mobile",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-serve-tmobile-partnership",
+            "revision": 1
+          },
+          "support": "発表した提供ネットワーク。"
+        }
+      ],
+      "id": "rel-t-mobile-uses-5g-advanced",
+      "object": {
+        "id": "ent-5g-advanced",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-t-mobile",
+        "revision": 1
+      },
+      "title": "T-Mobile — uses — 5G Advanced",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-serve-tmobile-partnership",
+            "revision": 1
+          },
+          "support": "提携で分散AI計算を活用する計画。"
+        }
+      ],
+      "id": "rel-serve-robotics-related-to-distributed-ai-compute",
+      "object": {
+        "id": "ent-distributed-ai-compute",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-serve-robotics",
+        "revision": 1
+      },
+      "title": "Serve Robotics — related_to — Distributed AI compute",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-serve-tmobile-partnership-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-serve-tmobile-partnership-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-serve-robotics",
+          "revision": 1
+        },
+        {
+          "id": "ent-t-mobile",
+          "revision": 1
+        },
+        {
+          "id": "ent-5g-advanced",
+          "revision": 1
+        },
+        {
+          "id": "ent-distributed-ai-compute",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-11:serve-tmobile-partnership",
+      "event_kind": "partnership",
+      "id": "evt-serve-tmobile-partnership",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-12-11",
+      "published_on": "2026-12-11",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Serve RoboticsとT-Mobileは5G Advanced通信と分散AI計算を組み合わせる複数年の提携を発表した。",
+      "title": "Serve Robotics・T-Mobile：通信と分散推論の連携",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-amazon-discovery-labs",
+          "revision": 1
+        },
+        {
+          "id": "evt-xiaomi-robotics-u1",
+          "revision": 1
+        },
+        {
+          "id": "evt-amazon-far-1",
+          "revision": 1
+        },
+        {
+          "id": "evt-amd-robotec-acquisition",
+          "revision": 1
+        },
+        {
+          "id": "evt-niantic-vega",
+          "revision": 1
+        },
+        {
+          "id": "evt-memories-replay",
+          "revision": 1
+        },
+        {
+          "id": "evt-fujitsu-kozuchi-physical-os",
+          "revision": 1
+        },
+        {
+          "id": "evt-bfl-mimic-acquisition",
+          "revision": 1
+        },
+        {
+          "id": "evt-far-1-navigation",
+          "revision": 1
+        },
+        {
+          "id": "evt-serve-tmobile-partnership",
+          "revision": 1
+        }
+      ],
+      "id": "ins-202612-development",
+      "interpretation": "U1とMemories Replayは学習経験の生産、Vegaは空間表現、FAR-1とFAR-1 Navigationは認識・方策、Kozuchi Physical OSは複数機体の業務実行、AMD・BFLの買収とServeの通信提携は供給体制を扱う。異なる層の統合が進むという分析であり、各社製品が相互接続済みという意味ではない。",
+      "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "学習・世界表現・実行・事業の統合",
+      "type": "insight"
+    },
+    {
+      "classification": "public",
+      "counterevidence_refs": [],
+      "id": "hyp-202612-business-research",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "refutation_condition": "共通契約の実装・維持費が個別管理より大きいか、評価工数や原因特定時間が改善しない場合。",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "学習データの生成・空間表現・機体の実行・評価を横断する変更来歴と接続契約が、フィジカルAI導入時の回帰検証負荷を下げる可能性がある。",
+      "status": "proposed",
+      "support_refs": [
+        {
+          "id": "ins-202612-development",
+          "revision": 1
+        },
+        {
+          "id": "evt-amazon-discovery-labs",
+          "revision": 1
+        },
+        {
+          "id": "evt-xiaomi-robotics-u1",
+          "revision": 1
+        },
+        {
+          "id": "evt-amazon-far-1",
+          "revision": 1
+        },
+        {
+          "id": "evt-amd-robotec-acquisition",
+          "revision": 1
+        },
+        {
+          "id": "evt-niantic-vega",
+          "revision": 1
+        },
+        {
+          "id": "evt-memories-replay",
+          "revision": 1
+        },
+        {
+          "id": "evt-fujitsu-kozuchi-physical-os",
+          "revision": 1
+        },
+        {
+          "id": "evt-bfl-mimic-acquisition",
+          "revision": 1
+        },
+        {
+          "id": "evt-far-1-navigation",
+          "revision": 1
+        },
+        {
+          "id": "evt-serve-tmobile-partnership",
+          "revision": 1
+        }
+      ],
+      "test_plan": "機体・モデル・空間表現の変更を含む2種類以上の実験で、共通の変更来歴と個別管理の比較を行う。回帰評価工数、障害の原因特定時間、品質を測る。",
+      "title": "学習データの生成・空間表現・機体の実行・評価を横断する変更来歴と接続契約が、フィジカルAI導入時の回帰検証負荷を下げる可能性がある。",
+      "type": "hypothesis"
+    },
+    {
+      "caption": "富士通発表の技術要素の関連図。矢印は分析上の関連であり、必須の処理順序ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "n0",
+          "label": "関連",
+          "relation": "association",
+          "to": "n2"
+        },
+        {
+          "from": "n1",
+          "label": "関連",
+          "relation": "association",
+          "to": "n2"
+        },
+        {
+          "from": "n2",
+          "label": "関連",
+          "relation": "association",
+          "to": "n3"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-202612-architecture",
+      "message": "学習・世界表現・実行・事業の統合",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "n0",
+          "label": "行動知能",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "n1",
+          "label": "空間知能",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "n2",
+          "label": "複数ロボットの協調制御",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 1,
+          "id": "n3",
+          "label": "現場全体の実行・安全性",
+          "role": "insight",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "refs": [
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-03",
+          "revision": 1
+        },
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-04",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "学習・世界表現・実行・事業の統合",
+      "type": "figure"
+    },
+    {
+      "caption": "5つの双腕作業の平均。各シナリオ・方策3試行。一般的な成功率ではない。",
+      "classification": "public",
+      "data": [
+        {
+          "label": "XR-1",
+          "value": 11.1
+        },
+        {
+          "label": "XR-1 + U1",
+          "value": 82.2
+        }
+      ],
+      "evaluation_conditions": "Xiaomiの実機実験。背景・照明・妨害物の編集による事後学習。5作業、各シナリオ・方策3試行。",
+      "evidence_type": "measured",
+      "figure_kind": "quantitative",
+      "id": "fig-202612-u1-ood-evaluation",
+      "message": "XR-1の事後学習にU1で編集した実演を利用した場合の研究評価。",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "refs": [
+        {
+          "id": "clm-xiaomi-robotics-u1-02",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "U1の編集データ利用前後の分布外作業成功率",
+      "type": "figure",
+      "unit": "%"
+    },
+    {
+      "caption": "従来方式と新方式。実工場の稼働率・安全認証とは異なる。",
+      "classification": "public",
+      "data": [
+        {
+          "label": "従来技術",
+          "value": 81.3
+        },
+        {
+          "label": "新技術",
+          "value": 98.3
+        }
+      ],
+      "evaluation_conditions": "富士通自社ベンチマーク。複数機体のタスク割当と順序生成に対する設定協調タスクの正常完遂率。",
+      "evidence_type": "measured",
+      "figure_kind": "quantitative",
+      "id": "fig-202612-fujitsu-coordination-evaluation",
+      "message": "自社協調タスクベンチマークの完遂率比較。",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "refs": [
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-03",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "富士通の協調タスク評価",
+      "type": "figure",
+      "unit": "%"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202612-architecture",
+          "revision": 1
+        },
+        {
+          "id": "fig-202612-u1-ood-evaluation",
+          "revision": 1
+        },
+        {
+          "id": "fig-202612-fujitsu-coordination-evaluation",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202612-backfill-standard",
+      "manifest_id": "run-0e1096388d574373a5dc",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-13",
+        "start": "2026-12-01"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-12の選択的遡及調査。観測日2026-12-13。対象イベント10件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202612-development",
+                  "revision": 1
+                }
+              ],
+              "text": "U1とMemories Replayは学習経験の生産、Vegaは空間表現、FAR-1とFAR-1 Navigationは認識・方策、Kozuchi Physical OSは複数機体の業務実行、AMD・BFLの買収とServeの通信提携は供給体制を扱う。異なる層の統合が進むという分析であり、各社製品が相互接続済みという意味ではない。"
+            }
+          ],
+          "heading": "結論"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-amazon-discovery-labs-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-amazon-discovery-labs-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-12-01｜Amazonは材料研究を加速するDiscovery Labsを発表し、最大1億米ドルをコミットすると説明した。 Lila SciencesのAI・ロボット実験設備を使って、冷却材や燃料等の研究を行う計画である。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-u1-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xiaomi-robotics-u1-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xiaomi-robotics-u1-03",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-12-02｜U1はロボット状態と視覚条件を用いて、複数カメラに対応する画像を生成・編集する自己回帰モデルである。 U1による実演データの編集を用いてXR-1を事後学習した実験で、5種類の双腕作業の分布外成功率の平均が11.1%から82.2%に上がった。 ScanARは512×512画像の生成で逐次的な自己回帰方式と比較し13.1倍の速度を報告した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-amazon-far-1-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-amazon-far-1-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-12-03｜FAR-1はテキスト、画像、深度、セグメンテーションマスク、ロボット行動を扱うany-to-any自己回帰モデルとして研究論文で紹介された。 認識・理解・視覚生成に関する評価を報告し、ロボットの多様な能力の基盤として位置付けた。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-amd-robotec-acquisition-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-amd-robotec-acquisition-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-12-07｜AMDはロボティクスシミュレーション技術を持つRobotec.aiを買収したと発表した。 Robotec.aiの技術にはデジタルツイン、物理シミュレーション、Hardware-in-the-loop試験を統合する構成が含まれると説明した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-niantic-vega-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-niantic-vega-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-niantic-vega-03",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-12-08｜Niantic Spatialは実世界を実寸スケールで3D再構築し、機械の自己位置推定を支援するVegaを発表した。 HorizonGSの5大規模シーンを単一RTX PRO 6000で評価した比較では、Vega one-shotの平均再構築時間が約35分、Spirulaが約9時間23分と報告された。 発表時は個別統合による早期アクセスで、一般提供は2027年1月を予定している。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-memories-replay-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-memories-replay-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-12-08｜Memories.aiは一人称視点映像をラベル付け・索引化する5つの視覚モデル群Memories Replayを発表した。 同社は索引化された映像データのライセンス提供と、モデルへのアクセス申請受付を案内した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-12-09｜富士通は行動知能、空間知能、マルチロボット協調制御とセキュリティを組み合わせたKozuchi Physical OS V1.0の開発を発表した。 π0.5を使った把持・移動の評価で、推論待ちを抑制する方式により動作時間を基に平均2.4倍の高速化を報告した。 協調タスクの自社ベンチマークで、従来技術の成功率81.3%に対し98.3%を報告した。 今後はパートナーや顧客と実環境で有効性を検証し、実用化要件を具体化する方針を示した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-bfl-mimic-acquisition-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bfl-mimic-acquisition-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-12-10｜Black Forest Labsはロボット学習企業mimic roboticsを買収し、ロボティクス部門に組み込むと発表した。 新部門は製造業向けの統合ロボットシステムと、ロボット開発者向けのFLUX世界・行動モデルを提供する方針を示した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-far-1-navigation-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-far-1-navigation-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-12-11｜FAR-1 NavigationはFAR-1を基盤とし、座標、画像、物体、人物追跡、言語指示による5種類の移動タスクを評価した。 RxR-CEの英語エピソードにおける成功率を82.6%と報告した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-serve-tmobile-partnership-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-serve-tmobile-partnership-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-12-11｜Serve RoboticsとT-Mobileは5G Advanced通信と分散AI計算を組み合わせる複数年の提携を発表した。 契約はまず配送ロボット1700台をT-Mobileのネットワークに接続する内容を含む。"
+            }
+          ],
+          "heading": "主要動向"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202612-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "学習データの生成・空間表現・機体の実行・評価を横断する変更来歴と接続契約が、フィジカルAI導入時の回帰検証負荷を下げる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202612-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "機体・モデル・空間表現の変更を含む2種類以上の実験で、共通の変更来歴と個別管理の比較を行う。回帰評価工数、障害の原因特定時間、品質を測る。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "社内需要・予算・合意は未確認。12月14〜31日は対象外。OpenAI等の汎用LLM、WeRide、その他の導入・提携・資本動向、およびMemories Replayの性能比較値は未収録。"
+            }
+          ],
+          "heading": "事業・研究仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12（13日まで）｜学習・世界表現・実行・事業の統合",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202612-architecture",
+          "revision": 1
+        },
+        {
+          "id": "fig-202612-u1-ood-evaluation",
+          "revision": 1
+        },
+        {
+          "id": "fig-202612-fujitsu-coordination-evaluation",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202612-backfill-research",
+      "manifest_id": "run-0e1096388d574373a5dc",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-13",
+        "start": "2026-12-01"
+      },
+      "profile": "research",
+      "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-12の選択的遡及調査。観測日2026-12-13。対象イベント10件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202612-development",
+                  "revision": 1
+                }
+              ],
+              "text": "U1とMemories Replayは学習経験の生産、Vegaは空間表現、FAR-1とFAR-1 Navigationは認識・方策、Kozuchi Physical OSは複数機体の業務実行、AMD・BFLの買収とServeの通信提携は供給体制を扱う。異なる層の統合が進むという分析であり、各社製品が相互接続済みという意味ではない。"
+            }
+          ],
+          "heading": "対象と研究上の論点"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-amazon-discovery-labs-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Amazonは材料研究を加速するDiscovery Labsを発表し、最大1億米ドルをコミットすると説明した。 評価条件：最大コミット額。実支出・研究成果・売上ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-amazon-discovery-labs-02",
+                  "revision": 1
+                }
+              ],
+              "text": "Lila SciencesのAI・ロボット実験設備を使って、冷却材や燃料等の研究を行う計画である。 評価条件：協業と研究計画の発表。成果の実証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-u1-01",
+                  "revision": 1
+                }
+              ],
+              "text": "U1はロボット状態と視覚条件を用いて、複数カメラに対応する画像を生成・編集する自己回帰モデルである。 評価条件：発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-u1-02",
+                  "revision": 1
+                }
+              ],
+              "text": "U1による実演データの編集を用いてXR-1を事後学習した実験で、5種類の双腕作業の分布外成功率の平均が11.1%から82.2%に上がった。 評価条件：研究チームの実機評価。対象物・ロボットを維持して背景、照明、妨害物を編集。各シナリオ・方策3試行。一般的な成功率ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-u1-03",
+                  "revision": 1
+                }
+              ],
+              "text": "ScanARは512×512画像の生成で逐次的な自己回帰方式と比較し13.1倍の速度を報告した。 評価条件：同研究の画像生成速度の比較。ロボットの行動速度ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-amazon-far-1-01",
+                  "revision": 1
+                }
+              ],
+              "text": "FAR-1はテキスト、画像、深度、セグメンテーションマスク、ロボット行動を扱うany-to-any自己回帰モデルとして研究論文で紹介された。 評価条件：発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-amazon-far-1-02",
+                  "revision": 1
+                }
+              ],
+              "text": "認識・理解・視覚生成に関する評価を報告し、ロボットの多様な能力の基盤として位置付けた。 評価条件：論文概要の範囲。ロボット行動の商用実績やモデル重みの一般公開はこの資料から確定しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-amd-robotec-acquisition-01",
+                  "revision": 1
+                }
+              ],
+              "text": "AMDはロボティクスシミュレーション技術を持つRobotec.aiを買収したと発表した。 評価条件：買収完了の企業発表。買収価格は資料に明記されていない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-amd-robotec-acquisition-02",
+                  "revision": 1
+                }
+              ],
+              "text": "Robotec.aiの技術にはデジタルツイン、物理シミュレーション、Hardware-in-the-loop試験を統合する構成が含まれると説明した。 評価条件：統合技術の説明。導入費用削減の実測値ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-niantic-vega-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Niantic Spatialは実世界を実寸スケールで3D再構築し、機械の自己位置推定を支援するVegaを発表した。 評価条件：発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-niantic-vega-02",
+                  "revision": 1
+                }
+              ],
+              "text": "HorizonGSの5大規模シーンを単一RTX PRO 6000で評価した比較では、Vega one-shotの平均再構築時間が約35分、Spirulaが約9時間23分と報告された。 評価条件：提供元による特定ベンチマーク。Spirulaは500k反復。一般の全環境における速度保証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-niantic-vega-03",
+                  "revision": 1
+                }
+              ],
+              "text": "発表時は個別統合による早期アクセスで、一般提供は2027年1月を予定している。 評価条件：一般提供の予定。実際の開始は未確認。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-memories-replay-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Memories.aiは一人称視点映像をラベル付け・索引化する5つの視覚モデル群Memories Replayを発表した。 評価条件：発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-memories-replay-02",
+                  "revision": 1
+                }
+              ],
+              "text": "同社は索引化された映像データのライセンス提供と、モデルへのアクセス申請受付を案内した。 評価条件：提供元のプレスリリース。モデルの無条件の一般提供ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-01",
+                  "revision": 1
+                }
+              ],
+              "text": "富士通は行動知能、空間知能、マルチロボット協調制御とセキュリティを組み合わせたKozuchi Physical OS V1.0の開発を発表した。 評価条件：開発発表。提供・量産・安全認証の完了ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-02",
+                  "revision": 1
+                }
+              ],
+              "text": "π0.5を使った把持・移動の評価で、推論待ちを抑制する方式により動作時間を基に平均2.4倍の高速化を報告した。 評価条件：提供元の選定した物体把持・移動作業の比較。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-03",
+                  "revision": 1
+                }
+              ],
+              "text": "協調タスクの自社ベンチマークで、従来技術の成功率81.3%に対し98.3%を報告した。 評価条件：タスク割当と順序生成に関する自社ベンチマークでの完遂率。工場での稼働率ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                }
+              ],
+              "text": "今後はパートナーや顧客と実環境で有効性を検証し、実用化要件を具体化する方針を示した。 評価条件：実用化計画。商用展開や顧客との契約の成立を意味しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-bfl-mimic-acquisition-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Black Forest Labsはロボット学習企業mimic roboticsを買収し、ロボティクス部門に組み込むと発表した。 評価条件：買収の発表。詳細契約条件はこの資料では未確認。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-bfl-mimic-acquisition-02",
+                  "revision": 1
+                }
+              ],
+              "text": "新部門は製造業向けの統合ロボットシステムと、ロボット開発者向けのFLUX世界・行動モデルを提供する方針を示した。 評価条件：今後の提供方針。全製品の一般提供や性能保証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-far-1-navigation-01",
+                  "revision": 1
+                }
+              ],
+              "text": "FAR-1 NavigationはFAR-1を基盤とし、座標、画像、物体、人物追跡、言語指示による5種類の移動タスクを評価した。 評価条件：10ベンチマークからなる研究評価。任意の実機・環境での安全な動作を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-far-1-navigation-02",
+                  "revision": 1
+                }
+              ],
+              "text": "RxR-CEの英語エピソードにおける成功率を82.6%と報告した。 評価条件：研究チームの比較表。英語のみ。全言語・全環境に一般化しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-serve-tmobile-partnership-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Serve RoboticsとT-Mobileは5G Advanced通信と分散AI計算を組み合わせる複数年の提携を発表した。 評価条件：発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-serve-tmobile-partnership-02",
+                  "revision": 1
+                }
+              ],
+              "text": "契約はまず配送ロボット1700台をT-Mobileのネットワークに接続する内容を含む。 評価条件：契約に基づく初期対象台数。接続済み・稼働済みの実績ではない。"
+            }
+          ],
+          "heading": "根拠・評価条件"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202612-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "学習データの生成・空間表現・機体の実行・評価を横断する変更来歴と接続契約が、フィジカルAI導入時の回帰検証負荷を下げる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202612-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "機体・モデル・空間表現の変更を含む2種類以上の実験で、共通の変更来歴と個別管理の比較を行う。回帰評価工数、障害の原因特定時間、品質を測る。 反証条件：共通契約の実装・維持費が個別管理より大きいか、評価工数や原因特定時間が改善しない場合。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "12月14〜31日は対象外。OpenAI等の汎用LLM、WeRide、その他の導入・提携・資本動向、およびMemories Replayの性能比較値は未収録。"
+            }
+          ],
+          "heading": "検証すべき仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12（13日まで）｜学習・世界表現・実行・事業の統合（研究版）",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-0e1096388d574373a5dc",
+  "schema_version": "1.0"
+}

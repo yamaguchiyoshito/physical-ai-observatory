@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-serve-tmobile-partnership",
+        "revision": 1
+      },
+      "support": "複数年の提携を発表。"
+    }
+  ],
+  "id": "rel-serve-robotics-partners-with-t-mobile",
+  "object": {
+    "id": "ent-t-mobile",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "partners_with",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-serve-robotics",
+    "revision": 1
+  },
+  "title": "Serve Robotics — partners_with — T-Mobile",
+  "type": "relation"
+}

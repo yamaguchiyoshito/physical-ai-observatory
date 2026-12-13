@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Black Forest Labs Robotics",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "買収に伴い編成されるBlack Forest Labsのロボティクス部門。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-bfl-mimic-acquisition",
+        "revision": 1
+      },
+      "support": "買収に伴い編成されるBlack Forest Labsのロボティクス部門。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-bfl-robotics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Black Forest Labs Robotics",
+  "type": "entity"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-serve-tmobile-partnership",
+        "revision": 1
+      },
+      "support": "Serve RoboticsとT-Mobileは5G Advanced通信と分散AI計算を組み合わせる複数年の提携を発表した。"
+    }
+  ],
+  "id": "clm-serve-tmobile-partnership-01",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Serve RoboticsとT-Mobileは5G Advanced通信と分散AI計算を組み合わせる複数年の提携を発表した。",
+  "status": "verified",
+  "title": "Serve Robotics・T-Mobile：通信と分散推論の連携：主張1",
+  "type": "claim"
+}

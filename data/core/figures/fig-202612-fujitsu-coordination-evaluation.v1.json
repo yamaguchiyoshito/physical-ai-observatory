@@ -1,0 +1,32 @@
+{
+  "caption": "従来方式と新方式。実工場の稼働率・安全認証とは異なる。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "従来技術",
+      "value": 81.3
+    },
+    {
+      "label": "新技術",
+      "value": 98.3
+    }
+  ],
+  "evaluation_conditions": "富士通自社ベンチマーク。複数機体のタスク割当と順序生成に対する設定協調タスクの正常完遂率。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-202612-fujitsu-coordination-evaluation",
+  "message": "自社協調タスクベンチマークの完遂率比較。",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "refs": [
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-03",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "富士通の協調タスク評価",
+  "type": "figure",
+  "unit": "%"
+}

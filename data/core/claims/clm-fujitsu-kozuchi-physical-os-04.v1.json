@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "実用化計画。商用展開や顧客との契約の成立を意味しない。",
+  "evidence": [
+    {
+      "locator": "今後について",
+      "source": {
+        "id": "src-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "support": "今後はパートナーや顧客と実環境で有効性を検証し、実用化要件を具体化する方針を示した。"
+    }
+  ],
+  "id": "clm-fujitsu-kozuchi-physical-os-04",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "今後はパートナーや顧客と実環境で有効性を検証し、実用化要件を具体化する方針を示した。",
+  "status": "verified",
+  "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張4",
+  "type": "claim"
+}

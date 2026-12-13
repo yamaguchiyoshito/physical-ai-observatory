@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-xiaomi-robotics-u1",
+        "revision": 1
+      },
+      "support": "公式研究ページの発表主体。"
+    }
+  ],
+  "id": "rel-xiaomi-robotics-u1-developed-by-xiaomi-robotics",
+  "object": {
+    "id": "ent-xiaomi-robotics",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-xiaomi-robotics-u1",
+    "revision": 1
+  },
+  "title": "Xiaomi-Robotics-U1 — developed_by — Xiaomi Robotics",
+  "type": "relation"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "T-Mobile",
+  "categories": [
+    "edge-compute"
+  ],
+  "classification": "public",
+  "definition": "通信ネットワークを提供する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-serve-tmobile-partnership",
+        "revision": 1
+      },
+      "support": "通信ネットワークを提供する企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-t-mobile",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "T-Mobile",
+  "type": "entity"
+}

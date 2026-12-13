@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "分散AI計算"
+  ],
+  "canonical_name": "Distributed AI compute",
+  "categories": [
+    "edge-compute"
+  ],
+  "classification": "public",
+  "definition": "AIの処理を機体・エッジ・クラウドなど複数の計算資源へ配置する構成。",
+  "entity_type": "concept",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-serve-tmobile-partnership",
+        "revision": 1
+      },
+      "support": "AIの処理を機体・エッジ・クラウドなど複数の計算資源へ配置する構成。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-distributed-ai-compute",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Distributed AI compute",
+  "type": "entity"
+}

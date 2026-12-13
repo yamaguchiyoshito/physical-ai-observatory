@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "開発発表。提供・量産・安全認証の完了ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      "support": "富士通は行動知能、空間知能、マルチロボット協調制御とセキュリティを組み合わせたKozuchi Physical OS V1.0の開発を発表した。"
+    }
+  ],
+  "id": "clm-fujitsu-kozuchi-physical-os-01",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "富士通は行動知能、空間知能、マルチロボット協調制御とセキュリティを組み合わせたKozuchi Physical OS V1.0の開発を発表した。",
+  "status": "verified",
+  "title": "Fujitsu Kozuchi Physical OS V1.0の開発：主張1",
+  "type": "claim"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "一般提供の予定。実際の開始は未確認。",
+  "evidence": [
+    {
+      "locator": "Early access",
+      "source": {
+        "id": "src-niantic-vega",
+        "revision": 1
+      },
+      "support": "発表時は個別統合による早期アクセスで、一般提供は2027年1月を予定している。"
+    }
+  ],
+  "id": "clm-niantic-vega-03",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "発表時は個別統合による早期アクセスで、一般提供は2027年1月を予定している。",
+  "status": "verified",
+  "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張3",
+  "type": "claim"
+}

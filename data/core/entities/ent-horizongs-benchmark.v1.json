@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "HorizonGS",
+  "categories": [
+    "data-and-simulation"
+  ],
+  "classification": "public",
+  "definition": "Vegaの大規模シーン再構築の比較に用いられた評価データ。",
+  "entity_type": "benchmark",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-niantic-vega",
+        "revision": 1
+      },
+      "support": "Vegaの大規模シーン再構築の比較に用いられた評価データ。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-horizongs-benchmark",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "HorizonGS",
+  "type": "entity"
+}

@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-far-1-navigation",
+        "revision": 1
+      },
+      "support": "評価ベンチマークに採用。"
+    }
+  ],
+  "id": "rel-far-1-navigation-evaluated-on-rxr-ce",
+  "object": {
+    "id": "ent-rxr-ce",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "evaluated_on",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-far-1-navigation",
+    "revision": 1
+  },
+  "title": "FAR-1 Navigation — evaluated_on — RxR-CE",
+  "type": "relation"
+}

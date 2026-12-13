@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・商用稼働の保証ではない。",
+  "evidence": [
+    {
+      "locator": "本文冒頭",
+      "source": {
+        "id": "src-memories-replay",
+        "revision": 1
+      },
+      "support": "Memories.aiは一人称視点映像をラベル付け・索引化する5つの視覚モデル群Memories Replayを発表した。"
+    }
+  ],
+  "id": "clm-memories-replay-01",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Memories.aiは一人称視点映像をラベル付け・索引化する5つの視覚モデル群Memories Replayを発表した。",
+  "status": "verified",
+  "title": "Memories Replay：人間の作業映像のアノテーション：主張1",
+  "type": "claim"
+}

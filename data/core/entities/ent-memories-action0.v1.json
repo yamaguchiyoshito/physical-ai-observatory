@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Action0",
+  "categories": [
+    "data-and-simulation"
+  ],
+  "classification": "public",
+  "definition": "Memories Replayの行動ラベル付けモデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-memories-replay",
+        "revision": 1
+      },
+      "support": "Memories Replayの行動ラベル付けモデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-memories-action0",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Action0",
+  "type": "entity"
+}

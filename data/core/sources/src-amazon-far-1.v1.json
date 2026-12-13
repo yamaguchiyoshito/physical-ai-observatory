@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-amazon-far-1",
+  "notes": "arXivの初回投稿は12月3日UTC（日本時間12月4日）。公式ブログ一覧の発表日12月4日とは区別。日付は資料に表示されたUTC日を採用。",
+  "published_on": "2026-12-03",
+  "publisher": "Amazon FAR Technical Staff",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "FAR-1: a robotics-native omni-model",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2612.06623"
+}

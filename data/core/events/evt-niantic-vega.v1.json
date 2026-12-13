@@ -1,0 +1,48 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-niantic-vega-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-niantic-vega-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-niantic-vega-03",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-niantic-spatial",
+      "revision": 1
+    },
+    {
+      "id": "ent-vega-spatial-model",
+      "revision": 1
+    },
+    {
+      "id": "ent-horizongs-benchmark",
+      "revision": 1
+    },
+    {
+      "id": "ent-gaussian-splatting",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-12-08:niantic-vega",
+  "event_kind": "announcement",
+  "id": "evt-niantic-vega",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-12-08",
+  "published_on": "2026-12-08",
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "Niantic Spatialは実世界を実寸スケールで3D再構築し、機械の自己位置推定を支援するVegaを発表した。",
+  "title": "Niantic Spatial Vega：空間の再構築と自己位置推定",
+  "type": "event"
+}

@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-bfl-mimic-acquisition",
+        "revision": 1
+      },
+      "support": "買収を公式ブログで発表。"
+    }
+  ],
+  "id": "rel-black-forest-labs-acquired-mimic-robotics",
+  "object": {
+    "id": "ent-mimic-robotics",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:39:32.701387+09:00",
+  "relation_type": "acquired",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-black-forest-labs",
+    "revision": 1
+  },
+  "title": "Black Forest Labs — acquired — mimic robotics",
+  "type": "relation"
+}

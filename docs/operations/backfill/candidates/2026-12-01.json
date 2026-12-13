@@ -1,0 +1,1153 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "278387beb3eb461d9561b0353df3397254105a32",
+  "period_type": "daily-backfill",
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-01"
+  },
+  "as_of": "2026-12-13",
+  "model": "GPT-6.2",
+  "records": [
+    {
+      "schema_version": "1.0",
+      "id": "src-neso-project",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "type": "source",
+      "status": "verified",
+      "url": "https://molinx.com/research/neso/index.html",
+      "source_kind": "primary",
+      "published_on": "2026-12-01",
+      "retrieved_on": "2026-12-13",
+      "publisher": "MolinX Team",
+      "notes": "著者プロジェクトページ、Abstract・Experimental Results・Table 3。arXiv初回投稿日はUTC 12月1日、JSTでは12月2日。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "src-neso-code",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "Neso official repository",
+      "type": "source",
+      "status": "verified",
+      "url": "https://github.com/molinx-ai/Neso",
+      "source_kind": "primary",
+      "published_on": null,
+      "retrieved_on": "2026-12-13",
+      "publisher": "MolinX Team",
+      "notes": "著者リポジトリのREADME。GPU時間は理論ピーク演算性能による換算。取得時点の内容。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "src-terrafirma-felicis",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "Breaking Ground",
+      "type": "source",
+      "status": "verified",
+      "url": "https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment",
+      "source_kind": "primary",
+      "published_on": "2026-12-01",
+      "retrieved_on": "2026-12-13",
+      "publisher": "Felicis",
+      "notes": "主導投資家による発表。投資先の実績記述は独立監査値ではない。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "src-cognex-realsense-8k",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "Cognex Corporation Form 8-K",
+      "type": "source",
+      "status": "verified",
+      "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/cgnx-20261201.htm",
+      "source_kind": "primary",
+      "published_on": "2026-12-02",
+      "retrieved_on": "2026-12-13",
+      "publisher": "Cognex Corporation",
+      "notes": "SEC掲載の発行体法定開示。Item 8.01で12月1日の完了、Item 7.01で12月2日の広報を区別。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "src-cognex-realsense-ex99",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "Cognex Completes Acquisition of RealSense",
+      "type": "source",
+      "status": "verified",
+      "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm",
+      "source_kind": "primary",
+      "published_on": "2026-12-02",
+      "retrieved_on": "2026-12-13",
+      "publisher": "Cognex Corporation",
+      "notes": "Form 8-K Exhibit 99.1、会社発表。戦略的狙いは実績ではない。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-amazon-discovery-labs-loop",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "実験の選択と実行の閉ループ",
+      "type": "claim",
+      "status": "verified",
+      "statement": "AmazonはAIが次の実験を選択し、Lilaのロボット実験設備で実施、その結果を次の実験選択に反映する運用を説明した。",
+      "conditions": "発表された研究工程であり、実験速度・成果の独立比較は未確認。",
+      "claim_kind": "plan",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-amazon-discovery-labs",
+            "revision": 1
+          },
+          "locator": "How Amazon Discovery Labs uses AI to find new materials faster",
+          "support": "実験選択・実行・結果を受けた次の選択を連続させる方式の説明。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-amazon-discovery-labs-cloud",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "企業向け環境の提供計画",
+      "type": "claim",
+      "status": "verified",
+      "statement": "AWSは企業別の研究データを分離する仕組みを設計し、他企業のAWSアカウントでLilaの技術を利用可能にする初期提供を2027年後半に予定している。",
+      "conditions": "提供予定。一般利用可能性、価格、隔離の検証は未確認。",
+      "claim_kind": "plan",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-amazon-discovery-labs",
+            "revision": 1
+          },
+          "locator": "How other companies could benefit",
+          "support": "企業ごとに研究データを分離し、2027年後半の初期提供を計画する記述。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-neso-model",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "閉ループ操作を行うロボット使用エージェント",
+      "type": "claim",
+      "status": "verified",
+      "statement": "Nesoの4Bと27Bは指示・視覚観測・ロボット状態からエンドエフェクタ指令を生成する。",
+      "conditions": "著者によるモデル構成の説明。",
+      "claim_kind": "announcement",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-neso-project",
+            "revision": 1
+          },
+          "locator": "Abstract",
+          "support": "4B/27Bの閉ループ操作モデル、入力条件と出力指令。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-neso-rl",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "実演なしのシミュレーション事後学習",
+      "type": "claim",
+      "status": "verified",
+      "statement": "Neso-27BはLIBERO-Spatial由来のタスクで専門家実演・外部行動方策なしに強化学習し、段階的カリキュラムと検証可能な進捗を用いる。",
+      "conditions": "事後学習工程の説明。基盤モデルの事前学習まで実演データ不使用とは主張しない。",
+      "claim_kind": "research-result",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-neso-project",
+            "revision": 1
+          },
+          "locator": "Abstract / Training dynamics",
+          "support": "シミュレーションでの学習、段階的課題、進捗信号。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-neso-compute",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "事後学習計算量の著者換算",
+      "type": "claim",
+      "status": "verified",
+      "statement": "著者リポジトリは27Bの事後学習を約1000 H100相当GPU時間と説明する。実機は32基のH20で、理論ピーク演算性能による換算である。",
+      "conditions": "換算GPU時間であり、実際のH100稼働時間、費用、消費電力ではない。",
+      "claim_kind": "research-result",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-neso-code",
+            "revision": 1
+          },
+          "locator": "Introduction / Neso-RL",
+          "support": "H100相当GPU時間、32 H20、換算条件の記述。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-neso-distillation",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "成功軌跡の再利用",
+      "type": "claim",
+      "status": "verified",
+      "statement": "4Bモデルは27Bの成功軌跡約1.8万件を蒸留し、さらに強化学習で調整された。",
+      "conditions": "著者説明。データ選別と他タスクへの再利用性は別検証。",
+      "claim_kind": "research-result",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-neso-code",
+            "revision": 1
+          },
+          "locator": "Models / Neso-RL",
+          "support": "成功軌跡による蒸留と継続強化学習。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-neso-libero",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "LIBERO-Spatial内の成功率",
+      "type": "claim",
+      "status": "verified",
+      "statement": "LIBERO-SpatialでNeso-27Bは事後学習前0.2%、学習後70.6%、学習済みNeso-4Bは71.6%と著者が報告した。",
+      "conditions": "同一名称の評価設定での著者報告。モデルサイズが異なる。実機結果と比較しない。",
+      "claim_kind": "research-result",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-neso-project",
+            "revision": 1
+          },
+          "locator": "Experimental Results — LIBERO-Spatial",
+          "support": "0.2%、70.6%、71.6%の各モデル・学習段階。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-neso-openarm",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "未学習実機タスクへの転移",
+      "type": "claim",
+      "status": "verified",
+      "statement": "Neso-27BはOpenArmで未知の4タスクを各10試行し、計12/40成功（30%）と報告した。",
+      "conditions": "著者による実機実験。40は試行数でありタスク数ではない。実環境全体の信頼性を示さない。",
+      "claim_kind": "research-result",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-neso-project",
+            "revision": 1
+          },
+          "locator": "Experimental Results / Table 3",
+          "support": "4タスク、各10回、合計12/40。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-terrafirma-series-b",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "Series B資金調達",
+      "type": "claim",
+      "status": "verified",
+      "statement": "Felicisは2026年12月1日にTerraFirmaの2.9億ドルSeries Bを主導したと公表した。",
+      "conditions": "主導投資家の公表。会社の利益や現場効果を示さない。",
+      "claim_kind": "announcement",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-terrafirma-felicis",
+            "revision": 1
+          },
+          "locator": "Breaking Ground / 冒頭",
+          "support": "調達額と主導投資家。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-terrafirma-mixed-autonomy",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "建設現場の混合自律運用",
+      "type": "claim",
+      "status": "verified",
+      "statement": "TerraFirmaは既存建機を改造し、Texasの遠隔運用拠点から複数現場を監督、必要に応じて操作者が直接制御する方式を採るとFelicisは説明した。",
+      "conditions": "投資家による運用説明。完全自律、介入率、無人安全性の証明ではない。",
+      "claim_kind": "deployment",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-terrafirma-felicis",
+            "revision": 1
+          },
+          "locator": "Nobody wants to buy a robot / 本文",
+          "support": "既存機械と遠隔監督、判断が必要な場面の介入。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-terrafirma-fleet",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "導入実績の投資家報告",
+      "type": "claim",
+      "status": "verified",
+      "statement": "FelicisはTerraFirmaが3大陸18件超の土工案件に携わり、7月から機体数を倍増して80台にしたと記載した。",
+      "conditions": "投資家報告。保有・稼働・同時稼働台数、現場ごとの採算の独立確認なし。",
+      "claim_kind": "commercial-result",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-terrafirma-felicis",
+            "revision": 1
+          },
+          "locator": "本文前半",
+          "support": "18件超、3大陸、80台の記述。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-cognex-realsense-closing",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "RealSense取得の完了",
+      "type": "claim",
+      "status": "verified",
+      "statement": "CognexはForm 8-K Item 8.01で2026年12月1日にRealSenseを約5億ドルで取得し、既存現金・投資資産で資金を賄ったと開示した。",
+      "conditions": "購入価格は通常の調整条件付き。公表は12月2日。",
+      "claim_kind": "announcement",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-cognex-realsense-8k",
+            "revision": 1
+          },
+          "locator": "Item 8.01",
+          "support": "完了日、約5億ドル、資金源。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clm-cognex-realsense-scope",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "ロボット知覚への事業拡張",
+      "type": "claim",
+      "status": "verified",
+      "statement": "CognexはRealSenseの3D知覚・深度センサー技術を取得し、既存産業用マシンビジョンからロボット知覚へ事業を拡張する狙いを説明した。",
+      "conditions": "会社の戦略説明。統合製品や相乗効果の実績ではない。",
+      "claim_kind": "announcement",
+      "evidence": [
+        {
+          "source": {
+            "id": "src-cognex-realsense-ex99",
+            "revision": 1
+          },
+          "locator": "Exhibit 99.1 / 冒頭",
+          "support": "深度センシングとロボット知覚を対象とした取得の狙い。"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ent-molinx",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "MolinX",
+      "type": "entity",
+      "status": "verified",
+      "canonical_name": "MolinX",
+      "entity_type": "organization",
+      "aliases": [],
+      "definition": "Nesoの開発・公開を行う研究チーム。",
+      "identity_uris": [],
+      "categories": [
+        "robot-learning"
+      ],
+      "evidence": [
+        {
+          "source": {
+            "id": "src-neso-project",
+            "revision": 1
+          },
+          "locator": "著者表記",
+          "support": "MolinX Team"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "last_reviewed_on": "2026-12-13"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ent-neso",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "Neso",
+      "type": "entity",
+      "status": "verified",
+      "canonical_name": "Neso",
+      "entity_type": "model",
+      "aliases": [],
+      "definition": "閉ループのロボット操作を対象とする4B/27Bモデル群。",
+      "identity_uris": [
+        "https://molinx.com/research/neso/index.html"
+      ],
+      "categories": [
+        "robot-use-agent",
+        "reinforcement-learning"
+      ],
+      "evidence": [
+        {
+          "source": {
+            "id": "src-neso-project",
+            "revision": 1
+          },
+          "locator": "Abstract",
+          "support": "モデル群の名称、規模、用途。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "last_reviewed_on": "2026-12-13"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ent-terrafirma",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "TerraFirma",
+      "type": "entity",
+      "status": "verified",
+      "canonical_name": "TerraFirma",
+      "entity_type": "organization",
+      "aliases": [],
+      "definition": "既存重機の改造と遠隔監督を用いて土工業務を提供する建設企業。",
+      "identity_uris": [],
+      "categories": [
+        "construction",
+        "robotics"
+      ],
+      "evidence": [
+        {
+          "source": {
+            "id": "src-terrafirma-felicis",
+            "revision": 1
+          },
+          "locator": "本文",
+          "support": "社名と土工事業の説明。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "last_reviewed_on": "2026-12-13"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ent-cognex",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "Cognex Corporation",
+      "type": "entity",
+      "status": "verified",
+      "canonical_name": "Cognex Corporation",
+      "entity_type": "organization",
+      "aliases": [],
+      "definition": "産業用マシンビジョン企業。",
+      "identity_uris": [],
+      "categories": [
+        "machine-vision"
+      ],
+      "evidence": [
+        {
+          "source": {
+            "id": "src-cognex-realsense-8k",
+            "revision": 1
+          },
+          "locator": "Form 8-K / registrant",
+          "support": "法定開示の発行体名。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "last_reviewed_on": "2026-12-13"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ent-realsense",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "RealSense",
+      "type": "entity",
+      "status": "verified",
+      "canonical_name": "RealSense",
+      "entity_type": "organization",
+      "aliases": [],
+      "definition": "ロボット知覚用の深度カメラと視覚技術を開発する企業。",
+      "identity_uris": [],
+      "categories": [
+        "depth-sensing",
+        "robotic-perception"
+      ],
+      "evidence": [
+        {
+          "source": {
+            "id": "src-cognex-realsense-ex99",
+            "revision": 1
+          },
+          "locator": "Exhibit 99.1",
+          "support": "RealSenseの事業領域。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "last_reviewed_on": "2026-12-13"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-amazon-discovery-labs-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-amazon-discovery-labs-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-amazon-discovery-labs-loop",
+          "revision": 1
+        },
+        {
+          "id": "clm-amazon-discovery-labs-cloud",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-amazon",
+          "revision": 1
+        },
+        {
+          "id": "ent-amazon-discovery-labs",
+          "revision": 1
+        },
+        {
+          "id": "ent-lila-sciences",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-01:amazon-discovery-labs",
+      "event_kind": "announcement",
+      "id": "evt-amazon-discovery-labs",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-12-01",
+      "published_on": "2026-12-01",
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "revision": 2,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Amazonは材料研究を加速するDiscovery Labsを発表し、最大1億米ドルをコミットすると説明した。 Lilaのロボット設備による閉ループ実験と、企業向けAWS環境の提供計画も公表した。",
+      "title": "Amazon Discovery Labs：AIとロボットによる材料研究",
+      "type": "event"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "evt-molinx-neso",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "Neso：実演なしの強化学習によるロボット操作",
+      "type": "event",
+      "status": "verified",
+      "event_key": "2026-12-01:molinx-neso",
+      "event_kind": "research",
+      "occurred_on": "2026-12-01",
+      "published_on": "2026-12-01",
+      "observed_on": "2026-12-13",
+      "summary": "MolinXはNesoの学習方式とシミュレーション・実機の評価を公開した。",
+      "claim_refs": [
+        {
+          "id": "clm-neso-model",
+          "revision": 1
+        },
+        {
+          "id": "clm-neso-rl",
+          "revision": 1
+        },
+        {
+          "id": "clm-neso-compute",
+          "revision": 1
+        },
+        {
+          "id": "clm-neso-distillation",
+          "revision": 1
+        },
+        {
+          "id": "clm-neso-libero",
+          "revision": 1
+        },
+        {
+          "id": "clm-neso-openarm",
+          "revision": 1
+        }
+      ],
+      "entity_refs": [
+        {
+          "id": "ent-molinx",
+          "revision": 1
+        },
+        {
+          "id": "ent-neso",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "evt-terrafirma-series-b",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "TerraFirma：混合自律型の土工事業とSeries B",
+      "type": "event",
+      "status": "verified",
+      "event_key": "2026-12-01:terrafirma-series-b",
+      "event_kind": "funding",
+      "occurred_on": "2026-12-01",
+      "published_on": "2026-12-01",
+      "observed_on": "2026-12-13",
+      "summary": "Felicisが2.9億ドルSeries Bの主導を公表。既存建機と遠隔監督を組み合わせる事業。",
+      "claim_refs": [
+        {
+          "id": "clm-terrafirma-series-b",
+          "revision": 1
+        },
+        {
+          "id": "clm-terrafirma-mixed-autonomy",
+          "revision": 1
+        },
+        {
+          "id": "clm-terrafirma-fleet",
+          "revision": 1
+        }
+      ],
+      "entity_refs": [
+        {
+          "id": "ent-terrafirma",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "evt-cognex-realsense-acquisition",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "CognexによるRealSense買収完了",
+      "type": "event",
+      "status": "verified",
+      "event_key": "2026-12-01:cognex-realsense-acquisition",
+      "event_kind": "acquisition",
+      "occurred_on": "2026-12-01",
+      "published_on": "2026-12-02",
+      "observed_on": "2026-12-13",
+      "summary": "12月1日の取得完了を12月2日付の法定開示で確認。産業用画像処理からロボット知覚への拡張を図る。",
+      "claim_refs": [
+        {
+          "id": "clm-cognex-realsense-closing",
+          "revision": 1
+        },
+        {
+          "id": "clm-cognex-realsense-scope",
+          "revision": 1
+        }
+      ],
+      "entity_refs": [
+        {
+          "id": "ent-cognex",
+          "revision": 1
+        },
+        {
+          "id": "ent-realsense",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ins-20261201-experience-economics",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "経験を獲得する工程が独立した投資・開発対象になる",
+      "type": "insight",
+      "status": "draft",
+      "interpretation": "Amazonは実験を選択・実行する設備、Nesoは仮想経験の生成と再利用、TerraFirmaは実環境の運用、Cognexは物理状態の知覚に投資する。これらを一つの製品の構成要素と見なすのではなく、Physical AIの経験獲得・制御・評価に必要な別の能力と捉える。",
+      "evidence_refs": [
+        {
+          "id": "evt-amazon-discovery-labs",
+          "revision": 2
+        },
+        {
+          "id": "evt-molinx-neso",
+          "revision": 1
+        },
+        {
+          "id": "evt-terrafirma-series-b",
+          "revision": 1
+        },
+        {
+          "id": "evt-cognex-realsense-acquisition",
+          "revision": 1
+        }
+      ],
+      "limitations": "事象間に協業関係は確認していない。資本投入や研究結果から現場の利益、安全性、技術の優劣は推定しない。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "fig-20261201-neso-libero",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "NesoのLIBERO-Spatial評価",
+      "type": "figure",
+      "status": "draft",
+      "figure_kind": "quantitative",
+      "evidence_type": "measured",
+      "message": "27Bの事後学習前後の変化と、学習済み4Bの成功率を同じ評価名で示す。",
+      "caption": "MolinXの著者報告。4Bと27Bの学習工程は異なる。実機試験はこのグラフに含めない。",
+      "refs": [
+        {
+          "id": "clm-neso-libero",
+          "revision": 1
+        }
+      ],
+      "data": [
+        {
+          "label": "27B 学習前",
+          "value": 0.2
+        },
+        {
+          "label": "27B 学習後",
+          "value": 70.6
+        },
+        {
+          "label": "4B 学習後",
+          "value": 71.6
+        }
+      ],
+      "unit": "%",
+      "evaluation_conditions": "LIBERO-Spatial、著者プロジェクトのExperimental Results。モデル規模と学習段階を区別。独立再現ではない。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "fig-20261201-experience-loop",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "物理実験の閉ループ",
+      "type": "figure",
+      "status": "draft",
+      "figure_kind": "architecture",
+      "evidence_type": "conceptual",
+      "message": "実験の結果を次の実験選択に接続する。",
+      "caption": "Amazonの発表をもとにした工程の概念図。実際の内部システム構成や速度を示すものではない。",
+      "refs": [
+        {
+          "id": "clm-amazon-discovery-labs-loop",
+          "revision": 1
+        }
+      ],
+      "nodes": [
+        {
+          "id": "choose",
+          "label": "次の実験を選択",
+          "column": 0,
+          "row": 0,
+          "role": "knowledge"
+        },
+        {
+          "id": "run",
+          "label": "ロボット実験",
+          "column": 1,
+          "row": 0,
+          "role": "observation"
+        },
+        {
+          "id": "result",
+          "label": "結果を観測",
+          "column": 2,
+          "row": 0,
+          "role": "observation"
+        },
+        {
+          "id": "update",
+          "label": "仮説・条件を更新",
+          "column": 2,
+          "row": 1,
+          "role": "knowledge"
+        }
+      ],
+      "edges": [
+        {
+          "from": "choose",
+          "to": "run",
+          "relation": "command-flow",
+          "label": "実験指示"
+        },
+        {
+          "from": "run",
+          "to": "result",
+          "relation": "physical-effect",
+          "label": "測定"
+        },
+        {
+          "from": "result",
+          "to": "update",
+          "relation": "information-flow",
+          "label": "結果"
+        },
+        {
+          "from": "update",
+          "to": "choose",
+          "relation": "feedback",
+          "label": "次の候補"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "prd-20261201-daily-standard",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "2026-12-01｜物理世界から経験を得る仕組みの産業化",
+      "type": "product",
+      "status": "draft",
+      "profile": "daily-standard",
+      "period": {
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "sections": [
+        {
+          "heading": "重要な変化",
+          "blocks": [
+            {
+              "kind": "context",
+              "text": "12月1日に発表または発生した事象を12月13日に遡及観測した。12月2日付のCognex法定開示は、12月1日の取得完了を示すためこの日に配置する。Nesoのプロジェクト発表日表記は12月1日、論文初回投稿はUTCで1日・JSTで2日。過去の日付で実行した調査ではない。",
+              "refs": []
+            },
+            {
+              "kind": "fact",
+              "text": "Amazon Discovery Labsは、材料開発に最大1億ドルを投じる計画を発表した。冷却材、低炭素燃料等を対象とし、AIが実験条件を選び、Lila Sciencesのロボット設備で試験し、結果を次の探索へ返す。AWSは企業別の研究データを分離した環境の初期提供を2027年後半に予定する。これは研究計画と提供予定であり、材料の商用化や投資全額の実行を示さない。",
+              "refs": [
+                {
+                  "id": "clm-amazon-discovery-labs-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-amazon-discovery-labs-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-amazon-discovery-labs-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-amazon-discovery-labs-cloud",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "MolinXのNesoは指示・画像・機体状態を受け、エンドエフェクタ指令を反復生成する。27Bはシミュレーション内で専門家実演なしの強化学習を行い、課題の段階化と途中の達成度を利用する。4Bは27Bの成功軌跡約1.8万件を蒸留して再学習した。著者は27Bの事後学習を約1000 H100相当GPU時間と換算している。これは理論ピーク演算性能での換算で、実際のH100費用ではない。",
+              "refs": [
+                {
+                  "id": "clm-neso-model",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-neso-rl",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-neso-compute",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-neso-distillation",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "LIBERO-Spatialにおける27Bの成功率は事後学習前0.2%、後70.6%。4Bは71.6%と著者が報告した。一方、OpenArmの未知4タスクを各10回試した実機実験では27Bが12回成功し、成功率は30%だった。試行数と課題数を区別し、シミュレーションの改善をそのまま実世界での成功率と解釈しない。",
+              "refs": [
+                {
+                  "id": "clm-neso-libero",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-neso-openarm",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "TerraFirmaは既存重機の改造と遠隔監督による土工事業を展開し、Felicisが2.9億ドルのSeries B主導を発表した。同投資家は18件超の案件と80台の機体を報告している。現場判断が必要な場合は人間が制御する混合自律方式であり、全台が完全自律稼働していることを意味しない。",
+              "refs": [
+                {
+                  "id": "clm-terrafirma-series-b",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-terrafirma-mixed-autonomy",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-terrafirma-fleet",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "Cognexは12月1日にRealSenseの買収を約5億ドルで完了したと翌日の法定開示で説明した。産業用マシンビジョンに深度センシングとロボット知覚の技術を加える戦略だが、統合製品の性能や買収の相乗効果は未実証である。",
+              "refs": [
+                {
+                  "id": "clm-cognex-realsense-closing",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-cognex-realsense-scope",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "技術構造と意味",
+          "blocks": [
+            {
+              "kind": "analysis",
+              "text": "四つの事象が示すのは、Physical AIの技術価値をモデルのサイズや単体精度だけでは説明できないということだ。材料研究では、探索候補の計算が速くても実験設備が律速すれば成果は出ない。ロボット学習では、仮想環境から成功軌跡を生産して別モデルへ移す工程と、実世界の物理差を検証する工程が分かれる。重機では自動化率よりも、人間による判断をどれだけの頻度・時間で必要とするかが運用設計を左右する。深度センサーはその前提となる世界の観測手段である。各社が接続済みという事実ではなく、別々の産業活動から抽出した技術構造である。",
+              "refs": [
+                {
+                  "id": "ins-20261201-experience-economics",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "Nesoの事例は特に、学習経験の獲得コストと実機での妥当性を別の変数として扱う必要性を示す。軌跡の蒸留は経験を再利用する手段だが、同じ環境の評価改善が分布外の動作成功を保証するわけではない。従ってモデルの更新を評価する際には、シミュレーション内の成功率と、未知の機体・環境・物体での試験を独立したゲートにする。材料探索でも同様に、仮説・実験・実用条件を分離して管理する方が、どこで知識が失われたかを追跡しやすい。",
+              "refs": [
+                {
+                  "id": "clm-neso-distillation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-neso-libero",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-neso-openarm",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-amazon-discovery-labs-loop",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "限界と次の観測",
+          "blocks": [
+            {
+              "kind": "context",
+              "text": "研究結果は著者の自己報告、企業事象は当事者・投資家の公表または法定開示に基づく。比較対象が異なる実験の成功率を同一グラフに載せない。今回の探索は4事象を先行照合した選択的調査で、30検索枠の実行完了や国内外の全件網羅を意味しない。",
+              "refs": []
+            },
+            {
+              "kind": "action",
+              "text": "Nesoは仮想経験1件あたりの計算・評価コスト、未知環境での試行分母、失敗の復旧率を追う。Amazonは実験の反復単価、実環境適合条件、企業別データの隔離仕様を確認する。TerraFirmaは操作者1人あたりの監督機体数、介入時間、工事品質と原価を分離して比較する。Cognexは深度知覚製品の統合仕様、対応機体、供給と保守の変更を追う。",
+              "refs": [
+                {
+                  "id": "clm-neso-compute",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-neso-openarm",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-amazon-discovery-labs-cloud",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-terrafirma-mixed-autonomy",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-cognex-realsense-scope",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "figure_refs": [
+        {
+          "id": "fig-20261201-neso-libero",
+          "revision": 1
+        },
+        {
+          "id": "fig-20261201-experience-loop",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "prd-20261201-brief",
+      "revision": 1,
+      "recorded_at": "2026-12-13T17:39:45+09:00",
+      "classification": "public",
+      "title": "2026-12-01｜60秒 Brief：経験の生産と実世界の評価",
+      "type": "product",
+      "status": "draft",
+      "profile": "brief",
+      "period": {
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "sections": [
+        {
+          "heading": "重要な差分",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "Nesoは実演なしのシミュレーション強化学習でLIBERO-Spatial成功率70.6%を報告したが、実機の未知4課題では12/40試行成功。Amazonは最大1億ドルのロボット材料研究、TerraFirmaは2.9億ドルの調達、Cognexは約5億ドルのRealSense買収完了を公表した。",
+              "refs": [
+                {
+                  "id": "clm-neso-libero",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-neso-openarm",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-amazon-discovery-labs-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-terrafirma-series-b",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-cognex-realsense-closing",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "なぜ重要か",
+          "blocks": [
+            {
+              "kind": "analysis",
+              "text": "経験を生む設備、仮想学習、現場介入、知覚装置は別々の投資対象になっている。研究精度と実運用効果を分けて評価する。",
+              "refs": [
+                {
+                  "id": "ins-20261201-experience-economics",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "追跡事項",
+          "blocks": [
+            {
+              "kind": "action",
+              "text": "実機の成功率と復旧率、実験コスト、遠隔介入時間を追跡する。",
+              "refs": [
+                {
+                  "id": "clm-neso-openarm",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-amazon-discovery-labs-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-terrafirma-mixed-autonomy",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "figure_refs": []
+    }
+  ],
+  "notes": "先行編集候補。daily-backfill実装PR #25のmain反映後に全参照・重複とmain SHAを再確認して正式intakeへ移す。原稿の40タスクという表記を4タスク40試行へ訂正。一次情報の検索結果本文を照合。30検索枠の全消化、独立再現、正式materializationは未実施。"
+}

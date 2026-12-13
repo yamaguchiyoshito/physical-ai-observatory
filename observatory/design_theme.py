@@ -137,5 +137,7 @@ def resolve_theme():
         "css": ":root{" + ";".join(f"--{k}:{v}" for k, v in sorted(variables.items())) + "}\n",
         "figure_style": figure_style,
         "presentation": {"theme": theme["id"], "version": theme["version"],
-                         "navigation": groups, "atlas_groups": atlas},
+                         "navigation": groups, "atlas_groups": atlas,
+                         "reader_defaults": presentation["reader_defaults"],
+                         "reader": presentation["reader"]},
     }

@@ -48,3 +48,11 @@ python -m scripts.check_experience_ui --site build/knowledge-experience --chromi
 - 概要は発生・発表日順の最新Event、5読者向けの最新収録Product、最近の出来事、補助的な登録件数の順。重要度の推定や特集ID固定を行わない。未収録はそのまま示す。
 - Experience SVGは共通semantic色（単一系列は青）を利用する。Atlasでは既存Entity型を明示的な5グループへ割り当て、色と型ラベル・凡例を併用する。距離の意味を変えない。旧standalone renderは互換維持し、Figure IRや数値を変更しない。
 - Reader専用レイアウト、Fig配置、個別ビューの構造、図の幾何・縮小表示、色覚・WCAGの全面評価は後続。公開境界、既存ルートID、外部通信禁止、知識正本は維持。
+
+## Reading Experience
+- Productを選択すると起点のviewを維持したまま独立Readerを表示する。旧版を含む既存の #view=reports&record=... リンクは引き続き有効。補助根拠を inspect=... として追加し、記事本文を再描画せず参照ペインを開閉する。記事を閉じると一覧の絞り込みとページを保持する。
+- 本文は704px上限、17px/1.8、段落・節をtoken化。実際のsection headingを目次に使い、根拠を短い番号で表示して同じ版へ移動する。監査情報は折り畳むが、レビュー状態・旧版・注意は常時表示する。
+- Profileの時間は読了実測値ではなく設計目安。Reportsは記事一覧、標準/高密度の切替。表示切替は事実・根拠・状態を変更しない。
+- design/presentation/figure-placements.json は編集者が指定したexact Product/Figure revisionと節番号/見出しの配置契約。特集4本・6図を照合して配置。未指定Figは巻末へ、順序と根拠を維持する。新規ProductのSchemaは変えない。公開用HTMLへ未承認Productの配置情報を混入させない。
+- Figは拡大・数値/関係一覧・評価条件・根拠・保存を提供。SVG幾何そのものの全面改善は後続。
+- 参照ペインは非モーダル。記事は保持し、Esc/閉じるで戻る。モバイルは画面内ペインで詳細確認できる。公開・データ・定期実行・ホスティングを変更しない。

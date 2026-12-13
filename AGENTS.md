@@ -19,4 +19,4 @@
 ## Knowledge Experience Design Foundation
 - 新規UI・Fig・レポートの設計は `design/themes/quiet-intelligence.json`、`config/presentation-contracts.json`、`docs/design-system/README.md` および registry 内の brand/design/color/visualization/typography/layout/ux/accessibility/writing/figure/editions に従う。
 - UIは白・青・紫、Fig/可視化は共通primitiveの拡張paletteを利用可能。見た目の変更で知識・状態・根拠を変えない。
-- Design Foundation規格は有効。Knowledge Experienceのshell/figure paletteは移行済み。旧standalone rendererおよび既存recordは互換維持する。次の段階でReader・個別ビューを移行する。
+- Design Foundation規格は有効。Knowledge Experienceのshell/figure palette/Readerは移行済み。旧standalone rendererおよび既存recordは互換維持する。個別ビューを順次移行する。

@@ -97,7 +97,7 @@ def build_experience(store: Path, mode: str, out: Path, *, preview=False, png=Fa
         'figures': figures,
         'stale': [rid(r) for r in current.values() if stale_references(r, visible)] if preview else [],
     }
-    css = theme['css'] + (ASSETS/'app.css').read_text(encoding='utf-8') + '\n' + (ASSETS/'reader.css').read_text(encoding='utf-8')
+    css = theme['css'] + (ASSETS/'app.css').read_text(encoding='utf-8') + '\n' + (ASSETS/'reader.css').read_text(encoding='utf-8') + '\n' + (ASSETS/'exploration.css').read_text(encoding='utf-8')
     js = (ASSETS/'app.js').read_text(encoding='utf-8')
     if '</script' in js.lower() or '</style' in css.lower():
         raise ContractError('unsafe trusted template terminator')

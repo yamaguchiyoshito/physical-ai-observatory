@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "scope": "design-target-not-runtime-schema",
   "reader_dimensions": [
     "role",
@@ -212,5 +212,56 @@
       "standard",
       "compact"
     ]
+  },
+  "exploration": {
+    "timeline": {
+      "date_bases": [
+        "event",
+        "published",
+        "observed"
+      ],
+      "event_fallback": "published",
+      "unknown_dates": "last",
+      "page_size": 24
+    },
+    "lexicon": {
+      "scope": "all-current-entities",
+      "search": [
+        "canonical_name",
+        "name_ja",
+        "aliases",
+        "definition"
+      ],
+      "page_size": 24
+    },
+    "players": {
+      "entity_types": [
+        "organization",
+        "person"
+      ],
+      "page_size": 18,
+      "related_counts": "exact-visible-revision"
+    },
+    "atlas": {
+      "center": "exact-entity-revision-or-legacy-current-id",
+      "relationship_scope": "latest-visible-relations-with-exact-endpoints",
+      "map_max_per_direction": 4,
+      "initial_list_per_direction": 8,
+      "history_max": 10,
+      "relation_direction": "recorded-subject-to-object-not-causality"
+    },
+    "figures": {
+      "page_size": 12,
+      "preview": "thumbnail",
+      "details": [
+        "full_size",
+        "caption",
+        "evidence_type",
+        "evaluation_conditions",
+        "text_alternative",
+        "download",
+        "references"
+      ]
+    }
   }
 }

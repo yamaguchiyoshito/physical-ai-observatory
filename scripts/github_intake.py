@@ -10,7 +10,7 @@ from observatory.intake import branch_name, packet_path, materialize, check_inta
 from observatory.catalog import build_catalog
 from observatory.store import ContractError, read_json
 
-BRANCH = re.compile(r'observatory/intake/(daily|weekly|monthly)/(\d{4}-\d{2}-\d{2})/([a-f0-9]{12})')
+BRANCH = re.compile(r'observatory/intake/(daily|weekly|monthly|daily-backfill)/(\d{4}-\d{2}-\d{2})/([a-f0-9]{12})')
 SHA = re.compile(r'[a-f0-9]{40}')
 
 

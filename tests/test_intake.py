@@ -16,7 +16,11 @@ TODAY=date(2026,12,13)
 
 
 def packet(period='daily'):
-    start,end,as_of=period_dates(period,TODAY)
+    if period == 'daily-backfill':
+        start=end='2026-12-01'
+        as_of=TODAY.isoformat()
+    else:
+        start,end,as_of=period_dates(period,TODAY)
     profiles=read_json(ROOT/'pipelines'/f'{period}.json')['profiles']
     return {'schema_version':'1.0','base_commit':BASE,'period_type':period,
             'period':{'start':start,'end':end},'as_of':as_of,'model':'test-fixture',
@@ -29,7 +33,7 @@ def packet(period='daily'):
                  'figure_refs':[]} for profile in profiles]}
 
 
-@pytest.mark.parametrize('period', ['daily','weekly','monthly'])
+@pytest.mark.parametrize('period', ['daily','weekly','monthly','daily-backfill'])
 def test_materialize_profiles(tmp_path,monkeypatch,period):
     monkeypatch.setattr(intake,'git_head',lambda:BASE)
     monkeypatch.setattr('observatory.production.git_head',lambda:BASE)
@@ -85,14 +89,57 @@ def test_catalog_real_data(tmp_path):
         build_catalog(CORE,tmp_path,check=True)
 
 
-def test_data_only_git_guard(tmp_path,monkeypatch):
+@pytest.mark.parametrize('period', ['daily','daily-backfill'])
+def test_data_only_git_guard(tmp_path,monkeypatch,period):
     monkeypatch.chdir(tmp_path)
     def git(*args):return subprocess.check_output(['git',*args],text=True).strip()
     git('init','-q');git('config','user.name','test');git('config','user.email','test@example.invalid')
     Path('trusted.py').write_text('pass\n');git('add','.');git('commit','-qm','base');base=git('rev-parse','HEAD')
-    p=packet();p['base_commit']=base;path=intake.packet_path(p);write_json(path,p)
+    p=packet(period);p['base_commit']=base;path=intake.packet_path(p);write_json(path,p)
     git('add','.');git('commit','-qm','packet');head=git('rev-parse','HEAD')
     assert allowed_submission(base,head,intake.branch_name(p))==path.as_posix()
     Path('trusted.py').write_text('raise Exception()\n');git('add','.');git('commit','-qm','invalid')
     with pytest.raises(ContractError,match='exactly one packet'):
         allowed_submission(base,git('rev-parse','HEAD'),intake.branch_name(p))
+
+
+def test_daily_backfill_keeps_observation_date_and_profile():
+    p=packet('daily-backfill')
+    assert intake.validate_packet(p, BASE, TODAY) == ['daily-standard','brief']
+    assert intake.packet_path(p).as_posix() == 'intake/daily-backfill/2026-12-01/' + BASE[:12] + '.json'
+    assert intake.branch_name(p) == 'observatory/intake/daily-backfill/2026-12-01/' + BASE[:12]
+    assert p['as_of'] == TODAY.isoformat()
+
+
+@pytest.mark.parametrize('start,end', [
+    ('2026-12-01','2026-12-02'), ('2026-12-13','2026-12-13'),
+    ('2026-12-14','2026-12-14'), ('2026-12-02','2026-12-01'),
+])
+def test_daily_backfill_rejects_noncompleted_or_multiday(start,end):
+    p=packet('daily-backfill')
+    p['period']={'start':start,'end':end}
+    with pytest.raises(ContractError,match='one completed calendar day'):
+        intake.validate_packet(p,BASE,TODAY)
+
+
+def test_daily_backfill_rejects_fabricated_recorded_at_and_future_cutoff():
+    p=packet('daily-backfill')
+    p['records'][0]['recorded_at']='2026-12-01T09:00:00+09:00'
+    with pytest.raises(ContractError,match='actual cutoff day'):
+        intake.validate_packet(p,BASE,TODAY)
+    p=packet('daily-backfill')
+    p['as_of']='2026-12-14'
+    with pytest.raises(ContractError,match='cutoff is in the future'):
+        intake.validate_packet(p,BASE,TODAY)
+
+
+def test_daily_backfill_is_not_normal_daily_and_prepare_rejects_multiday(tmp_path):
+    from observatory.production import prepare
+    p=packet('daily-backfill')
+    p['period_type']='daily'
+    with pytest.raises(ContractError,match='completed JST'):
+        intake.validate_packet(p,BASE,TODAY)
+    store=tmp_path/'data'
+    store.mkdir()
+    with pytest.raises(ContractError,match='one completed calendar day'):
+        prepare(store,'core','daily-backfill','2026-12-01','2026-12-02',TODAY.isoformat(),tmp_path/'request')

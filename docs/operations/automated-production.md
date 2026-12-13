@@ -42,3 +42,8 @@ The local command materializes records and audit; the worker additionally copies
 
 ## v0.6 editorial contract
 候補生成前に `config/edition-contracts.json` と `rules/editions.md` を参照する。新規Core ingestは編集契約違反を拒否する。Schema検証のほか、読者別の必須見出し・kind、本文長、Fig数、行動案の参照を確認。根拠不足の場合は限定形式とし、水増ししない。旧packetの監査は当時の内容の整合性を確認し、過去版に新契約を遡及適用しない。
+
+
+## Explicit historical daily backfill
+
+Use the separate `daily-backfill` pipeline only for explicitly requested historical daily reconstruction; never substitute it for scheduled daily production. The target is one completed calendar day strictly before the actual JST research cutoff. The packet and manifest retain the actual cutoff and two daily profiles. Branch and packet path use the distinct daily-backfill namespace. The same owner-only command, single regular JSON data-only diff, pinned main, draft state, immutable revisions, receipt verification and human review apply. See [backfill operations](backfill.md). Do not reinterpret a missed scheduled run as having been executed at its old cutoff.

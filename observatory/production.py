@@ -53,6 +53,8 @@ def prepare(store: Path, mode, period, start, end, as_of, out: Path):
         date.fromisoformat(d)
     if not start <= end <= as_of:
         raise ContractError('period must satisfy start <= end <= as-of')
+    if period == 'daily-backfill' and not (start == end < as_of):
+        raise ContractError('daily backfill must cover one completed calendar day before actual cutoff')
     if out.resolve().is_relative_to(store.resolve()):
         raise ContractError('request output must be outside record store')
     records = read_store(store)

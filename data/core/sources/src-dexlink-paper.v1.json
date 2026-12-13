@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-dexlink-paper",
+  "notes": "直接open失敗。著者要旨・日付を https://arcxiv.org/abs/2611.34936 で確認。",
+  "published_on": "2026-11-25",
+  "publisher": "Meenal Parakh et al.",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.34936"
+}

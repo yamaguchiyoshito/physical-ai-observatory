@@ -1,0 +1,198 @@
+[
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-ugo-mini-g1-shipments",
+    "revision": 1,
+    "status": "verified",
+    "title": "従来機の累計出荷"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ugo-mini-g2-canon-ems",
+    "revision": 1,
+    "status": "verified",
+    "title": "生産委託と提供計画"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-ugo-nova-ntt-west-introduction",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Novaの導入と展示予定"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ugo-physical-ai-fabric-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabricの発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ugo-physical-ai-fabric-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabricの発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-vstone-airzero-sale",
+    "revision": 1,
+    "status": "verified",
+    "title": "移動型双腕ロボットの販売開始"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-wall-oss-10-interface",
+    "revision": 1,
+    "status": "verified",
+    "title": "計画・実行と開発者接続"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-wall-oss-10-pretraining",
+    "revision": 1,
+    "status": "verified",
+    "title": "視覚・言語・行動の統一事前学習"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-wall-oss-10-zero-shot",
+    "revision": 1,
+    "status": "verified",
+    "title": "実機タスクのゼロショット評価"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-weride-q3-2026-revenue",
+    "revision": 1,
+    "status": "verified",
+    "title": "未監査四半期売上と粗利率"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-weride-q3-2026-robotaxi",
+    "revision": 1,
+    "status": "verified",
+    "title": "RobotaxiとAI Infrastructureの収益"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-weride-wrd3-adas",
+    "revision": 1,
+    "status": "verified",
+    "title": "量産車の運転支援システム"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-weride-wrd3-competition-win",
+    "revision": 1,
+    "status": "verified",
+    "title": "競技結果の公表"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-0-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の発表：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-0-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-xiaomi-robotics-0-posttrain-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-0-posttrain-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-1-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-1-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-1-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張3"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-1-04",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張4"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-u1-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-u1-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-xiaomi-robotics-u1-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-xnova-genbaken-demo",
+    "revision": 1,
+    "status": "verified",
+    "title": "現場向け巡回と施工ロボット"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-xnova-genbaken-provision",
+    "revision": 1,
+    "status": "verified",
+    "title": "建設向け提供計画"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-xpeng-iron-rollout",
+    "revision": 1,
+    "status": "verified",
+    "title": "IRONとRobotaxiの計画"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-xpeng-turing-architecture",
+    "revision": 1,
+    "status": "verified",
+    "title": "車両・ロボットの統合アーキテクチャ"
+  }
+]

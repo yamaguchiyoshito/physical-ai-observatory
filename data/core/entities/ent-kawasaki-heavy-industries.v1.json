@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Kawasaki Heavy Industries",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "産業用ロボット等を開発する川崎重工業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-kawasaki-beckhoff-mou",
+        "revision": 1
+      },
+      "support": "産業用ロボット等を開発する川崎重工業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-kawasaki-heavy-industries",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Kawasaki Heavy Industries",
+  "type": "entity"
+}

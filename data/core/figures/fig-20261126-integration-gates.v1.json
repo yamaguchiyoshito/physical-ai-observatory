@@ -1,0 +1,95 @@
+{
+  "caption": "三社の独立した発表から整理した導入評価の概念図。製品間の連携を示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "scan",
+      "label": "再構成",
+      "relation": "information-flow",
+      "to": "sim"
+    },
+    {
+      "from": "sim",
+      "label": "試験条件",
+      "relation": "association",
+      "to": "ctrl"
+    },
+    {
+      "from": "ctrl",
+      "label": "接続検証",
+      "relation": "dependency",
+      "to": "field"
+    },
+    {
+      "from": "field",
+      "label": "実績",
+      "relation": "information-flow",
+      "to": "metrics"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261126-integration-gates",
+  "message": "現場の仮想化から業務実績の検証へ",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "scan",
+      "label": "現場スキャン",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "sim",
+      "label": "外観・衝突形状",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "ctrl",
+      "label": "機体・設備の接続",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "field",
+      "label": "実機試験・業務運用",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "metrics",
+      "label": "処理量・停止・品質",
+      "role": "insight",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "refs": [
+    {
+      "id": "ins-20261126-sim-to-operation",
+      "revision": 1
+    },
+    {
+      "id": "clm-hololab-simulation-scan",
+      "revision": 1
+    },
+    {
+      "id": "clm-kawasaki-beckhoff-open-control",
+      "revision": 1
+    },
+    {
+      "id": "clm-robotera-china-post-fleet",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "現場の仮想化から業務実績の検証へ",
+  "type": "figure"
+}

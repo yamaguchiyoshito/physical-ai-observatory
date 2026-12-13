@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-xpeng-turing-physical-ai",
+  "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。",
+  "published_on": "2026-11-25",
+  "publisher": "XPENG",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "XPENG Unveils Turing Physical AI Architecture, and Debuts Advanced General-Purpose Humanoid Robot IRON",
+  "type": "source",
+  "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+}

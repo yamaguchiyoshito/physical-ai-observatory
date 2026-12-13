@@ -1,0 +1,78 @@
+{
+  "accepted_at": "2026-12-13T19:27:19.828670+09:00",
+  "added": [
+    {
+      "id": "src-weride-q3-2026",
+      "revision": 1
+    },
+    {
+      "id": "src-robocap-10k-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-robocap-10k-dataset",
+      "revision": 1
+    },
+    {
+      "id": "clm-weride-q3-2026-revenue",
+      "revision": 1
+    },
+    {
+      "id": "clm-weride-q3-2026-robotaxi",
+      "revision": 1
+    },
+    {
+      "id": "clm-robocap-10k-scale",
+      "revision": 1
+    },
+    {
+      "id": "clm-robocap-10k-metric",
+      "revision": 1
+    },
+    {
+      "id": "clm-robocap-10k-distribution",
+      "revision": 1
+    },
+    {
+      "id": "clm-robocap-10k-limitations",
+      "revision": 1
+    },
+    {
+      "id": "ent-weride",
+      "revision": 1
+    },
+    {
+      "id": "ent-robocap-10k",
+      "revision": 1
+    },
+    {
+      "id": "evt-weride-q3-2026",
+      "revision": 1
+    },
+    {
+      "id": "evt-robocap-10k-paper",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261120-experience-assets",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261120-experience-asset-pipeline",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261120-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261120-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "ef81c045c5ff51bd09d93df441bac0fc13d82bda99df8cb7e0deea43d3c7077c",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-694ee9dbf59a8b0046ef",
+  "warnings": []
+}

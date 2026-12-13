@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "構想と予定。実際の納入、教育成果、契約・稼働実績は未確認。",
+  "evidence": [
+    {
+      "locator": "発表の要点",
+      "source": {
+        "id": "src-ff-omnimind-robocoliseum",
+        "revision": 1
+      },
+      "support": "FFは専門モデルと汎用大規模モデルを組み合わせる構想を示し、12月2日に公立学区向けロボット納入・連携行事を予定すると説明した。"
+    }
+  ],
+  "id": "clm-ff-omnimind-hybrid-plan",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FFは専門モデルと汎用大規模モデルを組み合わせる構想を示し、12月2日に公立学区向けロボット納入・連携行事を予定すると説明した。",
+  "status": "verified",
+  "title": "専門モデルと汎用モデルの組合せ",
+  "type": "claim"
+}

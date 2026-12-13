@@ -1,5 +1,77 @@
 [
   {
+    "id": "src-molmoact-2",
+    "published_on": "2026-05-05",
+    "publisher": "Ai2",
+    "revision": 1,
+    "status": "verified",
+    "title": "MolmoAct 2: An open foundation for robots that work in the real world",
+    "url": "https://allenai.org/blog/molmoact2"
+  },
+  {
+    "id": "src-mujin-green-logistics-20261119",
+    "published_on": "2026-11-19",
+    "publisher": "Mujin",
+    "revision": 1,
+    "status": "verified",
+    "title": "グリーンロジスティクスの出荷ピッキング自動化の導入事例",
+    "url": "https://media.mujin.co.jp/news/11657/"
+  },
+  {
+    "id": "src-mujoco-v400-changelog",
+    "published_on": "2026-11-06",
+    "publisher": "MuJoCo project",
+    "revision": 1,
+    "status": "verified",
+    "title": "Changelog — MuJoCo 4.0.0",
+    "url": "https://mujoco.readthedocs.io/en/4.0.0/changelog.html"
+  },
+  {
+    "id": "src-mujoco-v401-changelog",
+    "published_on": "2026-11-11",
+    "publisher": "MuJoCo project",
+    "revision": 1,
+    "status": "verified",
+    "title": "Changelog — MuJoCo 4.0.1",
+    "url": "https://mujoco.readthedocs.io/en/4.0.1/changelog.html"
+  },
+  {
+    "id": "src-nedo-multimodal-call",
+    "published_on": "2026-03-24",
+    "publisher": "NEDO",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル開発事業の公募",
+    "url": "https://www.nedo.go.jp/koubo/CD2_100431.html"
+  },
+  {
+    "id": "src-nedo-multimodal-selection",
+    "published_on": "2026-06-30",
+    "publisher": "経済産業省",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル事業の採択",
+    "url": "https://www.meti.go.jp/press/2026/06/20260630005/20260630005.html"
+  },
+  {
+    "id": "src-neura-tum-robogym",
+    "published_on": "2026-10-22",
+    "publisher": "NEURA Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym開設と4NE1 Gen 4発表",
+    "url": "https://neura-robotics.com/tum-robogym-munich-4ne1-gen4-launch/"
+  },
+  {
+    "id": "src-niantic-vega",
+    "published_on": "2026-12-08",
+    "publisher": "Niantic Spatial",
+    "revision": 1,
+    "status": "verified",
+    "title": "Introducing Vega",
+    "url": "https://www.nianticspatial.com/blog/vega"
+  },
+  {
     "id": "src-noetra-investors",
     "published_on": "2026-07-16",
     "publisher": "Noetra・ソニーグループ等",
@@ -189,6 +261,15 @@
     "url": "https://arxiv.org/abs/2611.05320"
   },
   {
+    "id": "src-regharness-paper",
+    "published_on": "2026-11-25",
+    "publisher": "Shengming Liu et al.",
+    "revision": 1,
+    "status": "verified",
+    "title": "RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills",
+    "url": "https://arxiv.org/abs/2611.33739"
+  },
+  {
     "id": "src-renesas-rzt2n",
     "published_on": "2026-11-05",
     "publisher": "Renesas",
@@ -243,6 +324,42 @@
     "url": "https://www.rlwrld.ai/en/news/59"
   },
   {
+    "id": "src-robocap-10k-dataset",
+    "published_on": null,
+    "publisher": "Grounded Superintelligence",
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboCap-10k dataset card",
+    "url": "https://huggingface.co/datasets/groundedsi/RoboCap-10k"
+  },
+  {
+    "id": "src-robocap-10k-paper",
+    "published_on": "2026-11-20",
+    "publisher": "Kheri Hughes et al.",
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning",
+    "url": "https://arxiv.org/abs/2611.26916"
+  },
+  {
+    "id": "src-robotera-china-post-test",
+    "published_on": "2026-11-26",
+    "publisher": "ROBOTERA",
+    "revision": 1,
+    "status": "verified",
+    "title": "ROBOTERA Puts 45 Humanoid Robots into Large-Scale Fleet Operations at China Post",
+    "url": "https://www.newswire.ca/news-releases/robotera-puts-45-humanoid-robots-into-large-scale-fleet-operations-at-china-post-880551690.html"
+  },
+  {
+    "id": "src-robouniverse-10k-release",
+    "published_on": "2026-11-25",
+    "publisher": "Einsia AI",
+    "revision": 1,
+    "status": "verified",
+    "title": "Einsia AI Open-Source RoboUniverse-10K, the First 10K-Scale RL Environment Suite for Agential Robotics",
+    "url": "https://www.prnewswire.com/news-releases/einsia-ai-open-source-robouniverse-10k-the-first-10k-scale-rl-environment-suite-for-agential-robotics-302950545.html"
+  },
+  {
     "id": "src-ropedia-xperience-2",
     "published_on": "2026-11-12",
     "publisher": "Hao Li et al.",
@@ -259,6 +376,15 @@
     "status": "verified",
     "title": "RynnBrain official repository",
     "url": "https://github.com/alibaba-damo-academy/RynnBrain"
+  },
+  {
+    "id": "src-sensenova-roborsi-full-release",
+    "published_on": "2026-11-25",
+    "publisher": "SenseTime",
+    "revision": 1,
+    "status": "verified",
+    "title": "SenseNova-RoboRSI-27B Full Release Outscores GPT-6-Astra, Pushing the Limits of a 27B Model with Recursive Self-Improvement",
+    "url": "https://www.sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138"
   },
   {
     "id": "src-serve-tmobile-partnership",
@@ -333,6 +459,15 @@
     "url": "https://ugo.plus/information/2026/09/16/ugo-physical-ai-fabric/"
   },
   {
+    "id": "src-vstone-airzero-release",
+    "published_on": "2026-11-30",
+    "publisher": "ヴイストン",
+    "revision": 1,
+    "status": "verified",
+    "title": "ヴイストン製品新着情報：AirZero販売開始",
+    "url": "https://www.vstone.co.jp/"
+  },
+  {
     "id": "src-wall-oss-10-announcement",
     "published_on": "2026-11-23",
     "publisher": "X Square Robot",
@@ -340,6 +475,24 @@
     "status": "verified",
     "title": "X Square Robot introduces WALL-OSS-1.0",
     "url": "https://www.globenewswire.com/fr/news-release/2026/11/23/3408046/0/en/x-square-robot-introduces-wall-oss-1-0-understand-more-act-better-a-native-foundation-model-for-the-physical-world.html"
+  },
+  {
+    "id": "src-weride-q3-2026",
+    "published_on": "2026-11-20",
+    "publisher": "WeRide Inc.",
+    "revision": 1,
+    "status": "verified",
+    "title": "WeRide Inc. Announces Unaudited Financial Results for the Third Quarter of 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1867729/000110465926130438/tm2630019d1_ex99-1.htm"
+  },
+  {
+    "id": "src-weride-wrd3-competition",
+    "published_on": "2026-11-22",
+    "publisher": "WeRide Inc.",
+    "revision": 1,
+    "status": "verified",
+    "title": "WRD 3.0 Secures Ninth Championship Title, Making WeRide the China Urban Intelligent Driving Competition's Only Nine-Time Champion",
+    "url": "https://ir.weride.ai/news-releases/news-release-details/wrd-30-secures-ninth-championship-title-making-weride-china"
   },
   {
     "id": "src-xiaomi-robotics-0",
@@ -385,14 +538,5 @@
     "status": "verified",
     "title": "XNOVA、建設現場向けロボット基盤「現場犬」の展示と提供体制を公表",
     "url": "https://prtimes.jp/main/html/rd/p/000000008.000086773.html"
-  },
-  {
-    "id": "src-xpeng-groundingpi",
-    "published_on": "2026-11-04",
-    "publisher": "XPENG",
-    "revision": 1,
-    "status": "verified",
-    "title": "XPENG Researchers and Academic Partners Introduce GroundingPI, an Open-Source Visual Perception Model for Physical AI",
-    "url": "https://www.xpeng.com/pressroom/news/01a1a60de92ba181a8f48a02aa970133"
   }
 ]

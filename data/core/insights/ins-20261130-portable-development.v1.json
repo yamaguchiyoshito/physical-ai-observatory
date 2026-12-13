@@ -1,0 +1,26 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-gigaworld-policy-06-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-forcesteed-leivor-release",
+      "revision": 1
+    },
+    {
+      "id": "evt-vstone-airzero-release",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261130-portable-development",
+  "interpretation": "人間の経験をロボットの行動表現へ移す研究、多機種を扱う開発環境、利用できる機体の供給はそれぞれ開発能力の再利用に関わる。共通化は接続検証・機体別安全性・業務検証を不要にしない。",
+  "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "共通行動表現と機体固有の制御・評価を分離する",
+  "type": "insight"
+}

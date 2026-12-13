@@ -1,0 +1,86 @@
+{
+  "accepted_at": "2026-12-13T19:27:27.473082+09:00",
+  "added": [
+    {
+      "id": "src-hololab-robot-simulation-kit",
+      "revision": 1
+    },
+    {
+      "id": "src-kawasaki-beckhoff-mou",
+      "revision": 1
+    },
+    {
+      "id": "src-robotera-china-post-test",
+      "revision": 1
+    },
+    {
+      "id": "clm-hololab-simulation-scan",
+      "revision": 1
+    },
+    {
+      "id": "clm-hololab-simulation-kit-process",
+      "revision": 1
+    },
+    {
+      "id": "clm-kawasaki-beckhoff-open-control",
+      "revision": 1
+    },
+    {
+      "id": "clm-robotera-china-post-fleet",
+      "revision": 1
+    },
+    {
+      "id": "clm-robotera-china-post-throughput",
+      "revision": 1
+    },
+    {
+      "id": "ent-hololab",
+      "revision": 1
+    },
+    {
+      "id": "ent-kawasaki-heavy-industries",
+      "revision": 1
+    },
+    {
+      "id": "ent-beckhoff-automation",
+      "revision": 1
+    },
+    {
+      "id": "ent-robotera",
+      "revision": 1
+    },
+    {
+      "id": "evt-hololab-robot-simulation-kit",
+      "revision": 1
+    },
+    {
+      "id": "evt-kawasaki-beckhoff-mou",
+      "revision": 1
+    },
+    {
+      "id": "evt-robotera-china-post-test",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261126-sim-to-operation",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261126-integration-gates",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261126-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261126-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "79c0f6d12e330a2a249c0604b342c119b1e7eadbb3e04e6e2fbcd3917d0144e8",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-4eafb25de35e6e870191",
+  "warnings": []
+}

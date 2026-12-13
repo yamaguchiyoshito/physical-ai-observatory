@@ -1,0 +1,83 @@
+{
+  "caption": "編集上の分類。競技結果が安全を証明する図ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "bench",
+      "label": "測定",
+      "relation": "information-flow",
+      "to": "metric"
+    },
+    {
+      "from": "road",
+      "label": "測定",
+      "relation": "information-flow",
+      "to": "safety"
+    },
+    {
+      "from": "metric",
+      "label": "限定結果",
+      "relation": "association",
+      "to": "judge"
+    },
+    {
+      "from": "safety",
+      "label": "運用条件",
+      "relation": "association",
+      "to": "judge"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261122-assessment-scopes",
+  "message": "運転支援の競技評価と運用評価の境界",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "bench",
+      "label": "競技条件",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "road",
+      "label": "実環境の利用条件",
+      "role": "observation",
+      "row": 2
+    },
+    {
+      "column": 1,
+      "id": "metric",
+      "label": "課題成功・介入",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "safety",
+      "label": "安全・責任・復旧",
+      "role": "knowledge",
+      "row": 2
+    },
+    {
+      "column": 2,
+      "id": "judge",
+      "label": "適用範囲を判断",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "refs": [
+    {
+      "id": "ins-20261122-evaluation-boundaries",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "運転支援の競技評価と運用評価の境界",
+  "type": "figure"
+}

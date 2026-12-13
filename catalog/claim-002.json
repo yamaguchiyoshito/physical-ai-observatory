@@ -1,6 +1,76 @@
 [
   {
     "claim_kind": "research-result",
+    "id": "clm-far-1-navigation-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-ff-omnimind-hybrid-plan",
+    "revision": 1,
+    "status": "verified",
+    "title": "専門モデルと汎用モデルの組合せ"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ff-omnimind-robocoliseum-result",
+    "revision": 1,
+    "status": "verified",
+    "title": "評価結果の企業報告"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-figure-helix-2-5-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Figure Helix 2.5：未学習の家庭環境での評価：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-figure-helix-2-5-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Figure Helix 2.5：未学習の家庭環境での評価：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-fluent-early-exit",
+    "revision": 1,
+    "status": "verified",
+    "title": "反復モデルの早期出力の学習"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-fluent-robot-time",
+    "revision": 1,
+    "status": "verified",
+    "title": "実機での成功率と所要時間"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-forcesteed-leivor-adapters",
+    "revision": 1,
+    "status": "verified",
+    "title": "機種固有接続の分離"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-forcesteed-leivor-unified-dev",
+    "revision": 1,
+    "status": "verified",
+    "title": "ロボット開発の統合環境"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-foveawam-latency",
+    "revision": 1,
+    "status": "verified",
+    "title": "世界行動モデルの計算時間"
+  },
+  {
+    "claim_kind": "research-result",
     "id": "clm-foveawam-ontimebench",
     "revision": 1,
     "status": "verified",
@@ -175,6 +245,20 @@
     "title": "Genie 4：リアルタイムに編集可能な世界生成：主張2"
   },
   {
+    "claim_kind": "research-result",
+    "id": "clm-gigaworld-policy-06-action-representation",
+    "revision": 1,
+    "status": "verified",
+    "title": "人とロボットの行動表現の共通化"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-gigaworld-policy-06-temporal-compression",
+    "revision": 1,
+    "status": "verified",
+    "title": "時間圧縮による方策学習"
+  },
+  {
     "claim_kind": "announcement",
     "id": "clm-gpt-54-01",
     "revision": 1,
@@ -273,6 +357,20 @@
     "title": "条件付き展開計画"
   },
   {
+    "claim_kind": "plan",
+    "id": "clm-hololab-simulation-kit-process",
+    "revision": 1,
+    "status": "verified",
+    "title": "内製化・実機検証計画の提供"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-hololab-simulation-scan",
+    "revision": 1,
+    "status": "verified",
+    "title": "現場の外観と衝突形状の変換"
+  },
+  {
     "claim_kind": "deployment",
     "id": "clm-iris-jilby-unidy-delivery",
     "revision": 1,
@@ -320,103 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "GR00T Reference Humanoid Robot：研究用参照機体：主張1"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-isaac-reference-humanoid-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "GR00T Reference Humanoid Robot：研究用参照機体：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-isaac-ros-5-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Isaac ROS 5.0：エージェント型ロボット開発：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-isaac-ros-5-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Isaac ROS 5.0：エージェント型ロボット開発：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-jepa-dots-dual-latent",
-    "revision": 1,
-    "status": "verified",
-    "title": "指示と物理予測の潜在表現分離"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-jepa-dots-libero",
-    "revision": 1,
-    "status": "verified",
-    "title": "学習済みLIBERO課題での評価"
-  },
-  {
-    "claim_kind": "deployment",
-    "id": "clm-jhrti-kanto-factory-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "J-HRTI関東データファクトリーの稼働開始：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-jhrti-kanto-factory-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "J-HRTI関東データファクトリーの稼働開始：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-jpower-hitachi-macnica-agreement",
-    "revision": 1,
-    "status": "verified",
-    "title": "インフラ開発基盤の共同検討"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-jpower-hitachi-macnica-edge",
-    "revision": 1,
-    "status": "verified",
-    "title": "現場エッジ推論と役割分担"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-jpower-hitachi-macnica-loop",
-    "revision": 1,
-    "status": "verified",
-    "title": "シミュレーションと現場の閉ループ設計"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-kimi-k25-release-date",
-    "revision": 1,
-    "status": "verified",
-    "title": "Kimi K2.5公開日"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-kimi-k25-swarm-limit",
-    "revision": 1,
-    "status": "verified",
-    "title": "K2.5のサブエージェント規模"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-kimi-k25-swarm-speed",
-    "revision": 1,
-    "status": "verified",
-    "title": "Agent Swarmの高速化"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-lerobot-v070-interactive",
-    "revision": 1,
-    "status": "verified",
-    "title": "実行中の方策との対話"
   }
 ]

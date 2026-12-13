@@ -1,0 +1,69 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261122-brief",
+  "manifest_id": "run-2745ef4926a887ce35c2",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-22",
+    "start": "2026-11-22"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-weride-wrd3-competition-win",
+              "revision": 1
+            }
+          ],
+          "text": "WeRideはWRD 3.0搭載車の南昌競技優勝と介入なしを報告した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261122-evaluation-boundaries",
+              "revision": 1
+            }
+          ],
+          "text": "競技条件での成功を道路全般の安全性やL4サービス実績に外挿しない。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-weride-wrd3-competition-win",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-wrd3-adas",
+              "revision": 1
+            }
+          ],
+          "text": "競技条件と実運用の介入指標を分けて確認。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-22｜60秒 Brief：競技結果と実運用の安全・経済性を切り分ける",
+  "type": "product"
+}

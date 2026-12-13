@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-fluent-early-exit",
+      "revision": 1
+    },
+    {
+      "id": "clm-fluent-robot-time",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-fluent-looped-models",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-25:fluent-paper",
+  "event_kind": "research",
+  "id": "evt-fluent-paper",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-25",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "実機の成功率と成功試行の時間を報告。",
+  "title": "FLUENT：反復推論の早期出力学習",
+  "type": "event"
+}

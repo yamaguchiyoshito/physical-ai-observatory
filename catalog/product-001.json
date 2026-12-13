@@ -550,6 +550,50 @@
     "title": "2026-11-19｜仮想世界から業務の閉ループへ：設備・制御・人の結合"
   },
   {
+    "id": "prd-20261120-brief",
+    "period": {
+      "end": "2026-11-20",
+      "start": "2026-11-20"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-20｜60秒 Brief：実世界の経験を事業・学習・検証の資産に変える"
+  },
+  {
+    "id": "prd-20261120-daily-standard",
+    "period": {
+      "end": "2026-11-20",
+      "start": "2026-11-20"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-20｜実世界の経験を事業・学習・検証の資産に変える"
+  },
+  {
+    "id": "prd-20261122-brief",
+    "period": {
+      "end": "2026-11-22",
+      "start": "2026-11-22"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-22｜60秒 Brief：競技結果と実運用の安全・経済性を切り分ける"
+  },
+  {
+    "id": "prd-20261122-daily-standard",
+    "period": {
+      "end": "2026-11-22",
+      "start": "2026-11-22"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-22｜競技結果と実運用の安全・経済性を切り分ける"
+  },
+  {
     "id": "prd-20261123-brief",
     "period": {
       "end": "2026-11-23",
@@ -572,80 +616,47 @@
     "title": "2026-11-23｜汎用方策を実行可能にする時間制約と機体資産"
   },
   {
-    "id": "prd-202612-backfill-research",
+    "id": "prd-20261124-brief",
     "period": {
-      "end": "2026-12-13",
-      "start": "2026-12-01"
-    },
-    "profile": "research",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-12（13日まで）｜学習・世界表現・実行・事業の統合（研究版）"
-  },
-  {
-    "id": "prd-202612-backfill-standard",
-    "period": {
-      "end": "2026-12-13",
-      "start": "2026-12-01"
-    },
-    "profile": "daily-standard",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-12（13日まで）｜学習・世界表現・実行・事業の統合"
-  },
-  {
-    "id": "prd-special-20261213-experience-academy",
-    "period": {
-      "end": "2026-12-13",
-      "start": "2026-02-01"
-    },
-    "profile": "academy",
-    "revision": 1,
-    "status": "draft",
-    "title": "Academy｜ロボットは人間の経験からどうやって仕事を覚えるのか"
-  },
-  {
-    "id": "prd-special-20261213-experience-brief",
-    "period": {
-      "end": "2026-12-13",
-      "start": "2026-02-01"
+      "end": "2026-11-24",
+      "start": "2026-11-24"
     },
     "profile": "brief",
     "revision": 1,
     "status": "draft",
-    "title": "60秒 Brief｜ロボットの経験は、再利用できる開発資産になるか"
+    "title": "2026-11-24｜60秒 Brief：複数ロボット協調を物理状態の引き渡しで評価する"
   },
   {
-    "id": "prd-special-20261213-experience-business",
+    "id": "prd-20261124-daily-standard",
     "period": {
-      "end": "2026-12-13",
-      "start": "2026-02-01"
+      "end": "2026-11-24",
+      "start": "2026-11-24"
     },
-    "profile": "business",
+    "profile": "daily-standard",
     "revision": 1,
     "status": "draft",
-    "title": "Business Opportunity｜Physical AIの回帰評価・変更来歴をサービス化できるか"
+    "title": "2026-11-24｜複数ロボット協調を物理状態の引き渡しで評価する"
   },
   {
-    "id": "prd-special-20261213-experience-executive",
+    "id": "prd-20261125-brief",
     "period": {
-      "end": "2026-12-13",
-      "start": "2026-02-01"
+      "end": "2026-11-25",
+      "start": "2026-11-25"
     },
-    "profile": "executive",
+    "profile": "brief",
     "revision": 1,
     "status": "draft",
-    "title": "Executive Review｜身体知能への投資は、学習能力と現場検証能力を分けて判断する"
+    "title": "2026-11-25｜60秒 Brief：技能・検証環境・推論時間を再利用可能な開発資産にする"
   },
   {
-    "id": "prd-special-20261213-experience-research",
+    "id": "prd-20261125-daily-standard",
     "period": {
-      "end": "2026-12-13",
-      "start": "2026-02-01"
+      "end": "2026-11-25",
+      "start": "2026-11-25"
     },
-    "profile": "research",
+    "profile": "daily-standard",
     "revision": 1,
     "status": "draft",
-    "title": "Research Digest｜Cross-Embodiment Learningと評価・運用の分離"
+    "title": "2026-11-25｜技能・検証環境・推論時間を再利用可能な開発資産にする"
   }
 ]

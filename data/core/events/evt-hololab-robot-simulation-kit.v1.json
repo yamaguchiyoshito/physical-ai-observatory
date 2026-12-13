@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-hololab-simulation-scan",
+      "revision": 1
+    },
+    {
+      "id": "clm-hololab-simulation-kit-process",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-hololab",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-26:hololab-robot-simulation-kit",
+  "event_kind": "release",
+  "id": "evt-hololab-robot-simulation-kit",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-26",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "現場の外観と衝突形状を分離した導入支援キットを提供。",
+  "title": "ホロラボ：現場スキャンによる導入前仮想検証",
+  "type": "event"
+}

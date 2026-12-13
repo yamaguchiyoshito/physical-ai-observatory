@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "MOU・検討。対応済み製品、認証、性能改善ではない。発表11/26、署名の正確な暦日は未確認。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-kawasaki-beckhoff-mou",
+        "revision": 1
+      },
+      "support": "川崎重工とBeckhoffはSPS 2026で産業ロボットのオープン制御に関するMOUを締結し、EtherCAT、PCベース制御・TwinCATの適用とSIerを含む支援を検討すると発表した。"
+    }
+  ],
+  "id": "clm-kawasaki-beckhoff-open-control",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "川崎重工とBeckhoffはSPS 2026で産業ロボットのオープン制御に関するMOUを締結し、EtherCAT、PCベース制御・TwinCATの適用とSIerを含む支援を検討すると発表した。",
+  "status": "verified",
+  "title": "オープン制御に関する共同検討",
+  "type": "claim"
+}

@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-gigaworld-policy-06-paper",
+  "notes": "arXivの初回投稿日と著者要旨を検索取得。評価表全文は未精査。",
+  "published_on": "2026-11-30",
+  "publisher": "Angyuan Ma et al.",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.40739"
+}

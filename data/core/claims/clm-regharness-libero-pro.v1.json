@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者の特定シミュレーション・モデル条件。独立再現・実機安全性の保証ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract / ablation",
+      "source": {
+        "id": "src-regharness-paper",
+        "revision": 1
+      },
+      "support": "著者は同じ180試行の対比較でRegHarness158/180成功、RATs71/180成功を報告した。技能改訂のみ135、実行時統制のみ105と報告した。"
+    }
+  ],
+  "id": "clm-regharness-libero-pro",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者は同じ180試行の対比較でRegHarness158/180成功、RATs71/180成功を報告した。技能改訂のみ135、実行時統制のみ105と報告した。",
+  "status": "verified",
+  "title": "対にしたLIBERO-PRO評価",
+  "type": "claim"
+}

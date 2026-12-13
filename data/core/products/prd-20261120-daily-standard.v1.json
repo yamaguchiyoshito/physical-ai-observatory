@@ -1,0 +1,176 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261120-experience-asset-pipeline",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261120-daily-standard",
+  "manifest_id": "run-694ee9dbf59a8b0046ef",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-20",
+    "start": "2026-11-20"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "11/20の企業決算と原論文初出を12/13に再調査。決算の対象期間は9月末までのQ3、RoboCapの詳細は調査時点のデータカードに基づく。配布開始日や全ファイルの確認は未完了。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-weride-q3-2026-revenue",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-q3-2026-robotaxi",
+              "revision": 1
+            }
+          ],
+          "text": "WeRideは11月20日、9月末終了四半期の未監査連結決算を発表した。売上は3億2150万元、前年同期比88.0%増、粗利率は43.0%。海外売上は1億4690万元で総売上の45.7%に当たる。Robotaxi売上は1億元を超えた。また、長年の自動運転運用で構築したデータ処理能力をPhysical AI向けの事前学習、事後学習環境、検証へ展開するAI Infrastructure事業の売上が前年同期の約2倍になったと報告している。連結の粗利率をRobotaxi単体の利益率とみなさず、個別サービスの採算や運行件数は別途確認する。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-robocap-10k-scale",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-metric",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-distribution",
+              "revision": 1
+            }
+          ],
+          "text": "RoboCap-10kの論文は、11か国の職業作業約1万時間を収録した一人称データセットを報告した。6台の同期カメラと2つのIMUを持つ頭部装置で画像と動きを収集し、3Dの頭部軌跡・手の姿勢、作業レベルと細分化された言語注釈を得る。調査時点のカードには10,008時間、約138万エピソード、412シャード・約127TBと記載される。CC BY 4.0と表示されているが、実データ取得はアクセス承認を要する。配布開始日、実ファイルの全件、権利処理の独立監査は未確認である。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-robocap-10k-limitations",
+              "revision": 1
+            }
+          ],
+          "text": "同データカードは両手作業かつ計測品質を満たす記録を採用するため、片手作業、強い遮蔽、低照度などが過少になり得ると説明する。手の姿勢は推定値で、接触力・触覚を直接計測していない。職業作業の記録が多いことは、そのままロボットが遂行可能な作業の数を表すわけではない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261120-experience-assets",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-q3-2026-robotaxi",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-metric",
+              "revision": 1
+            }
+          ],
+          "text": "物理世界で活動する企業には、サービスを提供する工程と、その活動から次の開発へ使える経験を得る工程がある。前者は稼働・顧客への提供・費用負担、後者は観測、ラベル、試験環境、学習資産の品質によって制約される。WeRideの報告は運用から得たデータ処理能力を別の顧客価値へ展開する動きを示す。RoboCapは人間の作業自体を計測可能な経験として整備する。両者は同じ会社や同じ用途の事例ではないが、経験を再利用するために必要な変換工程を独立して観測する材料になる。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-robocap-10k-scale",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-metric",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-limitations",
+              "revision": 1
+            }
+          ],
+          "text": "大量の職業映像から学習用の資産を形成するには、画像の取得だけでは足りない。記録時刻の同期、姿勢の較正、行動区間の抽出、対象物との相対位置、ラベルの品質、利用可能な範囲を管理する必要がある。次に人間の身体から機体へ行動を変換するため、関節制約や把持器、観測視点の違いを扱う必要がある。作業の構成比が実際の顧客業務の分布と異なれば、データ量の増加が評価結果に直結しない場合がある。有効データ量を時間・作業・難易度・機体への変換可能性で分け、失敗しやすい条件を別に観測することが重要である。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261120-experience-assets",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-q3-2026-revenue",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-q3-2026-robotaxi",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-distribution",
+              "revision": 1
+            }
+          ],
+          "text": "データ事業の経済価値を理解するには、収集費用、整形・保存・転送費用、アクセス権の管理、モデル学習、実機検証にかかる費用を分解する。約127TBの資産を保有することと、ある開発者が必要な作業を抽出して再現可能な試験を行えることは異なる。データの購入者または利用者が実機の追加試行をどの程度減らせるか、その効果を確認するための評価が重要になる。一方、運用サービスの売上成長だけからデータ資産の利益率や独立した競争優位は確定できない。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "未監査決算、著者論文、データカードの選択的観測。データの全量、独立評価、利用権・経済性の詳細、実機への転移性能は未検証。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-weride-q3-2026-revenue",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-q3-2026-robotaxi",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-metric",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-distribution",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-limitations",
+              "revision": 1
+            }
+          ],
+          "text": "WeRideは事業別の収益・原価と運行量を、RoboCapは作業分布、計測誤差、利用可能なシャード、機体への変換工数、学習後の実機評価を追う。データ量と収益を直接の因果として扱わない。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-20｜実世界の経験を事業・学習・検証の資産に変える",
+  "type": "product"
+}

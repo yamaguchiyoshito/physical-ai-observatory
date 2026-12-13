@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "提供開始の発表。スキャン精度、物理条件、現場の安全性は個別評価。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-hololab-robot-simulation-kit",
+        "revision": 1
+      },
+      "support": "ホロラボはスキャンした現場から3D Gaussian Splattingと衝突判定用メッシュを作り、NVIDIA Isaac Simへ取り込むサービスを開始した。"
+    }
+  ],
+  "id": "clm-hololab-simulation-scan",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "ホロラボはスキャンした現場から3D Gaussian Splattingと衝突判定用メッシュを作り、NVIDIA Isaac Simへ取り込むサービスを開始した。",
+  "status": "verified",
+  "title": "現場の外観と衝突形状の変換",
+  "type": "claim"
+}

@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-vstone-airzero-sale",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-vstone",
+      "revision": 1
+    },
+    {
+      "id": "ent-airzero",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-30:vstone-airzero-release",
+  "event_kind": "release",
+  "id": "evt-vstone-airzero-release",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-30",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "公式製品一覧で発売を公表。",
+  "title": "ヴイストン：移動型双腕ロボットAirZero販売開始",
+  "type": "event"
+}

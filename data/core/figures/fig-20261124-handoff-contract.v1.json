@@ -1,0 +1,87 @@
+{
+  "caption": "著者の評価課題を基にした概念図。制御システムの実装仕様ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "a",
+      "label": "状態変化",
+      "relation": "physical-effect",
+      "to": "state"
+    },
+    {
+      "from": "state",
+      "label": "観測",
+      "relation": "information-flow",
+      "to": "gate"
+    },
+    {
+      "from": "gate",
+      "label": "条件成立",
+      "relation": "dependency",
+      "to": "b"
+    },
+    {
+      "from": "gate",
+      "label": "条件未達",
+      "relation": "association",
+      "to": "retry"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261124-handoff-contract",
+  "message": "引き渡し条件を実行結果として検証する",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "a",
+      "label": "先行機体の作業",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "state",
+      "label": "物理状態を観測",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "gate",
+      "label": "引き渡し条件の確認",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "b",
+      "label": "後続機体の作業",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "retry",
+      "label": "再計画・人の確認",
+      "role": "risk",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "refs": [
+    {
+      "id": "clm-deconav-act-handoff-metrics",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261124-physical-handoff",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "引き渡し条件を実行結果として検証する",
+  "type": "figure"
+}

@@ -1,0 +1,110 @@
+{
+  "caption": "研究を関連付けた開発上の概念図。現実の動作をリセット・巻き戻せることを意味しない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "scene",
+      "label": "条件",
+      "relation": "information-flow",
+      "to": "policy"
+    },
+    {
+      "from": "policy",
+      "label": "候補",
+      "relation": "sequence",
+      "to": "check"
+    },
+    {
+      "from": "check",
+      "label": "採用",
+      "relation": "dependency",
+      "to": "run"
+    },
+    {
+      "from": "run",
+      "label": "記録",
+      "relation": "information-flow",
+      "to": "logs"
+    },
+    {
+      "from": "logs",
+      "label": "失敗",
+      "relation": "feedback",
+      "to": "rev"
+    },
+    {
+      "from": "rev",
+      "label": "明示的反映",
+      "relation": "dependency",
+      "to": "policy"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261125-verified-skill-lifecycle",
+  "message": "実行時検証と技能改訂の責任分界",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "scene",
+      "label": "環境・評価条件",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "policy",
+      "label": "候補技能・指令",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "check",
+      "label": "検証・採否",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "run",
+      "label": "許可された実行",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "logs",
+      "label": "結果・失敗履歴",
+      "role": "observation",
+      "row": 2
+    },
+    {
+      "column": 1,
+      "id": "rev",
+      "label": "改訂・評価・承認",
+      "role": "knowledge",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "refs": [
+    {
+      "id": "clm-regharness-governance",
+      "revision": 1
+    },
+    {
+      "id": "clm-robouniverse-10k-scope",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261125-execution-development-architecture",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "実行時検証と技能改訂の責任分界",
+  "type": "figure"
+}

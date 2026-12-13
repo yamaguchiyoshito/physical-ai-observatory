@@ -1,0 +1,248 @@
+[
+  {
+    "aliases": [],
+    "canonical_name": "Unitree H2 Plus",
+    "entity_type": "product",
+    "id": "ent-unitree-h2-plus",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Unitree H2 Plus"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Vega",
+    "entity_type": "model",
+    "id": "ent-vega-spatial-model",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Vega"
+  },
+  {
+    "aliases": [
+      "視覚的サブゴール"
+    ],
+    "canonical_name": "Visual subgoal",
+    "entity_type": "concept",
+    "id": "ent-visual-subgoal",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Visual subgoal"
+  },
+  {
+    "aliases": [
+      "VLA",
+      "VLA model"
+    ],
+    "canonical_name": "Vision-Language-Action",
+    "entity_type": "technology",
+    "id": "ent-vla",
+    "identity_uris": [],
+    "name_ja": "視覚言語行動モデル",
+    "revision": 1,
+    "status": "verified",
+    "title": "Vision-Language-Action"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Vstone",
+    "entity_type": "organization",
+    "id": "ent-vstone",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Vstone"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "WALL-OSS-1.0",
+    "entity_type": "model",
+    "id": "ent-wall-oss-10",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "WALL-OSS-1.0"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "WeRide",
+    "entity_type": "organization",
+    "id": "ent-weride",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "WeRide"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "WRD 3.0",
+    "entity_type": "product",
+    "id": "ent-weride-wrd-3-0",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "WRD 3.0"
+  },
+  {
+    "aliases": [
+      "全身制御"
+    ],
+    "canonical_name": "Whole-body control",
+    "entity_type": "technology",
+    "id": "ent-whole-body-control",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Whole-body control"
+  },
+  {
+    "aliases": [
+      "WAM",
+      "世界・行動モデル"
+    ],
+    "canonical_name": "World-Action Model",
+    "entity_type": "technology",
+    "id": "ent-world-action-model",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "World-Action Model"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "World Model",
+    "entity_type": "concept",
+    "id": "ent-world-model",
+    "identity_uris": [],
+    "name_ja": "ワールドモデル",
+    "revision": 1,
+    "status": "verified",
+    "title": "World Model"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "X Square Robot",
+    "entity_type": "organization",
+    "id": "ent-x-square-robot",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "X Square Robot"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Xiaomi Robotics",
+    "entity_type": "organization",
+    "id": "ent-xiaomi-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Xiaomi-Robotics-0",
+    "entity_type": "model",
+    "id": "ent-xiaomi-robotics-0",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Xiaomi-Robotics-1",
+    "entity_type": "model",
+    "id": "ent-xiaomi-robotics-1",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Xiaomi-Robotics-U1",
+    "entity_type": "model",
+    "id": "ent-xiaomi-robotics-u1",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "XNOVA",
+    "entity_type": "organization",
+    "id": "ent-xnova",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "XNOVA"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "XPENG",
+    "entity_type": "organization",
+    "id": "ent-xpeng",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "XPENG"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "IRON",
+    "entity_type": "product",
+    "id": "ent-xpeng-iron",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "IRON"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Turing Physical AI Architecture",
+    "entity_type": "technology",
+    "id": "ent-xpeng-turing-architecture",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Turing Physical AI Architecture"
+  },
+  {
+    "aliases": [
+      "安川電機"
+    ],
+    "canonical_name": "YASKAWA",
+    "entity_type": "organization",
+    "id": "ent-yaskawa",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "YASKAWA"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "YUBI",
+    "entity_type": "product",
+    "id": "ent-yubi",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "YUBI"
+  },
+  {
+    "aliases": [
+      "Kris Wu"
+    ],
+    "canonical_name": "Yueh-Hua Wu",
+    "entity_type": "person",
+    "id": "ent-yueh-hua-wu",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Yueh-Hua Wu"
+  }
+]

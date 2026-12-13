@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "RegHarness",
+  "categories": [
+    "agentic-robotics"
+  ],
+  "classification": "public",
+  "definition": "Code-as-Policyの実行ステップと技能更新を統制する研究用ハーネス。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-regharness-paper",
+        "revision": 1
+      },
+      "support": "Code-as-Policyの実行ステップと技能更新を統制する研究用ハーネス。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-regharness",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "RegHarness",
+  "type": "entity"
+}

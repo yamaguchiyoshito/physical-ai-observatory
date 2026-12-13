@@ -1,0 +1,73 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261124-brief",
+  "manifest_id": "run-a83649f7edda9b9e8751",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-24",
+    "start": "2026-11-24"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-deconav-act-task-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-deconav-act-handoff-metrics",
+              "revision": 1
+            }
+          ],
+          "text": "DeCoNav-Actは同種350・異種150の500タスクで物理状態の引き渡しを評価する。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261124-physical-handoff",
+              "revision": 1
+            }
+          ],
+          "text": "指示完了と後続が使える物理状態の成立を分ける。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-deconav-act-handoff-metrics",
+              "revision": 1
+            },
+            {
+              "id": "clm-deconav-act-evaluation-gap",
+              "revision": 1
+            }
+          ],
+          "text": "引き渡し前後の状態・失敗・復旧を測る。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-24｜60秒 Brief：複数ロボット協調を物理状態の引き渡しで評価する",
+  "type": "product"
+}

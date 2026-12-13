@@ -1,0 +1,26 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-hololab-robot-simulation-kit",
+      "revision": 1
+    },
+    {
+      "id": "evt-kawasaki-beckhoff-mou",
+      "revision": 1
+    },
+    {
+      "id": "evt-robotera-china-post-test",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261126-sim-to-operation",
+  "interpretation": "導入前の環境再現、産業制御の共通接続、物流現場での複数機体による処理は異なる責任領域。機体の能力だけでなく現場検証・接続・運用の各条件を記録する。",
+  "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "仮想導入検証、制御接続、実稼働の評価を分ける",
+  "type": "insight"
+}

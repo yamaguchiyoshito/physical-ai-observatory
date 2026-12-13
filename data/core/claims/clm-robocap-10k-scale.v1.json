@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "論文要旨の著者報告。労働現場全体を代表するとは限らない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-robocap-10k-paper",
+        "revision": 1
+      },
+      "support": "RoboCap-10kの著者は11か国における職業作業約1万時間、18作業群・200作業タイプ・2000作業を収録したと報告した。"
+    }
+  ],
+  "id": "clm-robocap-10k-scale",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RoboCap-10kの著者は11か国における職業作業約1万時間、18作業群・200作業タイプ・2000作業を収録したと報告した。",
+  "status": "verified",
+  "title": "職業作業の一人称データ規模",
+  "type": "claim"
+}

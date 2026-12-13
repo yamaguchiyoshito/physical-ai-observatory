@@ -1,0 +1,493 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "c790e44e8ec35796b5c10bfa71c9f8b0cd17c827",
+  "model": "GPT-6.2",
+  "notes": "2026-12-13選択的遡及調査。企業・法定発表の取得本文、原論文要旨または著者要旨転載と既存Claimに基づく。直接取得の失敗と取得時点を記録。全文精査・独立再現・全探索枠の消化は未実施。",
+  "period": {
+    "end": "2026-11-24",
+    "start": "2026-11-24"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-deconav-act-paper",
+      "notes": "原arXiv直接open失敗。11/24付メタデータと著者要旨の転載 https://arcxiv.org/abs/2611.32683 を確認。全文未精査。",
+      "published_on": "2026-11-24",
+      "publisher": "Yunzi Wu et al.",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation",
+      "type": "source",
+      "url": "https://arxiv.org/abs/2611.32683"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者要旨。実機試験ではない。タスク・参照実行のファイル未検証。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-deconav-act-paper",
+            "revision": 1
+          },
+          "support": "DeCoNav-Actは共有物理シミュレーション上の複数ロボット移動操作を対象とし、同種350、異種150の計500タスクを用意し、共同参照実行で確認したと著者は報告した。"
+        }
+      ],
+      "id": "clm-deconav-act-task-scope",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "DeCoNav-Actは共有物理シミュレーション上の複数ロボット移動操作を対象とし、同種350、異種150の計500タスクを用意し、共同参照実行で確認したと著者は報告した。",
+      "status": "verified",
+      "title": "共同物理状態の評価",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "シミュレーションのベンチマーク設計。実運用・安全評価とは異なる。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-deconav-act-paper",
+            "revision": 1
+          },
+          "support": "著者は並行分担と物理的依存を区別し、全体成功、経路効率、引き渡しの到達・成功、検証済みの引き渡し前状態からの診断を測る評価を提案した。"
+        }
+      ],
+      "id": "clm-deconav-act-handoff-metrics",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "著者は並行分担と物理的依存を区別し、全体成功、経路効率、引き渡しの到達・成功、検証済みの引き渡し前状態からの診断を測る評価を提案した。",
+      "status": "verified",
+      "title": "物理的な引き渡しの指標",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者の特定モデル・評価条件での数値。後二者の集計分母・成功定義は全文精査対象。一般的な全モデルの能力や実機性能ではない。",
+      "evidence": [
+        {
+          "locator": "Abstract / evaluation",
+          "source": {
+            "id": "src-deconav-act-paper",
+            "revision": 1
+          },
+          "support": "著者要旨によればGPT-5.6-lunaを使った検証では評価対象方式がタスクを完了せず、物理依存への到達は最大8.8%。GPT-6.1-solを使うCoMoMaでは条件成立26.5%、成功4.1%と報告した。"
+        }
+      ],
+      "id": "clm-deconav-act-evaluation-gap",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "著者要旨によればGPT-5.6-lunaを使った検証では評価対象方式がタスクを完了せず、物理依存への到達は最大8.8%。GPT-6.1-solを使うCoMoMaでは条件成立26.5%、成功4.1%と報告した。",
+      "status": "verified",
+      "title": "条件成立と引き渡し成功の隔たり",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "DeCoNav-Act",
+      "categories": [
+        "multi-robot-coordination"
+      ],
+      "classification": "public",
+      "definition": "共有物理世界での複数ロボットの物理的依存と引き渡しを評価するベンチマーク。",
+      "entity_type": "benchmark",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-deconav-act-paper",
+            "revision": 1
+          },
+          "support": "共有物理世界での複数ロボットの物理的依存と引き渡しを評価するベンチマーク。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-deconav-act",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "DeCoNav-Act",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-deconav-act-task-scope",
+          "revision": 1
+        },
+        {
+          "id": "clm-deconav-act-handoff-metrics",
+          "revision": 1
+        },
+        {
+          "id": "clm-deconav-act-evaluation-gap",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-deconav-act",
+          "revision": 1
+        },
+        {
+          "id": "ent-multi-robot-coordination",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-24:deconav-act-paper",
+      "event_kind": "research",
+      "id": "evt-deconav-act-paper",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-24",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "500タスクと状態引き渡しの評価法を提案。",
+      "title": "DeCoNav-Act：複数ロボットの物理依存と引き渡しの評価",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-deconav-act-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-iris-ntt-west-multi-robot",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261124-physical-handoff",
+      "interpretation": "ロボットが順番どおりの操作を終えたことと、後続のロボットが利用できる物理状態を生成したことは異なる。施設統合では状態の確認、引き渡し、例外処理を明示した評価が必要。",
+      "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "協調制御をタスク順序から物理状態の契約へ拡張する",
+      "type": "insight"
+    },
+    {
+      "caption": "著者の評価課題を基にした概念図。制御システムの実装仕様ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "a",
+          "label": "状態変化",
+          "relation": "physical-effect",
+          "to": "state"
+        },
+        {
+          "from": "state",
+          "label": "観測",
+          "relation": "information-flow",
+          "to": "gate"
+        },
+        {
+          "from": "gate",
+          "label": "条件成立",
+          "relation": "dependency",
+          "to": "b"
+        },
+        {
+          "from": "gate",
+          "label": "条件未達",
+          "relation": "association",
+          "to": "retry"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261124-handoff-contract",
+      "message": "引き渡し条件を実行結果として検証する",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "a",
+          "label": "先行機体の作業",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "state",
+          "label": "物理状態を観測",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "gate",
+          "label": "引き渡し条件の確認",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 3,
+          "id": "b",
+          "label": "後続機体の作業",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "retry",
+          "label": "再計画・人の確認",
+          "role": "risk",
+          "row": 2
+        }
+      ],
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "refs": [
+        {
+          "id": "clm-deconav-act-handoff-metrics",
+          "revision": 1
+        },
+        {
+          "id": "ins-20261124-physical-handoff",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "引き渡し条件を実行結果として検証する",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261124-handoff-contract",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261124-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-24",
+        "start": "2026-11-24"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11/24 UTCのDeCoNav-Act論文の初出を遡及観測。原arXivへの直接取得は失敗し、メタデータと著者要旨の転載を照合した。11/16の異種ロボット連携実証は先行日の根拠として参照する。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-deconav-act-task-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-handoff-metrics",
+                  "revision": 1
+                }
+              ],
+              "text": "DeCoNav-Actは複数ロボットが同じ物理シミュレーションで移動・操作する500タスクを構成する。350は同種機体、150は異種機体による作業で、各タスクを共同の参照実行によって確認したと著者は報告する。作業の並行分担に加え、一方の機体が他方の作業に必要な物理条件を成立させる依存関係を扱う点が特徴である。全体の成功率だけでなく経路効率、引き渡し条件への到達、引き渡しの成功、条件成立直前の状態からの診断を提案している。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-deconav-act-evaluation-gap",
+                  "revision": 1
+                }
+              ],
+              "text": "著者要旨では、GPT-5.6-lunaを用いた評価対象方式はタスクを完了できず、物理依存への到達は最大8.8%だった。GPT-6.1-solを使ったCoMoMaでは条件成立26.5%、成功4.1%と報告される。これは指定されたモデル、方式、シミュレーションの評価であり、実際の機体の能力や他のモデルの一般性能を意味しない。全文の評価表を未確認のため、成功の定義と集計分母を確定値として追加しない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261124-physical-handoff",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-handoff-metrics",
+                  "revision": 1
+                }
+              ],
+              "text": "複数機体の協調を考えるとき、作業指示の順序が正しいことと、後続の機体にとって使える物理状態が実際に生成されたことは異なる。例えば先行機体が物品の移動を完了しても、置かれた位置や姿勢、周囲の障害物、後続機体の到達範囲が要件を満たさなければ、その後の作業は成立しない。業務システムが「前工程完了」という状態だけを共有すると、物理条件の不足を後続機体が実行しようとした時点で初めて発見することになる。物理状態の検査と作業完了の通知を分離し、次工程に必要な条件を観測可能な契約として定義する必要がある。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261124-physical-handoff",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-handoff-metrics",
+                  "revision": 1
+                }
+              ],
+              "text": "この問題は11月16日のアイリス・NTT西日本の異種機体連携にも関連する。施設の管理基盤が複数機体へ指示を分配できることは統合の一段階だが、作業結果の物理的妥当性や、例外発生時の責任分担がすべて成立したとは限らない。機体のAPI、施設側の状態、作業終了の条件を記録し、結果が次の作業の開始条件に適合するかを検証する。失敗したときには、先行機体の再実行、別機体への割当、人間による確認などを高水準の運用設計で定義する。ベンチマークと共同実証の数値を比較するのではなく、共有世界の状態を管理する設計課題として接続する。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-deconav-act-task-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-handoff-metrics",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-evaluation-gap",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261124-physical-handoff",
+                  "revision": 1
+                }
+              ],
+              "text": "評価を分解することで改善対象も明確になる。先行機体が必要な条件に到達しないなら、作業計画や局所制御を改善する余地がある。状態が正しく成立していても後続が作業できないなら、状態伝達、認識、機体の適合が問題になり得る。両方が成立しても全体の処理量が不足する場合は、共有空間での競合や待ち時間が原因になり得る。このように全体成功率だけでなく段階ごとの条件成立を観測することで、回帰評価に必要な試験やデータを特定しやすくなる。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "原論文の全文未精査。著者要旨で確認できる特定シミュレーション評価に限定し、機体構成や分母を外挿しない。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-deconav-act-task-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-handoff-metrics",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-evaluation-gap",
+                  "revision": 1
+                }
+              ],
+              "text": "物理依存の定義、同種・異種の評価内訳、条件成立から実行までの成功と待ち、失敗時の復旧工数を確認。実機の安全と施設接続は別に検証する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-24｜複数ロボット協調を物理状態の引き渡しで評価する",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261124-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-24",
+        "start": "2026-11-24"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-deconav-act-task-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-handoff-metrics",
+                  "revision": 1
+                }
+              ],
+              "text": "DeCoNav-Actは同種350・異種150の500タスクで物理状態の引き渡しを評価する。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261124-physical-handoff",
+                  "revision": 1
+                }
+              ],
+              "text": "指示完了と後続が使える物理状態の成立を分ける。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-deconav-act-handoff-metrics",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-evaluation-gap",
+                  "revision": 1
+                }
+              ],
+              "text": "引き渡し前後の状態・失敗・復旧を測る。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-24｜60秒 Brief：複数ロボット協調を物理状態の引き渡しで評価する",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

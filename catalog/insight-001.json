@@ -150,10 +150,52 @@
     "title": "物理AIの価値はモデル・設備・業務・運用の結合に宿る"
   },
   {
+    "id": "ins-20261120-experience-assets",
+    "revision": 1,
+    "status": "draft",
+    "title": "物理世界の運用データを再利用可能な学習資産へ変える"
+  },
+  {
+    "id": "ins-20261122-evaluation-boundaries",
+    "revision": 1,
+    "status": "draft",
+    "title": "競技成績・安全性・商用運行を別々に評価する"
+  },
+  {
     "id": "ins-20261123-executable-generalization",
     "revision": 1,
     "status": "draft",
     "title": "汎用方策の価値は時間制約と実機再現性に依存する"
+  },
+  {
+    "id": "ins-20261124-physical-handoff",
+    "revision": 1,
+    "status": "draft",
+    "title": "協調制御をタスク順序から物理状態の契約へ拡張する"
+  },
+  {
+    "id": "ins-20261125-execution-development-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "実行時の意思決定と開発時の知識更新を分離する"
+  },
+  {
+    "id": "ins-20261126-sim-to-operation",
+    "revision": 1,
+    "status": "draft",
+    "title": "仮想導入検証、制御接続、実稼働の評価を分ける"
+  },
+  {
+    "id": "ins-20261129-benchmark-commercial-boundary",
+    "revision": 1,
+    "status": "draft",
+    "title": "ベンチマークの順位と顧客業務の成立を区別する"
+  },
+  {
+    "id": "ins-20261130-portable-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "共通行動表現と機体固有の制御・評価を分離する"
   },
   {
     "id": "ins-202612-development",

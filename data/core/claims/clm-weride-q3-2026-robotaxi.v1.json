@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "発行体の未監査四半期報告。部門単体の利益・稼働率・検証サービスの品質とは区別。",
+  "evidence": [
+    {
+      "locator": "Operational and Financial Highlights",
+      "source": {
+        "id": "src-weride-q3-2026",
+        "revision": 1
+      },
+      "support": "WeRideはRobotaxi売上1億元超と、AI Infrastructure事業の売上が前年同期の約2倍になったことを報告した。AI Infrastructureは運用で得たデータ処理能力を事前学習データ、事後学習環境、検証サービスに展開すると説明した。"
+    }
+  ],
+  "id": "clm-weride-q3-2026-robotaxi",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "WeRideはRobotaxi売上1億元超と、AI Infrastructure事業の売上が前年同期の約2倍になったことを報告した。AI Infrastructureは運用で得たデータ処理能力を事前学習データ、事後学習環境、検証サービスに展開すると説明した。",
+  "status": "verified",
+  "title": "RobotaxiとAI Infrastructureの収益",
+  "type": "claim"
+}

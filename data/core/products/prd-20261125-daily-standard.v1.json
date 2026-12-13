@@ -1,0 +1,226 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261125-regharness-trials",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261125-verified-skill-lifecycle",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261125-fluent-success",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261125-daily-standard",
+  "manifest_id": "run-5a6fc7a23a65b793835f",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-25",
+    "start": "2026-11-25"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "11/25の6事象を観測。3論文は原arXiv直接取得失敗のため著者要旨の転載を照合した。SenseTimeの本文日付とURLの日付差を保存し、11/26への重複登録を避ける。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xpeng-turing-architecture",
+              "revision": 1
+            },
+            {
+              "id": "clm-xpeng-iron-rollout",
+              "revision": 1
+            }
+          ],
+          "text": "XPENGは車両と人型ロボットの認識・判断・実行を接続するTuring Physical AI Architecture（VLA 3.0）とIRONを公表した。IRONは2027年Q1に店舗支援の訓練、Q2の一般公開を目標とし、専用Robotaxi YOYO-01も2027年の公開予定とした。共通構想と、機体ごとの実行能力・商用稼働は別の情報である。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-regharness-governance",
+              "revision": 1
+            },
+            {
+              "id": "clm-regharness-libero-pro",
+              "revision": 1
+            }
+          ],
+          "text": "RegHarnessは実行中のステップの採否と、実行履歴を利用した技能改訂を分ける研究である。シミュレーションでの評価と再実行を利用し、改訂技能を明示的に有効化するまで適用しない。著者はLIBERO-PROの対にした180試行で基準71成功、実行統制のみ105、技能改訂のみ135、両方を組み合わせ158成功と報告した。仮想環境でのリセットと実世界での動作の可逆性を混同しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-robouniverse-10k-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-robouniverse-10k-sft",
+              "revision": 1
+            },
+            {
+              "id": "clm-sensenova-roborsi-routing",
+              "revision": 1
+            },
+            {
+              "id": "clm-sensenova-roborsi-real",
+              "revision": 1
+            }
+          ],
+          "text": "RoboUniverse-10Kは10,807の物理環境と500課題の評価セットを公表した。動画をもとに仮想場面、制御器、検証器を生成し、別のQA工程で環境の妥当性を確認する構想である。提供者は同評価におけるSFTで0.8%から21.2%への改善を報告した。これは強化学習による効果ではない。SenseTimeのRoboRSI-27BはVLAとコード制御を選択し、同じ仮想学習済み重みでPiper Xの積み木9/10、Piperの物体移動6/10を報告した。異なる実機と課題を合算しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-fluent-early-exit",
+              "revision": 1
+            },
+            {
+              "id": "clm-fluent-robot-time",
+              "revision": 1
+            },
+            {
+              "id": "clm-dexlink-template-transfer",
+              "revision": 1
+            }
+          ],
+          "text": "FLUENTは反復モデルの早期予測を学習し、適切な反復数を選ぶ研究である。著者は実機試験で成功率62.3%から74.6%、成功した試行の平均所要時間69秒から31秒への変化を報告した。DexLinkは疎な手・物体の接触テンプレートを目標物へ変換し、残差強化学習によって閉ループ方策にする方法を提案した。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261125-execution-development-architecture",
+              "revision": 1
+            },
+            {
+              "id": "clm-regharness-governance",
+              "revision": 1
+            },
+            {
+              "id": "clm-robouniverse-10k-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-sensenova-roborsi-routing",
+              "revision": 1
+            },
+            {
+              "id": "clm-dexlink-template-transfer",
+              "revision": 1
+            }
+          ],
+          "text": "これらの研究を、単純に大きなモデルが小さなモデルに勝つという図式で捉えるべきではない。RoboRSIは出力の方式を選択し、RegHarnessは提案された行動や技能変更がどの条件で採用されるかを管理する。RoboUniverseは試験環境と成功判定を生産する工程を開発対象にし、DexLinkは身体・物体間の関係を再利用する。FLUENTは同じモデルの計算時間と実行可能性を扱う。学習済み方策を更新すること、実行時に方策を選択すること、評価環境を更新することは、変更による影響が異なるため独立に管理する必要がある。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-regharness-governance",
+              "revision": 1
+            },
+            {
+              "id": "clm-regharness-libero-pro",
+              "revision": 1
+            },
+            {
+              "id": "clm-robouniverse-10k-scope",
+              "revision": 1
+            }
+          ],
+          "text": "RegHarnessの比較では実行時統制と技能改訂の効果を分解して評価している点が重要である。現場で失敗したときに、すぐに本番の技能を書き換えるのではなく、失敗を再現できる環境と試験を構成し、改訂の候補を評価してから反映する設計が考えられる。シミュレーション内のリセットは現実の動作を元に戻せることを意味しないため、実機では動作前の確認、停止、復旧、安全責任が別の要件となる。仮想環境を生成する場合も、生成した成功判定が実際の業務要件に一致するかを独立に検証する必要がある。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-fluent-robot-time",
+              "revision": 1
+            },
+            {
+              "id": "clm-dexlink-template-transfer",
+              "revision": 1
+            },
+            {
+              "id": "clm-xpeng-turing-architecture",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261125-execution-development-architecture",
+              "revision": 1
+            }
+          ],
+          "text": "推論時間の短縮も、単純なモデル応答時間では評価できない。FLUENTの69秒から31秒は成功した試行の所要時間であり、失敗による復旧時間を含む全試行の平均ではない。運用上は成功・失敗・再試行・停止にかかる時間を計測し、方策が実際の世界の変化に間に合うかを判断する。接触テンプレートの再利用も、機体や物体を変更したときに再評価すべき条件を明示して初めて開発工数の削減につながり得る。複数機体の共通アーキテクチャを設計するなら、機体アダプタ、技能仕様、評価条件、変更の承認境界を対応付けることが重要である。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "企業発表と著者要旨に基づく選択的観測。論文全文・独立再現・配布物・製品提供実績は未確認。異なる評価の成功率や時間を横断ランキングにしない。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-regharness-governance",
+              "revision": 1
+            },
+            {
+              "id": "clm-regharness-libero-pro",
+              "revision": 1
+            },
+            {
+              "id": "clm-robouniverse-10k-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-sensenova-roborsi-real",
+              "revision": 1
+            },
+            {
+              "id": "clm-fluent-robot-time",
+              "revision": 1
+            },
+            {
+              "id": "clm-dexlink-template-transfer",
+              "revision": 1
+            },
+            {
+              "id": "clm-xpeng-iron-rollout",
+              "revision": 1
+            }
+          ],
+          "text": "生成環境の検証通過率、技能変更の回帰試験、実機の停止・復旧、計算時間の分布、成功・失敗を含む作業時間、機体別の技能移植工数を測る。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-25｜技能・検証環境・推論時間を再利用可能な開発資産にする",
+  "type": "product"
+}

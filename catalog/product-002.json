@@ -1,0 +1,145 @@
+[
+  {
+    "id": "prd-20261126-brief",
+    "period": {
+      "end": "2026-11-26",
+      "start": "2026-11-26"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-26｜60秒 Brief：現場の仮想化・オープン制御・群運用の評価境界"
+  },
+  {
+    "id": "prd-20261126-daily-standard",
+    "period": {
+      "end": "2026-11-26",
+      "start": "2026-11-26"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-26｜現場の仮想化・オープン制御・群運用の評価境界"
+  },
+  {
+    "id": "prd-20261129-brief",
+    "period": {
+      "end": "2026-11-29",
+      "start": "2026-11-29"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-29｜60秒 Brief：ベンチマークの集計結果を顧客業務の成果と混同しない"
+  },
+  {
+    "id": "prd-20261129-daily-standard",
+    "period": {
+      "end": "2026-11-29",
+      "start": "2026-11-29"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-29｜ベンチマークの集計結果を顧客業務の成果と混同しない"
+  },
+  {
+    "id": "prd-20261130-brief",
+    "period": {
+      "end": "2026-11-30",
+      "start": "2026-11-30"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-30｜60秒 Brief：人の経験・共通技能・機体Adapterによる開発資産の再利用"
+  },
+  {
+    "id": "prd-20261130-daily-standard",
+    "period": {
+      "end": "2026-11-30",
+      "start": "2026-11-30"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-30｜人の経験・共通技能・機体Adapterによる開発資産の再利用"
+  },
+  {
+    "id": "prd-202612-backfill-research",
+    "period": {
+      "end": "2026-12-13",
+      "start": "2026-12-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12（13日まで）｜学習・世界表現・実行・事業の統合（研究版）"
+  },
+  {
+    "id": "prd-202612-backfill-standard",
+    "period": {
+      "end": "2026-12-13",
+      "start": "2026-12-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12（13日まで）｜学習・世界表現・実行・事業の統合"
+  },
+  {
+    "id": "prd-special-20261213-experience-academy",
+    "period": {
+      "end": "2026-12-13",
+      "start": "2026-02-01"
+    },
+    "profile": "academy",
+    "revision": 1,
+    "status": "draft",
+    "title": "Academy｜ロボットは人間の経験からどうやって仕事を覚えるのか"
+  },
+  {
+    "id": "prd-special-20261213-experience-brief",
+    "period": {
+      "end": "2026-12-13",
+      "start": "2026-02-01"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "60秒 Brief｜ロボットの経験は、再利用できる開発資産になるか"
+  },
+  {
+    "id": "prd-special-20261213-experience-business",
+    "period": {
+      "end": "2026-12-13",
+      "start": "2026-02-01"
+    },
+    "profile": "business",
+    "revision": 1,
+    "status": "draft",
+    "title": "Business Opportunity｜Physical AIの回帰評価・変更来歴をサービス化できるか"
+  },
+  {
+    "id": "prd-special-20261213-experience-executive",
+    "period": {
+      "end": "2026-12-13",
+      "start": "2026-02-01"
+    },
+    "profile": "executive",
+    "revision": 1,
+    "status": "draft",
+    "title": "Executive Review｜身体知能への投資は、学習能力と現場検証能力を分けて判断する"
+  },
+  {
+    "id": "prd-special-20261213-experience-research",
+    "period": {
+      "end": "2026-12-13",
+      "start": "2026-02-01"
+    },
+    "profile": "research",
+    "revision": 1,
+    "status": "draft",
+    "title": "Research Digest｜Cross-Embodiment Learningと評価・運用の分離"
+  }
+]

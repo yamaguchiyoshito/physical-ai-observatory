@@ -1,0 +1,154 @@
+{
+  "accepted_at": "2026-12-13T19:27:25.461265+09:00",
+  "added": [
+    {
+      "id": "src-xpeng-turing-physical-ai",
+      "revision": 1
+    },
+    {
+      "id": "src-regharness-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-robouniverse-10k-release",
+      "revision": 1
+    },
+    {
+      "id": "src-sensenova-roborsi-full-release",
+      "revision": 1
+    },
+    {
+      "id": "src-fluent-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-dexlink-paper",
+      "revision": 1
+    },
+    {
+      "id": "clm-xpeng-turing-architecture",
+      "revision": 1
+    },
+    {
+      "id": "clm-xpeng-iron-rollout",
+      "revision": 1
+    },
+    {
+      "id": "clm-regharness-governance",
+      "revision": 1
+    },
+    {
+      "id": "clm-regharness-libero-pro",
+      "revision": 1
+    },
+    {
+      "id": "clm-robouniverse-10k-scope",
+      "revision": 1
+    },
+    {
+      "id": "clm-robouniverse-10k-sft",
+      "revision": 1
+    },
+    {
+      "id": "clm-sensenova-roborsi-routing",
+      "revision": 1
+    },
+    {
+      "id": "clm-sensenova-roborsi-real",
+      "revision": 1
+    },
+    {
+      "id": "clm-fluent-early-exit",
+      "revision": 1
+    },
+    {
+      "id": "clm-fluent-robot-time",
+      "revision": 1
+    },
+    {
+      "id": "clm-dexlink-template-transfer",
+      "revision": 1
+    },
+    {
+      "id": "ent-xpeng-turing-architecture",
+      "revision": 1
+    },
+    {
+      "id": "ent-xpeng-iron",
+      "revision": 1
+    },
+    {
+      "id": "ent-regharness",
+      "revision": 1
+    },
+    {
+      "id": "ent-robouniverse-10k",
+      "revision": 1
+    },
+    {
+      "id": "ent-sensenova-roborsi-27b",
+      "revision": 1
+    },
+    {
+      "id": "ent-fluent-looped-models",
+      "revision": 1
+    },
+    {
+      "id": "ent-dexlink",
+      "revision": 1
+    },
+    {
+      "id": "evt-xpeng-turing-physical-ai",
+      "revision": 1
+    },
+    {
+      "id": "evt-regharness-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-robouniverse-10k-release",
+      "revision": 1
+    },
+    {
+      "id": "evt-sensenova-roborsi-full-release",
+      "revision": 1
+    },
+    {
+      "id": "evt-fluent-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-dexlink-paper",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261125-execution-development-architecture",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261125-regharness-trials",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261125-verified-skill-lifecycle",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261125-fluent-success",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261125-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261125-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "5d77324d7b353a61197cec806b7fc948124d415c0e86ba3303dfbd2cfe526d9d",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-5a6fc7a23a65b793835f",
+  "warnings": []
+}

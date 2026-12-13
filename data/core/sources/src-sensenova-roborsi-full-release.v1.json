@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-sensenova-roborsi-full-release",
+  "notes": "本文表示11/25、URLの日付部分11/26。本文表示日を採用し相違を保持。",
+  "published_on": "2026-11-25",
+  "publisher": "SenseTime",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "SenseNova-RoboRSI-27B Full Release Outscores GPT-6-Astra, Pushing the Limits of a 27B Model with Recursive Self-Improvement",
+  "type": "source",
+  "url": "https://www.sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138"
+}

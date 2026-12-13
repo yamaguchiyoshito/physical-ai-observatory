@@ -1,0 +1,816 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "c790e44e8ec35796b5c10bfa71c9f8b0cd17c827",
+  "model": "GPT-6.2",
+  "notes": "2026-12-13選択的遡及調査。企業・法定発表の取得本文、原論文要旨または著者要旨転載と既存Claimに基づく。直接取得の失敗と取得時点を記録。全文精査・独立再現・全探索枠の消化は未実施。",
+  "period": {
+    "end": "2026-11-30",
+    "start": "2026-11-30"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-gigaworld-policy-06-paper",
+      "notes": "arXivの初回投稿日と著者要旨を検索取得。評価表全文は未精査。",
+      "published_on": "2026-11-30",
+      "publisher": "Angyuan Ma et al.",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+      "type": "source",
+      "url": "https://arxiv.org/abs/2611.40739"
+    },
+    {
+      "classification": "public",
+      "id": "src-forcesteed-leivor-release",
+      "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。",
+      "published_on": "2026-11-30",
+      "publisher": "Forcesteed Robotics",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "多様なロボットを、ひとつの開発環境へ。Forcesteed-LEIVORの製品版提供を開始",
+      "type": "source",
+      "url": "https://www.forcesteed.com/news/leivor-release/"
+    },
+    {
+      "classification": "public",
+      "id": "src-vstone-airzero-release",
+      "notes": "製品新着一覧の11/30発売告知を確認。個別製品仕様は別途精査。",
+      "published_on": "2026-11-30",
+      "publisher": "ヴイストン",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "ヴイストン製品新着情報：AirZero販売開始",
+      "type": "source",
+      "url": "https://www.vstone.co.jp/"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者要旨。使用データ量・機体別の変換誤差、公開物を全文で精査していない。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-gigaworld-policy-06-paper",
+            "revision": 1
+          },
+          "support": "GigaWorld-Policy-0.6は人の腕と手の動きをロボット互換の行動空間へ表現し、人間の一人称動画と実機実演で動画変化と行動を共同学習する方式を提案した。"
+        }
+      ],
+      "id": "clm-gigaworld-policy-06-action-representation",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "GigaWorld-Policy-0.6は人の腕と手の動きをロボット互換の行動空間へ表現し、人間の一人称動画と実機実演で動画変化と行動を共同学習する方式を提案した。",
+      "status": "verified",
+      "title": "人とロボットの行動表現の共通化",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "研究手法。速度向上の量、成功率、接触安全性、評価分母は本文の追加精査対象。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-gigaworld-policy-06-paper",
+            "revision": 1
+          },
+          "support": "著者は動作と映像の時刻対応を保ちながら時間方向に間引いた教師信号で学習し、腕・手の協調動作を高速化する方法を報告した。"
+        }
+      ],
+      "id": "clm-gigaworld-policy-06-temporal-compression",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "著者は動作と映像の時刻対応を保ちながら時間方向に間引いた教師信号で学習し、腕・手の協調動作を高速化する方法を報告した。",
+      "status": "verified",
+      "title": "時間圧縮による方策学習",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "製品発表。開発工数削減や全機能の実機検証の実績ではない。",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-forcesteed-leivor-release",
+            "revision": 1
+          },
+          "support": "Forcesteed Roboticsは11月30日にLEIVOR製品版の提供を開始し、教示・学習・推論・シミュレーション・実機制御を共通の開発環境で扱うと説明した。"
+        }
+      ],
+      "id": "clm-forcesteed-leivor-unified-dev",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Forcesteed Roboticsは11月30日にLEIVOR製品版の提供を開始し、教示・学習・推論・シミュレーション・実機制御を共通の開発環境で扱うと説明した。",
+      "status": "verified",
+      "title": "ロボット開発の統合環境",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "2026/11/30の企業発表値。425機種の実機動作・商用導入を意味しない。",
+      "evidence": [
+        {
+          "locator": "多機種対応／注記",
+          "source": {
+            "id": "src-forcesteed-leivor-release",
+            "revision": 1
+          },
+          "support": "同社は作業プログラムを共通化しAdapterで機種別の接続を担い、33メーカー等の425機種に対応すると発表した。試験提供中・実機検証未実施の機種も含む。"
+        }
+      ],
+      "id": "clm-forcesteed-leivor-adapters",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "同社は作業プログラムを共通化しAdapterで機種別の接続を担い、33メーカー等の425機種に対応すると発表した。試験提供中・実機検証未実施の機種も含む。",
+      "status": "verified",
+      "title": "機種固有接続の分離",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "販売開始の確認。詳しい機体仕様、出荷・業務性能・稼働実績は未確認。",
+      "evidence": [
+        {
+          "locator": "製品新着情報一覧",
+          "source": {
+            "id": "src-vstone-airzero-release",
+            "revision": 1
+          },
+          "support": "ヴイストンは11月30日にPhysical AI対応の台車移動型双腕ロボットAirZeroの販売開始を公式製品新着一覧で告知した。"
+        }
+      ],
+      "id": "clm-vstone-airzero-sale",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "ヴイストンは11月30日にPhysical AI対応の台車移動型双腕ロボットAirZeroの販売開始を公式製品新着一覧で告知した。",
+      "status": "verified",
+      "title": "移動型双腕ロボットの販売開始",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "GigaWorld-Policy-0.6",
+      "categories": [
+        "world-action-model"
+      ],
+      "classification": "public",
+      "definition": "人間動画とロボット実演の共通行動表現・時間圧縮を用いる世界行動モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-gigaworld-policy-06-paper",
+            "revision": 1
+          },
+          "support": "人間動画とロボット実演の共通行動表現・時間圧縮を用いる世界行動モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-gigaworld-policy-0-6",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "GigaWorld-Policy-0.6",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Forcesteed-LEIVOR",
+      "categories": [
+        "system-integration"
+      ],
+      "classification": "public",
+      "definition": "ロボット学習・推論・制御・シミュレーションの統合開発環境。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-forcesteed-leivor-release",
+            "revision": 1
+          },
+          "support": "ロボット学習・推論・制御・シミュレーションの統合開発環境。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-forcesteed-leivor",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Forcesteed-LEIVOR",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Forcesteed Robotics",
+      "categories": [
+        "system-integration"
+      ],
+      "classification": "public",
+      "definition": "ロボットSIer向け開発環境を提供する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-forcesteed-leivor-release",
+            "revision": 1
+          },
+          "support": "ロボットSIer向け開発環境を提供する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-forcesteed-robotics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Forcesteed Robotics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "AirZero",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "ヴイストンのPhysical AI対応台車移動型双腕ロボット。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-vstone-airzero-release",
+            "revision": 1
+          },
+          "support": "ヴイストンのPhysical AI対応台車移動型双腕ロボット。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-airzero",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "AirZero",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Vstone",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "ロボット機体・開発基盤を提供するヴイストン株式会社。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-vstone-airzero-release",
+            "revision": 1
+          },
+          "support": "ロボット機体・開発基盤を提供するヴイストン株式会社。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-vstone",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Vstone",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-gigaworld-policy-06-action-representation",
+          "revision": 1
+        },
+        {
+          "id": "clm-gigaworld-policy-06-temporal-compression",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-gigaworld-policy-0-6",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-30:gigaworld-policy-06-paper",
+      "event_kind": "research",
+      "id": "evt-gigaworld-policy-06-paper",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-30",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "行動表現と時間圧縮学習を提案。",
+      "title": "GigaWorld-Policy-0.6：人間動画と時間圧縮による巧緻操作学習",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-forcesteed-leivor-unified-dev",
+          "revision": 1
+        },
+        {
+          "id": "clm-forcesteed-leivor-adapters",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-forcesteed-leivor",
+          "revision": 1
+        },
+        {
+          "id": "ent-forcesteed-robotics",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-30:forcesteed-leivor-release",
+      "event_kind": "release",
+      "id": "evt-forcesteed-leivor-release",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-30",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "LEIVOR製品版を提供開始、425機種対応（検証未実施等を含む）を公表。",
+      "title": "Forcesteed：機体Adapterを用いる統合開発環境の製品版",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-vstone-airzero-sale",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-vstone",
+          "revision": 1
+        },
+        {
+          "id": "ent-airzero",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-30:vstone-airzero-release",
+      "event_kind": "release",
+      "id": "evt-vstone-airzero-release",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-30",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "公式製品一覧で発売を公表。",
+      "title": "ヴイストン：移動型双腕ロボットAirZero販売開始",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-gigaworld-policy-06-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-forcesteed-leivor-release",
+          "revision": 1
+        },
+        {
+          "id": "evt-vstone-airzero-release",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261130-portable-development",
+      "interpretation": "人間の経験をロボットの行動表現へ移す研究、多機種を扱う開発環境、利用できる機体の供給はそれぞれ開発能力の再利用に関わる。共通化は接続検証・機体別安全性・業務検証を不要にしない。",
+      "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "共通行動表現と機体固有の制御・評価を分離する",
+      "type": "insight"
+    },
+    {
+      "caption": "独立した研究・製品発表から構成した概念図。LEIVORがGigaWorldやAirZeroに対応済みという意味ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "data",
+          "label": "学習",
+          "relation": "information-flow",
+          "to": "skill"
+        },
+        {
+          "from": "skill",
+          "label": "変換",
+          "relation": "association",
+          "to": "adapter1"
+        },
+        {
+          "from": "skill",
+          "label": "変換",
+          "relation": "association",
+          "to": "adapter2"
+        },
+        {
+          "from": "adapter1",
+          "label": "実機試験",
+          "relation": "dependency",
+          "to": "eval1"
+        },
+        {
+          "from": "adapter2",
+          "label": "実機試験",
+          "relation": "dependency",
+          "to": "eval2"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261130-portable-skill-architecture",
+      "message": "行動資産と機体Adapterを分ける開発構成",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "data",
+          "label": "人・実機の経験",
+          "role": "observation",
+          "row": 1
+        },
+        {
+          "column": 1,
+          "id": "skill",
+          "label": "共通行動・技能",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 2,
+          "id": "adapter1",
+          "label": "機体AのAdapter",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "adapter2",
+          "label": "機体BのAdapter",
+          "role": "knowledge",
+          "row": 2
+        },
+        {
+          "column": 3,
+          "id": "eval1",
+          "label": "機体Aの評価",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 3,
+          "id": "eval2",
+          "label": "機体Bの評価",
+          "role": "observation",
+          "row": 2
+        }
+      ],
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "refs": [
+        {
+          "id": "clm-gigaworld-policy-06-action-representation",
+          "revision": 1
+        },
+        {
+          "id": "clm-forcesteed-leivor-unified-dev",
+          "revision": 1
+        },
+        {
+          "id": "clm-forcesteed-leivor-adapters",
+          "revision": 1
+        },
+        {
+          "id": "ins-20261130-portable-development",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "行動資産と機体Adapterを分ける開発構成",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261130-portable-skill-architecture",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261130-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-30",
+        "start": "2026-11-30"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11/30の論文と二つの国内製品発表を観測。原論文要旨、企業の公式リリース・発売一覧の取得範囲に限定する。相互接続を確認していない製品を一つの導入構成として扱わない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gigaworld-policy-06-action-representation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gigaworld-policy-06-temporal-compression",
+                  "revision": 1
+                }
+              ],
+              "text": "GigaWorld-Policy-0.6は人間の腕と手の動きをロボット互換の行動空間へ移し、一人称動画とロボットの実演で動作と視覚変化を共同学習する世界行動モデルを提案した。模倣学習が遅い見本の動作時間を引き継ぐ問題に対して、対応する映像と行動を時間方向に圧縮した教師信号を使い、より速い協調動作を学習する。要旨は実機とシミュレーションでの評価を説明するが、今回の確認では試行分母や速度・成功率の詳細を確定しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-forcesteed-leivor-unified-dev",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-vstone-airzero-sale",
+                  "revision": 1
+                }
+              ],
+              "text": "Forcesteed RoboticsはLEIVORの製品版を11月30日に提供開始した。動作教示、AI学習・推論、仮想環境、実行制御を共通の開発環境で扱い、作業プログラムと機種固有の接続をAdapterによって分離すると説明する。33メーカー等425機種に対応するという発表には、試験提供中や実機で動作検証していない機種が含まれる。425機種で実際の業務が稼働していることを示す値ではない。ヴイストンは同日、台車移動型双腕ロボットAirZeroの販売開始を公式一覧で告知した。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261130-portable-development",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gigaworld-policy-06-action-representation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gigaworld-policy-06-temporal-compression",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                }
+              ],
+              "text": "人間の経験を複数のロボットで活用するには、記録された人の動作をそのまま機体の関節指令へ変換するだけでは足りない。手と物体の相対位置、接触条件、作業の達成状態、時間の対応を保存し、機体の可動域と制御仕様に適合する行動を生成する必要がある。GigaWorldの研究は共通の行動空間と時間圧縮を対象にする。LEIVORの製品は開発時の作業仕様と実行先の接続を分ける方向を示す。研究で共通の表現を得ることと、開発環境で機体へ接続できることは互いに関係するが、同一の達成状態ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-forcesteed-leivor-unified-dev",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261130-portable-development",
+                  "revision": 1
+                }
+              ],
+              "text": "Adapterの評価では、接続可能な機種数、機体の基本動作を検証した機種数、対象業務を実機で検証した機種数、継続稼働中の機種数を分ける。通信やAPIが成立しても、腕の届く範囲、把持器の形状、駆動能力、停止動作が異なれば技能の前提条件が変わる。既存の作業プログラムを変更せずに再利用できた割合、機体固有の設定にかかった工数、安全試験に必要な時間を測ることで、共通化の実際の開発効果を把握できる。対応数の拡大によって共通部品の更新時に再試験すべき範囲も拡大するため、利用実績を含めた評価の優先順位が必要になる。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-gigaworld-policy-06-temporal-compression",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-vstone-airzero-sale",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261130-portable-development",
+                  "revision": 1
+                }
+              ],
+              "text": "時間圧縮による動作高速化を評価する場合も、単体の行動生成の速度と業務の処理時間は異なる。速く動くことで接触や精度の失敗が増え、復旧や人の介入が増えれば全体の処理時間は短くならない可能性がある。速度、作業成功、接触時の品質、失敗時の時間を同じ試験条件で記録する必要がある。実機の販売開始は検証可能な身体が供給される事象だが、研究用方策や他製品のAdapterが対応することを証明しない。経験データ、学習済み技能、接続仕様、実機評価を独立して版管理することが、物理AI開発の再利用性と信頼性の両方に関わる。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "著者要旨、公式製品発表、発売一覧の範囲。論文の全評価値、Adapterの実機検証範囲、個別機体の仕様・出荷・稼働実績は未確認。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-gigaworld-policy-06-action-representation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gigaworld-policy-06-temporal-compression",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-unified-dev",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-vstone-airzero-sale",
+                  "revision": 1
+                }
+              ],
+              "text": "人間から機体への行動変換誤差、時間圧縮と接触品質の関係、Adapter対応と実機検証の内訳、技能の再利用率、機種変更時の回帰評価を追う。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-30｜人の経験・共通技能・機体Adapterによる開発資産の再利用",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261130-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-30",
+        "start": "2026-11-30"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-gigaworld-policy-06-action-representation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gigaworld-policy-06-temporal-compression",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-vstone-airzero-sale",
+                  "revision": 1
+                }
+              ],
+              "text": "GigaWorldは人間動画と時間圧縮で巧緻操作を学習。LEIVOR製品版は425機種対応（未検証等を含む）、AirZeroは販売開始。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261130-portable-development",
+                  "revision": 1
+                }
+              ],
+              "text": "学習資産、機体接続、実機評価を独立に管理する。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-gigaworld-policy-06-temporal-compression",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-vstone-airzero-sale",
+                  "revision": 1
+                }
+              ],
+              "text": "機体別の移植工数、評価範囲、速度と品質を確認。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-30｜60秒 Brief：人の経験・共通技能・機体Adapterによる開発資産の再利用",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

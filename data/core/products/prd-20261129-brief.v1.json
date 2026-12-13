@@ -1,0 +1,73 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261129-brief",
+  "manifest_id": "run-94809fac1ebc3128b0f8",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-29",
+    "start": "2026-11-29"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-ff-omnimind-robocoliseum-result",
+              "revision": 1
+            },
+            {
+              "id": "clm-ff-omnimind-hybrid-plan",
+              "revision": 1
+            }
+          ],
+          "text": "FFはOmniMindのRoboColiseum総合首位と12月2日の納入行事予定を公表。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261129-benchmark-commercial-boundary",
+              "revision": 1
+            }
+          ],
+          "text": "評価順位は顧客環境での業務成立を証明しない。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-ff-omnimind-robocoliseum-result",
+              "revision": 1
+            },
+            {
+              "id": "clm-ff-omnimind-hybrid-plan",
+              "revision": 1
+            }
+          ],
+          "text": "主催者評価と納入・利用実績を別々に確認。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-29｜60秒 Brief：ベンチマークの集計結果を顧客業務の成果と混同しない",
+  "type": "product"
+}

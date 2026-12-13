@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-kawasaki-beckhoff-mou",
+  "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。",
+  "published_on": "2026-11-26",
+  "publisher": "Beckhoff Automation",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Open control technologies for next-generation robot systems",
+  "type": "source",
+  "url": "https://www.beckhoff.com/cs-cz/company/news/open-control-technologies-for-next-generation-robot-systems.html"
+}

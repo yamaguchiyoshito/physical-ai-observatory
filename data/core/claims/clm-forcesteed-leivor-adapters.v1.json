@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "2026/11/30の企業発表値。425機種の実機動作・商用導入を意味しない。",
+  "evidence": [
+    {
+      "locator": "多機種対応／注記",
+      "source": {
+        "id": "src-forcesteed-leivor-release",
+        "revision": 1
+      },
+      "support": "同社は作業プログラムを共通化しAdapterで機種別の接続を担い、33メーカー等の425機種に対応すると発表した。試験提供中・実機検証未実施の機種も含む。"
+    }
+  ],
+  "id": "clm-forcesteed-leivor-adapters",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "同社は作業プログラムを共通化しAdapterで機種別の接続を担い、33メーカー等の425機種に対応すると発表した。試験提供中・実機検証未実施の機種も含む。",
+  "status": "verified",
+  "title": "機種固有接続の分離",
+  "type": "claim"
+}

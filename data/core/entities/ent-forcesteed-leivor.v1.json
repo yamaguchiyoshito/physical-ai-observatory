@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Forcesteed-LEIVOR",
+  "categories": [
+    "system-integration"
+  ],
+  "classification": "public",
+  "definition": "ロボット学習・推論・制御・シミュレーションの統合開発環境。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-forcesteed-leivor-release",
+        "revision": 1
+      },
+      "support": "ロボット学習・推論・制御・シミュレーションの統合開発環境。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-forcesteed-leivor",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Forcesteed-LEIVOR",
+  "type": "entity"
+}

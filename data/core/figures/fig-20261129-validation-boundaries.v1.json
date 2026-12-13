@@ -1,0 +1,70 @@
+{
+  "caption": "編集上の検証段階。FFの実際の導入完了や事業成果を示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "bench",
+      "label": "適用範囲",
+      "relation": "association",
+      "to": "task"
+    },
+    {
+      "from": "task",
+      "label": "条件設定",
+      "relation": "dependency",
+      "to": "trial"
+    },
+    {
+      "from": "trial",
+      "label": "運用確認",
+      "relation": "dependency",
+      "to": "value"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261129-validation-boundaries",
+  "message": "評価結果から顧客利用を検証する段階",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "bench",
+      "label": "評価課題・採点",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "task",
+      "label": "顧客の利用条件",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "trial",
+      "label": "現地の試験",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "value",
+      "label": "継続利用・成果",
+      "role": "insight",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "refs": [
+    {
+      "id": "ins-20261129-benchmark-commercial-boundary",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "評価結果から顧客利用を検証する段階",
+  "type": "figure"
+}

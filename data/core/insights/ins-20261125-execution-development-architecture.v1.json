@@ -1,0 +1,38 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-xpeng-turing-physical-ai",
+      "revision": 1
+    },
+    {
+      "id": "evt-regharness-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-robouniverse-10k-release",
+      "revision": 1
+    },
+    {
+      "id": "evt-sensenova-roborsi-full-release",
+      "revision": 1
+    },
+    {
+      "id": "evt-fluent-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-dexlink-paper",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261125-execution-development-architecture",
+  "interpretation": "車両・機体の共通化、仮想環境生産、コード・技能の検証、計算深度の選択、接触テンプレートの再利用は異なる開発・実行上の改善対象。学習環境、技能版、実行時制御、評価、変更権限を分けて観測する。",
+  "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "実行時の意思決定と開発時の知識更新を分離する",
+  "type": "insight"
+}

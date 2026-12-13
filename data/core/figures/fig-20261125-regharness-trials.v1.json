@@ -1,0 +1,40 @@
+{
+  "caption": "著者・企業報告。比較条件を限定し、独立再現や一般性能を意味しない。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "RATs",
+      "value": 71
+    },
+    {
+      "label": "実行統制のみ",
+      "value": 105
+    },
+    {
+      "label": "技能改訂のみ",
+      "value": 135
+    },
+    {
+      "label": "両方",
+      "value": 158
+    }
+  ],
+  "evaluation_conditions": "著者の対にした180試行と2×2 ablation。実機評価ではない。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-20261125-regharness-trials",
+  "message": "RegHarness：LIBERO-PROの統制・技能改訂別の成功数",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "refs": [
+    {
+      "id": "clm-regharness-libero-pro",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "RegHarness：LIBERO-PROの統制・技能改訂別の成功数",
+  "type": "figure",
+  "unit": "成功/180試行"
+}

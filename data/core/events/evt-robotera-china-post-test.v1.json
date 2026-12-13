@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-robotera-china-post-fleet",
+      "revision": 1
+    },
+    {
+      "id": "clm-robotera-china-post-throughput",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-robotera",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-26:robotera-china-post-test",
+  "event_kind": "deployment",
+  "id": "evt-robotera-china-post-test",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-26",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "45台の試験配置と特定試験時間の処理量を報告。",
+  "title": "ROBOTERA：中国郵政の複数人型ロボット試験",
+  "type": "event"
+}

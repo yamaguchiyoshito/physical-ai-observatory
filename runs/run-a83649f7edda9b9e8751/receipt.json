@@ -1,0 +1,50 @@
+{
+  "accepted_at": "2026-12-13T19:27:23.545832+09:00",
+  "added": [
+    {
+      "id": "src-deconav-act-paper",
+      "revision": 1
+    },
+    {
+      "id": "clm-deconav-act-task-scope",
+      "revision": 1
+    },
+    {
+      "id": "clm-deconav-act-handoff-metrics",
+      "revision": 1
+    },
+    {
+      "id": "clm-deconav-act-evaluation-gap",
+      "revision": 1
+    },
+    {
+      "id": "ent-deconav-act",
+      "revision": 1
+    },
+    {
+      "id": "evt-deconav-act-paper",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261124-physical-handoff",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261124-handoff-contract",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261124-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261124-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "d227825434c1a72b2b6cb9c3025b7b7445b153ff14f7094890c6be6664f75923",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-a83649f7edda9b9e8751",
+  "warnings": []
+}

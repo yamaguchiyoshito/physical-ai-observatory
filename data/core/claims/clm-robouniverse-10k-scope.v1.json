@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業配信。全ファイル、ライセンス、各環境の物理忠実度の独立確認は未実施。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-robouniverse-10k-release",
+        "revision": 1
+      },
+      "support": "Einsia AIは10,807の物理シミュレーション環境と500課題の評価セットを公表した。動画から場面・制御器・成功判定を生成し、独立したQAで確認する工程を説明した。"
+    }
+  ],
+  "id": "clm-robouniverse-10k-scope",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Einsia AIは10,807の物理シミュレーション環境と500課題の評価セットを公表した。動画から場面・制御器・成功判定を生成し、独立したQAで確認する工程を説明した。",
+  "status": "verified",
+  "title": "物理環境の生成と検証",
+  "type": "claim"
+}

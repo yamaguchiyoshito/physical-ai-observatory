@@ -700,6 +700,60 @@
   {
     "claim_refs": [
       {
+        "id": "clm-deconav-act-task-scope",
+        "revision": 1
+      },
+      {
+        "id": "clm-deconav-act-handoff-metrics",
+        "revision": 1
+      },
+      {
+        "id": "clm-deconav-act-evaluation-gap",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-deconav-act",
+        "revision": 1
+      },
+      {
+        "id": "ent-multi-robot-coordination",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-24:deconav-act-paper",
+    "id": "evt-deconav-act-paper",
+    "occurred_on": null,
+    "published_on": "2026-11-24",
+    "revision": 1,
+    "status": "verified",
+    "title": "DeCoNav-Act：複数ロボットの物理依存と引き渡しの評価"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-dexlink-template-transfer",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-dexlink",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-25:dexlink-paper",
+    "id": "evt-dexlink-paper",
+    "occurred_on": null,
+    "published_on": "2026-11-25",
+    "revision": 1,
+    "status": "verified",
+    "title": "DexLink：接触テンプレートから巧緻操作を生成"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-egoscale-01",
         "revision": 1
       },
@@ -811,6 +865,39 @@
   {
     "claim_refs": [
       {
+        "id": "clm-ff-omnimind-robocoliseum-result",
+        "revision": 1
+      },
+      {
+        "id": "clm-ff-omnimind-hybrid-plan",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ff-eai-robotics-ecosystem",
+        "revision": 1
+      },
+      {
+        "id": "ent-ff-omnimind",
+        "revision": 1
+      },
+      {
+        "id": "ent-robocoliseum",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-29:ff-omnimind-robocoliseum",
+    "id": "evt-ff-omnimind-robocoliseum",
+    "occurred_on": null,
+    "published_on": "2026-11-29",
+    "revision": 1,
+    "status": "verified",
+    "title": "FF OmniMind：ベンチマーク評価結果と提供計画"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-figure-helix-2-5-01",
         "revision": 1
       },
@@ -840,6 +927,60 @@
     "revision": 1,
     "status": "verified",
     "title": "Figure Helix 2.5：未学習の家庭環境での評価"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-fluent-early-exit",
+        "revision": 1
+      },
+      {
+        "id": "clm-fluent-robot-time",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-fluent-looped-models",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-25:fluent-paper",
+    "id": "evt-fluent-paper",
+    "occurred_on": null,
+    "published_on": "2026-11-25",
+    "revision": 1,
+    "status": "verified",
+    "title": "FLUENT：反復推論の早期出力学習"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-forcesteed-leivor-unified-dev",
+        "revision": 1
+      },
+      {
+        "id": "clm-forcesteed-leivor-adapters",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-forcesteed-leivor",
+        "revision": 1
+      },
+      {
+        "id": "ent-forcesteed-robotics",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-30:forcesteed-leivor-release",
+    "id": "evt-forcesteed-leivor-release",
+    "occurred_on": null,
+    "published_on": "2026-11-30",
+    "revision": 1,
+    "status": "verified",
+    "title": "Forcesteed：機体Adapterを用いる統合開発環境の製品版"
   },
   {
     "claim_refs": [
@@ -1271,6 +1412,31 @@
   {
     "claim_refs": [
       {
+        "id": "clm-gigaworld-policy-06-action-representation",
+        "revision": 1
+      },
+      {
+        "id": "clm-gigaworld-policy-06-temporal-compression",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-gigaworld-policy-0-6",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-30:gigaworld-policy-06-paper",
+    "id": "evt-gigaworld-policy-06-paper",
+    "occurred_on": null,
+    "published_on": "2026-11-30",
+    "revision": 1,
+    "status": "verified",
+    "title": "GigaWorld-Policy-0.6：人間動画と時間圧縮による巧緻操作学習"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-gpt-54-01",
         "revision": 1
       },
@@ -1427,6 +1593,31 @@
     "revision": 1,
     "status": "verified",
     "title": "GXO・Apptronik：運用試験拡大と条件付きRaaS展開"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-hololab-simulation-scan",
+        "revision": 1
+      },
+      {
+        "id": "clm-hololab-simulation-kit-process",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-hololab",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-26:hololab-robot-simulation-kit",
+    "id": "evt-hololab-robot-simulation-kit",
+    "occurred_on": null,
+    "published_on": "2026-11-26",
+    "revision": 1,
+    "status": "verified",
+    "title": "ホロラボ：現場スキャンによる導入前仮想検証"
   },
   {
     "claim_refs": [
@@ -1727,6 +1918,31 @@
   {
     "claim_refs": [
       {
+        "id": "clm-kawasaki-beckhoff-open-control",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-kawasaki-heavy-industries",
+        "revision": 1
+      },
+      {
+        "id": "ent-beckhoff-automation",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-26:kawasaki-beckhoff-mou",
+    "id": "evt-kawasaki-beckhoff-mou",
+    "occurred_on": null,
+    "published_on": "2026-11-26",
+    "revision": 1,
+    "status": "verified",
+    "title": "川崎重工・Beckhoff：オープン制御の共同検討"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-kimi-k25-release-date",
         "revision": 1
       },
@@ -1918,273 +2134,5 @@
     "revision": 1,
     "status": "verified",
     "title": "MolmoAct 2：オープンなロボット基盤モデル"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-molmoact-2-training-assets-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-molmoact-2-training-assets-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-ai2",
-        "revision": 1
-      },
-      {
-        "id": "ent-molmoact-2",
-        "revision": 1
-      },
-      {
-        "id": "ent-lerobot",
-        "revision": 1
-      },
-      {
-        "id": "ent-hugging-face",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-05-28:molmoact-2-training-assets",
-    "id": "evt-molmoact-2-training-assets",
-    "occurred_on": "2026-05-28",
-    "published_on": "2026-05-28",
-    "revision": 1,
-    "status": "verified",
-    "title": "MolmoAct 2の学習資産公開とLeRobot統合"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-mujin-green-logistics-cells",
-        "revision": 1
-      },
-      {
-        "id": "clm-mujin-green-logistics-control",
-        "revision": 1
-      },
-      {
-        "id": "clm-mujin-green-logistics-throughput",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-mujin",
-        "revision": 1
-      },
-      {
-        "id": "ent-green-logistics",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-11-19:mujin-green-logistics-20261119",
-    "id": "evt-mujin-green-logistics-20261119",
-    "occurred_on": null,
-    "published_on": "2026-11-19",
-    "revision": 1,
-    "status": "verified",
-    "title": "Mujin：グリーンロジスティクスの出荷ピッキング自動化"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-mujoco-v400-speculative-contact",
-        "revision": 1
-      },
-      {
-        "id": "clm-mujoco-v400-plasticity",
-        "revision": 1
-      },
-      {
-        "id": "clm-mujoco-v400-python",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-mujoco",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-11-06:mujoco-v400",
-    "id": "evt-mujoco-v400",
-    "occurred_on": null,
-    "published_on": "2026-11-06",
-    "revision": 1,
-    "status": "verified",
-    "title": "MuJoCo 4.0.0：接触・変形の表現と配布構成の更新"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-mujoco-v401-regression",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-mujoco",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-11-11:mujoco-v401",
-    "id": "evt-mujoco-v401",
-    "occurred_on": null,
-    "published_on": "2026-11-11",
-    "revision": 1,
-    "status": "verified",
-    "title": "MuJoCo 4.0.1：物理エンジンの不具合修正"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-nedo-multimodal-call-01",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-nedo",
-        "revision": 1
-      },
-      {
-        "id": "ent-domestic-multimodal-program",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-03-24:nedo-multimodal-call",
-    "id": "evt-nedo-multimodal-call",
-    "occurred_on": "2026-03-24",
-    "published_on": "2026-03-24",
-    "revision": 1,
-    "status": "verified",
-    "title": "国産マルチモーダル基盤モデル開発事業の公募"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-nedo-multimodal-selection-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-nedo-multimodal-selection-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-noetra",
-        "revision": 1
-      },
-      {
-        "id": "ent-aist",
-        "revision": 1
-      },
-      {
-        "id": "ent-meti",
-        "revision": 1
-      },
-      {
-        "id": "ent-nedo",
-        "revision": 1
-      },
-      {
-        "id": "ent-domestic-multimodal-program",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-06-30:nedo-multimodal-selection",
-    "id": "evt-nedo-multimodal-selection",
-    "occurred_on": "2026-06-30",
-    "published_on": "2026-06-30",
-    "revision": 1,
-    "status": "verified",
-    "title": "国産マルチモーダル基盤モデル事業の採択"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-neura-tum-robogym-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-neura-tum-robogym-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-neura-robotics",
-        "revision": 1
-      },
-      {
-        "id": "ent-tum",
-        "revision": 1
-      },
-      {
-        "id": "ent-tum-robogym",
-        "revision": 1
-      },
-      {
-        "id": "ent-4ne1-gen-4",
-        "revision": 1
-      },
-      {
-        "id": "ent-david-reger",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-10-22:neura-tum-robogym",
-    "id": "evt-neura-tum-robogym",
-    "occurred_on": "2026-10-22",
-    "published_on": "2026-10-22",
-    "revision": 1,
-    "status": "verified",
-    "title": "TUM RoboGym開設と4NE1 Gen 4発表"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-niantic-vega-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-niantic-vega-02",
-        "revision": 1
-      },
-      {
-        "id": "clm-niantic-vega-03",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-niantic-spatial",
-        "revision": 1
-      },
-      {
-        "id": "ent-vega-spatial-model",
-        "revision": 1
-      },
-      {
-        "id": "ent-horizongs-benchmark",
-        "revision": 1
-      },
-      {
-        "id": "ent-gaussian-splatting",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-12-08:niantic-vega",
-    "id": "evt-niantic-vega",
-    "occurred_on": "2026-12-08",
-    "published_on": "2026-12-08",
-    "revision": 1,
-    "status": "verified",
-    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定"
   }
 ]

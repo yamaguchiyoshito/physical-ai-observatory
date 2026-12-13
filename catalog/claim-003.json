@@ -1,5 +1,110 @@
 [
   {
+    "claim_kind": "plan",
+    "id": "clm-isaac-reference-humanoid-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T Reference Humanoid Robot：研究用参照機体：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-isaac-ros-5-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac ROS 5.0：エージェント型ロボット開発：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-isaac-ros-5-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac ROS 5.0：エージェント型ロボット開発：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-jepa-dots-dual-latent",
+    "revision": 1,
+    "status": "verified",
+    "title": "指示と物理予測の潜在表現分離"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-jepa-dots-libero",
+    "revision": 1,
+    "status": "verified",
+    "title": "学習済みLIBERO課題での評価"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-jhrti-kanto-factory-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "J-HRTI関東データファクトリーの稼働開始：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-jhrti-kanto-factory-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "J-HRTI関東データファクトリーの稼働開始：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-jpower-hitachi-macnica-agreement",
+    "revision": 1,
+    "status": "verified",
+    "title": "インフラ開発基盤の共同検討"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-jpower-hitachi-macnica-edge",
+    "revision": 1,
+    "status": "verified",
+    "title": "現場エッジ推論と役割分担"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-jpower-hitachi-macnica-loop",
+    "revision": 1,
+    "status": "verified",
+    "title": "シミュレーションと現場の閉ループ設計"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-kawasaki-beckhoff-open-control",
+    "revision": 1,
+    "status": "verified",
+    "title": "オープン制御に関する共同検討"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-kimi-k25-release-date",
+    "revision": 1,
+    "status": "verified",
+    "title": "Kimi K2.5公開日"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-kimi-k25-swarm-limit",
+    "revision": 1,
+    "status": "verified",
+    "title": "K2.5のサブエージェント規模"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-kimi-k25-swarm-speed",
+    "revision": 1,
+    "status": "verified",
+    "title": "Agent Swarmの高速化"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-lerobot-v070-interactive",
+    "revision": 1,
+    "status": "verified",
+    "title": "実行中の方策との対話"
+  },
+  {
     "claim_kind": "announcement",
     "id": "clm-lerobot-v070-streaming",
     "revision": 1,
@@ -313,110 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "π0.7：多様な技能の構成的汎化：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-07-03",
-    "revision": 1,
-    "status": "verified",
-    "title": "π0.7：多様な技能の構成的汎化：主張3"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-pi-api-beta-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Pi API beta：基盤モデルの学習・推論サービス：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-pi-api-beta-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Pi API beta：基盤モデルの学習・推論サービス：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-mem-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "MEM：ロボットの長期・短期記憶：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-mem-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "MEM：ロボットの長期・短期記憶：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-rlt-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "RL Tokens：精密操作の高速な追加学習：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-rlt-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "RL Tokens：精密操作の高速な追加学習：主張2"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-plamo-semground-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "PFN・PFR：PLaMo-SemGround共同開発：主張1"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-plamo-semground-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "PFN・PFR：PLaMo-SemGround共同開発：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-prism-release",
-    "revision": 1,
-    "status": "verified",
-    "title": "Prism提供開始"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-project-genie-release",
-    "revision": 1,
-    "status": "verified",
-    "title": "Project Genie提供開始"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-project-genie-worlds",
-    "revision": 1,
-    "status": "verified",
-    "title": "インタラクティブ環境の生成"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-pudu-one-brain-strategy",
-    "revision": 1,
-    "status": "verified",
-    "title": "共通技術基盤と機体別の設計"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-pudu-six-product-lines",
-    "revision": 1,
-    "status": "verified",
-    "title": "用途別の製品群"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pyrua-datafarm-cost",
-    "revision": 1,
-    "status": "verified",
-    "title": "合成データ生産費用の報告"
   }
 ]

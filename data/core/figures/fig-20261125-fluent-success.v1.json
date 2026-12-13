@@ -1,0 +1,32 @@
+{
+  "caption": "著者・企業報告。比較条件を限定し、独立再現や一般性能を意味しない。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "比較条件",
+      "value": 62.3
+    },
+    {
+      "label": "FLUENT",
+      "value": 74.6
+    }
+  ],
+  "evaluation_conditions": "著者の同研究内実機評価。成功試行の所要時間とは別指標。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-20261125-fluent-success",
+  "message": "FLUENT：実機成功率の比較",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "refs": [
+    {
+      "id": "clm-fluent-robot-time",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "FLUENT：実機成功率の比較",
+  "type": "figure",
+  "unit": "%"
+}

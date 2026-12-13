@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "シミュレーションのベンチマーク設計。実運用・安全評価とは異なる。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-deconav-act-paper",
+        "revision": 1
+      },
+      "support": "著者は並行分担と物理的依存を区別し、全体成功、経路効率、引き渡しの到達・成功、検証済みの引き渡し前状態からの診断を測る評価を提案した。"
+    }
+  ],
+  "id": "clm-deconav-act-handoff-metrics",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者は並行分担と物理的依存を区別し、全体成功、経路効率、引き渡しの到達・成功、検証済みの引き渡し前状態からの診断を測る評価を提案した。",
+  "status": "verified",
+  "title": "物理的な引き渡しの指標",
+  "type": "claim"
+}

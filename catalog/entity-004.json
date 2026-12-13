@@ -1,6 +1,148 @@
 [
   {
     "aliases": [
+      "pi0.6"
+    ],
+    "canonical_name": "π0.6",
+    "entity_type": "model",
+    "id": "ent-pi-0-6",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.6"
+  },
+  {
+    "aliases": [
+      "pi0.7"
+    ],
+    "canonical_name": "π0.7",
+    "entity_type": "model",
+    "id": "ent-pi-0-7",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7"
+  },
+  {
+    "aliases": [
+      "Pi API beta"
+    ],
+    "canonical_name": "Pi API",
+    "entity_type": "product",
+    "id": "ent-pi-api",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Pi API"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "PLaMo-SemGround",
+    "entity_type": "model",
+    "id": "ent-plamo-semground",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "PLaMo-SemGround"
+  },
+  {
+    "aliases": [
+      "PFN"
+    ],
+    "canonical_name": "Preferred Networks",
+    "entity_type": "organization",
+    "id": "ent-preferred-networks",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Preferred Networks"
+  },
+  {
+    "aliases": [
+      "PFR"
+    ],
+    "canonical_name": "Preferred Robotics",
+    "entity_type": "organization",
+    "id": "ent-preferred-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Preferred Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Project Genie",
+    "entity_type": "product",
+    "id": "ent-project-genie",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Project Genie"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Pudu Robotics",
+    "entity_type": "organization",
+    "id": "ent-pudu-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Pudu Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "PyRUA-DataFarm",
+    "entity_type": "technology",
+    "id": "ent-pyrua-datafarm",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "PyRUA-DataFarm"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RegHarness",
+    "entity_type": "technology",
+    "id": "ent-regharness",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RegHarness"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Renesas Electronics",
+    "entity_type": "organization",
+    "id": "ent-renesas",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Renesas Electronics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Rhoda AI",
+    "entity_type": "organization",
+    "id": "ent-rhoda-ai",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Rhoda AI"
+  },
+  {
+    "aliases": [
+      "Ricoh"
+    ],
+    "canonical_name": "リコー",
+    "entity_type": "organization",
+    "id": "ent-ricoh",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "リコー"
+  },
+  {
+    "aliases": [
       "RLT"
     ],
     "canonical_name": "RL Tokens",
@@ -43,6 +185,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "RoboCap-10k",
+    "entity_type": "dataset",
+    "id": "ent-robocap-10k",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboCap-10k"
+  },
+  {
+    "aliases": [],
     "canonical_name": "RoboCasa Kitchen",
     "entity_type": "benchmark",
     "id": "ent-robocasa-kitchen",
@@ -53,6 +205,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "RoboColiseum",
+    "entity_type": "benchmark",
+    "id": "ent-robocoliseum",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboColiseum"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Robotec.ai",
     "entity_type": "organization",
     "id": "ent-robotec-ai",
@@ -60,6 +222,26 @@
     "revision": 1,
     "status": "verified",
     "title": "Robotec.ai"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ROBOTERA",
+    "entity_type": "organization",
+    "id": "ent-robotera",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ROBOTERA"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RoboUniverse-10K",
+    "entity_type": "dataset",
+    "id": "ent-robouniverse-10k",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboUniverse-10K"
   },
   {
     "aliases": [],
@@ -152,6 +334,16 @@
     "revision": 1,
     "status": "verified",
     "title": "ScanAR"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "SenseNova-RoboRSI-27B",
+    "entity_type": "model",
+    "id": "ent-sensenova-roborsi-27b",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "SenseNova-RoboRSI-27B"
   },
   {
     "aliases": [],
@@ -433,201 +625,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Unitree"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Unitree H2 Plus",
-    "entity_type": "product",
-    "id": "ent-unitree-h2-plus",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Unitree H2 Plus"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Vega",
-    "entity_type": "model",
-    "id": "ent-vega-spatial-model",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Vega"
-  },
-  {
-    "aliases": [
-      "視覚的サブゴール"
-    ],
-    "canonical_name": "Visual subgoal",
-    "entity_type": "concept",
-    "id": "ent-visual-subgoal",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Visual subgoal"
-  },
-  {
-    "aliases": [
-      "VLA",
-      "VLA model"
-    ],
-    "canonical_name": "Vision-Language-Action",
-    "entity_type": "technology",
-    "id": "ent-vla",
-    "identity_uris": [],
-    "name_ja": "視覚言語行動モデル",
-    "revision": 1,
-    "status": "verified",
-    "title": "Vision-Language-Action"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "WALL-OSS-1.0",
-    "entity_type": "model",
-    "id": "ent-wall-oss-10",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "WALL-OSS-1.0"
-  },
-  {
-    "aliases": [
-      "全身制御"
-    ],
-    "canonical_name": "Whole-body control",
-    "entity_type": "technology",
-    "id": "ent-whole-body-control",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Whole-body control"
-  },
-  {
-    "aliases": [
-      "WAM",
-      "世界・行動モデル"
-    ],
-    "canonical_name": "World-Action Model",
-    "entity_type": "technology",
-    "id": "ent-world-action-model",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "World-Action Model"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "World Model",
-    "entity_type": "concept",
-    "id": "ent-world-model",
-    "identity_uris": [],
-    "name_ja": "ワールドモデル",
-    "revision": 1,
-    "status": "verified",
-    "title": "World Model"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "X Square Robot",
-    "entity_type": "organization",
-    "id": "ent-x-square-robot",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "X Square Robot"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Xiaomi Robotics",
-    "entity_type": "organization",
-    "id": "ent-xiaomi-robotics",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi Robotics"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Xiaomi-Robotics-0",
-    "entity_type": "model",
-    "id": "ent-xiaomi-robotics-0",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-0"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Xiaomi-Robotics-1",
-    "entity_type": "model",
-    "id": "ent-xiaomi-robotics-1",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-1"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Xiaomi-Robotics-U1",
-    "entity_type": "model",
-    "id": "ent-xiaomi-robotics-u1",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-U1"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "XNOVA",
-    "entity_type": "organization",
-    "id": "ent-xnova",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "XNOVA"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "XPENG",
-    "entity_type": "organization",
-    "id": "ent-xpeng",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "XPENG"
-  },
-  {
-    "aliases": [
-      "安川電機"
-    ],
-    "canonical_name": "YASKAWA",
-    "entity_type": "organization",
-    "id": "ent-yaskawa",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "YASKAWA"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "YUBI",
-    "entity_type": "product",
-    "id": "ent-yubi",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "YUBI"
-  },
-  {
-    "aliases": [
-      "Kris Wu"
-    ],
-    "canonical_name": "Yueh-Hua Wu",
-    "entity_type": "person",
-    "id": "ent-yueh-hua-wu",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Yueh-Hua Wu"
   }
 ]

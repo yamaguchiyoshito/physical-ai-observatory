@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-deconav-act-paper",
+  "notes": "原arXiv直接open失敗。11/24付メタデータと著者要旨の転載 https://arcxiv.org/abs/2611.32683 を確認。全文未精査。",
+  "published_on": "2026-11-24",
+  "publisher": "Yunzi Wu et al.",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.32683"
+}

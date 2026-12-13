@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "FLUENT",
+  "categories": [
+    "inference"
+  ],
+  "classification": "public",
+  "definition": "反復モデルの早期予測を改善し終了深度を制御する学習手法。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-fluent-paper",
+        "revision": 1
+      },
+      "support": "反復モデルの早期予測を改善し終了深度を制御する学習手法。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-fluent-looped-models",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "FLUENT",
+  "type": "entity"
+}

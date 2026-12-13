@@ -29,7 +29,6 @@
 .reader-contents > summary { color:var(--ui-link); font-size:var(--type-ui-body-size); font-weight:600; cursor:pointer; padding:var(--space-xs) 0; }
 .reader-contents nav { margin-top:var(--space-s); }
 .reader-section > h2,.reader-title { scroll-margin-top:calc(var(--layout-header-height-target) + var(--space-xl)); }
-.reader-content > .footer { max-width:var(--layout-reader-max-width); }
 .workspace.reader-open #detail:not([hidden]) { z-index:6; }
 @media(max-width:860px) {
   .shell.reading-focus > main { padding-inline:var(--space-m); }

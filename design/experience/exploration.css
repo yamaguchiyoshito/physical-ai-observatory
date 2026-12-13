@@ -26,9 +26,6 @@
 .dictionary-name-ja { color: var(--ui-text-secondary); font-size: var(--type-ui-body-size); }
 .player-directory { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(290px,100%),1fr)); gap: var(--space-m); }
 .player-entry { display: flex; flex-direction: column; gap: var(--space-sm); padding: var(--space-m); border: 1px solid var(--ui-border); border-radius: var(--radius-medium); background: var(--ui-surface); min-width: 0; }
-.player-heading { display: flex; align-items: start; gap: var(--space-sm); min-width: 0; }
-.player-heading > div { flex: 1; min-width: 0; }
-.player-monogram { display: grid; place-items: center; flex: none; width: var(--layout-touch-target); height: var(--layout-touch-target); color: var(--ui-primary); background: var(--ui-selected-background); border-radius: var(--radius-small); font-size: var(--type-section-size); font-weight: 600; }
 .player-recent { display: grid; gap: var(--space-xs); padding-top: var(--space-s); border-top: 1px solid var(--ui-border); }
 .player-entry > .explore-related { margin-top: auto; padding-top: var(--space-s); }
 .atlas-history { display: grid; gap: var(--space-xs); }

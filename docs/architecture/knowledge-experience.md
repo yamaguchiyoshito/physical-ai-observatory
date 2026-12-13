@@ -51,7 +51,7 @@ python -m scripts.check_experience_ui --site build/knowledge-experience --chromi
 
 ## Reading Experience
 - Productを選択すると起点のviewを維持したまま独立Readerを表示する。旧版を含む既存の #view=reports&record=... リンクは引き続き有効。補助根拠を inspect=... として追加し、記事本文を再描画せず参照ペインを開閉する。記事を閉じると一覧の絞り込みとページを保持する。
-- 本文は704px上限、17px/1.8、段落・節をtoken化。実際のsection headingを目次に使い、根拠を短い番号で表示して同じ版へ移動する。監査情報は折り畳むが、レビュー状態・旧版・注意は常時表示する。
+- 本文は704px上限、17px/1.8、段落・節をtoken化。実際のsection headingを目次に使い、根拠を短い番号で表示して同じ版へ移動する。監査情報は閲覧UIに描画しない。レビュー状態・旧版・注意は常時表示する。
 - Profileの時間は読了実測値ではなく設計目安。Reportsは記事一覧、標準/高密度の切替。表示切替は事実・根拠・状態を変更しない。
 - design/presentation/figure-placements.json は編集者が指定したexact Product/Figure revisionと節番号/見出しの配置契約。特集4本・6図を照合して配置。未指定Figは巻末へ、順序と根拠を維持する。新規ProductのSchemaは変えない。公開用HTMLへ未承認Productの配置情報を混入させない。
 - Figは拡大・数値/関係一覧・評価条件・根拠・保存を提供。SVG幾何そのものの全面改善は後続。
@@ -68,4 +68,7 @@ python -m scripts.check_experience_ui --site build/knowledge-experience --chromi
 ユーザーのPages反映依頼により公開版の手動デプロイ経路を追加。承認済み参照閉包と別階層の架空デモのみを出力する。実データのprivate preview、組織Overlay、候補PRは公開しない。公開設定とデプロイ実績は [Pages運用手順](../operations/github-pages.md) を参照。
 
 ## Reading Focus / public release
-Overview leads with the latest standard report (fallback: latest collected report); the report list has explicit read links. Product routes default to a dedicated white reading workspace without the normal rail or global search. The sticky toolbar offers list return, opt-in exploration navigation, chapter and evidence jumps; chapter offsets account for the toolbar's actual height. The article DOM is retained while inspecting exact references. Existing five public navigation views, source status, figures and record revisions are unchanged. Build SHA is shown for GitHub-generated HTML. The deployment is requested by a main-only explicit release marker, not arbitrary data changes.
+Overview leads with the latest standard report (fallback: latest collected report); the report list has explicit read links. Product routes default to a dedicated white reading workspace without the normal rail or global search. The sticky toolbar offers list return, opt-in exploration navigation, chapter and evidence jumps; chapter offsets account for the toolbar's actual height. The article DOM is retained while inspecting exact references. Existing five public navigation views, source status, figures and record revisions are unchanged. Build SHA is retained in the generated HTML payload for release verification, not rendered in the UI. The deployment is requested by a main-only explicit release marker, not arbitrary data changes.
+
+## Relevance-first UI / v1.1
+UI-31〜34の実装第一段階。概要から資産件数・観測分布を除去し、分布は専用の観測分布ビューに保持する。タイムラインの選択中の日付の再掲と主張件数、レポート行の図版・節数、精読の文字数、用語・プレイヤー一覧の内部版番号・関連件数、プレイヤーの装飾文字と重複導線、図版目録の根拠・参照レポート件数を通常表示から除く。検索・絞り込み結果件数、対象期間、レビュー状態、日付の種別、根拠と条件は維持。参照リンクはexact revisionを保持し、版番号は人間向けに「第n版」と示す。詳細ペインの内部ID・記録時刻、生成モデル・Manifest、配信build IDは折り畳みを含め閲覧UIに描画しない。Git・Actions・artifact・埋め込みデータで照合する。精読でもプレビュー範囲の注意を明示する。知識IR・payload・配信契約は変更しない。

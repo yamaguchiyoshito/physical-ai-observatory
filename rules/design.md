@@ -1,6 +1,6 @@
 # Design / v2.2.0
 ## 共通原則
-- Relevance before visibility。読者の現在の目的に必要な情報だけを表示する。表示先は UI-31〜34 に従う。開発/監査情報・無関係な数値・重複情報を通常UIに常設しない。
+- Relevance before visibility。読者の現在の目的に必要な情報だけを表示する。表示先は UI-31〜34 に従う。開発/監査情報は折り畳みを含め閲覧UIに描画しない。無関係な数値・重複情報も除去する。
 - Quiet Intelligence。知識が主役。文字・図・数値・関係・根拠の優先順位を明確にする。
 - Ruleは原則と禁止事項、Tokenは値、Profileは読者と目的、Edition Contractは文章構造、Presentation Contractは表現、Componentは実装、Patternは組み合わせ、Viewは認知体験を管理する。
 - UIとFigはprimitive・semantic・typography・geometryを共有し、Fig/可視化領域だけcategorical/sequential/divergingを拡張する。詳細はcolor/visualization/typography/layout/ux/accessibility rules。

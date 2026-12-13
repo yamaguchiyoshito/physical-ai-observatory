@@ -40,3 +40,6 @@
   .reader-tool.glyph-label { gap:var(--space-xs); }
   .record-meta,.reader-meta { column-gap:var(--space-s); }
 }
+
+.reader-disclosure summary > .ui-glyph { margin-inline-end:var(--space-xs); }
+.source-link .ui-glyph { margin-inline-start:var(--space-xs); }

@@ -1,5 +1,5 @@
 {
-  "version": "0.8.2",
+  "version": "0.8.3",
   "rules": [
     {
       "id": "security",
@@ -183,7 +183,7 @@
     },
     {
       "id": "ui-design",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "priority": 58,
       "scope": [
         "all"

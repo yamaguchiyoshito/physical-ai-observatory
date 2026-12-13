@@ -15,7 +15,9 @@
 .profile-label { background:var(--ui-selected-background); color:var(--ui-selected-text); font-weight:600; }
 .status-mark { font-weight:400; }
 .status-mark[data-tone="warning"] { color:var(--status-warning-color); }
-.status-mark .ui-glyph,.entity-type-mark .ui-glyph,.event-mark .ui-glyph { width:var(--space-m); height:var(--space-m); }
+.entity-type-mark .ui-glyph,.event-mark .ui-glyph { width:var(--space-m); height:var(--space-m); }
+.status-mark .ui-glyph { width:var(--type-caption-size); height:var(--type-caption-size); }
+.status-mark[data-tone="warning"] .ui-glyph { width:var(--space-m); height:var(--space-m); }
 .date-label { font-variant-numeric:tabular-nums; }
 .filter-chips { display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-xs); min-width:0; }
 .filter-chips[hidden] { display:none; }
@@ -29,7 +31,8 @@
 .reader-meta { align-items:center; }
 .reader-meta > .status-mark { border:0; padding:0; }
 .reader-kind.glyph-label { gap:var(--space-xs); }
-.reader-kind .ui-glyph { width:var(--space-m); height:var(--space-m); }
+.reader-kind .ui-glyph { width:var(--type-caption-size); height:var(--type-caption-size); }
+.reader-controls .profile-label { background:transparent; padding:0; }
 .read-link.glyph-label { gap:var(--space-s); }
 .reader-figure-actions .glyph-label { gap:var(--space-xs); }
 .explore-meta { align-items:center; }

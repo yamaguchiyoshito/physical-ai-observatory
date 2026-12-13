@@ -1,5 +1,5 @@
 /* Focused reading: the article is the workspace, not a card in the workspace. */
-.reading-lead { background: var(--ui-surface); border-left: 3px solid var(--ui-primary); padding: var(--space-l); display:grid; gap:var(--space-sm); border-radius:var(--radius-medium); }
+.reading-lead { background: var(--ui-surface); padding: var(--space-s) 0 var(--space-l); display:grid; gap:var(--space-sm); }
 .reading-lead-label { color:var(--ui-primary); font-size:var(--type-caption-size); font-weight:600; }
 .reading-lead h2 { max-width:var(--layout-reader-max-width); font-size:var(--type-article-title-size); line-height:var(--type-article-title-line); }
 .reading-lead-meta { color:var(--ui-text-secondary); font-size:var(--type-caption-size); }
@@ -8,8 +8,8 @@
 .report-actions { justify-content:space-between; }
 .read-link { display:inline-flex; align-items:center; justify-content:center; background:var(--ui-primary); color:var(--ui-primary-text); text-decoration:none; border-radius:var(--radius-medium); padding:var(--space-s) var(--space-m); min-height:var(--layout-touch-target); font-weight:600; font-size:var(--type-ui-body-size); }
 .read-link:hover { background:var(--color-blue-dark); }
-.report-item .read-link { background:var(--ui-surface); color:var(--ui-link); border:1px solid var(--ui-control-border); }
-.report-item .read-link:hover { background:var(--ui-selected-background); border-color:var(--ui-primary); }
+.report-item .read-link { background:transparent; color:var(--ui-link); border:0; padding-inline:var(--space-s); text-decoration:underline; text-underline-offset:3px; }
+.report-item .read-link:hover { background:var(--ui-selected-background); }
 .shell.reading-focus { display:block; background:var(--ui-surface); }
 .shell.reading-focus > .rail, .shell.reading-focus .topbar { display:none; }
 .shell.reading-focus > main { padding:0 var(--space-m) var(--space-l); }
@@ -46,5 +46,5 @@
   .reader-chapter-select { flex-basis:0; }
   .reader-mode-text { display:none; }
   .reader-section > h2,.reader-title { scroll-margin-top:184px; }
-  .reading-lead { padding:var(--space-m); }
+  .reading-lead { padding:var(--space-s) 0 var(--space-m); }
 }

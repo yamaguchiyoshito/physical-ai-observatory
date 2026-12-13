@@ -37,7 +37,7 @@
   const status=r=>statusLabels[r.status]||r.status;
   const describe=r=>r.definition||r.summary||r.statement||r.interpretation||r.message||r.raw_term||r.publisher||r.sections?.[0]?.blocks?.[0]?.text||'';
   const short=(s,n=124)=>String(s||'').length>n?String(s).slice(0,n)+'…':String(s||'');
-  const heading=(name,desc)=>add(e('div','heading'),e('h1','',name),e('p','',desc));
+  const heading=(name,desc)=>add(e('div','heading'),e('h1','',name),desc?e('p','',desc):null);
   const panel=(name,...parts)=>add(e('section','panel'),e('h2','',name),parts);
   const empty=(msg='該当する記録がありません。')=>e('div','empty',msg);
   const svg=(tag,attrs={})=>{const x=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,String(v));return x;};
@@ -269,14 +269,14 @@
     for(const profile of editions){
       const product=products.find(r=>r.profile===profile);
       const item=e('section','edition-item');
-      item.append(profileLabel(profile),e('h3','',purpose[profile]));
+      item.append(add(e('header','edition-heading'),profileLabel(profile),e('h3','',purpose[profile])));
       if(product){
         item.append(button(title(product),()=>go('reports',id(product)),'edition-title'),
-                    add(e('div','record-meta'),dateLabel(product.period.end),statusMark(product)));
+                    add(e('div','record-meta'),dateLabel(product.period.end),statusMark(product)),
+                    button('一覧を見る',()=>goFiltered('reports',profile),'subtle-action'));
       }else{
         item.append(e('p','muted','未収録'));
       }
-      item.append(button('一覧を見る',()=>goFiltered('reports',profile),'subtle-action'));
       reading.append(item);
     }
     const feature=latestEvent
@@ -293,7 +293,7 @@
       e('p','reading-lead-summary',short(describe(latestReport),220)),
       add(e('div','reading-lead-actions'),readerLink(latestReport,'精読する'),button('レポート一覧',()=>go('reports'),'action'))):null;
     if(lead&&latestReport.profile!=='daily-standard')lead.querySelector('.reading-lead-label').textContent='最新の収録レポート';
-    return [heading('概要',descriptions.today),lead||empty('閲覧可能なレポートはありません。'),
+    return [heading('概要'),lead||empty('閲覧可能なレポートはありません。'),
             panel('目的に合わせて読む',reading),feature,
             events.length>1?panel('最近の出来事',add(e('div','rows'),events.slice(1,5).map(r=>row(r)))):null];
   }
@@ -325,7 +325,7 @@
     const result=e('div','report-list');result.dataset.density=listDensity;
     const size=18,max=Math.max(1,Math.ceil(list.length/size));page=Math.min(page,max);
     for(const r of list.slice((page-1)*size,page*size))result.append(reportListItem(r));
-    const body=[heading('レポート',descriptions.reports),tools,list.length?result:empty()];
+    const body=[heading('レポート'),tools,list.length?result:empty()];
     if(max>1){
       const prev=button('前へ',()=>{page--;renderContent();focusContent();});prev.disabled=page===1;
       const next=button('次へ',()=>{page++;renderContent();focusContent();});next.disabled=page===max;
@@ -411,7 +411,7 @@
       controls:(draw)=>[choice('語彙の種類',[['','すべて'],...types],filter.a,v=>{filter.a=v;draw();}),choice('技術カテゴリ',[['','すべて'],...cats],filter.b,v=>{filter.b=v;draw();}),...(!players?[choice('名称索引',[['','すべて'],...letters.map(pair)],st.letter,v=>{st.letter=v;draw();})]:[])],
       list:()=>all.filter(r=>matchTerms(r,st.query)&&(!filter.a||r.entity_type===filter.a)&&(!filter.b||r.categories.includes(filter.b))&&(players||!st.letter||alphabet(r)===st.letter)).sort((a,b)=>title(a).localeCompare(title(b),'ja')),
       reset:()=>{if(!players)st.letter='';},render:data=>{const root=e('div',players?'player-directory':'dictionary-list');for(const r of data)root.append(players?playerEntry(r):dictionaryEntry(r));return root;}});
-    return [heading(players?'プレイヤー':'用語集',players?'企業・研究機関・人物の記録を起点に、関係と出来事を辿る。':'正式名、別名、日本語名、定義を手掛かりに知識を探索する。'),players?null:e('p','notice-text','定義と関連は記録の版に基づきます。初回観測日は概念の誕生日ではありません。'),...out];
+    return [heading(players?'プレイヤー':'用語集'),players?null:e('p','notice-text','定義と関連は記録の版に基づきます。初回観測日は概念の誕生日ではありません。'),...out];
   }
   function relationDirection(r,k){const from=id(r.subject)===k,to=id(r.object)===k;return from&&to?'self':from?'out':'in';}
   function atlas(){
@@ -583,13 +583,22 @@
       const s=r.sections[i],section=e('section','reader-section');
       const titleEl=e('h2','',s.heading);titleEl.id='reader-section-'+i;section.append(titleEl);
       ol.append(add(e('li'),targetButton(s.heading,titleEl.id)));
-      for(const b of s.blocks){
+      // Keep each original paragraph and its exact references. Label only the
+      // start of a contiguous semantic run; a new section always starts a run.
+      let run=null,previousKind=null;
+      for(const [blockIndex,b] of s.blocks.entries()){
+        if(!run||previousKind!==b.kind){
+          const label=labeled(e('div','reader-kind'),glyphs[b.kind]?b.kind:'context',kindLabels[b.kind]||b.kind);
+          label.id='reader-kind-'+i+'-'+blockIndex;
+          run=e('div','reader-kind-group');run.dataset.kind=b.kind;
+          run.setAttribute('role','group');run.setAttribute('aria-labelledby',label.id);
+          run.append(label);section.append(run);previousKind=b.kind;
+        }
         const blockEl=e('div','reader-block');
         blockEl.dataset.kind=b.kind;
         const text=e('p','reader-paragraph',b.text);const refs=citations(b.refs);
         if(refs)text.append(document.createTextNode(' '),refs);
-        blockEl.append(labeled(e('div','reader-kind'),glyphs[b.kind]?b.kind:'context',kindLabels[b.kind]||b.kind),text);
-        section.append(blockEl);
+        blockEl.append(text);run.append(blockEl);
       }
       for(const x of r.figure_refs.filter(x=>mapped[id(x)]===i)){
         const f=articleFigure(x);if(f)section.append(f);
@@ -667,7 +676,6 @@
     root.classList.toggle('reader-content',!!product);
     root.replaceChildren(...(product?[readerToolbar(product),readerView(product)]:renderers[state.view]().filter(Boolean)));
     syncReaderNavigation();
-    $('breadcrumb').textContent=(viewLabels.get(state.view)||'概要')+(product?' / 精読':'');
   }
   function refLink(r){return add(button('',()=>select(r),'ref-link'),e('span','',title(r)),add(e('span','ref-meta'),e('span','muted','第'+r.revision+'版'),statusMark(r)));}
   function refsBlock(name,refs){const arr=[...new Set(refs)].map(k=>by.get(k)).filter(Boolean);return arr.length?block(name,add(e('div','ref-list'),arr.map(refLink))):null;}

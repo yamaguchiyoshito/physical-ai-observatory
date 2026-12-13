@@ -1,0 +1,2988 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "f66a2df9be1acea4fdfc27c379989318a1a80b81",
+  "period_type": "daily-backfill-batch",
+  "period": {
+    "start": "2026-11-09",
+    "end": "2026-11-12"
+  },
+  "as_of": "2026-12-13",
+  "packets": [
+    {
+      "schema_version": "1.0",
+      "base_commit": "f66a2df9be1acea4fdfc27c379989318a1a80b81",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-09",
+        "end": "2026-11-09"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-nvidia-corl-20261109",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
+          "type": "source",
+          "status": "verified",
+          "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
+          "source_kind": "primary",
+          "publisher": "NVIDIA",
+          "published_on": "2026-11-09",
+          "retrieved_on": "2026-12-13",
+          "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-tutor-ti01",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "TI-0.1 Technical Report",
+          "type": "source",
+          "status": "verified",
+          "url": "https://research.tutorintelligence.com/ti0-1",
+          "source_kind": "primary",
+          "publisher": "Tutor Intelligence",
+          "published_on": "2026-11-09",
+          "retrieved_on": "2026-12-13",
+          "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-rlwrld-dexbench-20261109",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "RLWRLD Launches DexBench, Confirms Planned Investment from NVIDIA",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.rlwrld.ai/jp/news/117",
+          "source_kind": "primary",
+          "publisher": "RLWRLD",
+          "published_on": "2026-11-09",
+          "retrieved_on": "2026-12-13",
+          "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-groot-2-corl-announcement",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "CoRL公表日",
+          "type": "claim",
+          "status": "verified",
+          "statement": "NVIDIAは11月9日のCoRL公式ブログでGR00T 2、Isaac Lab 3.0、評価基盤を紹介した。",
+          "conditions": "研究ページの初版日やモデル重み提供日とは異なる。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-nvidia-corl-20261109",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "NVIDIAは11月9日のCoRL公式ブログでGR00T 2、Isaac Lab 3.0、評価基盤を紹介した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-groot-2-one-shot-adaptation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "少数実演による適応",
+          "type": "claim",
+          "status": "verified",
+          "statement": "NVIDIAは対象機体が未経験の50課題で1実演/課題の成功率71%、5実演で95%と報告した。",
+          "conditions": "同じ50課題の適応評価。40/50課題で1回以上成功という別指標と試行成功率40%を区別。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-nvidia-corl-20261109",
+                "revision": 1
+              },
+              "locator": "World Action Models",
+              "support": "NVIDIAは対象機体が未経験の50課題で1実演/課題の成功率71%、5実演で95%と報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-tutor-trace-reconstruction",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "テレメトリによる環境較正",
+          "type": "claim",
+          "status": "verified",
+          "statement": "TRACEは同期画像・指令・機体状態から仮想環境の外観と物理条件を実演に合わせる。",
+          "conditions": "著者報告。任意環境の再構成精度は未確認。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-tutor-ti01",
+                "revision": 1
+              },
+              "locator": "TRACE / Overview",
+              "support": "TRACEは同期画像・指令・機体状態から仮想環境の外観と物理条件を実演に合わせる。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-tutor-trace-closed-loop",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "学習・実機検証の反復",
+          "type": "claim",
+          "status": "verified",
+          "statement": "TRACEは仮想環境で方策を強化学習しTI-0.1へ蒸留、実機のSonnyで評価し結果を環境の再構成へ戻す。",
+          "conditions": "著者の方式。計算費用、汎用性、実機評価の全条件は未確認。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-tutor-ti01",
+                "revision": 1
+              },
+              "locator": "Abstract / TRACE",
+              "support": "TRACEは仮想環境で方策を強化学習しTI-0.1へ蒸留、実機のSonnyで評価し結果を環境の再構成へ戻す。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-rlwrld-dexbench-scope",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "巧緻操作の評価範囲",
+          "type": "claim",
+          "status": "verified",
+          "statement": "RLWRLDはIsaac Lab-Arenaに基づく小売・物流・組立・飲食の4環境15タスクのDexBenchを発表した。",
+          "conditions": "シミュレーション評価。15作業の実機達成ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-rlwrld-dexbench-20261109",
+                "revision": 1
+              },
+              "locator": "本文冒頭",
+              "support": "RLWRLDはIsaac Lab-Arenaに基づく小売・物流・組立・飲食の4環境15タスクのDexBenchを発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-tutor-intelligence",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Tutor Intelligence",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Tutor Intelligence",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "ロボット学習と実機展開を研究する企業。",
+          "identity_uris": [],
+          "categories": [
+            "robot-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-tutor-ti01",
+                "revision": 1
+              },
+              "locator": "発表概要・要旨",
+              "support": "ロボット学習と実機展開を研究する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-ti-01",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "TI-0.1",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "TI-0.1",
+          "entity_type": "model",
+          "aliases": [],
+          "definition": "TRACEで学習した実機向け視覚運動方策。",
+          "identity_uris": [],
+          "categories": [
+            "robot-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-tutor-ti01",
+                "revision": 1
+              },
+              "locator": "発表概要・要旨",
+              "support": "TRACEで学習した実機向け視覚運動方策。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-trace-tutor",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "TRACE",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "TRACE",
+          "entity_type": "technology",
+          "aliases": [],
+          "definition": "実演から仮想環境を較正し実機検証を反復する手法。",
+          "identity_uris": [],
+          "categories": [
+            "sim-to-real"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-tutor-ti01",
+                "revision": 1
+              },
+              "locator": "発表概要・要旨",
+              "support": "実演から仮想環境を較正し実機検証を反復する手法。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-dexbench-rlwrld",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "DexBench",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "DexBench",
+          "entity_type": "benchmark",
+          "aliases": [],
+          "definition": "産業環境での巧緻操作評価。",
+          "identity_uris": [],
+          "categories": [
+            "evaluation"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-rlwrld-dexbench-20261109",
+                "revision": 1
+              },
+              "locator": "発表概要・要旨",
+              "support": "産業環境での巧緻操作評価。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "claim_refs": [
+            {
+              "id": "clm-groot-2-research-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-04",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-corl-announcement",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-one-shot-adaptation",
+              "revision": 1
+            }
+          ],
+          "classification": "public",
+          "entity_refs": [
+            {
+              "id": "ent-groot-2",
+              "revision": 1
+            },
+            {
+              "id": "ent-groot-2-turbo",
+              "revision": 1
+            },
+            {
+              "id": "ent-world-action-model",
+              "revision": 1
+            },
+            {
+              "id": "ent-human-1m",
+              "revision": 1
+            },
+            {
+              "id": "ent-nvidia",
+              "revision": 1
+            },
+            {
+              "id": "ent-groot-n1-7",
+              "revision": 1
+            },
+            {
+              "id": "ent-umi",
+              "revision": 1
+            },
+            {
+              "id": "ent-jetson-thor",
+              "revision": 1
+            },
+            {
+              "id": "ent-world-model",
+              "revision": 1
+            }
+          ],
+          "event_key": "2026-11:groot-2-research",
+          "event_kind": "research",
+          "id": "evt-groot-2-research",
+          "observed_on": "2026-12-13",
+          "occurred_on": null,
+          "published_on": "2026-11-09",
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "revision": 2,
+          "schema_version": "1.0",
+          "status": "verified",
+          "summary": "NVIDIAは2026年11月のGR00T 2研究で、将来の映像とロボットの行動系列を同時に予測するWAM方式を示した。 CoRLの11月9日公式公表を補強。研究ページ自体の初版日・コード公開日は未確定。",
+          "title": "GR00T 2：世界と行動の同時予測",
+          "type": "event"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-tutor-ti01",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "TI-0.1：仮想学習と実機評価を反復するTRACE",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-09:tutor-ti01",
+          "event_kind": "research",
+          "published_on": "2026-11-09",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "実機テレメトリによる環境較正を発表。",
+          "claim_refs": [
+            {
+              "id": "clm-tutor-trace-reconstruction",
+              "revision": 1
+            },
+            {
+              "id": "clm-tutor-trace-closed-loop",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-tutor-intelligence",
+              "revision": 1
+            },
+            {
+              "id": "ent-ti-01",
+              "revision": 1
+            },
+            {
+              "id": "ent-trace-tutor",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-rlwrld-dexbench",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "RLWRLD：巧緻操作の共通評価DexBench",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-09:rlwrld-dexbench",
+          "event_kind": "release",
+          "published_on": "2026-11-09",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "4環境15タスクの評価を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-rlwrld-dexbench-scope",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-rlwrld",
+              "revision": 1
+            },
+            {
+              "id": "ent-dexbench-rlwrld",
+              "revision": 1
+            },
+            {
+              "id": "ent-isaac-lab-arena",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261109-validation-loop",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "方策と評価環境を同時に改善する開発ループ",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "少数実演による適応、仮想環境の較正、共通評価をそれぞれ独立した開発対象とする。",
+          "evidence_refs": [
+            {
+              "id": "evt-groot-2-research",
+              "revision": 2
+            },
+            {
+              "id": "evt-tutor-ti01",
+              "revision": 1
+            },
+            {
+              "id": "evt-rlwrld-dexbench",
+              "revision": 1
+            }
+          ],
+          "limitations": "独立した発表を技術・運用上の観点から整理した解釈。相互接続、実績、因果関係を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261109-groot-adaptation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "GR00T 2の実演追加による適応",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "quantitative",
+          "evidence_type": "measured",
+          "message": "GR00T 2の実演追加による適応",
+          "caption": "発表主体による評価。条件外への外挿・独立再現は行わない。",
+          "refs": [
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-one-shot-adaptation",
+              "revision": 1
+            }
+          ],
+          "data": [
+            {
+              "label": "0実演",
+              "value": 40
+            },
+            {
+              "label": "1実演",
+              "value": 71
+            },
+            {
+              "label": "5実演",
+              "value": 95
+            }
+          ],
+          "unit": "%",
+          "evaluation_conditions": "対象機体が未経験の同一50タスク。0-shotと追加学習後の成功率。タスク数の割合ではない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261109-trace-loop",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "TRACEの実機・仮想環境の反復",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "TRACEの実機・仮想環境の反復",
+          "caption": "著者報告を整理した概念図。内部実装の仕様ではない。",
+          "refs": [
+            {
+              "id": "clm-tutor-trace-reconstruction",
+              "revision": 1
+            },
+            {
+              "id": "clm-tutor-trace-closed-loop",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "data",
+              "label": "実機テレメトリ",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "sim",
+              "label": "環境を較正",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "learn",
+              "label": "方策学習",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "real",
+              "label": "実機評価",
+              "column": 2,
+              "row": 1,
+              "role": "observation"
+            }
+          ],
+          "edges": [
+            {
+              "from": "data",
+              "to": "sim",
+              "relation": "information-flow",
+              "label": "計測"
+            },
+            {
+              "from": "sim",
+              "to": "learn",
+              "relation": "sequence",
+              "label": "仮想試行"
+            },
+            {
+              "from": "learn",
+              "to": "real",
+              "relation": "sequence",
+              "label": "移植"
+            },
+            {
+              "from": "real",
+              "to": "sim",
+              "relation": "feedback",
+              "label": "差を反映"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261109-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "2026-11-09｜方策と試験環境を同時に改善するロボット開発",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-09",
+            "end": "2026-11-09"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "CoRLでの公表を遡及観測した。既存GR00T 2のIDを保持し版を追加する。研究ページの初版日と提供日は未確定。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "GR00T 2は将来の映像と行動を予測する世界行動モデルである。対象機体が未経験の50課題で、追加実演なし40%、1実演71%、5実演95%の成功率が報告された。50課題中40課題に少なくとも1回成功したという別の指標もある。成功試行の比率と成功を経験した課題の比率を混同しない。11月9日のNVIDIA公式記事で公表日を補強した。",
+                  "refs": [
+                    {
+                      "id": "clm-groot-2-research-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-groot-2-research-03",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-groot-2-one-shot-adaptation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-groot-2-corl-announcement",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "TutorのTRACEは画像だけでなく同期した実機の指令と状態を利用して仮想環境を較正する。仮想環境で方策を学習し実機用モデルへ移植した後、実機評価を再構成へ還元する。RLWRLDのDexBenchは4産業環境15タスクの巧緻操作評価を提供する。これらは研究・評価基盤の公表であり、商用現場の成果ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-tutor-trace-reconstruction",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-tutor-trace-closed-loop",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-rlwrld-dexbench-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "Physical AIでは試験環境自体が開発対象になる。実機の関節や遅延、物体の質量・摩擦・変形が異なると同じ方策でも結果は変わる。方策に不足している実演を集める工程と、仮想環境の誤差を特定するための計測を分けると、変更の効果を評価しやすくなる。少数実演による適応は前者に、TRACEは後者に対応する。DexBenchは評価条件の共通化の方向を示す。",
+                  "refs": [
+                    {
+                      "id": "ins-20261109-validation-loop",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "実環境の失敗を再現できる仮想場面があれば、複数の方策を試してから実機検証へ進むという開発順序を選べる。ただし仮想試験の成功が実機でも成立するかは別の検証問題である。実機と仮想の評価結果を対にして保存し、どの条件で結果が一致し、どの条件で乖離するかを調べる。モデルの更新と評価環境の更新を同時に行うと原因を特定できないため、双方の版と試験シナリオを固定して比較する。",
+                  "refs": [
+                    {
+                      "id": "clm-tutor-trace-closed-loop",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-groot-2-one-shot-adaptation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-rlwrld-dexbench-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "提供元による発表・技術報告の選択的観測。評価分母、原論文の全条件、独立再現は追加確認する。事象間の連携は主張しない。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "追加実演の人時、計算時間、仮想・実機の結果の対応、失敗再現と変更時の回帰試験工数を追う。共通評価の作業と顧客業務の差分を記録する。",
+                  "refs": [
+                    {
+                      "id": "clm-groot-2-one-shot-adaptation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-tutor-trace-closed-loop",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-rlwrld-dexbench-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261109-groot-adaptation",
+              "revision": 1
+            },
+            {
+              "id": "fig-20261109-trace-loop",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261109-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "2026-11-09｜60秒 Brief：方策と試験環境を同時に改善するロボット開発",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-09",
+            "end": "2026-11-09"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "GR00T 2は同じ50課題で0/1/5実演の成功率40/71/95%。TRACEは実機から仮想環境を較正し、DexBenchは4環境15タスクを評価する。",
+                  "refs": [
+                    {
+                      "id": "clm-groot-2-research-03",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-groot-2-one-shot-adaptation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-tutor-trace-reconstruction",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-rlwrld-dexbench-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "方策と試験環境は独立した開発対象である。",
+                  "refs": [
+                    {
+                      "id": "ins-20261109-validation-loop",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "実演工数と実機・仮想の評価差を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-tutor-trace-closed-loop",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13遡及観測。一次情報の検索取得本文・公式変更履歴・論文要旨・既存Claimを利用。全文精査・独立再現・全検索枠の消化は未完了。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "f66a2df9be1acea4fdfc27c379989318a1a80b81",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-10",
+        "end": "2026-11-10"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-path-robotics-series-e",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Path Robotics Announces $300 Million Series E Financing at $2.45 Billion Valuation",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian",
+          "source_kind": "primary",
+          "publisher": "Path Robotics",
+          "published_on": "2026-11-10",
+          "retrieved_on": "2026-12-13",
+          "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-path-robotics-series-e",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Series E調達",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Path RoboticsはGeorgian主導の3億ドル調達と調達後評価額24.5億ドルを発表した。",
+          "conditions": "企業発表。評価額・調達額は売上や利益ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-path-robotics-series-e",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "Path RoboticsはGeorgian主導の3億ドル調達と調達後評価額24.5億ドルを発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-path-robotics-arr",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "継続収益の増加",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Path Roboticsは18か月間でARRが17倍になったと説明した。",
+          "conditions": "会社報告。ARRの絶対額、契約の内訳、利益率・解約率は未確認。",
+          "claim_kind": "commercial-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-path-robotics-series-e",
+                "revision": 1
+              },
+              "locator": "商用展開",
+              "support": "Path Roboticsは18か月間でARRが17倍になったと説明した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-path-robotics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Path Robotics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Path Robotics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "製造工程向けPhysical AI企業。",
+          "identity_uris": [],
+          "categories": [
+            "manufacturing"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-path-robotics-series-e",
+                "revision": 1
+              },
+              "locator": "発表概要・要旨",
+              "support": "製造工程向けPhysical AI企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-path-robotics-series-e",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Path Robotics：製造用途のPhysical AI拡大に向けた資金調達",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-10:path-robotics-series-e",
+          "event_kind": "funding",
+          "published_on": "2026-11-10",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "Series E調達と継続収益の増加を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-path-robotics-series-e",
+              "revision": 1
+            },
+            {
+              "id": "clm-path-robotics-arr",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-path-robotics",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261110-poc-to-operations",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "PoCから反復利用・継続収益へ至る条件を分ける",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "特定作業の能力、工程の成立、継続契約、運用の経済価値は別々の検証段階である。",
+          "evidence_refs": [
+            {
+              "id": "evt-gemini-robotics-2-5",
+              "revision": 1
+            },
+            {
+              "id": "evt-path-robotics-series-e",
+              "revision": 1
+            }
+          ],
+          "limitations": "独立した発表を技術・運用上の観点から整理した解釈。相互接続、実績、因果関係を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261110-adoption-gates",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "工場PoCから運用の経済価値まで",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "工場PoCから運用の経済価値まで",
+          "caption": "二事象を整理した概念図。実際の契約・因果関係は示さない。",
+          "refs": [
+            {
+              "id": "ins-20261110-poc-to-operations",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "task",
+              "label": "作業能力",
+              "column": 0,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "field",
+              "label": "現場工程",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "contract",
+              "label": "継続契約",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "value",
+              "label": "経済価値",
+              "column": 3,
+              "row": 0,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "task",
+              "to": "field",
+              "relation": "association",
+              "label": "品質・安全"
+            },
+            {
+              "from": "field",
+              "to": "contract",
+              "relation": "association",
+              "label": "稼働・保守"
+            },
+            {
+              "from": "contract",
+              "to": "value",
+              "relation": "association",
+              "label": "収益・原価"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261110-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "2026-11-10｜工場PoCから継続利用・経済価値へ",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-10",
+            "end": "2026-11-10"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "既存Gemini Robotics 2.5のClaimを再確認し、Path Roboticsの資金調達を追加した。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "DeepMindはGemini Robotics 2.5を200種類超の課題で評価した。Mercedes-Benzの生産ラインにおけるPoCではApollo 2の部品のピック・梱包作業で96%の成功率を報告した。ロボット固有の敵対的入力を扱う安全性評価も発表した。ただし特定作業のPoCであり、工場全体の自動化率、稼働率、品質保証ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-gemini-robotics-2-5-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gemini-robotics-2-5-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gemini-robotics-2-5-03",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Path RoboticsはGeorgian主導の3億ドルのSeries Eを発表し、調達後評価額24.5億ドル、直近18か月のARR17倍を報告した。製造現場への展開を進める企業の報告である。資金調達は投資のための資源を得たことを意味するが、その資金がどのような成果を生んだかは別途観測する必要がある。",
+                  "refs": [
+                    {
+                      "id": "clm-path-robotics-series-e",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-path-robotics-arr",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "研究で作業に成功することと、その作業を継続的に提供するサービスが成立することは異なる。前者の評価単位は試行や作業であり、後者では工程全体の処理量、稼働時間、保守、契約の継続が必要になる。たとえば失敗が工程停止につながる場合と短時間の人手介入で復帰できる場合では、同じ成功率でも運用上の価値は違う。作業成功率のほかに失敗後の復旧率、介入時間、停止による下流工程への影響を測るべきである。",
+                  "refs": [
+                    {
+                      "id": "ins-20261110-poc-to-operations",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gemini-robotics-2-5-02",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "資本調達と継続収益の増加も別の情報である。ARRの成長倍率だけから市場シェア、利益率、顧客の投資回収を推定できない。導入先が負担する設備接続・業務変更・教育・保守の費用と、提供側の追加拠点展開に伴う原価を分けて把握する。新しい作業への移植が容易になっても、現場の安全確認や試験が毎回必要なら導入工数が残る。方策の汎用化による効果はその工程を含めて検証したい。",
+                  "refs": [
+                    {
+                      "id": "clm-path-robotics-arr",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-path-robotics-series-e",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261110-poc-to-operations",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "二社の独立した発表。PoCの試行分母、継続収益の絶対額、運用時の費用は未確認。取引関係や成果の因果は推定しない。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "同一工程での連続試験、停止・復旧、人の介入、品質、保守原価、契約の継続性を追う。研究PoC、商用稼働、継続契約を混在させない。",
+                  "refs": [
+                    {
+                      "id": "clm-gemini-robotics-2-5-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-path-robotics-arr",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261110-adoption-gates",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261110-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "2026-11-10｜60秒 Brief：工場PoCから継続利用・経済価値へ",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-10",
+            "end": "2026-11-10"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "Gemini Robotics 2.5は200種類超を評価し工場PoCで96%を報告。Path Roboticsは3億ドルを調達しARR17倍を報告した。",
+                  "refs": [
+                    {
+                      "id": "clm-gemini-robotics-2-5-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gemini-robotics-2-5-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-path-robotics-series-e",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-path-robotics-arr",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "技術能力、工程の成立、継続収益は別の評価段階。",
+                  "refs": [
+                    {
+                      "id": "ins-20261110-poc-to-operations",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "連続稼働・復旧・原価を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-gemini-robotics-2-5-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-path-robotics-arr",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13遡及観測。一次情報の検索取得本文・公式変更履歴・論文要旨・既存Claimを利用。全文精査・独立再現・全検索枠の消化は未完了。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "f66a2df9be1acea4fdfc27c379989318a1a80b81",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-11",
+        "end": "2026-11-11"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-ntt-physical-control-adapter-20261111",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "ロボットが「動く前に未来を予測」、失敗を回避するフィジカルAI技術を開発",
+          "type": "source",
+          "status": "verified",
+          "url": "https://group.ntt/jp/newsrelease/2026/11/11/261111b.html",
+          "source_kind": "primary",
+          "publisher": "NTT",
+          "published_on": "2026-11-11",
+          "retrieved_on": "2026-12-13",
+          "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-mujoco-v401-changelog",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Changelog — MuJoCo 4.0.1",
+          "type": "source",
+          "status": "verified",
+          "url": "https://mujoco.readthedocs.io/en/4.0.1/changelog.html",
+          "source_kind": "primary",
+          "publisher": "MuJoCo project",
+          "published_on": "2026-11-11",
+          "retrieved_on": "2026-12-13",
+          "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-sompo-ntt-care-20261112",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "SOMPOホールディングスとNTTがパートナーシップ協定を締結",
+          "type": "source",
+          "status": "verified",
+          "url": "https://group.ntt/jp/newsrelease/2026/11/12/261112b.html",
+          "source_kind": "primary",
+          "publisher": "SOMPOホールディングス・NTT",
+          "published_on": "2026-11-12",
+          "retrieved_on": "2026-12-13",
+          "notes": "11/12公表、11/11締結と明記。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-ntt-physical-control-adapter-method",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "物理量と映像による事前予測",
+          "type": "claim",
+          "status": "verified",
+          "statement": "NTTは物体の位置・向き・速度・重量等を推定し、物理法則に従う状態変化を映像生成へ反映するアダプタを発表した。",
+          "conditions": "研究主体の説明。推定精度や安全性の一般保証ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ntt-physical-control-adapter-20261111",
+                "revision": 1
+              },
+              "locator": "技術のポイント",
+              "support": "NTTは物体の位置・向き・速度・重量等を推定し、物理法則に従う状態変化を映像生成へ反映するアダプタを発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-ntt-physical-control-adapter-shelf",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "棚積み作業の比較評価",
+          "type": "claim",
+          "status": "verified",
+          "statement": "NTTは小型ロボットの棚積み実験で成功率73.1%から92.3%への改善を報告した。",
+          "conditions": "特定の自社評価。空港の本番業務ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ntt-physical-control-adapter-20261111",
+                "revision": 1
+              },
+              "locator": "発表のポイント",
+              "support": "NTTは小型ロボットの棚積み実験で成功率73.1%から92.3%への改善を報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-ntt-physical-control-adapter-deployment",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "適用領域",
+          "type": "claim",
+          "status": "verified",
+          "statement": "NTTは空港手荷物の積込み・積降ろしを想定し、Mujinと社会実証を進める方針を示した。",
+          "conditions": "実証計画。稼働実績ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ntt-physical-control-adapter-20261111",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "NTTは空港手荷物の積込み・積降ろしを想定し、Mujinと社会実証を進める方針を示した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-mujoco-v401-regression",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "物理エンジンの回帰修正",
+          "type": "claim",
+          "status": "verified",
+          "statement": "MuJoCo 4.0.1は4.0.0で導入された疎Cholesky分解の不具合と円柱の複数接触に関する不具合を修正した。",
+          "conditions": "公式変更履歴。すべてのモデルの性能向上を保証しない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-mujoco-v401-changelog",
+                "revision": 1
+              },
+              "locator": "Version 4.0.1 / Bug fixes",
+              "support": "MuJoCo 4.0.1は4.0.0で導入された疎Cholesky分解の不具合と円柱の複数接触に関する不具合を修正した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-sompo-ntt-care-agreement",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "介護分野の協定",
+          "type": "claim",
+          "status": "verified",
+          "statement": "SOMPOホールディングスとNTTは11月11日にPhysical AI社会実装に向けた協定を締結したと12日に発表した。",
+          "conditions": "協定と公表日。導入実績ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-sompo-ntt-care-20261112",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "SOMPOホールディングスとNTTは11月11日にPhysical AI社会実装に向けた協定を締結したと12日に発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-sompo-ntt-care-scope",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "間接業務を起点とする検討",
+          "type": "claim",
+          "status": "verified",
+          "statement": "両社は清掃・洗濯・配膳や片付け・搬送等の間接業務を初期対象として検討する方針を示した。",
+          "conditions": "対象業務の検討。省力化・安全性の実証ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-sompo-ntt-care-20261112",
+                "revision": 1
+              },
+              "locator": "今後の展開",
+              "support": "両社は清掃・洗濯・配膳や片付け・搬送等の間接業務を初期対象として検討する方針を示した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-ntt",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "NTT",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "NTT",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "通信・社会インフラ・研究開発の企業。",
+          "identity_uris": [],
+          "categories": [
+            "infrastructure"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ntt-physical-control-adapter-20261111",
+                "revision": 1
+              },
+              "locator": "発表概要・要旨",
+              "support": "通信・社会インフラ・研究開発の企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-ntt-physical-control-adapter",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Physical control adapter (NTT)",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Physical control adapter (NTT)",
+          "entity_type": "technology",
+          "aliases": [],
+          "definition": "物理量を明示的に扱うNTTの映像予測手法。",
+          "identity_uris": [],
+          "categories": [
+            "world-model"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ntt-physical-control-adapter-20261111",
+                "revision": 1
+              },
+              "locator": "発表概要・要旨",
+              "support": "物理量を明示的に扱うNTTの映像予測手法。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-sompo-holdings",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "SOMPO Holdings",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "SOMPO Holdings",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "介護向けPhysical AIの検討をNTTと進める企業。",
+          "identity_uris": [],
+          "categories": [
+            "care"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-sompo-ntt-care-20261112",
+                "revision": 1
+              },
+              "locator": "発表概要・要旨",
+              "support": "介護向けPhysical AIの検討をNTTと進める企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-ntt-physical-control-adapter",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "NTT：物理法則を組み込む実行前の行動評価",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-11:ntt-physical-control-adapter",
+          "event_kind": "research",
+          "published_on": "2026-11-11",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "物理制御アダプタと棚積み評価を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-ntt-physical-control-adapter-method",
+              "revision": 1
+            },
+            {
+              "id": "clm-ntt-physical-control-adapter-shelf",
+              "revision": 1
+            },
+            {
+              "id": "clm-ntt-physical-control-adapter-deployment",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-ntt",
+              "revision": 1
+            },
+            {
+              "id": "ent-ntt-physical-control-adapter",
+              "revision": 1
+            },
+            {
+              "id": "ent-mujin",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-mujoco-v401",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "MuJoCo 4.0.1：物理エンジンの不具合修正",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-11:mujoco-v401",
+          "event_kind": "release",
+          "published_on": "2026-11-11",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "4.0.0からの回帰修正を含む。",
+          "claim_refs": [
+            {
+              "id": "clm-mujoco-v401-regression",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-mujoco",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-sompo-ntt-care-agreement",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "SOMPO・NTT：介護向けPhysical AIの協定",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-11:sompo-ntt-care-agreement",
+          "event_kind": "partnership",
+          "published_on": "2026-11-12",
+          "occurred_on": "2026-11-11",
+          "observed_on": "2026-12-13",
+          "summary": "11/11締結、11/12公表。間接業務から検討する。",
+          "claim_refs": [
+            {
+              "id": "clm-sompo-ntt-care-agreement",
+              "revision": 1
+            },
+            {
+              "id": "clm-sompo-ntt-care-scope",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-sompo-holdings",
+              "revision": 1
+            },
+            {
+              "id": "ent-ntt",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261111-prediction-validation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "実行前予測・評価基盤・業務境界を独立に検証する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "物理予測の妥当性、試験環境の正しさ、利用者と職員の業務上の責任を分けて設計する。",
+          "evidence_refs": [
+            {
+              "id": "evt-ntt-physical-control-adapter",
+              "revision": 1
+            },
+            {
+              "id": "evt-mujoco-v401",
+              "revision": 1
+            },
+            {
+              "id": "evt-sompo-ntt-care-agreement",
+              "revision": 1
+            }
+          ],
+          "limitations": "独立した発表を技術・運用上の観点から整理した解釈。相互接続、実績、因果関係を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261111-ntt-shelf",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "NTTの棚積みタスク評価",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "quantitative",
+          "evidence_type": "measured",
+          "message": "NTTの棚積みタスク評価",
+          "caption": "発表主体による評価。条件外への外挿・独立再現は行わない。",
+          "refs": [
+            {
+              "id": "clm-ntt-physical-control-adapter-shelf",
+              "revision": 1
+            }
+          ],
+          "data": [
+            {
+              "label": "比較方式",
+              "value": 73.1
+            },
+            {
+              "label": "提案方式",
+              "value": 92.3
+            }
+          ],
+          "unit": "%",
+          "evaluation_conditions": "小型ロボットの棚積み。試行分母・全条件は原資料の追加精査対象。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261111-action-evaluation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "行動候補を実行前に予測・評価する",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "行動候補を実行前に予測・評価する",
+          "caption": "NTTの発表を整理した概念図。内部モデル仕様ではない。",
+          "refs": [
+            {
+              "id": "clm-ntt-physical-control-adapter-method",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "observe",
+              "label": "物体の観測",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "physics",
+              "label": "物理量・候補行動",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "predict",
+              "label": "将来状態の予測",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "select",
+              "label": "評価・選択",
+              "column": 2,
+              "row": 1,
+              "role": "knowledge"
+            }
+          ],
+          "edges": [
+            {
+              "from": "observe",
+              "to": "physics",
+              "relation": "information-flow",
+              "label": "推定"
+            },
+            {
+              "from": "physics",
+              "to": "predict",
+              "relation": "sequence",
+              "label": "運動計算"
+            },
+            {
+              "from": "predict",
+              "to": "select",
+              "relation": "information-flow",
+              "label": "予測"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261111-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "2026-11-11｜実行前予測・仮想物理の回帰・介護の責任分界",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-11",
+            "end": "2026-11-11"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11月11日の技術発表と協定締結を遡及観測した。協定の公表は翌12日。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "NTTは映像生成モデルへ物理制御アダプタを統合した。物体の位置、向き、速度、重量等の推定と物理法則による計算を使い、候補動作の結果を予測する。小型ロボットの棚積み実験で成功率73.1%から92.3%へ改善したと報告した。空港手荷物への適用はMujinとの実証方針であり、空港現場での実績ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-ntt-physical-control-adapter-method",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ntt-physical-control-adapter-shelf",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ntt-physical-control-adapter-deployment",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "MuJoCo 4.0.1の公式変更履歴は4.0.0の疎Cholesky分解の不具合や円柱の複数接触の問題を修正したと記録する。SOMPOとNTTは11日に介護分野での社会実装に向けた協定を締結し、12日に公表した。掃除・洗濯等の間接業務を起点とする検討であり、介護施設での省力化が実現したわけではない。",
+                  "refs": [
+                    {
+                      "id": "clm-mujoco-v401-regression",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sompo-ntt-care-agreement",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sompo-ntt-care-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "物理世界で動作する方策では、候補動作の結果を事前に予測することと、予測の正しさを検証することを分ける必要がある。生成映像が自然でも接触後の物体の移動が正しいとは限らない。物理量を明示的に扱えば予測の根拠を確認しやすくなる可能性があるが、推定値の誤差、観測不能な条件、モデル化できない変形は残る。実行前評価を実行中の監視や安全停止の代わりにはできない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261111-prediction-validation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ntt-physical-control-adapter-method",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "11月6日から11日へのMuJoCo更新は評価基盤の回帰検証を必要にする。エンジンの版だけを変更し同一方策・同一試験を再実行することで、結果の変化を評価環境へ帰属させやすくなる。過去の学習や試験に使用した環境の版・条件を保存し、修正がどの試験に影響するかを追跡する必要がある。",
+                  "refs": [
+                    {
+                      "id": "clm-mujoco-v400-speculative-contact",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v401-regression",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "介護では利用者と職員が共存するため、対象業務を限定し、例外時に誰が判断・停止・復旧するかを定義する。間接業務から検討する協定は、モデル性能の評価とは別に業務上の責任境界を決める動きと解釈できる。三事象に直接の技術連携があるとは推定しない。",
+                  "refs": [
+                    {
+                      "id": "clm-sompo-ntt-care-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261111-prediction-validation",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "自社評価、公式変更履歴、協定発表の観測。試行分母、独立再現、実証効果は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "棚積みの試行分母、予測と実測の差、旧新版エンジンの同一試験の差、介護業務の人時と中止・復旧条件を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-ntt-physical-control-adapter-shelf",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v401-regression",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sompo-ntt-care-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261111-ntt-shelf",
+              "revision": 1
+            },
+            {
+              "id": "fig-20261111-action-evaluation",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261111-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "2026-11-11｜60秒 Brief：実行前予測・仮想物理の回帰・介護の責任分界",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-11",
+            "end": "2026-11-11"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "NTTは棚積み73.1%→92.3%を報告。MuJoCo 4.0.1は不具合修正。SOMPO・NTTは11日に介護分野の協定を締結。",
+                  "refs": [
+                    {
+                      "id": "clm-ntt-physical-control-adapter-shelf",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v401-regression",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sompo-ntt-care-agreement",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "予測・評価基盤・人と機械の業務境界は別々に検証する。",
+                  "refs": [
+                    {
+                      "id": "ins-20261111-prediction-validation",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "予測誤差・回帰試験・実証範囲を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-ntt-physical-control-adapter-method",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v401-regression",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-sompo-ntt-care-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13遡及観測。一次情報の検索取得本文・公式変更履歴・論文要旨・既存Claimを利用。全文精査・独立再現・全検索枠の消化は未完了。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "f66a2df9be1acea4fdfc27c379989318a1a80b81",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-12",
+        "end": "2026-11-12"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-agile-robots-series-f",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Physical AI leader Agile Robots raises $500 million Series F at $8.5 billion valuation",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+          "source_kind": "primary",
+          "publisher": "Agile Robots",
+          "published_on": null,
+          "retrieved_on": "2026-12-13",
+          "notes": "ページ表示11/10と本文日付11/12が相違。Reutersの11/12報道も確認。発表本文日付を配置に使用し厳密な公開日を保留。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-gxo-apptronik-loi",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "GXO and Apptronik Expand Partnership to Scale Humanoid Deployment",
+          "type": "source",
+          "status": "verified",
+          "url": "https://investors.gxo.com/news-releases/news-release-details/gxo-and-apptronik-expand-partnership-scale-humanoid-deployment",
+          "source_kind": "primary",
+          "publisher": "GXO Logistics",
+          "published_on": "2026-11-12",
+          "retrieved_on": "2026-12-13",
+          "notes": "一次資料の取得本文を遡及確認。独立再現・全文精査は未実施。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-ropedia-xperience-2",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2611.17060",
+          "source_kind": "primary",
+          "publisher": "Hao Li et al.",
+          "published_on": "2026-11-12",
+          "retrieved_on": "2026-12-13",
+          "notes": "初回UTC 11/12 16:37（JST 11/13）。論文要旨確認。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-franka-fr3-duo-gemini",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Google DeepMind's Gemini Robotics 2.5 runs natively on Franka FR3 Duo",
+          "type": "source",
+          "status": "verified",
+          "url": "https://franka.de/news/google-deepminds-gemini-robotics-2-runs-natively-on-franka-fr3-duo?hs_amp=true",
+          "source_kind": "primary",
+          "publisher": "Franka Robotics",
+          "published_on": "2026-11-18",
+          "retrieved_on": "2026-12-13",
+          "notes": "掲載日11/18、本文の発表日11/12。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-agile-robots-series-f",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Series F調達",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Agile Robotsは本文11月12日付でSoftBank主導の5億ドル調達、評価額85億ドルを公表した。",
+          "conditions": "ページ上部は11/10表記。厳密な取引完了日は未確認。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-agile-robots-series-f",
+                "revision": 1
+              },
+              "locator": "本文冒頭",
+              "support": "Agile Robotsは本文11月12日付でSoftBank主導の5億ドル調達、評価額85億ドルを公表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-agile-robots-series-f-supply",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "供給拡大方針",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Agile Robotsは米国事業、生産能力、新市場の拡大を資金用途として示した。",
+          "conditions": "計画。実支出、量産実績ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-agile-robots-series-f",
+                "revision": 1
+              },
+              "locator": "発表要点",
+              "support": "Agile Robotsは米国事業、生産能力、新市場の拡大を資金用途として示した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-gxo-apptronik-loi",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "物流での運用試験",
+          "type": "claim",
+          "status": "verified",
+          "statement": "GXOとApptronikはApolloの倉庫業務の運用試験を拡大し、2027年から生産性・安全・業務KPIを検証する意向書を公表した。",
+          "conditions": "意向書。発注、稼働実績ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-gxo-apptronik-loi",
+                "revision": 1
+              },
+              "locator": "Under the agreement",
+              "support": "GXOとApptronikはApolloの倉庫業務の運用試験を拡大し、2027年から生産性・安全・業務KPIを検証する意向書を公表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-gxo-apptronik-rollout",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "条件付き展開計画",
+          "type": "claim",
+          "status": "verified",
+          "statement": "両社は合意KPI達成を条件に今後4年間で最大1000台、2027年後半の北米初期展開、RaaSを想定すると説明した。",
+          "conditions": "条件付き上限であり、確定発注・売上・設置済み台数ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-gxo-apptronik-loi",
+                "revision": 1
+              },
+              "locator": "Subject to the success of the deployments",
+              "support": "両社は合意KPI達成を条件に今後4年間で最大1000台、2027年後半の北米初期展開、RaaSを想定すると説明した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-ropedia-xperience2-dataset",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "環境と人の作業の共同取得",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者は実寸3Dスキャン1589件、一人称記録4230件・74タスク・131時間のデータ構成を報告した。",
+          "conditions": "論文要旨。配布ファイル・利用条件・品質の独立確認なし。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ropedia-xperience-2",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "著者は実寸3Dスキャン1589件、一人称記録4230件・74タスク・131時間のデータ構成を報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-ropedia-xperience2-reuse",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "取得データの再利用",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者は3D環境を物理シミュレーションへ変換し、人の動作をロボット軌道に移し、追加軌跡を生成する方法を提案した。",
+          "conditions": "研究提案。実機での改善量や環境の忠実度は未確認。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ropedia-xperience-2",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "著者は3D環境を物理シミュレーションへ変換し、人の動作をロボット軌道に移し、追加軌跡を生成する方法を提案した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-franka-fr3-duo-native",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "学習機体との適合",
+          "type": "claim",
+          "status": "verified",
+          "statement": "FrankaはFR3 DuoがGemini Robotics 2.5の主要学習機体の一つで、多くの方策が追加学習なしで動くと説明した。",
+          "conditions": "本文11/12、掲載11/18。全作業の対応・成功率は未確認。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-franka-fr3-duo-gemini",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "FrankaはFR3 DuoがGemini Robotics 2.5の主要学習機体の一つで、多くの方策が追加学習なしで動くと説明した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-franka-mobile-fr3-duo-plan",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "移動型機体の提供予定",
+          "type": "claim",
+          "status": "verified",
+          "statement": "FrankaはMobile FR3 Duoの受注開始と2027年半ばの提供予定を示した。",
+          "conditions": "受注・提供予定。出荷・稼働ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-franka-fr3-duo-gemini",
+                "revision": 1
+              },
+              "locator": "要点",
+              "support": "FrankaはMobile FR3 Duoの受注開始と2027年半ばの提供予定を示した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-gxo-logistics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "GXO Logistics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "GXO Logistics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "物流センターの運用・物流サービス企業。",
+          "identity_uris": [],
+          "categories": [
+            "logistics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-gxo-apptronik-loi",
+                "revision": 1
+              },
+              "locator": "発表概要・要旨",
+              "support": "物流センターの運用・物流サービス企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-ropedia-xperience-2",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Ropedia Xperience 2",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Ropedia Xperience 2",
+          "entity_type": "dataset",
+          "aliases": [],
+          "definition": "3D環境と人の作業記録を組み合わせるデータ資産。",
+          "identity_uris": [],
+          "categories": [
+            "robot-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ropedia-xperience-2",
+                "revision": 1
+              },
+              "locator": "発表概要・要旨",
+              "support": "3D環境と人の作業記録を組み合わせるデータ資産。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-franka-robotics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Franka Robotics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Franka Robotics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "Agile Robots傘下のロボット開発企業。",
+          "identity_uris": [],
+          "categories": [
+            "robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-franka-fr3-duo-gemini",
+                "revision": 1
+              },
+              "locator": "発表概要・要旨",
+              "support": "Agile Robots傘下のロボット開発企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-fr3-duo",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "FR3 Duo",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "FR3 Duo",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "Frankaの双腕ロボット。",
+          "identity_uris": [],
+          "categories": [
+            "manipulation"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-franka-fr3-duo-gemini",
+                "revision": 1
+              },
+              "locator": "発表概要・要旨",
+              "support": "Frankaの双腕ロボット。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-agile-robots-series-f",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Agile Robots：Series Fと供給体制拡張方針",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-12:agile-robots-series-f",
+          "event_kind": "funding",
+          "published_on": null,
+          "occurred_on": "2026-11-12",
+          "observed_on": "2026-12-13",
+          "summary": "発表本文11/12。ページ表示日11/10との相違を保持。",
+          "claim_refs": [
+            {
+              "id": "clm-agile-robots-series-f",
+              "revision": 1
+            },
+            {
+              "id": "clm-agile-robots-series-f-supply",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-agile-robots",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-gxo-apptronik-loi",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "GXO・Apptronik：運用試験拡大と条件付きRaaS展開",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-12:gxo-apptronik-loi",
+          "event_kind": "partnership",
+          "published_on": "2026-11-12",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "意向書と最大1000台の条件付き展開構想。",
+          "claim_refs": [
+            {
+              "id": "clm-gxo-apptronik-loi",
+              "revision": 1
+            },
+            {
+              "id": "clm-gxo-apptronik-rollout",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-gxo-logistics",
+              "revision": 1
+            },
+            {
+              "id": "ent-apptronik",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-ropedia-xperience-2",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Ropedia Xperience 2：環境と行動の共同取得",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-12:ropedia-xperience-2",
+          "event_kind": "research",
+          "published_on": "2026-11-12",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "環境と行動を再利用するデータ研究。",
+          "claim_refs": [
+            {
+              "id": "clm-ropedia-xperience2-dataset",
+              "revision": 1
+            },
+            {
+              "id": "clm-ropedia-xperience2-reuse",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-ropedia-xperience-2",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-franka-fr3-duo-gemini",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "Franka：FR3 DuoでGemini Robotics 2.5を実行",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-12:franka-fr3-duo-gemini",
+          "event_kind": "announcement",
+          "published_on": "2026-11-18",
+          "occurred_on": "2026-11-12",
+          "observed_on": "2026-12-13",
+          "summary": "本文11/12、掲載11/18の学習機体対応・提供計画。",
+          "claim_refs": [
+            {
+              "id": "clm-franka-fr3-duo-native",
+              "revision": 1
+            },
+            {
+              "id": "clm-franka-mobile-fr3-duo-plan",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-franka-robotics",
+              "revision": 1
+            },
+            {
+              "id": "ent-fr3-duo",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261112-scaling-constraints",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "能力の普及を制約するデータ・身体・運用・資本",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "経験資産、学習機体との適合、業務評価と契約、供給への資本を独立したスケーリング変数として観測する。",
+          "evidence_refs": [
+            {
+              "id": "evt-ropedia-xperience-2",
+              "revision": 1
+            },
+            {
+              "id": "evt-franka-fr3-duo-gemini",
+              "revision": 1
+            },
+            {
+              "id": "evt-gxo-apptronik-loi",
+              "revision": 1
+            },
+            {
+              "id": "evt-agile-robots-series-f",
+              "revision": 1
+            }
+          ],
+          "limitations": "独立した発表を技術・運用上の観点から整理した解釈。相互接続、実績、因果関係を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261112-ropedia-reuse",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "共同取得した環境と行動の再利用",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "共同取得した環境と行動の再利用",
+          "caption": "論文要旨を基にした概念図。配布データの完全性は未確認。",
+          "refs": [
+            {
+              "id": "clm-ropedia-xperience2-dataset",
+              "revision": 1
+            },
+            {
+              "id": "clm-ropedia-xperience2-reuse",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "capture",
+              "label": "現場の共同取得",
+              "column": 0,
+              "row": 1,
+              "role": "observation"
+            },
+            {
+              "id": "scene",
+              "label": "実寸3D環境",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "motion",
+              "label": "人の作業記録",
+              "column": 1,
+              "row": 2,
+              "role": "knowledge"
+            },
+            {
+              "id": "sim",
+              "label": "物理シミュレーション",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "robot",
+              "label": "機体軌道",
+              "column": 2,
+              "row": 2,
+              "role": "knowledge"
+            },
+            {
+              "id": "data",
+              "label": "学習資産",
+              "column": 3,
+              "row": 1,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "capture",
+              "to": "scene",
+              "relation": "information-flow",
+              "label": "空間"
+            },
+            {
+              "from": "capture",
+              "to": "motion",
+              "relation": "information-flow",
+              "label": "行動"
+            },
+            {
+              "from": "scene",
+              "to": "sim",
+              "relation": "sequence",
+              "label": "環境化"
+            },
+            {
+              "from": "motion",
+              "to": "robot",
+              "relation": "sequence",
+              "label": "移植"
+            },
+            {
+              "from": "sim",
+              "to": "data",
+              "relation": "information-flow",
+              "label": "試行"
+            },
+            {
+              "from": "robot",
+              "to": "data",
+              "relation": "information-flow",
+              "label": "軌道"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261112-gxo-rollout-gates",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "条件付き物流展開の評価ゲート",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "条件付き物流展開の評価ゲート",
+          "caption": "意向書の概念図。発注・稼働済み台数を表さない。",
+          "refs": [
+            {
+              "id": "clm-gxo-apptronik-loi",
+              "revision": 1
+            },
+            {
+              "id": "clm-gxo-apptronik-rollout",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "trial",
+              "label": "運用試験",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "gate",
+              "label": "合意KPI",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "raas",
+              "label": "RaaS展開判断",
+              "column": 2,
+              "row": 0,
+              "role": "hypothesis"
+            },
+            {
+              "id": "scale",
+              "label": "最大1000台の意向",
+              "column": 3,
+              "row": 0,
+              "role": "hypothesis"
+            }
+          ],
+          "edges": [
+            {
+              "from": "trial",
+              "to": "gate",
+              "relation": "sequence",
+              "label": "検証"
+            },
+            {
+              "from": "gate",
+              "to": "raas",
+              "relation": "dependency",
+              "label": "条件達成"
+            },
+            {
+              "from": "raas",
+              "to": "scale",
+              "relation": "dependency",
+              "label": "段階展開"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261112-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "2026-11-12｜能力の普及を制約するデータ・身体・運用・資本",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-12",
+            "end": "2026-11-12"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "Agileのページ表示日と本文、Frankaの掲載日と本文が異なるため両者を保存。Ropediaは11/12 UTC初回投稿、JSTは13日。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "Agile Robotsは本文11月12日付で5億ドルのSeries F、評価額85億ドルを公表。SoftBank主導で米国事業、生産能力、新市場への展開を計画する。ページ上部には11月10日と表示されるため、正確な公開・取引完了日は保留する。資金用途は実支出ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-agile-robots-series-f",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-agile-robots-series-f-supply",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "GXO・Apptronikは物流業務でApolloの運用試験を広げる意向書を公表した。2027年から合意した生産性、安全、業務KPIを検証し、条件を満たした場合に4年間で最大1000台を世界展開する構想である。初期は2027年後半の北米、RaaSを想定する。最大台数を確定発注や稼働台数とみなさない。",
+                  "refs": [
+                    {
+                      "id": "clm-gxo-apptronik-loi",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gxo-apptronik-rollout",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Ropedia Xperience 2は実寸3Dスキャン1589件と、74タスクの一人称記録4230件・131時間を組み合わせる。環境のシミュレーション化と人間動作の機体軌道への変換を提案する。FrankaはGemini Robotics 2.5の学習にFR3 Duoが使われ、多くの方策が追加学習なしで動くと説明した。Mobile FR3 Duoは2027年半ばの提供予定である。",
+                  "refs": [
+                    {
+                      "id": "clm-ropedia-xperience2-dataset",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ropedia-xperience2-reuse",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-franka-fr3-duo-native",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-franka-mobile-fr3-duo-plan",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "Physical AIのスケーリングを単一のモデル性能や台数で説明できない。環境と人間行動を対応付けた経験資産、機体との互換性、現場の試験・保守・業務標準、供給能力が異なる制約になる。Ropediaは経験を複数の目的に使い直す方法を提案し、Frankaの発表は学習機体との適合によって追加学習が省ける場合を示す。GXOは現場運用と契約の条件を、Agileは供給に必要な資本を扱う。四事象を同じ成熟段階にまとめない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261112-scaling-constraints",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "現場の空間形状と動作を記録しておけば、配置や機体を変更した試験の出発点にできる可能性がある。ただし可動範囲、接触位置、視点、物理条件を変換する必要がある。RaaSでの展開では機体価格に加え、稼働・保守・復旧・例外対応の費用を設計する必要がある。運用試験、合意KPI達成、契約、設置、継続稼働を別々に観測し、計画値が実績に置き換わった時点で記録する。",
+                  "refs": [
+                    {
+                      "id": "clm-ropedia-xperience2-reuse",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-franka-fr3-duo-native",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gxo-apptronik-rollout",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "当事者の公表・論文要旨による選択的調査。配布データ・評価条件・契約詳細は未精査。日付差を残し、後日の資料を当日入手したとみなさない。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "環境データの物理精度、利用条件、機体への追加適応工数、RaaS試験KPI、実際の稼働台数・保守負担、生産能力の実績を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-ropedia-xperience2-dataset",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-franka-fr3-duo-native",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gxo-apptronik-rollout",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-agile-robots-series-f-supply",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261112-ropedia-reuse",
+              "revision": 1
+            },
+            {
+              "id": "fig-20261112-gxo-rollout-gates",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261112-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:45:57+09:00",
+          "classification": "public",
+          "title": "2026-11-12｜60秒 Brief：能力の普及を制約するデータ・身体・運用・資本",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-12",
+            "end": "2026-11-12"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "Agileは5億ドル調達、GXOは条件付き最大1000台の構想、Ropediaは環境と動作の共同取得、Frankaは学習機体との適合を公表。",
+                  "refs": [
+                    {
+                      "id": "clm-agile-robots-series-f",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gxo-apptronik-rollout",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ropedia-xperience2-dataset",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-franka-fr3-duo-native",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "データ・機体・運用・資本は異なる制約。",
+                  "refs": [
+                    {
+                      "id": "ins-20261112-scaling-constraints",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "適応工数、試験KPI、供給・稼働実績を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-franka-fr3-duo-native",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-gxo-apptronik-loi",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13遡及観測。一次情報の検索取得本文・公式変更履歴・論文要旨・既存Claimを利用。全文精査・独立再現・全検索枠の消化は未完了。"
+    }
+  ],
+  "notes": "4日バッチ。GR00T 2の既存Event改訂、Agile・Frankaの日付表示差、SOMPOの締結・公表日とRopediaのUTC/JST差を保持。前回11/6のMuJoCoを参照。未承認・未公開。"
+}

@@ -1,0 +1,640 @@
+[
+  {
+    "aliases": [],
+    "canonical_name": "4NE1 Gen 4",
+    "entity_type": "product",
+    "id": "ent-4ne1-gen-4",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "4NE1 Gen 4"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "5G Advanced",
+    "entity_type": "technology",
+    "id": "ent-5g-advanced",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "5G Advanced"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ABB Robotics",
+    "entity_type": "organization",
+    "id": "ent-abb-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ABB Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Agent Swarm",
+    "entity_type": "technology",
+    "id": "ent-agent-swarm",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Agent Swarm"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "AGIBOT",
+    "entity_type": "organization",
+    "id": "ent-agibot",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "AGIBOT"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Genie Studio 2.0",
+    "entity_type": "product",
+    "id": "ent-agibot-genie-studio-2-0",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie Studio 2.0"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Agile ONE SN",
+    "entity_type": "product",
+    "id": "ent-agile-one-sn",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Agile ONE SN"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Agile Robots",
+    "entity_type": "organization",
+    "id": "ent-agile-robots",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Agile Robots"
+  },
+  {
+    "aliases": [
+      "Allen Institute for AI"
+    ],
+    "canonical_name": "Ai2",
+    "entity_type": "organization",
+    "id": "ent-ai2",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Ai2"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "AIRoA",
+    "entity_type": "organization",
+    "id": "ent-airoa",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "AIRoA"
+  },
+  {
+    "aliases": [
+      "A-0"
+    ],
+    "canonical_name": "AIRoA-0",
+    "entity_type": "model",
+    "id": "ent-airoa-0",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "AIRoA-0"
+  },
+  {
+    "aliases": [
+      "産総研",
+      "AIST"
+    ],
+    "canonical_name": "産業技術総合研究所",
+    "entity_type": "organization",
+    "id": "ent-aist",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "産業技術総合研究所"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Alibaba DAMO Academy",
+    "entity_type": "organization",
+    "id": "ent-alibaba-damo-academy",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Alibaba DAMO Academy"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Alpamayo 1.5",
+    "entity_type": "model",
+    "id": "ent-alpamayo-1-5",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Alpamayo 1.5"
+  },
+  {
+    "aliases": [
+      "Alpamayo2-Super"
+    ],
+    "canonical_name": "Alpamayo 2 Super",
+    "entity_type": "model",
+    "id": "ent-alpamayo-2-super",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Alpamayo 2 Super"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Alpamayo-R1-10B",
+    "entity_type": "model",
+    "id": "ent-alpamayo-r1-10b",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Alpamayo-R1-10B"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "AlpaSim",
+    "entity_type": "product",
+    "id": "ent-alpasim",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "AlpaSim"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Amazon",
+    "entity_type": "organization",
+    "id": "ent-amazon",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Amazon"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Amazon Discovery Labs",
+    "entity_type": "product",
+    "id": "ent-amazon-discovery-labs",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Amazon Discovery Labs"
+  },
+  {
+    "aliases": [
+      "Amazon FAR"
+    ],
+    "canonical_name": "Amazon Frontier AI & Robotics",
+    "entity_type": "organization",
+    "id": "ent-amazon-far",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Amazon Frontier AI & Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "AMD",
+    "entity_type": "organization",
+    "id": "ent-amd",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "AMD"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Anthropic",
+    "entity_type": "organization",
+    "id": "ent-anthropic",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Anthropic"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Apollo 2",
+    "entity_type": "product",
+    "id": "ent-apollo-2",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Apollo 2"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Apptronik",
+    "entity_type": "organization",
+    "id": "ent-apptronik",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Apptronik"
+  },
+  {
+    "aliases": [
+      "非同期実行"
+    ],
+    "canonical_name": "Asynchronous execution",
+    "entity_type": "technology",
+    "id": "ent-asynchronous-execution",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Asynchronous execution"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Atlas",
+    "entity_type": "product",
+    "id": "ent-atlas",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Atlas"
+  },
+  {
+    "aliases": [
+      "ATOM Inc."
+    ],
+    "canonical_name": "株式会社アトム",
+    "entity_type": "organization",
+    "id": "ent-atom-humanoid",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "株式会社アトム"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "アトム フィジカルAIファウンドリ",
+    "entity_type": "product",
+    "id": "ent-atom-physical-ai-foundry",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "アトム フィジカルAIファウンドリ"
+  },
+  {
+    "aliases": [
+      "AWSジャパン"
+    ],
+    "canonical_name": "AWS Japan",
+    "entity_type": "organization",
+    "id": "ent-aws-japan",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "AWS Japan"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "フィジカルAI開発支援プログラム by AWS ジャパン",
+    "entity_type": "product",
+    "id": "ent-aws-physical-ai-development-support",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "フィジカルAI開発支援プログラム by AWS ジャパン"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Black Forest Labs Robotics",
+    "entity_type": "organization",
+    "id": "ent-bfl-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Black Forest Labs Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Black Forest Labs",
+    "entity_type": "organization",
+    "id": "ent-black-forest-labs",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Black Forest Labs"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Boston Dynamics",
+    "entity_type": "organization",
+    "id": "ent-boston-dynamics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Boston Dynamics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Orbit",
+    "entity_type": "product",
+    "id": "ent-boston-dynamics-orbit",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Orbit"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Carolina Parada",
+    "entity_type": "person",
+    "id": "ent-carolina-parada",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Carolina Parada"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Chelsea Finn",
+    "entity_type": "person",
+    "id": "ent-chelsea-finn",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Chelsea Finn"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Claude Opus 4.6",
+    "entity_type": "model",
+    "id": "ent-claude-opus-4-6",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Claude Opus 4.6"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Closed-loop evaluation",
+    "entity_type": "concept",
+    "id": "ent-closed-loop-evaluation",
+    "identity_uris": [],
+    "name_ja": "閉ループ評価",
+    "revision": 1,
+    "status": "verified",
+    "title": "Closed-loop evaluation"
+  },
+  {
+    "aliases": [
+      "構成的汎化"
+    ],
+    "canonical_name": "Compositional generalization",
+    "entity_type": "concept",
+    "id": "ent-compositional-generalization",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Compositional generalization"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Contact point prediction",
+    "entity_type": "technology",
+    "id": "ent-contact-point-prediction",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Contact point prediction"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Cosmos 3",
+    "entity_type": "model",
+    "id": "ent-cosmos-3",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Cosmos 3"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "NVIDIA Cosmos Coalition",
+    "entity_type": "organization",
+    "id": "ent-cosmos-coalition",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA Cosmos Coalition"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Cosmos Predict 2.5",
+    "entity_type": "model",
+    "id": "ent-cosmos-predict-2-5",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Cosmos Predict 2.5"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Cosmos Reason 2",
+    "entity_type": "model",
+    "id": "ent-cosmos-reason-2",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Cosmos Reason 2"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Cosmos Transfer 2.5",
+    "entity_type": "model",
+    "id": "ent-cosmos-transfer-2-5",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Cosmos Transfer 2.5"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "岡野原大輔",
+    "entity_type": "person",
+    "id": "ent-daisuke-okanohara",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "岡野原大輔"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "David Reger",
+    "entity_type": "person",
+    "id": "ent-david-reger",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "David Reger"
+  },
+  {
+    "aliases": [
+      "巧緻ロボットハンド"
+    ],
+    "canonical_name": "Dexterous robotic hand",
+    "entity_type": "technology",
+    "id": "ent-dexterous-robot-hand",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Dexterous robotic hand"
+  },
+  {
+    "aliases": [
+      "デジタルツイン"
+    ],
+    "canonical_name": "Digital twin",
+    "entity_type": "technology",
+    "id": "ent-digital-twin",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Digital twin"
+  },
+  {
+    "aliases": [
+      "分散AI計算"
+    ],
+    "canonical_name": "Distributed AI compute",
+    "entity_type": "concept",
+    "id": "ent-distributed-ai-compute",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Distributed AI compute"
+  },
+  {
+    "aliases": [
+      "AIロボット・フィジカルAIを見据えたマルチモーダル基盤モデル開発事業"
+    ],
+    "canonical_name": "国産マルチモーダル基盤モデル開発事業",
+    "entity_type": "product",
+    "id": "ent-domestic-multimodal-program",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル開発事業"
+  },
+  {
+    "aliases": [
+      "一人称視点映像"
+    ],
+    "canonical_name": "Egocentric human video",
+    "entity_type": "concept",
+    "id": "ent-egocentric-human-video",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Egocentric human video"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "EgoScale",
+    "entity_type": "technology",
+    "id": "ent-egoscale",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "EgoScale"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Elvis Nava",
+    "entity_type": "person",
+    "id": "ent-elvis-nava",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Elvis Nava"
+  },
+  {
+    "aliases": [
+      "身体性推論"
+    ],
+    "canonical_name": "Embodied Reasoning",
+    "entity_type": "concept",
+    "id": "ent-embodied-reasoning",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Embodied Reasoning"
+  },
+  {
+    "aliases": [
+      "ファナック"
+    ],
+    "canonical_name": "FANUC",
+    "entity_type": "organization",
+    "id": "ent-fanuc",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FANUC"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "FAR-1",
+    "entity_type": "model",
+    "id": "ent-far-1",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "FAR-1 Navigation",
+    "entity_type": "model",
+    "id": "ent-far-1-navigation",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1 Navigation"
+  },
+  {
+    "aliases": [
+      "Figure AI"
+    ],
+    "canonical_name": "Figure",
+    "entity_type": "organization",
+    "id": "ent-figure-ai",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Figure"
+  },
+  {
+    "aliases": [
+      "Figure Index"
+    ],
+    "canonical_name": "Index",
+    "entity_type": "dataset",
+    "id": "ent-figure-index",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Index"
+  }
+]

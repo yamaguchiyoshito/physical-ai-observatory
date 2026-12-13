@@ -1,0 +1,902 @@
+[
+  {
+    "id": "rel-4ne1-gen-4-developed-by-neura-robotics",
+    "object": {
+      "id": "ent-neura-robotics",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-4ne1-gen-4",
+      "revision": 1
+    },
+    "title": "4NE1 Gen 4 — developed_by — NEURA Robotics"
+  },
+  {
+    "id": "rel-abb-robotics-uses-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-abb-robotics",
+      "revision": 1
+    },
+    "title": "ABB Robotics — uses — NVIDIA"
+  },
+  {
+    "id": "rel-agibot-genie-studio-2-0-developed-by-agibot",
+    "object": {
+      "id": "ent-agibot",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-agibot-genie-studio-2-0",
+      "revision": 1
+    },
+    "title": "Genie Studio 2.0 — developed_by — AGIBOT"
+  },
+  {
+    "id": "rel-agibot-genie-studio-2-0-related-to-fleet-management",
+    "object": {
+      "id": "ent-fleet-management",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-agibot-genie-studio-2-0",
+      "revision": 1
+    },
+    "title": "Genie Studio 2.0 — related_to — Fleet management"
+  },
+  {
+    "id": "rel-agile-one-sn-developed-by-agile-robots",
+    "object": {
+      "id": "ent-agile-robots",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-agile-one-sn",
+      "revision": 1
+    },
+    "title": "Agile ONE SN — developed_by — Agile Robots"
+  },
+  {
+    "id": "rel-agile-one-sn-uses-jetson-thor",
+    "object": {
+      "id": "ent-jetson-thor",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-agile-one-sn",
+      "revision": 1
+    },
+    "title": "Agile ONE SN — uses — NVIDIA Jetson Thor"
+  },
+  {
+    "id": "rel-agile-robots-related-to-cosmos-coalition",
+    "object": {
+      "id": "ent-cosmos-coalition",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-agile-robots",
+      "revision": 1
+    },
+    "title": "Agile Robots — related_to — NVIDIA Cosmos Coalition"
+  },
+  {
+    "id": "rel-airoa-0-based-on-pi-0-5",
+    "object": {
+      "id": "ent-pi-0-5",
+      "revision": 1
+    },
+    "relation_type": "based_on",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-airoa-0",
+      "revision": 1
+    },
+    "title": "AIRoA-0 — based_on — π0.5"
+  },
+  {
+    "id": "rel-airoa-0-developed-by-airoa",
+    "object": {
+      "id": "ent-airoa",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-airoa-0",
+      "revision": 1
+    },
+    "title": "AIRoA-0 — developed_by — AIRoA"
+  },
+  {
+    "id": "rel-airoa-0-uses-yubi",
+    "object": {
+      "id": "ent-yubi",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-airoa-0",
+      "revision": 1
+    },
+    "title": "AIRoA-0 — uses — YUBI"
+  },
+  {
+    "id": "rel-aist-related-to-domestic-multimodal-program",
+    "object": {
+      "id": "ent-domestic-multimodal-program",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-aist",
+      "revision": 1
+    },
+    "title": "産業技術総合研究所 — related_to — 国産マルチモーダル基盤モデル開発事業"
+  },
+  {
+    "id": "rel-alpamayo-1-5-developed-by-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-alpamayo-1-5",
+      "revision": 1
+    },
+    "title": "Alpamayo 1.5 — developed_by — NVIDIA"
+  },
+  {
+    "id": "rel-alpamayo-2-super-based-on-cosmos-3",
+    "object": {
+      "id": "ent-cosmos-3",
+      "revision": 1
+    },
+    "relation_type": "based_on",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-alpamayo-2-super",
+      "revision": 1
+    },
+    "title": "Alpamayo 2 Super — based_on — Cosmos 3"
+  },
+  {
+    "id": "rel-alpamayo-2-super-developed-by-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-alpamayo-2-super",
+      "revision": 1
+    },
+    "title": "Alpamayo 2 Super — developed_by — NVIDIA"
+  },
+  {
+    "id": "rel-alpamayo-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-alpamayo-r1-10b",
+      "revision": 1
+    },
+    "title": "Alpamayoの開発主体"
+  },
+  {
+    "id": "rel-alpamayo-vla",
+    "object": {
+      "id": "ent-vla",
+      "revision": 1
+    },
+    "relation_type": "specializes",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-alpamayo-r1-10b",
+      "revision": 1
+    },
+    "title": "AlpamayoとVLA"
+  },
+  {
+    "id": "rel-alpasim-closed-loop",
+    "object": {
+      "id": "ent-closed-loop-evaluation",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-alpasim",
+      "revision": 1
+    },
+    "title": "AlpaSimと閉ループ評価"
+  },
+  {
+    "id": "rel-amazon-discovery-labs-developed-by-amazon",
+    "object": {
+      "id": "ent-amazon",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-amazon-discovery-labs",
+      "revision": 1
+    },
+    "title": "Amazon Discovery Labs — developed_by — Amazon"
+  },
+  {
+    "id": "rel-amazon-far-related-to-amazon",
+    "object": {
+      "id": "ent-amazon",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-amazon-far",
+      "revision": 1
+    },
+    "title": "Amazon Frontier AI & Robotics — related_to — Amazon"
+  },
+  {
+    "id": "rel-amazon-partners-with-lila-sciences",
+    "object": {
+      "id": "ent-lila-sciences",
+      "revision": 1
+    },
+    "relation_type": "partners_with",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-amazon",
+      "revision": 1
+    },
+    "title": "Amazon — partners_with — Lila Sciences"
+  },
+  {
+    "id": "rel-amd-acquired-robotec-ai",
+    "object": {
+      "id": "ent-robotec-ai",
+      "revision": 1
+    },
+    "relation_type": "acquired",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-amd",
+      "revision": 1
+    },
+    "title": "AMD — acquired — Robotec.ai"
+  },
+  {
+    "id": "rel-apollo-2-developed-by-apptronik",
+    "object": {
+      "id": "ent-apptronik",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-apollo-2",
+      "revision": 1
+    },
+    "title": "Apollo 2 — developed_by — Apptronik"
+  },
+  {
+    "id": "rel-atlas-boston-dynamics",
+    "object": {
+      "id": "ent-boston-dynamics",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-atlas",
+      "revision": 1
+    },
+    "title": "Atlasの開発主体"
+  },
+  {
+    "id": "rel-atlas-orbit",
+    "object": {
+      "id": "ent-boston-dynamics-orbit",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-atlas",
+      "revision": 1
+    },
+    "title": "AtlasとOrbit"
+  },
+  {
+    "id": "rel-atom-physical-ai-foundry-related-to-atom-humanoid",
+    "object": {
+      "id": "ent-atom-humanoid",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-atom-physical-ai-foundry",
+      "revision": 1
+    },
+    "title": "アトム フィジカルAIファウンドリ — related_to — 株式会社アトム"
+  },
+  {
+    "id": "rel-bfl-robotics-related-to-black-forest-labs",
+    "object": {
+      "id": "ent-black-forest-labs",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-bfl-robotics",
+      "revision": 1
+    },
+    "title": "Black Forest Labs Robotics — related_to — Black Forest Labs"
+  },
+  {
+    "id": "rel-black-forest-labs-acquired-mimic-robotics",
+    "object": {
+      "id": "ent-mimic-robotics",
+      "revision": 1
+    },
+    "relation_type": "acquired",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-black-forest-labs",
+      "revision": 1
+    },
+    "title": "Black Forest Labs — acquired — mimic robotics"
+  },
+  {
+    "id": "rel-black-forest-labs-related-to-cosmos-coalition",
+    "object": {
+      "id": "ent-cosmos-coalition",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-black-forest-labs",
+      "revision": 1
+    },
+    "title": "Black Forest Labs — related_to — NVIDIA Cosmos Coalition"
+  },
+  {
+    "id": "rel-boston-deepmind-20260105",
+    "object": {
+      "id": "ent-google-deepmind",
+      "revision": 1
+    },
+    "relation_type": "partners_with",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-boston-dynamics",
+      "revision": 1
+    },
+    "title": "Boston DynamicsとGoogle DeepMindの協業"
+  },
+  {
+    "id": "rel-claude-opus-4-6-developed-by-anthropic",
+    "object": {
+      "id": "ent-anthropic",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-claude-opus-4-6",
+      "revision": 1
+    },
+    "title": "Claude Opus 4.6 — developed_by — Anthropic"
+  },
+  {
+    "id": "rel-cosmos-3-developed-by-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-cosmos-3",
+      "revision": 1
+    },
+    "title": "Cosmos 3 — developed_by — NVIDIA"
+  },
+  {
+    "id": "rel-cosmos-3-related-to-cosmos-coalition",
+    "object": {
+      "id": "ent-cosmos-coalition",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-cosmos-3",
+      "revision": 1
+    },
+    "title": "Cosmos 3 — related_to — NVIDIA Cosmos Coalition"
+  },
+  {
+    "id": "rel-cosmos-predict-2-5-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-cosmos-predict-2-5",
+      "revision": 1
+    },
+    "title": "Cosmos Predict 2.5の開発主体"
+  },
+  {
+    "id": "rel-cosmos-predict-2-5-world-model",
+    "object": {
+      "id": "ent-world-model",
+      "revision": 1
+    },
+    "relation_type": "specializes",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-cosmos-predict-2-5",
+      "revision": 1
+    },
+    "title": "Cosmos Predict 2.5とWorld Model"
+  },
+  {
+    "id": "rel-cosmos-reason-2-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-cosmos-reason-2",
+      "revision": 1
+    },
+    "title": "Cosmos Reason 2の開発主体"
+  },
+  {
+    "id": "rel-cosmos-transfer-2-5-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-cosmos-transfer-2-5",
+      "revision": 1
+    },
+    "title": "Cosmos Transfer 2.5の開発主体"
+  },
+  {
+    "id": "rel-cosmos-transfer-2-5-world-model",
+    "object": {
+      "id": "ent-world-model",
+      "revision": 1
+    },
+    "relation_type": "specializes",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-cosmos-transfer-2-5",
+      "revision": 1
+    },
+    "title": "Cosmos Transfer 2.5とWorld Model"
+  },
+  {
+    "id": "rel-daisuke-okanohara-employed-by-preferred-networks",
+    "object": {
+      "id": "ent-preferred-networks",
+      "revision": 1
+    },
+    "relation_type": "employed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-daisuke-okanohara",
+      "revision": 1
+    },
+    "title": "岡野原大輔 — employed_by — Preferred Networks"
+  },
+  {
+    "id": "rel-david-reger-employed-by-neura-robotics",
+    "object": {
+      "id": "ent-neura-robotics",
+      "revision": 1
+    },
+    "relation_type": "employed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-david-reger",
+      "revision": 1
+    },
+    "title": "David Reger — employed_by — NEURA Robotics"
+  },
+  {
+    "id": "rel-domestic-multimodal-program-related-to-nedo",
+    "object": {
+      "id": "ent-nedo",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-domestic-multimodal-program",
+      "revision": 1
+    },
+    "title": "国産マルチモーダル基盤モデル開発事業 — related_to — NEDO"
+  },
+  {
+    "id": "rel-egoscale-developed-by-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-egoscale",
+      "revision": 1
+    },
+    "title": "EgoScale — developed_by — NVIDIA"
+  },
+  {
+    "id": "rel-egoscale-uses-egocentric-human-video",
+    "object": {
+      "id": "ent-egocentric-human-video",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-egoscale",
+      "revision": 1
+    },
+    "title": "EgoScale — uses — Egocentric human video"
+  },
+  {
+    "id": "rel-elvis-nava-employed-by-mimic-robotics",
+    "object": {
+      "id": "ent-mimic-robotics",
+      "revision": 1
+    },
+    "relation_type": "employed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-elvis-nava",
+      "revision": 1
+    },
+    "title": "Elvis Nava — employed_by — mimic robotics"
+  },
+  {
+    "id": "rel-fanuc-uses-nvidia",
+    "object": {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-fanuc",
+      "revision": 1
+    },
+    "title": "FANUC — uses — NVIDIA"
+  },
+  {
+    "id": "rel-far-1-developed-by-amazon-far",
+    "object": {
+      "id": "ent-amazon-far",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-far-1",
+      "revision": 1
+    },
+    "title": "FAR-1 — developed_by — Amazon Frontier AI & Robotics"
+  },
+  {
+    "id": "rel-far-1-navigation-based-on-far-1",
+    "object": {
+      "id": "ent-far-1",
+      "revision": 1
+    },
+    "relation_type": "based_on",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-far-1-navigation",
+      "revision": 1
+    },
+    "title": "FAR-1 Navigation — based_on — FAR-1"
+  },
+  {
+    "id": "rel-far-1-navigation-developed-by-amazon-far",
+    "object": {
+      "id": "ent-amazon-far",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-far-1-navigation",
+      "revision": 1
+    },
+    "title": "FAR-1 Navigation — developed_by — Amazon Frontier AI & Robotics"
+  },
+  {
+    "id": "rel-far-1-navigation-evaluated-on-rxr-ce",
+    "object": {
+      "id": "ent-rxr-ce",
+      "revision": 1
+    },
+    "relation_type": "evaluated_on",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-far-1-navigation",
+      "revision": 1
+    },
+    "title": "FAR-1 Navigation — evaluated_on — RxR-CE"
+  },
+  {
+    "id": "rel-flux-mimic-x-developed-by-mimic-robotics",
+    "object": {
+      "id": "ent-mimic-robotics",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-flux-mimic-x",
+      "revision": 1
+    },
+    "title": "FLUX-mimic-x — developed_by — mimic robotics"
+  },
+  {
+    "id": "rel-frontia-related-to-domestic-multimodal-program",
+    "object": {
+      "id": "ent-domestic-multimodal-program",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-frontia",
+      "revision": 1
+    },
+    "title": "FRONTia — related_to — 国産マルチモーダル基盤モデル開発事業"
+  },
+  {
+    "id": "rel-frontia-related-to-geniac",
+    "object": {
+      "id": "ent-geniac",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-frontia",
+      "revision": 1
+    },
+    "title": "FRONTia — related_to — GENIAC"
+  },
+  {
+    "id": "rel-fujitsu-kozuchi-physical-os-developed-by-fujitsu",
+    "object": {
+      "id": "ent-fujitsu",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    },
+    "title": "Fujitsu Kozuchi Physical OS V1.0 — developed_by — 富士通"
+  },
+  {
+    "id": "rel-fujitsu-kozuchi-physical-os-related-to-pi-0-5",
+    "object": {
+      "id": "ent-pi-0-5",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    },
+    "title": "Fujitsu Kozuchi Physical OS V1.0 — related_to — π0.5"
+  },
+  {
+    "id": "rel-fujitsu-kozuchi-physical-os-uses-asynchronous-execution",
+    "object": {
+      "id": "ent-asynchronous-execution",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    },
+    "title": "Fujitsu Kozuchi Physical OS V1.0 — uses — Asynchronous execution"
+  },
+  {
+    "id": "rel-fujitsu-kozuchi-physical-os-uses-digital-twin",
+    "object": {
+      "id": "ent-digital-twin",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    },
+    "title": "Fujitsu Kozuchi Physical OS V1.0 — uses — Digital twin"
+  },
+  {
+    "id": "rel-fujitsu-kozuchi-physical-os-uses-multi-robot-coordination",
+    "object": {
+      "id": "ent-multi-robot-coordination",
+      "revision": 1
+    },
+    "relation_type": "uses",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    },
+    "title": "Fujitsu Kozuchi Physical OS V1.0 — uses — Multi-robot coordination"
+  },
+  {
+    "id": "rel-gemini-robotics-2-5-developed-by-google-deepmind",
+    "object": {
+      "id": "ent-google-deepmind",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-gemini-robotics-2-5",
+      "revision": 1
+    },
+    "title": "Gemini Robotics 2.5 — developed_by — Google DeepMind"
+  },
+  {
+    "id": "rel-gemini-robotics-2-5-related-to-apollo-2",
+    "object": {
+      "id": "ent-apollo-2",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-gemini-robotics-2-5",
+      "revision": 1
+    },
+    "title": "Gemini Robotics 2.5 — related_to — Apollo 2"
+  },
+  {
+    "id": "rel-gemini-robotics-2-developed-by-google-deepmind",
+    "object": {
+      "id": "ent-google-deepmind",
+      "revision": 1
+    },
+    "relation_type": "developed_by",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-gemini-robotics-2",
+      "revision": 1
+    },
+    "title": "Gemini Robotics 2 — developed_by — Google DeepMind"
+  },
+  {
+    "id": "rel-gemini-robotics-2-related-to-whole-body-control",
+    "object": {
+      "id": "ent-whole-body-control",
+      "revision": 1
+    },
+    "relation_type": "related_to",
+    "revision": 1,
+    "status": "verified",
+    "subject": {
+      "id": "ent-gemini-robotics-2",
+      "revision": 1
+    },
+    "title": "Gemini Robotics 2 — related_to — Whole-body control"
+  }
+]

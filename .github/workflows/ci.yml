@@ -1,6 +1,7 @@
 name: Knowledge quality gates
 on:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
   push:
     branches: [main]
   workflow_dispatch:
@@ -19,6 +20,8 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
       - run: python -m pytest -q
       - run: python -m observatory validate
+      - run: python -m observatory.intake --check
+      - run: python -m observatory.catalog --check
       - run: python -m observatory validate --store examples/demo/data --mode demo
       - run: python -m scripts.prepare_scheduled --period daily --out build/lexicon-request
       - run: python -m scripts.prepare_scheduled --period weekly --out build/lexicon-weekly

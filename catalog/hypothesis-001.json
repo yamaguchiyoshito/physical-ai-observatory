@@ -1,0 +1,74 @@
+[
+  {
+    "id": "hyp-202602-business-research",
+    "revision": 1,
+    "status": "proposed",
+    "title": "人間映像を共通学習資源として利用すると、対象機体ごとの追加実演コストを削減できる可能性がある。"
+  },
+  {
+    "id": "hyp-202603-business-research",
+    "revision": 1,
+    "status": "proposed",
+    "title": "長期作業の記憶管理と失敗回復の評価は、モデルを横断する共通検証機能になり得る。"
+  },
+  {
+    "id": "hyp-202604-business-research",
+    "revision": 1,
+    "status": "proposed",
+    "title": "既知技能の組合せを独立に評価すれば、新規業務の適応負荷を予測しやすくなる可能性がある。"
+  },
+  {
+    "id": "hyp-202605-business-research",
+    "revision": 1,
+    "status": "proposed",
+    "title": "身体構造と収集方式の組合せを標準化すれば、複数の用途に学習資産を転用できる可能性がある。"
+  },
+  {
+    "id": "hyp-202606-business-research",
+    "revision": 1,
+    "status": "proposed",
+    "title": "参照機体・学習環境・評価データを共通化すると、研究から検証への移行工数が減る可能性がある。"
+  },
+  {
+    "id": "hyp-202607-business-research",
+    "revision": 1,
+    "status": "proposed",
+    "title": "手持ち操作データの共通化は、実機稼働時間に依存した学習データ収集を部分的に代替できる可能性がある。"
+  },
+  {
+    "id": "hyp-202608-business-research",
+    "revision": 1,
+    "status": "proposed",
+    "title": "データ収集拠点の価値は収集時間だけでなく、再利用可能なデータ単位あたりの取得費用によって決まる可能性がある。"
+  },
+  {
+    "id": "hyp-202609-business-research",
+    "revision": 1,
+    "status": "proposed",
+    "title": "異種機体・認識モデル・開発ツールの接続契約を共通化すれば、SIerの導入コストを低減できる可能性がある。"
+  },
+  {
+    "id": "hyp-202610-business-research",
+    "revision": 1,
+    "status": "proposed",
+    "title": "機体とモデルの変更を吸収する実行契約・運用監視・評価サービスの需要が生まれる可能性がある。"
+  },
+  {
+    "id": "hyp-202611-business-research",
+    "revision": 1,
+    "status": "proposed",
+    "title": "データの取得方法と実機の適応条件を追跡する経験来歴管理が、技能移植の評価・再利用に役立つ可能性がある。"
+  },
+  {
+    "id": "hyp-202612-business-research",
+    "revision": 1,
+    "status": "proposed",
+    "title": "学習データの生成・空間表現・機体の実行・評価を横断する変更来歴と接続契約が、フィジカルAI導入時の回帰検証負荷を下げる可能性がある。"
+  },
+  {
+    "id": "hyp-physical-ai-testing-adjacency",
+    "revision": 1,
+    "status": "proposed",
+    "title": "身体知能の評価・統合がSIerの隣接事業になる"
+  }
+]

@@ -1,0 +1,2354 @@
+[
+  {
+    "claim_refs": [
+      {
+        "id": "clm-agibot-genie-studio-2-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-agibot-genie-studio-2-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-agibot-genie-studio-2-03",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-agibot-genie-studio-2-0",
+        "revision": 1
+      },
+      {
+        "id": "ent-fleet-management",
+        "revision": 1
+      },
+      {
+        "id": "ent-agibot",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-10-26:agibot-genie-studio-2",
+    "id": "evt-agibot-genie-studio-2",
+    "occurred_on": "2026-10-26",
+    "published_on": "2026-10-26",
+    "revision": 1,
+    "status": "verified",
+    "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-airoa-0-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-airoa-0-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-airoa-0-03",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-airoa",
+        "revision": 1
+      },
+      {
+        "id": "ent-airoa-0",
+        "revision": 1
+      },
+      {
+        "id": "ent-yubi",
+        "revision": 1
+      },
+      {
+        "id": "ent-umi",
+        "revision": 1
+      },
+      {
+        "id": "ent-pi-0-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-physical-intelligence",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-06:airoa-0",
+    "id": "evt-airoa-0",
+    "occurred_on": "2026-11-06",
+    "published_on": "2026-11-06",
+    "revision": 1,
+    "status": "verified",
+    "title": "AIRoA-0：ロボットを用いない操作データからの学習"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-airoa-0-paper-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-airoa-0-paper-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-airoa-0",
+        "revision": 1
+      },
+      {
+        "id": "ent-airoa",
+        "revision": 1
+      },
+      {
+        "id": "ent-yubi",
+        "revision": 1
+      },
+      {
+        "id": "ent-yueh-hua-wu",
+        "revision": 1
+      },
+      {
+        "id": "ent-kei-ota",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-02:airoa-0-paper",
+    "id": "evt-airoa-0-paper",
+    "occurred_on": "2026-11-02",
+    "published_on": "2026-11-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "AIRoA-0技術論文：手持ち実演からの長期双腕操作"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-alpamayo-2-super-weights-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-alpamayo-2-super-weights-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-alpamayo-2-super",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-cosmos-3",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-08-04:alpamayo-2-super-weights",
+    "id": "evt-alpamayo-2-super-weights",
+    "occurred_on": "2026-08-04",
+    "published_on": "2026-08-04",
+    "revision": 1,
+    "status": "verified",
+    "title": "Alpamayo 2 Super：モデル重みの公開"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-alpamayo-outputs",
+        "revision": 1
+      },
+      {
+        "id": "clm-alpamayo-dataset",
+        "revision": 1
+      },
+      {
+        "id": "clm-alpamayo-closed-loop",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-alpamayo-r1-10b",
+        "revision": 1
+      },
+      {
+        "id": "ent-alpasim",
+        "revision": 1
+      },
+      {
+        "id": "ent-physical-ai-autonomous-vehicles",
+        "revision": 1
+      },
+      {
+        "id": "ent-marco-pavone",
+        "revision": 1
+      },
+      {
+        "id": "ent-closed-loop-evaluation",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-01-05:alpamayo-20260105",
+    "id": "evt-alpamayo-20260105",
+    "occurred_on": "2026-01-05",
+    "published_on": "2026-01-05",
+    "revision": 1,
+    "status": "verified",
+    "title": "Alpamayo：推論型自動運転モデルと評価環境"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-amazon-discovery-labs-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-amazon-discovery-labs-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-amazon",
+        "revision": 1
+      },
+      {
+        "id": "ent-amazon-discovery-labs",
+        "revision": 1
+      },
+      {
+        "id": "ent-lila-sciences",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-01:amazon-discovery-labs",
+    "id": "evt-amazon-discovery-labs",
+    "occurred_on": "2026-12-01",
+    "published_on": "2026-12-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Amazon Discovery Labs：AIとロボットによる材料研究"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-amazon-far-1-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-amazon-far-1-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-amazon-far",
+        "revision": 1
+      },
+      {
+        "id": "ent-far-1",
+        "revision": 1
+      },
+      {
+        "id": "ent-amazon",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-03:amazon-far-1",
+    "id": "evt-amazon-far-1",
+    "occurred_on": "2026-12-03",
+    "published_on": "2026-12-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1：ロボティクス向け統合モデルの研究公開"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-amd-robotec-acquisition-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-amd-robotec-acquisition-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-amd",
+        "revision": 1
+      },
+      {
+        "id": "ent-robotec-ai",
+        "revision": 1
+      },
+      {
+        "id": "ent-hardware-in-the-loop",
+        "revision": 1
+      },
+      {
+        "id": "ent-michal-niezgoda",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-07:amd-robotec-acquisition",
+    "id": "evt-amd-robotec-acquisition",
+    "occurred_on": "2026-12-07",
+    "published_on": "2026-12-07",
+    "revision": 1,
+    "status": "verified",
+    "title": "AMDによるRobotec.ai買収"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-atlas-product-announcement",
+        "revision": 1
+      },
+      {
+        "id": "clm-atlas-deployment-plan",
+        "revision": 1
+      },
+      {
+        "id": "clm-atlas-dof",
+        "revision": 1
+      },
+      {
+        "id": "clm-atlas-orbit-integration",
+        "revision": 1
+      },
+      {
+        "id": "clm-atlas-deepmind-partner",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-boston-dynamics",
+        "revision": 1
+      },
+      {
+        "id": "ent-atlas",
+        "revision": 1
+      },
+      {
+        "id": "ent-boston-dynamics-orbit",
+        "revision": 1
+      },
+      {
+        "id": "ent-hyundai-motor-group",
+        "revision": 1
+      },
+      {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      },
+      {
+        "id": "ent-robert-playter",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-01-05:atlas-20260105",
+    "id": "evt-atlas-20260105",
+    "occurred_on": "2026-01-05",
+    "published_on": "2026-01-05",
+    "revision": 1,
+    "status": "verified",
+    "title": "Atlas：製品版公開と導入計画"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-atom-physical-ai-foundry-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-atom-physical-ai-foundry-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-atom-physical-ai-foundry-03",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-atom-humanoid",
+        "revision": 1
+      },
+      {
+        "id": "ent-atom-physical-ai-foundry",
+        "revision": 1
+      },
+      {
+        "id": "ent-shunsuke-aoki",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-08-26:atom-physical-ai-foundry",
+    "id": "evt-atom-physical-ai-foundry",
+    "occurred_on": "2026-08-26",
+    "published_on": "2026-08-26",
+    "revision": 1,
+    "status": "verified",
+    "title": "アトム フィジカルAIファウンドリの開設"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-aws-physical-ai-application",
+        "revision": 1
+      },
+      {
+        "id": "clm-aws-physical-ai-credits",
+        "revision": 1
+      },
+      {
+        "id": "clm-aws-physical-ai-support",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-aws-japan",
+        "revision": 1
+      },
+      {
+        "id": "ent-aws-physical-ai-development-support",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-model",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-01-27:aws-physical-ai-20260127",
+    "id": "evt-aws-physical-ai-20260127",
+    "occurred_on": "2026-01-27",
+    "published_on": "2026-01-27",
+    "revision": 1,
+    "status": "verified",
+    "title": "AWS Japan：フィジカルAI開発支援"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-bfl-mimic-acquisition-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-bfl-mimic-acquisition-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-black-forest-labs",
+        "revision": 1
+      },
+      {
+        "id": "ent-mimic-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-bfl-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-flux-mimic-x",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-action-model",
+        "revision": 1
+      },
+      {
+        "id": "ent-elvis-nava",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-10:bfl-mimic-acquisition",
+    "id": "evt-bfl-mimic-acquisition",
+    "occurred_on": "2026-12-10",
+    "published_on": "2026-12-10",
+    "revision": 1,
+    "status": "verified",
+    "title": "Black Forest Labsによるmimic robotics買収"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-claude-opus-46-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-claude-opus-46-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-anthropic",
+        "revision": 1
+      },
+      {
+        "id": "ent-claude-opus-4-6",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-02-05:claude-opus-46",
+    "id": "evt-claude-opus-46",
+    "occurred_on": "2026-02-05",
+    "published_on": "2026-02-05",
+    "revision": 1,
+    "status": "verified",
+    "title": "Claude Opus 4.6の発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-cosmos-3-launch-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-cosmos-3-launch-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-cosmos-3-launch-03",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-cosmos-coalition",
+        "revision": 1
+      },
+      {
+        "id": "ent-agile-robots",
+        "revision": 1
+      },
+      {
+        "id": "ent-black-forest-labs",
+        "revision": 1
+      },
+      {
+        "id": "ent-cosmos-3",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-skild-ai",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-model",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-06-01:cosmos-3-launch",
+    "id": "evt-cosmos-3-launch",
+    "occurred_on": "2026-06-01",
+    "published_on": "2026-06-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Cosmos 3の正式発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-egoscale-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-egoscale-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-egoscale-03",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-egoscale",
+        "revision": 1
+      },
+      {
+        "id": "ent-egocentric-human-video",
+        "revision": 1
+      },
+      {
+        "id": "ent-ruijie-zheng",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-02-19:egoscale",
+    "id": "evt-egoscale",
+    "occurred_on": "2026-02-19",
+    "published_on": "2026-02-19",
+    "revision": 1,
+    "status": "verified",
+    "title": "EgoScale：人間の映像による身体知能のスケーリング"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-far-1-navigation-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-far-1-navigation-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-far-1-navigation",
+        "revision": 1
+      },
+      {
+        "id": "ent-rxr-ce",
+        "revision": 1
+      },
+      {
+        "id": "ent-far-1",
+        "revision": 1
+      },
+      {
+        "id": "ent-amazon-far",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-11:far-1-navigation",
+    "id": "evt-far-1-navigation",
+    "occurred_on": "2026-12-11",
+    "published_on": "2026-12-11",
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-figure-helix-2-5-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-figure-helix-2-5-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-helix-2-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-figure-index",
+        "revision": 1
+      },
+      {
+        "id": "ent-figure-ai",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-09-17:figure-helix-2-5",
+    "id": "evt-figure-helix-2-5",
+    "occurred_on": "2026-09-17",
+    "published_on": "2026-09-17",
+    "revision": 1,
+    "status": "verified",
+    "title": "Figure Helix 2.5：未学習の家庭環境での評価"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-frontia-project-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-frontia-project-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-frontia",
+        "revision": 1
+      },
+      {
+        "id": "ent-geniac",
+        "revision": 1
+      },
+      {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      {
+        "id": "ent-aist",
+        "revision": 1
+      },
+      {
+        "id": "ent-domestic-multimodal-program",
+        "revision": 1
+      },
+      {
+        "id": "ent-meti",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-07-16:frontia-project",
+    "id": "evt-frontia-project",
+    "occurred_on": "2026-07-16",
+    "published_on": null,
+    "revision": 1,
+    "status": "verified",
+    "title": "FRONTiaプロジェクト名称の公表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-fujitsu-kozuchi-physical-os-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-fujitsu-kozuchi-physical-os-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-fujitsu-kozuchi-physical-os-03",
+        "revision": 1
+      },
+      {
+        "id": "clm-fujitsu-kozuchi-physical-os-04",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-fujitsu",
+        "revision": 1
+      },
+      {
+        "id": "ent-fujitsu-kozuchi-physical-os",
+        "revision": 1
+      },
+      {
+        "id": "ent-multi-robot-coordination",
+        "revision": 1
+      },
+      {
+        "id": "ent-digital-twin",
+        "revision": 1
+      },
+      {
+        "id": "ent-pi-0-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-asynchronous-execution",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-09:fujitsu-kozuchi-physical-os",
+    "id": "evt-fujitsu-kozuchi-physical-os",
+    "occurred_on": "2026-12-09",
+    "published_on": "2026-12-09",
+    "revision": 1,
+    "status": "verified",
+    "title": "Fujitsu Kozuchi Physical OS V1.0の開発"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-gemini-robotics-2-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-gemini-robotics-2-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-gemini-robotics-2",
+        "revision": 1
+      },
+      {
+        "id": "ent-whole-body-control",
+        "revision": 1
+      },
+      {
+        "id": "ent-carolina-parada",
+        "revision": 1
+      },
+      {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-07-30:gemini-robotics-2",
+    "id": "evt-gemini-robotics-2",
+    "occurred_on": "2026-07-30",
+    "published_on": "2026-07-30",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2：全身知能への拡張"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-gemini-robotics-2-5-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-gemini-robotics-2-5-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-gemini-robotics-2-5-03",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-gemini-robotics-2-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-mercedes-benz",
+        "revision": 1
+      },
+      {
+        "id": "ent-apptronik",
+        "revision": 1
+      },
+      {
+        "id": "ent-apollo-2",
+        "revision": 1
+      },
+      {
+        "id": "ent-gemini-robotics-2",
+        "revision": 1
+      },
+      {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      },
+      {
+        "id": "ent-carolina-parada",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-10:gemini-robotics-2-5",
+    "id": "evt-gemini-robotics-2-5",
+    "occurred_on": "2026-11-10",
+    "published_on": "2026-11-10",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-gemini-robotics-er-16-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-gemini-robotics-er-16-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-gemini-robotics-er-1-6",
+        "revision": 1
+      },
+      {
+        "id": "ent-embodied-reasoning",
+        "revision": 1
+      },
+      {
+        "id": "ent-laura-graesser",
+        "revision": 1
+      },
+      {
+        "id": "ent-peng-xu",
+        "revision": 1
+      },
+      {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-04-14:gemini-robotics-er-16",
+    "id": "evt-gemini-robotics-er-16",
+    "occurred_on": "2026-04-14",
+    "published_on": "2026-04-14",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics-ER 1.6：物理環境の推論強化"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-genesis-gene-265-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-genesis-gene-265-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-genesis-ai",
+        "revision": 1
+      },
+      {
+        "id": "ent-gene-26-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-dexterous-robot-hand",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-05-06:genesis-gene-265",
+    "id": "evt-genesis-gene-265",
+    "occurred_on": "2026-05-06",
+    "published_on": "2026-05-07",
+    "revision": 1,
+    "status": "verified",
+    "title": "GENE-26.5：身体・データ生産・基盤モデルの統合"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-genie-4-api-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-genie-4-api-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-gemini-api",
+        "revision": 1
+      },
+      {
+        "id": "ent-genie-4",
+        "revision": 1
+      },
+      {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-19:genie-4-api",
+    "id": "evt-genie-4-api",
+    "occurred_on": "2026-11-19",
+    "published_on": "2026-11-19",
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4：Gemini APIとAI Studioでの提供"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-genie-4-project-genie-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-genie-4-project-genie-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-genie-4",
+        "revision": 1
+      },
+      {
+        "id": "ent-project-genie",
+        "revision": 1
+      },
+      {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-18:genie-4-project-genie",
+    "id": "evt-genie-4-project-genie",
+    "occurred_on": "2026-11-18",
+    "published_on": "2026-11-18",
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4：Project Genieで対象者への提供開始"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-genie-4-research-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-genie-4-research-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-genie-4",
+        "revision": 1
+      },
+      {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-model",
+        "revision": 1
+      },
+      {
+        "id": "ent-project-genie",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-10-27:genie-4-research",
+    "id": "evt-genie-4-research",
+    "occurred_on": "2026-10-27",
+    "published_on": "2026-10-27",
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4：リアルタイムに編集可能な世界生成"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-gpt-54-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-gpt-54-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-gpt-5-4",
+        "revision": 1
+      },
+      {
+        "id": "ent-openai",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-03-05:gpt-54",
+    "id": "evt-gpt-54",
+    "occurred_on": "2026-03-05",
+    "published_on": "2026-03-05",
+    "revision": 1,
+    "status": "verified",
+    "title": "GPT-5.4の発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-gpt-55-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-gpt-55-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-gpt-5-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-openai",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-04-23:gpt-55",
+    "id": "evt-gpt-55",
+    "occurred_on": "2026-04-23",
+    "published_on": "2026-04-23",
+    "revision": 1,
+    "status": "verified",
+    "title": "GPT-5.5の発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-groot-2-research-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-groot-2-research-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-groot-2-research-03",
+        "revision": 1
+      },
+      {
+        "id": "clm-groot-2-research-04",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-groot-2",
+        "revision": 1
+      },
+      {
+        "id": "ent-groot-2-turbo",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-action-model",
+        "revision": 1
+      },
+      {
+        "id": "ent-human-1m",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-groot-n1-7",
+        "revision": 1
+      },
+      {
+        "id": "ent-umi",
+        "revision": 1
+      },
+      {
+        "id": "ent-jetson-thor",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-model",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11:groot-2-research",
+    "id": "evt-groot-2-research",
+    "occurred_on": null,
+    "published_on": null,
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T 2：世界と行動の同時予測"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-isaac-platform-berlin-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-isaac-platform-berlin-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-isaac-os",
+        "revision": 1
+      },
+      {
+        "id": "ent-isaac-lab-3-0",
+        "revision": 1
+      },
+      {
+        "id": "ent-agile-one-sn",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia-halos",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-agile-robots",
+        "revision": 1
+      },
+      {
+        "id": "ent-jetson-thor",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-10-21:isaac-platform-berlin",
+    "id": "evt-isaac-platform-berlin",
+    "occurred_on": "2026-10-21",
+    "published_on": "2026-10-21",
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaacの拡張：Isaac OS・Isaac Lab 3.0"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-isaac-reference-humanoid-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-isaac-reference-humanoid-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-groot-reference-humanoid",
+        "revision": 1
+      },
+      {
+        "id": "ent-unitree-h2-plus",
+        "revision": 1
+      },
+      {
+        "id": "ent-unitree",
+        "revision": 1
+      },
+      {
+        "id": "ent-sharpa",
+        "revision": 1
+      },
+      {
+        "id": "ent-jetson-thor",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-ai2",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-06-01:isaac-reference-humanoid",
+    "id": "evt-isaac-reference-humanoid",
+    "occurred_on": "2026-06-01",
+    "published_on": "2026-06-09",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T Reference Humanoid Robot：研究用参照機体"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-isaac-ros-5-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-isaac-ros-5-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-isaac-ros-5-0",
+        "revision": 1
+      },
+      {
+        "id": "ent-ros",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-09-22:isaac-ros-5",
+    "id": "evt-isaac-ros-5",
+    "occurred_on": "2026-09-22",
+    "published_on": "2026-09-22",
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac ROS 5.0：エージェント型ロボット開発"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-jhrti-kanto-factory-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-jhrti-kanto-factory-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-j-hrti",
+        "revision": 1
+      },
+      {
+        "id": "ent-jhrti-kanto-data-factory",
+        "revision": 1
+      },
+      {
+        "id": "ent-insol-high",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-08-26:jhrti-kanto-factory",
+    "id": "evt-jhrti-kanto-factory",
+    "occurred_on": "2026-08-26",
+    "published_on": "2026-08-26",
+    "revision": 1,
+    "status": "verified",
+    "title": "J-HRTI関東データファクトリーの稼働開始"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-kimi-k25-release-date",
+        "revision": 1
+      },
+      {
+        "id": "clm-kimi-k25-swarm-limit",
+        "revision": 1
+      },
+      {
+        "id": "clm-kimi-k25-swarm-speed",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-moonshot-ai",
+        "revision": 1
+      },
+      {
+        "id": "ent-kimi-k2-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-agent-swarm",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-01-27:kimi-k25-20260127",
+    "id": "evt-kimi-k25-20260127",
+    "occurred_on": "2026-01-27",
+    "published_on": "2026-01-27",
+    "revision": 1,
+    "status": "verified",
+    "title": "Kimi K2.5：Agent Swarm"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-memories-replay-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-memories-replay-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-memories-ai",
+        "revision": 1
+      },
+      {
+        "id": "ent-memories-replay",
+        "revision": 1
+      },
+      {
+        "id": "ent-memories-action0",
+        "revision": 1
+      },
+      {
+        "id": "ent-egocentric-human-video",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-08:memories-replay",
+    "id": "evt-memories-replay",
+    "occurred_on": "2026-12-08",
+    "published_on": "2026-12-08",
+    "revision": 1,
+    "status": "verified",
+    "title": "Memories Replay：人間の作業映像のアノテーション"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-meti-robotics-strategy-meeting-1",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-meti",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-01-21:meti-ai-robotics-20260121",
+    "id": "evt-meti-ai-robotics-20260121",
+    "occurred_on": "2026-01-21",
+    "published_on": null,
+    "revision": 1,
+    "status": "verified",
+    "title": "第1回AIロボティクス戦略検討会議"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-meti-ai-robotics-strategy-01",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-japan-ai-robotics-strategy",
+        "revision": 1
+      },
+      {
+        "id": "ent-meti",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-03-26:meti-ai-robotics-strategy",
+    "id": "evt-meti-ai-robotics-strategy",
+    "occurred_on": "2026-03-26",
+    "published_on": null,
+    "revision": 1,
+    "status": "verified",
+    "title": "日本政府のAIロボティクス戦略の決定"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-meti-ai-robotics-strategy-revision-01",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-japan-ai-robotics-strategy",
+        "revision": 1
+      },
+      {
+        "id": "ent-meti",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-05-27:meti-ai-robotics-strategy-revision",
+    "id": "evt-meti-ai-robotics-strategy-revision",
+    "occurred_on": "2026-05-27",
+    "published_on": null,
+    "revision": 1,
+    "status": "verified",
+    "title": "AIロボティクス戦略の改訂"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-molmoact-2-01",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ai2",
+        "revision": 1
+      },
+      {
+        "id": "ent-molmoact-2",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-05-05:molmoact-2",
+    "id": "evt-molmoact-2",
+    "occurred_on": "2026-05-05",
+    "published_on": "2026-05-05",
+    "revision": 1,
+    "status": "verified",
+    "title": "MolmoAct 2：オープンなロボット基盤モデル"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-molmoact-2-training-assets-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-molmoact-2-training-assets-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ai2",
+        "revision": 1
+      },
+      {
+        "id": "ent-molmoact-2",
+        "revision": 1
+      },
+      {
+        "id": "ent-lerobot",
+        "revision": 1
+      },
+      {
+        "id": "ent-hugging-face",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-05-28:molmoact-2-training-assets",
+    "id": "evt-molmoact-2-training-assets",
+    "occurred_on": "2026-05-28",
+    "published_on": "2026-05-28",
+    "revision": 1,
+    "status": "verified",
+    "title": "MolmoAct 2の学習資産公開とLeRobot統合"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-nedo-multimodal-call-01",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-nedo",
+        "revision": 1
+      },
+      {
+        "id": "ent-domestic-multimodal-program",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-03-24:nedo-multimodal-call",
+    "id": "evt-nedo-multimodal-call",
+    "occurred_on": "2026-03-24",
+    "published_on": "2026-03-24",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル開発事業の公募"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-nedo-multimodal-selection-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-nedo-multimodal-selection-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      {
+        "id": "ent-aist",
+        "revision": 1
+      },
+      {
+        "id": "ent-meti",
+        "revision": 1
+      },
+      {
+        "id": "ent-nedo",
+        "revision": 1
+      },
+      {
+        "id": "ent-domestic-multimodal-program",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-06-30:nedo-multimodal-selection",
+    "id": "evt-nedo-multimodal-selection",
+    "occurred_on": "2026-06-30",
+    "published_on": "2026-06-30",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル事業の採択"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-neura-tum-robogym-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-neura-tum-robogym-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-neura-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-tum",
+        "revision": 1
+      },
+      {
+        "id": "ent-tum-robogym",
+        "revision": 1
+      },
+      {
+        "id": "ent-4ne1-gen-4",
+        "revision": 1
+      },
+      {
+        "id": "ent-david-reger",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-10-22:neura-tum-robogym",
+    "id": "evt-neura-tum-robogym",
+    "occurred_on": "2026-10-22",
+    "published_on": "2026-10-22",
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym開設と4NE1 Gen 4発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-niantic-vega-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-niantic-vega-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-niantic-vega-03",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-niantic-spatial",
+        "revision": 1
+      },
+      {
+        "id": "ent-vega-spatial-model",
+        "revision": 1
+      },
+      {
+        "id": "ent-horizongs-benchmark",
+        "revision": 1
+      },
+      {
+        "id": "ent-gaussian-splatting",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-08:niantic-vega",
+    "id": "evt-niantic-vega",
+    "occurred_on": "2026-12-08",
+    "published_on": "2026-12-08",
+    "revision": 1,
+    "status": "verified",
+    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-noetra-investors-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-noetra-investors-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-sony-group",
+        "revision": 1
+      },
+      {
+        "id": "ent-nec",
+        "revision": 1
+      },
+      {
+        "id": "ent-honda",
+        "revision": 1
+      },
+      {
+        "id": "ent-hirotora-tamba",
+        "revision": 1
+      },
+      {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      {
+        "id": "ent-softbank",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-07-16:noetra-investors",
+    "id": "evt-noetra-investors",
+    "occurred_on": "2026-07-16",
+    "published_on": "2026-07-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "Noetra：国内44社からの出資を発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-noetra-nvidia-infrastructure-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-noetra-nvidia-infrastructure-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-nvidia-dsx",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia-vera-rubin",
+        "revision": 1
+      },
+      {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-07-16:noetra-nvidia-infrastructure",
+    "id": "evt-noetra-nvidia-infrastructure",
+    "occurred_on": "2026-07-16",
+    "published_on": "2026-07-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "NoetraとNVIDIAの計算基盤構築計画"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-ces-open-models",
+        "revision": 1
+      },
+      {
+        "id": "clm-ces-evaluation",
+        "revision": 1
+      },
+      {
+        "id": "clm-ces-osmo",
+        "revision": 1
+      },
+      {
+        "id": "clm-ces-lerobot",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-cosmos-reason-2",
+        "revision": 1
+      },
+      {
+        "id": "ent-cosmos-predict-2-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-cosmos-transfer-2-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-groot-n1-6",
+        "revision": 1
+      },
+      {
+        "id": "ent-isaac-lab-arena",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia-osmo",
+        "revision": 1
+      },
+      {
+        "id": "ent-hugging-face",
+        "revision": 1
+      },
+      {
+        "id": "ent-lerobot",
+        "revision": 1
+      },
+      {
+        "id": "ent-jensen-huang",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-model",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-01-05:nvidia-ces-20260105",
+    "id": "evt-nvidia-ces-20260105",
+    "occurred_on": "2026-01-05",
+    "published_on": "2026-01-05",
+    "revision": 1,
+    "status": "verified",
+    "title": "CES：ロボティクス開発基盤の拡充"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-nvidia-gtc-ecosystem-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-nvidia-gtc-ecosystem-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-abb-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-fanuc",
+        "revision": 1
+      },
+      {
+        "id": "ent-yaskawa",
+        "revision": 1
+      },
+      {
+        "id": "ent-figure-ai",
+        "revision": 1
+      },
+      {
+        "id": "ent-agibot",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-skild-ai",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-03-16:nvidia-gtc-ecosystem",
+    "id": "evt-nvidia-gtc-ecosystem",
+    "occurred_on": "2026-03-16",
+    "published_on": "2026-03-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：ロボティクス企業との開発・導入協業"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-nvidia-gtc-models-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-nvidia-gtc-models-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-groot-n1-7",
+        "revision": 1
+      },
+      {
+        "id": "ent-cosmos-3",
+        "revision": 1
+      },
+      {
+        "id": "ent-alpamayo-1-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-model",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-03-16:nvidia-gtc-models",
+    "id": "evt-nvidia-gtc-models",
+    "occurred_on": "2026-03-16",
+    "published_on": "2026-03-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-panasonic-t-rex-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-panasonic-t-rex-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-panasonic-hd",
+        "revision": 1
+      },
+      {
+        "id": "ent-t-rex",
+        "revision": 1
+      },
+      {
+        "id": "ent-tactile-feedback",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-05:panasonic-t-rex",
+    "id": "evt-panasonic-t-rex",
+    "occurred_on": "2026-11-05",
+    "published_on": "2026-11-05",
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Rex：触覚に即応するロボット操作AI"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-pi-07-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-pi-07-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-pi-07-03",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-pi-0-7",
+        "revision": 1
+      },
+      {
+        "id": "ent-compositional-generalization",
+        "revision": 1
+      },
+      {
+        "id": "ent-visual-subgoal",
+        "revision": 1
+      },
+      {
+        "id": "ent-physical-intelligence",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-model",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-04-16:pi-07",
+    "id": "evt-pi-07",
+    "occurred_on": "2026-04-16",
+    "published_on": "2026-04-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7：多様な技能の構成的汎化"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-pi-api-beta-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-pi-api-beta-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-pi-api",
+        "revision": 1
+      },
+      {
+        "id": "ent-physical-intelligence",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-10-13:pi-api-beta",
+    "id": "evt-pi-api-beta",
+    "occurred_on": "2026-10-13",
+    "published_on": "2026-10-13",
+    "revision": 1,
+    "status": "verified",
+    "title": "Pi API beta：基盤モデルの学習・推論サービス"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-pi-mem-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-pi-mem-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-physical-intelligence",
+        "revision": 1
+      },
+      {
+        "id": "ent-multi-scale-embodied-memory",
+        "revision": 1
+      },
+      {
+        "id": "ent-pi-0-6",
+        "revision": 1
+      },
+      {
+        "id": "ent-chelsea-finn",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-03-03:pi-mem",
+    "id": "evt-pi-mem",
+    "occurred_on": "2026-03-03",
+    "published_on": "2026-03-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "MEM：ロボットの長期・短期記憶"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-pi-rlt-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-pi-rlt-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-rl-tokens",
+        "revision": 1
+      },
+      {
+        "id": "ent-physical-intelligence",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-03-19:pi-rlt",
+    "id": "evt-pi-rlt",
+    "occurred_on": "2026-03-19",
+    "published_on": "2026-03-19",
+    "revision": 1,
+    "status": "verified",
+    "title": "RL Tokens：精密操作の高速な追加学習"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-plamo-semground-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-plamo-semground-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-preferred-networks",
+        "revision": 1
+      },
+      {
+        "id": "ent-preferred-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-plamo-semground",
+        "revision": 1
+      },
+      {
+        "id": "ent-daisuke-okanohara",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-09-09:plamo-semground",
+    "id": "evt-plamo-semground",
+    "occurred_on": "2026-09-09",
+    "published_on": "2026-09-09",
+    "revision": 1,
+    "status": "verified",
+    "title": "PFN・PFR：PLaMo-SemGround共同開発"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-prism-release",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-openai",
+        "revision": 1
+      },
+      {
+        "id": "ent-openai-prism",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-01-27:prism-20260127",
+    "id": "evt-prism-20260127",
+    "occurred_on": "2026-01-27",
+    "published_on": "2026-01-27",
+    "revision": 1,
+    "status": "verified",
+    "title": "OpenAI：研究ワークスペースPrism"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-project-genie-release",
+        "revision": 1
+      },
+      {
+        "id": "clm-project-genie-worlds",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      },
+      {
+        "id": "ent-project-genie",
+        "revision": 1
+      },
+      {
+        "id": "ent-genie-3",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-model",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-01-29:project-genie-20260129",
+    "id": "evt-project-genie-20260129",
+    "occurred_on": "2026-01-29",
+    "published_on": "2026-01-29",
+    "revision": 1,
+    "status": "verified",
+    "title": "Project Genie：生成世界の探索"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-ricoh-latent-action-model-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-ricoh-latent-action-model-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ricoh",
+        "revision": 1
+      },
+      {
+        "id": "ent-latent-action-model",
+        "revision": 1
+      },
+      {
+        "id": "ent-aws-japan",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-08-31:ricoh-latent-action-model",
+    "id": "evt-ricoh-latent-action-model",
+    "occurred_on": "2026-08-31",
+    "published_on": "2026-08-31",
+    "revision": 1,
+    "status": "verified",
+    "title": "リコー：潜在行動表現による機体非依存学習"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-rldx-1-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-rldx-1-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-rlwrld",
+        "revision": 1
+      },
+      {
+        "id": "ent-rldx-1",
+        "revision": 1
+      },
+      {
+        "id": "ent-dexterous-robot-hand",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-05-07:rldx-1",
+    "id": "evt-rldx-1",
+    "occurred_on": "2026-05-07",
+    "published_on": "2026-05-07",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1：巧緻性を中心とする身体知能"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-rlwrld-gtc-taipei-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-rlwrld-gtc-taipei-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-robocasa-kitchen",
+        "revision": 1
+      },
+      {
+        "id": "ent-rlwrld",
+        "revision": 1
+      },
+      {
+        "id": "ent-rldx-1",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-groot-n1-6",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-06-01:rlwrld-gtc-taipei",
+    "id": "evt-rlwrld-gtc-taipei",
+    "occurred_on": "2026-06-01",
+    "published_on": "2026-06-19",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1のGTC Taipei展示"
+  }
+]

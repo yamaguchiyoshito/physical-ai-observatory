@@ -1,4 +1,9 @@
 # Changelog
+## 0.5.0 — 2026-12-13
+- Pinned data-only candidate intake for daily/weekly/monthly; trusted-main GitHub materialization, audit and preview.
+- Compact Git-managed connector catalog; freshness and intake integrity checks.
+- Draft PR and human review retained. No automatic publication or merge.
+
 ## 0.4.0 — 2026-12-13
 - Living Lexicon: full vocabulary index, period-aware delta, deterministic lookup and evidence-backed candidate proposals.
 - Rotating observation query plan with protected open exploration.

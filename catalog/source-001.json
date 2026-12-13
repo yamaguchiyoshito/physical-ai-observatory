@@ -1,0 +1,542 @@
+[
+  {
+    "id": "src-agibot-genie-studio-2",
+    "published_on": "2026-10-26",
+    "publisher": "AGIBOT",
+    "revision": 1,
+    "status": "verified",
+    "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合",
+    "url": "https://www.agibot.com/news/newsroom/post-130"
+  },
+  {
+    "id": "src-airoa-0",
+    "published_on": "2026-11-06",
+    "publisher": "AIRoA",
+    "revision": 1,
+    "status": "verified",
+    "title": "AIRoA-0：ロボットを用いない操作データからの学習",
+    "url": "https://airoa.org/ja/updates/20261106/845/"
+  },
+  {
+    "id": "src-airoa-0-paper",
+    "published_on": "2026-11-02",
+    "publisher": "AIRoA研究チーム",
+    "revision": 1,
+    "status": "verified",
+    "title": "AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data",
+    "url": "https://arxiv.org/abs/2611.03815"
+  },
+  {
+    "id": "src-alpamayo-2-super-weights",
+    "published_on": "2026-08-04",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "Alpamayo 2 Super：モデル重みの公開",
+    "url": "https://huggingface.co/nvidia/Alpamayo2-Super"
+  },
+  {
+    "id": "src-amazon-discovery-labs",
+    "published_on": "2026-12-01",
+    "publisher": "Amazon",
+    "revision": 1,
+    "status": "verified",
+    "title": "Amazon Launches Discovery Labs to Find New Materials Faster",
+    "url": "https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster"
+  },
+  {
+    "id": "src-amazon-far-1",
+    "published_on": "2026-12-03",
+    "publisher": "Amazon FAR Technical Staff",
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1: a robotics-native omni-model",
+    "url": "https://arxiv.org/abs/2612.06623"
+  },
+  {
+    "id": "src-amd-robotec-acquisition",
+    "published_on": "2026-12-07",
+    "publisher": "AMD",
+    "revision": 1,
+    "status": "verified",
+    "title": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation",
+    "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+  },
+  {
+    "id": "src-atom-physical-ai-foundry",
+    "published_on": "2026-08-26",
+    "publisher": "株式会社アトム",
+    "revision": 1,
+    "status": "verified",
+    "title": "アトム フィジカルAIファウンドリの開設",
+    "url": "https://prtimes.jp/main/html/rd/p/000000007.000172692.html"
+  },
+  {
+    "id": "src-aws-japan-physical-ai-program-20260127",
+    "published_on": "2026-01-27",
+    "publisher": "AWS Japan",
+    "revision": 1,
+    "status": "verified",
+    "title": "フィジカル AI 開発支援プログラム by AWS ジャパン",
+    "url": "https://aws.amazon.com/jp/blogs/news/aws-japan-physical-ai-development-support-program/"
+  },
+  {
+    "id": "src-bfl-mimic-acquisition",
+    "published_on": "2026-12-10",
+    "publisher": "Black Forest Labs",
+    "revision": 1,
+    "status": "verified",
+    "title": "A note from the team: Black Forest Labs acquires mimic robotics",
+    "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+  },
+  {
+    "id": "src-boston-dynamics-atlas-20260105",
+    "published_on": "2026-01-05",
+    "publisher": "Boston Dynamics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Boston Dynamics Unveils New Atlas Robot to Revolutionize Industry",
+    "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/?trk=public_post_comment-text"
+  },
+  {
+    "id": "src-claude-opus-46",
+    "published_on": "2026-02-05",
+    "publisher": "Anthropic",
+    "revision": 1,
+    "status": "verified",
+    "title": "Introducing Claude Opus 4.6",
+    "url": "https://www.anthropic.com/news/claude-opus-4-6"
+  },
+  {
+    "id": "src-cosmos-3-launch",
+    "published_on": "2026-06-02",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "Cosmos 3の正式発表",
+    "url": "https://blogs.nvidia.co.jp/blog/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai/"
+  },
+  {
+    "id": "src-egoscale",
+    "published_on": "2026-02-19",
+    "publisher": "NVIDIA Research",
+    "revision": 1,
+    "status": "verified",
+    "title": "EgoScale: Scaling Human Video to Unlock Dexterous Robot Intelligence",
+    "url": "https://research.nvidia.com/labs/gear/egoscale/"
+  },
+  {
+    "id": "src-far-1-navigation",
+    "published_on": "2026-12-11",
+    "publisher": "Amazon FAR",
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1 Navigation: an open-world generalist navigator",
+    "url": "https://far.amazon/blog/far-1-navigation/"
+  },
+  {
+    "id": "src-figure-helix-2-5",
+    "published_on": "2026-09-17",
+    "publisher": "Figure",
+    "revision": 1,
+    "status": "verified",
+    "title": "Helix 2.5: Zero-Shot 30-Home Generalization",
+    "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization"
+  },
+  {
+    "id": "src-frontia-project",
+    "published_on": null,
+    "publisher": "FRONTia / 経済産業省",
+    "revision": 1,
+    "status": "verified",
+    "title": "FRONTiaプロジェクト名称の公表",
+    "url": "https://www.frontia-ai.go.jp/report_0716"
+  },
+  {
+    "id": "src-fujitsu-kozuchi-physical-os",
+    "published_on": "2026-12-09",
+    "publisher": "富士通株式会社",
+    "revision": 1,
+    "status": "verified",
+    "title": "Fujitsu Kozuchi Physical OSのV1.0を開発",
+    "url": "https://global.fujitsu/ja-jp/pr/news/2026/12/09-01"
+  },
+  {
+    "id": "src-gemini-robotics-2",
+    "published_on": "2026-07-30",
+    "publisher": "Google DeepMind",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2：全身知能への拡張",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/?lid=1t0ZAML2as805lyVr"
+  },
+  {
+    "id": "src-gemini-robotics-2-5",
+    "published_on": "2026-11-10",
+    "publisher": "Google DeepMind",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+  },
+  {
+    "id": "src-gemini-robotics-er-16",
+    "published_on": "2026-04-14",
+    "publisher": "Google DeepMind",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics-ER 1.6: Powering real-world robotics tasks through enhanced embodied reasoning",
+    "url": "https://deepmind.google/blog/gemini-robotics-er-1-6/"
+  },
+  {
+    "id": "src-genesis-gene-265",
+    "published_on": "2026-05-07",
+    "publisher": "Genesis AI",
+    "revision": 1,
+    "status": "verified",
+    "title": "Press Release: GENE 26.5",
+    "url": "https://www.genesis.ai/news/press-release-gene-265"
+  },
+  {
+    "id": "src-genie-4-api",
+    "published_on": "2026-11-19",
+    "publisher": "Google",
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4 now available through the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/?trk=article-ssr-frontend-pulse_little-text-block"
+  },
+  {
+    "id": "src-genie-4-project-genie",
+    "published_on": "2026-11-18",
+    "publisher": "Google",
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4 is now available",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+  },
+  {
+    "id": "src-genie-4-research",
+    "published_on": "2026-10-27",
+    "publisher": "Google",
+    "revision": 1,
+    "status": "verified",
+    "title": "Genie 4：リアルタイムに編集可能な世界生成",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/"
+  },
+  {
+    "id": "src-google-project-genie-20260129",
+    "published_on": "2026-01-29",
+    "publisher": "Google",
+    "revision": 1,
+    "status": "verified",
+    "title": "Project Genie: Experimenting with infinite, interactive worlds",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/?trk=article-ssr-frontend-pulse_little-text-block"
+  },
+  {
+    "id": "src-gpt-54",
+    "published_on": "2026-03-05",
+    "publisher": "OpenAI",
+    "revision": 1,
+    "status": "verified",
+    "title": "GPT-5.4の発表",
+    "url": "https://openai.com/ja-JP/index/introducing-gpt-5-4/"
+  },
+  {
+    "id": "src-gpt-55",
+    "published_on": "2026-04-23",
+    "publisher": "OpenAI",
+    "revision": 1,
+    "status": "verified",
+    "title": "GPT-5.5の発表",
+    "url": "https://openai.com/ja-JP/index/introducing-gpt-5-5/"
+  },
+  {
+    "id": "src-groot-2-research",
+    "published_on": null,
+    "publisher": "NVIDIA Research",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T 2：世界と行動の同時予測",
+    "url": "https://research.nvidia.com/labs/gear/gr00t-2/"
+  },
+  {
+    "id": "src-isaac-platform-berlin",
+    "published_on": "2026-10-21",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA Advances Isaac Platform for General-Purpose Robotics With New Reference Humanoid, Frameworks, Simulation Pipelines and Data",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data/"
+  },
+  {
+    "id": "src-isaac-reference-humanoid",
+    "published_on": "2026-06-09",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T Reference Humanoid Robot：研究用参照機体",
+    "url": "https://blogs.nvidia.co.jp/blog/nvidia-open-humanoid-robot-reference-design/"
+  },
+  {
+    "id": "src-isaac-ros-5",
+    "published_on": "2026-09-22",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA Isaac ROS 5.0 Advances Agentic, Open Source Robotics Development",
+    "url": "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics/"
+  },
+  {
+    "id": "src-jhrti-kanto-factory",
+    "published_on": "2026-08-26",
+    "publisher": "J-HRTI",
+    "revision": 1,
+    "status": "verified",
+    "title": "J-HRTI関東データファクトリーの稼働開始",
+    "url": "https://j-hrti.com/pr-20260826-df/"
+  },
+  {
+    "id": "src-kimi-agent-swarm-help",
+    "published_on": null,
+    "publisher": "Moonshot AI",
+    "revision": 1,
+    "status": "verified",
+    "title": "Kimi Agent Swarm Multi-Agent Collaboration Mode",
+    "url": "https://www.kimi.com/en/help/agent/agent-swarm"
+  },
+  {
+    "id": "src-kimi-k25-tech",
+    "published_on": null,
+    "publisher": "Moonshot AI",
+    "revision": 1,
+    "status": "verified",
+    "title": "Kimi K2.5: Visual Agentic Intelligence",
+    "url": "https://www.kimi.com/en/blog/kimi-k2-5"
+  },
+  {
+    "id": "src-memories-replay",
+    "published_on": "2026-12-08",
+    "publisher": "Memories.ai",
+    "revision": 1,
+    "status": "verified",
+    "title": "Memories Replay Labels Robot Training Video at Frontier Accuracy, ~270x Cheaper",
+    "url": "https://www.einpresswire.com/article/961163453/memories-replay-labels-robot-training-video-at-frontier-accuracy-270x-cheaper"
+  },
+  {
+    "id": "src-meti-ai-robotics-meeting-1",
+    "published_on": null,
+    "publisher": "経済産業省",
+    "revision": 1,
+    "status": "verified",
+    "title": "第1回 AIロボティクス戦略検討会議",
+    "url": "https://www.meti.go.jp/shingikai/mono_info_service/ai_robotics_strategy/001.html"
+  },
+  {
+    "id": "src-meti-ai-robotics-strategy",
+    "published_on": null,
+    "publisher": "経済産業省",
+    "revision": 1,
+    "status": "verified",
+    "title": "日本政府のAIロボティクス戦略の決定",
+    "url": "https://www.meti.go.jp/policy/mono_info_service/mono/robot/index.html"
+  },
+  {
+    "id": "src-molmoact-2",
+    "published_on": "2026-05-05",
+    "publisher": "Ai2",
+    "revision": 1,
+    "status": "verified",
+    "title": "MolmoAct 2: An open foundation for robots that work in the real world",
+    "url": "https://allenai.org/blog/molmoact2"
+  },
+  {
+    "id": "src-nedo-multimodal-call",
+    "published_on": "2026-03-24",
+    "publisher": "NEDO",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル開発事業の公募",
+    "url": "https://www.nedo.go.jp/koubo/CD2_100431.html"
+  },
+  {
+    "id": "src-nedo-multimodal-selection",
+    "published_on": "2026-06-30",
+    "publisher": "経済産業省",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル事業の採択",
+    "url": "https://www.meti.go.jp/press/2026/06/20260630005/20260630005.html"
+  },
+  {
+    "id": "src-neura-tum-robogym",
+    "published_on": "2026-10-22",
+    "publisher": "NEURA Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym開設と4NE1 Gen 4発表",
+    "url": "https://neura-robotics.com/tum-robogym-munich-4ne1-gen4-launch/"
+  },
+  {
+    "id": "src-niantic-vega",
+    "published_on": "2026-12-08",
+    "publisher": "Niantic Spatial",
+    "revision": 1,
+    "status": "verified",
+    "title": "Introducing Vega",
+    "url": "https://www.nianticspatial.com/blog/vega"
+  },
+  {
+    "id": "src-noetra-investors",
+    "published_on": "2026-07-16",
+    "publisher": "Noetra・ソニーグループ等",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデルの開発に向けて本格始動",
+    "url": "https://www.sony.com/ja/SonyInfo/News/Press/202607/26-0716/"
+  },
+  {
+    "id": "src-noetra-nvidia-infrastructure",
+    "published_on": "2026-07-16",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "日本政府、産業界のリーダー、NVIDIA が世界初となる国家 AI インフラを始動",
+    "url": "https://blogs.nvidia.co.jp/blog/japan-government-industrial-leaders-and-nvidia-launch-the-worlds-first-national-ai-infrastructure/?trk=public_post_comment-text"
+  },
+  {
+    "id": "src-nvidia-alpamayo-20260105",
+    "published_on": "2026-01-05",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "Building Autonomous Vehicles That Reason with NVIDIA Alpamayo",
+    "url": "https://developer.nvidia.com/blog/building-autonomous-vehicles-that-reason-with-nvidia-alpamayo/?linkId=100000401196583&ncid=so-link-442337-vt03"
+  },
+  {
+    "id": "src-nvidia-ces-2026",
+    "published_on": "2026-01-05",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA Releases New Physical AI Models as Global Partners Unveil Next-Generation Robots",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-releases-new-physical-ai-models-as-global-partners-unveil-next-generation-robots?linkId=100000401170428"
+  },
+  {
+    "id": "src-nvidia-gtc-ecosystem",
+    "published_on": "2026-03-16",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA and Global Robotics Leaders Take Physical AI to the Real World",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world"
+  },
+  {
+    "id": "src-nvidia-gtc-models",
+    "published_on": "2026-03-16",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA Expands Open Model Families to Power the Next Wave of Agentic, Physical and Healthcare AI",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Open-Model-Families-to-Power-the-Next-Wave-of-Agentic-Physical-and-Healthcare-AI/default.aspx"
+  },
+  {
+    "id": "src-openai-prism-20260127",
+    "published_on": "2026-01-27",
+    "publisher": "OpenAI",
+    "revision": 1,
+    "status": "verified",
+    "title": "Introducing Prism",
+    "url": "https://openai.com/index/introducing-prism/"
+  },
+  {
+    "id": "src-panasonic-t-rex",
+    "published_on": "2026-11-05",
+    "publisher": "パナソニック ホールディングス",
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Rex：触覚に即応するロボット操作AI",
+    "url": "https://news.panasonic.com/jp/press/jn261105-1"
+  },
+  {
+    "id": "src-pi-07",
+    "published_on": "2026-04-16",
+    "publisher": "Physical Intelligence",
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7: a Steerable Model with Emergent Capabilities",
+    "url": "https://www.pi.website/blog/pi07"
+  },
+  {
+    "id": "src-pi-api-beta",
+    "published_on": "2026-10-13",
+    "publisher": "Physical Intelligence",
+    "revision": 1,
+    "status": "verified",
+    "title": "Frontier Models for Every Robot: Announcing our API beta",
+    "url": "https://www.pi.website/blog/api-beta?trk=article-ssr-frontend-pulse_little-text-block"
+  },
+  {
+    "id": "src-pi-mem",
+    "published_on": "2026-03-03",
+    "publisher": "Physical Intelligence",
+    "revision": 1,
+    "status": "verified",
+    "title": "VLAs with Long and Short-Term Memory",
+    "url": "https://www.pi.website/research/memory"
+  },
+  {
+    "id": "src-pi-rlt",
+    "published_on": "2026-03-19",
+    "publisher": "Physical Intelligence",
+    "revision": 1,
+    "status": "verified",
+    "title": "Precise Manipulation with Efficient Online RL",
+    "url": "https://www.pi.website/research/rlt"
+  },
+  {
+    "id": "src-plamo-semground",
+    "published_on": "2026-09-09",
+    "publisher": "Preferred Networks / Preferred Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "PFN・PFR：PLaMo-SemGround共同開発",
+    "url": "https://www.preferred.jp/ja/news/pr20260909?=2"
+  },
+  {
+    "id": "src-ricoh-latent-action-model",
+    "published_on": "2026-08-31",
+    "publisher": "リコー",
+    "revision": 1,
+    "status": "verified",
+    "title": "リコー：潜在行動表現による機体非依存学習",
+    "url": "https://jp.ricoh.com/release/2026/0831_1"
+  },
+  {
+    "id": "src-rldx-1",
+    "published_on": "2026-05-07",
+    "publisher": "RLWRLD",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1: A Dexterity-First Foundation Model for Robot Hands",
+    "url": "https://www.rlwrld.ai/jp/insight/blog/14"
+  },
+  {
+    "id": "src-rlwrld-gtc-taipei",
+    "published_on": "2026-06-19",
+    "publisher": "RLWRLD",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLWRLD Debuts Robotics Foundation Model RLDX-1 at NVIDIA GTC Taipei 2026",
+    "url": "https://www.rlwrld.ai/en/news/59"
+  },
+  {
+    "id": "src-rynnbrain-10",
+    "published_on": null,
+    "publisher": "Alibaba DAMO Academy",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain official repository",
+    "url": "https://github.com/alibaba-damo-academy/RynnBrain"
+  }
+]

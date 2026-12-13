@@ -68,10 +68,18 @@
 .figure-data thead th { font-weight: 600; color: var(--ui-text-secondary); }
 .figure-data td, .figure-data thead th:last-child { text-align: end; font-variant-numeric: tabular-nums; }
 .figure-relations { margin: var(--space-xs) 0; padding-left: var(--space-l); }
-.reader-refs, .reader-sources { margin: 0; padding-left: var(--space-l); display: grid; gap: var(--space-s); font-size: var(--type-ui-body-size); }
-.reader-refs li, .reader-sources li { border-bottom: 1px solid var(--ui-border); padding: var(--space-s) 0; }
+.reader-evidence { margin-top:var(--space-xxl); }
+.reader-evidence > summary { min-height:var(--layout-touch-target); padding-block:var(--space-sm); }
+.reader-evidence > summary:focus-visible { outline:2px solid var(--ui-focus); outline-offset:3px; }
+.reader-evidence-body { display:grid; gap:var(--space-sm); padding-top:var(--space-s); }
+.evidence-group-title { font-size:var(--type-ui-body-size); line-height:var(--type-ui-body-line); margin-top:var(--space-s); }
+.reader-refs, .reader-extra-refs, .reader-sources { margin:0; padding-left:var(--space-l); display:grid; gap:var(--space-s); font-size:var(--type-ui-body-size); }
+.evidence-entry { padding:var(--space-xs) 0 var(--space-s); border-bottom:1px solid var(--ui-border); overflow-wrap:anywhere; }
+.evidence-entry:last-child { border-bottom:0; }
+.reader-source-meta { display:flex; flex-wrap:wrap; align-items:baseline; gap:var(--space-xs) var(--space-sm); margin-top:var(--space-xs); }
+.reader-source-meta .source-link { font-weight:var(--type-ui-body-weight); font-size:var(--type-caption-size); }
 .reference-title { border: 0; background: none; color: var(--ui-link); padding: 0; text-align: left; font-size: var(--type-ui-body-size); line-height: var(--type-ui-body-line); text-decoration: underline; }
-.reader-refs small, .reader-sources small { overflow-wrap: anywhere; margin-top: var(--space-xs); }
+.evidence-entry .ref-meta { margin-top:var(--space-xs); }
 .reader-related { margin-top: var(--space-xl); color: var(--ui-text-secondary); }
 .reader-related p { overflow-wrap: anywhere; margin-top: var(--space-xs); }
 .reader-related h3 { margin-top: var(--space-m); }

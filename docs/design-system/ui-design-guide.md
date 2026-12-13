@@ -1,9 +1,9 @@
-# Knowledge Experience — UI Design Guide v1.5
+# Knowledge Experience — UI Design Guide v1.6
 
 **Quiet Intelligence / One Visual Language**
 静かな操作UI、豊かな知識表現。専門誌のように読め、辞典のように調べられ、アトラスのように関係を辿れる。
 
-- 規範の正本: [UI Design Rule（UI-01〜51）](../../rules/ui-design.md)
+- 規範の正本: [UI Design Rule（UI-01〜54）](../../rules/ui-design.md)
 - 共通値: [Design System](README.md) / [Presentation Contract](../../config/presentation-contracts.json)
 - 対象: 2026-12-13時点のGlobal Shell・Reading Focus・Explorationと今後のビュー。参照commit: `dd71cc8f6d9a`。
 - 以下のFigは設計を説明する模式図。スクリーンショットや実測のUX評価ではない。数値はTokenの現在値を説明しており、変更時はTokenを優先する。
@@ -174,3 +174,15 @@ Global Shell、Reader/Reading Focus、Explorationの基本構造は実装済み�
 ![Fig.16 原寸・全体表示と定量図](figures/ui-16-figure-reading.svg)
 
 精読は図版を原寸で表示する。幅が不足した場合のみ図版内スクロールと全体表示を提供し、縮小状態から原寸へ戻せる。図版そのものは一つだけ表示する。原寸・全体表示とも数値表、関係一覧、評価条件・根拠に到達できる。UI-47〜51。[実装・検証レビュー](ui-figure-geometry.md)参照。
+
+## 12. 根拠の必要時開示 — Evidence on demand
+本文とFigの番号付き参照は主張と根拠を直接結びつけるため通常表示。検証が目的のときは番号から正確な版へ移動する。記事末尾の「参照と根拠資料」「一次・二次情報源」は常設しない。必要な一覧を閉じた単一の「参照・出典」に統合する。重複を残すためのtoggleにしない。
+
+| 区分 | 対象 |
+|---|---|
+| PRIMARY | 本文・Figの参照番号、重要な条件、状態・警告 |
+| ON_DEMAND | 記事全体の番号付き参照・その他の参照・出典（必要な区分のみ） |
+| OMIT | 重複するSource、描画済みFigの重複リンク、空見出し、参照件数、目次/章移動への重複登録 |
+| DIAGNOSTIC | 技術情報は閲覧UI外 |
+
+出典は版単位で重複排除。出典種別・発行元・公開日・元URLと版・状態は必要時に確認できる。集約対象がない場合はtoggleも到達操作も作らない。UI-52〜54。[実装レビュー](ui-evidence-disclosure.md)参照。

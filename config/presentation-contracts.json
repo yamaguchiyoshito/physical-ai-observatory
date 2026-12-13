@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "scope": "design-target-not-runtime-schema",
   "reader_dimensions": [
     "role",
@@ -219,6 +219,16 @@
       "chapter_navigation": "current-toolbar-offset",
       "overview": "latest-standard-report-first",
       "build_id": "github-commit-sha"
+    },
+    "evidence_disclosure": {
+      "initial": "closed",
+      "inline": "numbered-exact-revision",
+      "aggregate": "single-optional-appendix",
+      "deduplicate": "exact-revision",
+      "uncited": "unnumbered",
+      "rendered_figures": "detail-link-only-unless-cited",
+      "empty": "omit",
+      "navigation": "one-conditional-toolbar-jump"
     }
   },
   "exploration": {

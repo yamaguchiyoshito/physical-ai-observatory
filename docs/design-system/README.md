@@ -38,8 +38,8 @@ registryのルールとthemeが指すファイルはprepareでManifestのconfig_
 ## Exploration実装（2026-12-13）
 タイムライン、辞典、名鑑、知識アトラス、図版目録に固有の表示を実装。局所検索と分類、時点切替、関係方向・版、近傍マップ、原寸と根拠。共通トークンと既存の知識境界を保持する。DecisionとFig幾何の全面改修は後続。
 
-## UI Design Guide / v1.5
-[図解付きUI Design Guide](ui-design-guide.md) を人間向けの設計・レビュー入口とする。正式な [UI Design Rule](../../rules/ui-design.md) は51のID付き規範、既存の専門ルールと共通tokensを統合する。Figは説明用SVGであり、個別のデータレポートや実画面キャプチャではない。
+## UI Design Guide / v1.6
+[図解付きUI Design Guide](ui-design-guide.md) を人間向けの設計・レビュー入口とする。正式な [UI Design Rule](../../rules/ui-design.md) は54のID付き規範、既存の専門ルールと共通tokensを統合する。Figは説明用SVGであり、個別のデータレポートや実画面キャプチャではない。
 
 最優先の表示原則は **Relevance before visibility**（UI-31〜34）。常時表示・必要時表示・UI外の技術記録・非表示を分ける。技術情報は折り畳みも含めて閲覧UIに設けない。
 
@@ -48,3 +48,5 @@ registryのルールとthemeが指すファイルはprepareでManifestのconfig_
 UI-43〜46で白い紙面・必要最小限の境界・知識種別の連続区間・同一条件のキャプチャ比較を規定する。認知負荷の主観評価は別途行う。
 
 UI-47〜51とFigure Rule v2.1は図版の読解設計を規定する。ExperienceのFigure rendererは共通tokenに基づく幾何へ移行し、IR・既存のstandalone出力を維持する。
+
+UI-52〜54で参照・出典の必要時開示を規定する。本文・Figの番号を保持し、集約一覧は単一の閉じたtoggle、重複・空欄・不要な見出しは除去する。

@@ -39,6 +39,102 @@ def check_figure_display(page, scope):
         expect(toggle).not_to_be_visible()
 
 
+def check_reader_evidence(page, product, data):
+    """Exact revision coverage, no artificial citations or duplicate sources."""
+    from playwright.sync_api import expect
+    def key(record):
+        return record["id"]+".v"+str(record["revision"])
+
+    records = {key(r):r for r in data["records"]}
+    def direct(value):
+        if isinstance(value,dict):
+            if set(value)=={"id","revision"} and isinstance(value["revision"],int):
+                return {key(value)} & records.keys()
+            return set().union(*(direct(v) for v in value.values()))
+        if isinstance(value,list):
+            return set().union(*(direct(v) for v in value))
+        return set()
+
+    closure=set()
+    todo=list(direct(product))
+    while todo:
+        k=todo.pop()
+        if k in closure:
+            continue
+        closure.add(k)
+        todo.extend(direct(records[k])-closure)
+    reader=page.locator('.reader-article')
+    expect(reader).to_be_visible()
+    expect(reader).to_have_attribute('data-record',key(product))
+    expected_markers=[]
+    def collect(refs):
+        expected_markers.extend(dict.fromkeys(key(x) for x in refs if key(x) in records))
+    placement=data["presentation"]["figure_placements"].get(key(product),{})
+    rendered=[f for f in product["figure_refs"] if key(f) in records and key(f) in data["figures"]]
+    for i,section in enumerate(product["sections"]):
+        for block in section["blocks"]:
+            collect(block["refs"])
+        for f in rendered:
+            if placement.get(key(f))==i:
+                collect(records[key(f)]["refs"])
+    for f in rendered:
+        if key(f) not in placement:
+            collect(records[key(f)]["refs"])
+    markers=reader.locator('.citation-marker').evaluate_all(
+        '(nodes)=>nodes.map(n=>[n.dataset.record,n.textContent])')
+    assert [k for k,_ in markers]==expected_markers
+    numbered=dict(markers)
+    assert all(v==numbered[k] for k,v in markers)
+    expected_numbers=list(dict.fromkeys(k for k,_ in markers))
+    assert [numbered[k] for k in expected_numbers]==[f'[{n}]' for n in range(1,len(expected_numbers)+1)]
+    figures=set(reader.locator('.reader-figure').evaluate_all('(nodes)=>nodes.map(n=>n.dataset.figure)'))
+    extras={k for k in direct(product)-set(numbered)-figures if records[k]["type"]!="source"}
+    sources={k for k in closure if records[k]["type"]=="source"}
+    expected=set(numbered)|extras|sources
+    details=reader.locator('#reader-evidence')
+    jump=page.locator('.reader-evidence-jump')
+    assert reader.get_by_role('heading',name='参照と根拠資料',exact=True).count()==0
+    assert reader.get_by_role('heading',name='一次・二次情報源',exact=True).count()==0
+    assert reader.locator('.reader-toc .toc-link').filter(has_text='参照・出典').count()==0
+    assert page.locator('.reader-chapter-select option[value="reader-evidence"]').count()==0
+    if not expected:
+        expect(details).to_have_count(0)
+        expect(jump).to_have_count(0)
+        return
+    expect(details).to_have_count(1)
+    expect(jump).to_have_count(1)
+    assert details.evaluate('(el)=>!el.open')
+    expect(details.locator('.evidence-entry').first).not_to_be_visible()
+    rows=details.locator('.evidence-entry').evaluate_all('(nodes)=>nodes.map(n=>n.dataset.record)')
+    assert set(rows)==expected and len(rows)==len(expected)
+    refs=details.locator('.reader-refs > li').evaluate_all('(nodes)=>nodes.map(n=>[n.dataset.record,n.value])')
+    assert refs==[[k,n] for n,k in enumerate(expected_numbers,1)]
+    assert set(details.locator('.reader-extra-refs > li').evaluate_all('(nodes)=>nodes.map(n=>n.dataset.record)'))==extras
+    assert set(details.locator('.reader-sources > li').evaluate_all('(nodes)=>nodes.map(n=>n.dataset.record)'))==sources-set(numbered)
+    source_links=details.locator('.evidence-entry:has(.reader-source-meta)').evaluate_all(
+        '(nodes)=>nodes.map(n=>[n.dataset.record,n.querySelector("a").getAttribute("href")])')
+    expected_urls={k:records[k]["url"] for k in sources|{k for k in numbered if records[k]["type"]=="source"}}
+    assert dict(source_links)==page.evaluate('(urls)=>Object.fromEntries(Object.entries(urls).map(([k,v])=>[k,new URL(v).href]))',expected_urls)
+    jump.click()
+    expect(details.locator('summary')).to_be_focused()
+    assert details.locator('summary').evaluate('(el)=>el.tabIndex')==0
+    assert details.evaluate('(el)=>el.open')
+    expect(details.locator('.evidence-entry').first).to_be_visible()
+    entry=details.locator('.reference-title').first
+    record_key=entry.locator('..').get_attribute('data-record')
+    entry.scroll_into_view_if_needed()
+    entry.click()
+    expect(page.locator('#detail h2')).to_have_text(records[record_key].get("canonical_name") or records[record_key]["title"])
+    page.keyboard.press('Escape')
+    expect(page.locator('#detail')).not_to_be_visible()
+    expect(entry).to_be_focused()
+    assert details.evaluate('(el)=>el.open')
+    details.locator('summary').focus()
+    details.locator('summary').press('Enter')
+    assert details.evaluate('(el)=>!el.open')
+    expect(details.locator('.evidence-entry').first).not_to_be_visible()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--site', type=Path, required=True)
@@ -139,6 +235,8 @@ def main():
             assert page.locator('.reader-kind').count() == len(expected_runs)
             assert page.locator('.reader-paragraph').evaluate_all('(nodes)=>nodes.map(n=>n.firstChild?.nodeValue||"")') == [b['text'] for section in chosen['sections'] for b in section['blocks']]
             assert page.locator('.reader-kind-group').evaluate_all('(nodes)=>nodes.every(n=>document.getElementById(n.getAttribute("aria-labelledby"))&&Array.from(n.querySelectorAll(".reader-block")).every(b=>b.dataset.kind===n.dataset.kind))')
+            check_reader_evidence(page,chosen,data)
+            page.evaluate('window.scrollTo(0,0)')
             assert page.locator('.reader-meta').count() == 1
             assert '字' not in page.locator('.reader-meta').inner_text()
             if data['preview']:
@@ -235,6 +333,7 @@ def main():
                 mobile.evaluate("(key)=>location.hash='#view=reports&record='+key",r['id']+'.v'+str(r['revision']))
                 expect(mobile.locator('.reader-article h1')).to_be_visible()
                 no_diagnostics(mobile)
+                assert mobile.locator('#reader-evidence[open]').count()==0
                 assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth')
                 if mobile.locator('.reader-figure').count():
                     check_figure_display(mobile,mobile.locator('.reader-figure').first)
@@ -244,6 +343,38 @@ def main():
                 expect(mobile.locator('#nav button[data-view="'+route+'"]')).to_have_attribute('aria-current','page')
                 assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth')
             mobile.close()
+        # Exercise every existing report, plus a reference-free synthetic copy.
+        review = browser.new_page(viewport={'width':1440,'height':1000})
+        review.on('pageerror',lambda err:errors.append(str(err)))
+        review.set_content(html)
+        products = [r for r in data['records'] if r['type']=='product']
+        for product in products:
+            product_key=product['id']+'.v'+str(product['revision'])
+            review.evaluate('(k)=>location.hash="#view=reports&record="+k',product_key)
+            expect(review.locator('.reader-article h1')).to_have_text(product['title'])
+            check_reader_evidence(review,product,data)
+        if products:
+            import copy
+            import json
+            fixture=copy.deepcopy(data)
+            product=next(r for r in fixture['records'] if r['type']=='product')
+            def strip_refs(value):
+                if isinstance(value,list):
+                    value[:]=[v for v in value if not (isinstance(v,dict) and set(v)=={'id','revision'})]
+                    for v in value: strip_refs(v)
+                elif isinstance(value,dict):
+                    for v in value.values(): strip_refs(v)
+            strip_refs(product)
+            fixture_json=json.dumps(fixture,ensure_ascii=True).replace('<',chr(92)+'u003c').replace('>',chr(92)+'u003e').replace('&',chr(92)+'u0026')
+            fixture_html=re.sub(r'(<script id="knowledge" type="application/json">).*?(</script>)',lambda m:m[1]+fixture_json+m[2],html,flags=re.S,count=1)
+            empty=browser.new_page()
+            empty.on('pageerror',lambda err:errors.append(str(err)))
+            empty.set_content(fixture_html)
+            empty.evaluate('(k)=>location.hash="#view=reports&record="+k',product['id']+'.v'+str(product['revision']))
+            expect(empty.locator('.reader-article h1')).to_have_text(product['title'])
+            check_reader_evidence(empty,product,fixture)
+            empty.close()
+        review.close()
         if args.approved_site:
             approved = browser.new_page()
             approved.on('pageerror',lambda err:errors.append(str(err)))

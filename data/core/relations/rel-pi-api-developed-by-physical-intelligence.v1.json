@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-pi-api-beta",
+        "revision": 1
+      },
+      "support": "提供元のベータ発表。"
+    }
+  ],
+  "id": "rel-pi-api-developed-by-physical-intelligence",
+  "object": {
+    "id": "ent-physical-intelligence",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-pi-api",
+    "revision": 1
+  },
+  "title": "Pi API — developed_by — Physical Intelligence",
+  "type": "relation"
+}

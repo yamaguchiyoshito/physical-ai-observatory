@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "募集要項",
+      "source": {
+        "id": "src-nedo-multimodal-call",
+        "revision": 1
+      },
+      "support": "NEDOが実施者を公募。"
+    }
+  ],
+  "id": "rel-domestic-multimodal-program-related-to-nedo",
+  "object": {
+    "id": "ent-nedo",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "relation_type": "related_to",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-domestic-multimodal-program",
+    "revision": 1
+  },
+  "title": "国産マルチモーダル基盤モデル開発事業 — related_to — NEDO",
+  "type": "relation"
+}

@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-isaac-ros-5",
+  "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+  "published_on": "2026-09-22",
+  "publisher": "NVIDIA",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "NVIDIA Isaac ROS 5.0 Advances Agentic, Open Source Robotics Development",
+  "type": "source",
+  "url": "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics/"
+}

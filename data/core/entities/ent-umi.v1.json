@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "UMI"
+  ],
+  "canonical_name": "Universal Manipulation Interface",
+  "categories": [
+    "data-and-simulation"
+  ],
+  "classification": "public",
+  "definition": "手持ちグリッパー等で人間の操作を記録し、ロボット向けの学習データとして利用する方式。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-xiaomi-robotics-1",
+        "revision": 1
+      },
+      "support": "手持ちグリッパー等で人間の操作を記録し、ロボット向けの学習データとして利用する方式。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-umi",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Universal Manipulation Interface",
+  "type": "entity"
+}

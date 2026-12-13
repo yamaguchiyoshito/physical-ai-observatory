@@ -1,0 +1,40 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202610-business-research",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "refutation_condition": "メーカー提供の機能だけで十分であり、独立統合サービスの費用を正当化できない場合。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "機体とモデルの変更を吸収する実行契約・運用監視・評価サービスの需要が生まれる可能性がある。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "ins-202610-development",
+      "revision": 1
+    },
+    {
+      "id": "evt-pi-api-beta",
+      "revision": 1
+    },
+    {
+      "id": "evt-isaac-platform-berlin",
+      "revision": 1
+    },
+    {
+      "id": "evt-neura-tum-robogym",
+      "revision": 1
+    },
+    {
+      "id": "evt-agibot-genie-studio-2",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-research",
+      "revision": 1
+    }
+  ],
+  "test_plan": "複数モデルの配備・切替・障害復旧を対象にAPI互換性、遅延、保守工数、顧客の支払意思を検証。",
+  "title": "機体とモデルの変更を吸収する実行契約・運用監視・評価サービスの需要が生まれる可能性がある。",
+  "type": "hypothesis"
+}

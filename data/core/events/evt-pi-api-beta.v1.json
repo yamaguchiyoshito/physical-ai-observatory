@@ -1,0 +1,36 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-pi-api-beta-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-api-beta-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-pi-api",
+      "revision": 1
+    },
+    {
+      "id": "ent-physical-intelligence",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-10-13:pi-api-beta",
+  "event_kind": "release",
+  "id": "evt-pi-api-beta",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-10-13",
+  "published_on": "2026-10-13",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "Physical Intelligenceはロボット向けモデルの学習・推論を提供するPi APIのベータを発表した。",
+  "title": "Pi API beta：基盤モデルの学習・推論サービス",
+  "type": "event"
+}

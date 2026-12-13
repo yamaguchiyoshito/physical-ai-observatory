@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "PFN"
+  ],
+  "canonical_name": "Preferred Networks",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "PLaMo-SemGroundの共同開発を発表したAI研究開発企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-plamo-semground",
+        "revision": 1
+      },
+      "support": "PLaMo-SemGroundの共同開発を発表したAI研究開発企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-preferred-networks",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Preferred Networks",
+  "type": "entity"
+}

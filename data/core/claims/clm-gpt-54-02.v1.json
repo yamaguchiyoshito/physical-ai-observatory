@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "デジタル業務モデルの発表。ロボット制御性能を測定した結果ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭のモデル説明",
+      "source": {
+        "id": "src-gpt-54",
+        "revision": 1
+      },
+      "support": "GPT-5.4は推論、コーディング、ツールを横断する業務ワークフローの改善を目的としている。"
+    }
+  ],
+  "id": "clm-gpt-54-02",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "GPT-5.4は推論、コーディング、ツールを横断する業務ワークフローの改善を目的としている。",
+  "status": "verified",
+  "title": "GPT-5.4の発表：主張2",
+  "type": "claim"
+}

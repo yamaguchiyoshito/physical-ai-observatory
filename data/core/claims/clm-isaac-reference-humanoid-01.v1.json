@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "研究用参照設計。製品の納入完了や安全性保証ではない。",
+  "evidence": [
+    {
+      "locator": "ニュース概要",
+      "source": {
+        "id": "src-isaac-reference-humanoid",
+        "revision": 1
+      },
+      "support": "NVIDIAはUnitree H2 Plus、Sharpaの5本指ハンド、Jetson Thor、Isaac GR00Tソフトウェアを組み合わせた研究用参照機体を発表した。"
+    }
+  ],
+  "id": "clm-isaac-reference-humanoid-01",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAはUnitree H2 Plus、Sharpaの5本指ハンド、Jetson Thor、Isaac GR00Tソフトウェアを組み合わせた研究用参照機体を発表した。",
+  "status": "verified",
+  "title": "GR00T Reference Humanoid Robot：研究用参照機体：主張1",
+  "type": "claim"
+}

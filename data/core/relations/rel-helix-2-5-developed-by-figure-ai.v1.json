@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-figure-helix-2-5",
+        "revision": 1
+      },
+      "support": "Figureの公式研究発表。"
+    }
+  ],
+  "id": "rel-helix-2-5-developed-by-figure-ai",
+  "object": {
+    "id": "ent-figure-ai",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-helix-2-5",
+    "revision": 1
+  },
+  "title": "Helix 2.5 — developed_by — Figure",
+  "type": "relation"
+}

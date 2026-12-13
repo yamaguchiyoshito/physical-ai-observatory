@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "特定PoCの提供元報告。全生産ラインでの量産実績ではない。",
+  "evidence": [
+    {
+      "locator": "Reliability",
+      "source": {
+        "id": "src-gemini-robotics-2-5",
+        "revision": 1
+      },
+      "support": "Mercedes-Benzの生産ラインでのPoCではApptronikのApollo 2を用いた自動車部品のピック・梱包で96%の成功率を報告した。"
+    }
+  ],
+  "id": "clm-gemini-robotics-2-5-02",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Mercedes-Benzの生産ラインでのPoCではApptronikのApollo 2を用いた自動車部品のピック・梱包で96%の成功率を報告した。",
+  "status": "verified",
+  "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張2",
+  "type": "claim"
+}

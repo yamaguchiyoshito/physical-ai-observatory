@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "研究チームの実験事例。あらゆる未知タスクへの汎化を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭のcompositional generalization",
+      "source": {
+        "id": "src-pi-07",
+        "revision": 1
+      },
+      "support": "π0.7では異なる作業で学習した技能を組み合わせ、新しい指示や用途に適応する構成的汎化の初期的な事例が示された。"
+    }
+  ],
+  "id": "clm-pi-07-01",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "π0.7では異なる作業で学習した技能を組み合わせ、新しい指示や用途に適応する構成的汎化の初期的な事例が示された。",
+  "status": "verified",
+  "title": "π0.7：多様な技能の構成的汎化：主張1",
+  "type": "claim"
+}

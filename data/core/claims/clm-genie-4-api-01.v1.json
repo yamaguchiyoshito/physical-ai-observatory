@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭の提供状況",
+      "source": {
+        "id": "src-genie-4-api",
+        "revision": 1
+      },
+      "support": "GoogleはGenie 4をGemini APIのInteractions APIとGoogle AI Studioを通じて提供すると発表した。"
+    }
+  ],
+  "id": "clm-genie-4-api-01",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "GoogleはGenie 4をGemini APIのInteractions APIとGoogle AI Studioを通じて提供すると発表した。",
+  "status": "verified",
+  "title": "Genie 4：Gemini APIとAI Studioでの提供：主張1",
+  "type": "claim"
+}

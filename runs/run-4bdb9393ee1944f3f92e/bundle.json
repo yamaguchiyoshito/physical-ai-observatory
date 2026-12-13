@@ -1,0 +1,1865 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-10 選択的な一次情報再検証。後日更新資料、提供計画、評価条件は注記。公開未承認。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-pi-api-beta",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-10-13",
+      "publisher": "Physical Intelligence",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Frontier Models for Every Robot: Announcing our API beta",
+      "type": "source",
+      "url": "https://www.pi.website/blog/api-beta?trk=article-ssr-frontend-pulse_little-text-block"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭のAPI beta発表",
+          "source": {
+            "id": "src-pi-api-beta",
+            "revision": 1
+          },
+          "support": "Physical Intelligenceはロボット向けモデルの学習・推論を提供するPi APIのベータを発表した。"
+        }
+      ],
+      "id": "clm-pi-api-beta-01",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Physical Intelligenceはロボット向けモデルの学習・推論を提供するPi APIのベータを発表した。",
+      "status": "verified",
+      "title": "Pi API beta：基盤モデルの学習・推論サービス：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "ベータの機能説明。任意のロボット・現場での遅延、価格、SLA、適用可能性は別途確認。",
+      "evidence": [
+        {
+          "locator": "The Pi API does that for you",
+          "source": {
+            "id": "src-pi-api-beta",
+            "revision": 1
+          },
+          "support": "ユーザーがデータをアップロードし、提供元管理の計算基盤で追加学習し、ホスト型ゲートウェイで推論する方式を示した。"
+        }
+      ],
+      "id": "clm-pi-api-beta-02",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "ユーザーがデータをアップロードし、提供元管理の計算基盤で追加学習し、ホスト型ゲートウェイで推論する方式を示した。",
+      "status": "verified",
+      "title": "Pi API beta：基盤モデルの学習・推論サービス：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [
+        "Pi API beta"
+      ],
+      "canonical_name": "Pi API",
+      "categories": [
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "Physical Intelligenceが提供するロボット基盤モデルのホスト型学習・推論API。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-pi-api-beta",
+            "revision": 1
+          },
+          "support": "Physical Intelligenceが提供するロボット基盤モデルのホスト型学習・推論API。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-pi-api",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Pi API",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-pi-api-beta",
+            "revision": 1
+          },
+          "support": "提供元のベータ発表。"
+        }
+      ],
+      "id": "rel-pi-api-developed-by-physical-intelligence",
+      "object": {
+        "id": "ent-physical-intelligence",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-pi-api",
+        "revision": 1
+      },
+      "title": "Pi API — developed_by — Physical Intelligence",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-pi-api-beta-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-pi-api-beta-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-pi-api",
+          "revision": 1
+        },
+        {
+          "id": "ent-physical-intelligence",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-10-13:pi-api-beta",
+      "event_kind": "release",
+      "id": "evt-pi-api-beta",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-10-13",
+      "published_on": "2026-10-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Physical Intelligenceはロボット向けモデルの学習・推論を提供するPi APIのベータを発表した。",
+      "title": "Pi API beta：基盤モデルの学習・推論サービス",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-isaac-platform-berlin",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-10-21",
+      "publisher": "NVIDIA",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "NVIDIA Advances Isaac Platform for General-Purpose Robotics With New Reference Humanoid, Frameworks, Simulation Pipelines and Data",
+      "type": "source",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "News Summary",
+          "source": {
+            "id": "src-isaac-platform-berlin",
+            "revision": 1
+          },
+          "support": "NVIDIAはGTC BerlinでIsaac OSランタイム、Isaac Lab 3.0、学習・評価用の参照ワークフローなどを発表した。"
+        }
+      ],
+      "id": "clm-isaac-platform-berlin-01",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAはGTC BerlinでIsaac OSランタイム、Isaac Lab 3.0、学習・評価用の参照ワークフローなどを発表した。",
+      "status": "verified",
+      "title": "Isaacの拡張：Isaac OS・Isaac Lab 3.0：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "参照機体の発表・統合計画。安全認証取得ではない。",
+      "evidence": [
+        {
+          "locator": "News Summary",
+          "source": {
+            "id": "src-isaac-platform-berlin",
+            "revision": 1
+          },
+          "support": "Agile RobotsはIsaac GR00TとJetson Thorを基盤とするAgile ONE SNを発表し、Halos安全スタックとの統合を計画している。"
+        }
+      ],
+      "id": "clm-isaac-platform-berlin-02",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Agile RobotsはIsaac GR00TとJetson Thorを基盤とするAgile ONE SNを発表し、Halos安全スタックとの統合を計画している。",
+      "status": "verified",
+      "title": "Isaacの拡張：Isaac OS・Isaac Lab 3.0：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Isaac OS",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "Isaacロボティクス開発プラットフォームに追加されるランタイム。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-isaac-platform-berlin",
+            "revision": 1
+          },
+          "support": "Isaacロボティクス開発プラットフォームに追加されるランタイム。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-isaac-os",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Isaac OS",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Isaac Lab 3.0",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "ロボット学習向けのIsaac Labフレームワーク。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-isaac-platform-berlin",
+            "revision": 1
+          },
+          "support": "ロボット学習向けのIsaac Labフレームワーク。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-isaac-lab-3-0",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Isaac Lab 3.0",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Agile ONE SN",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "Agile Robotsのヒューマノイド参照プラットフォーム。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-isaac-platform-berlin",
+            "revision": 1
+          },
+          "support": "Agile Robotsのヒューマノイド参照プラットフォーム。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-agile-one-sn",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Agile ONE SN",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "NVIDIA Halos",
+      "categories": [
+        "safety"
+      ],
+      "classification": "public",
+      "definition": "ロボティクス等の安全性に関わるNVIDIAの技術スタック。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-isaac-platform-berlin",
+            "revision": 1
+          },
+          "support": "ロボティクス等の安全性に関わるNVIDIAの技術スタック。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-nvidia-halos",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "NVIDIA Halos",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-isaac-platform-berlin",
+            "revision": 1
+          },
+          "support": "Isaacの拡張として発表。"
+        }
+      ],
+      "id": "rel-isaac-os-developed-by-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-isaac-os",
+        "revision": 1
+      },
+      "title": "Isaac OS — developed_by — NVIDIA",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-isaac-platform-berlin",
+            "revision": 1
+          },
+          "support": "Isaacの拡張として発表。"
+        }
+      ],
+      "id": "rel-isaac-lab-3-0-developed-by-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-isaac-lab-3-0",
+        "revision": 1
+      },
+      "title": "Isaac Lab 3.0 — developed_by — NVIDIA",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-isaac-platform-berlin",
+            "revision": 1
+          },
+          "support": "Agile Robotsの参照機体として発表。"
+        }
+      ],
+      "id": "rel-agile-one-sn-developed-by-agile-robots",
+      "object": {
+        "id": "ent-agile-robots",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-agile-one-sn",
+        "revision": 1
+      },
+      "title": "Agile ONE SN — developed_by — Agile Robots",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-isaac-platform-berlin",
+            "revision": 1
+          },
+          "support": "Jetson Thorを基盤とする。"
+        }
+      ],
+      "id": "rel-agile-one-sn-uses-jetson-thor",
+      "object": {
+        "id": "ent-jetson-thor",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-agile-one-sn",
+        "revision": 1
+      },
+      "title": "Agile ONE SN — uses — NVIDIA Jetson Thor",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-isaac-platform-berlin-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-isaac-platform-berlin-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-isaac-os",
+          "revision": 1
+        },
+        {
+          "id": "ent-isaac-lab-3-0",
+          "revision": 1
+        },
+        {
+          "id": "ent-agile-one-sn",
+          "revision": 1
+        },
+        {
+          "id": "ent-nvidia-halos",
+          "revision": 1
+        },
+        {
+          "id": "ent-nvidia",
+          "revision": 1
+        },
+        {
+          "id": "ent-agile-robots",
+          "revision": 1
+        },
+        {
+          "id": "ent-jetson-thor",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-10-21:isaac-platform-berlin",
+      "event_kind": "announcement",
+      "id": "evt-isaac-platform-berlin",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-10-21",
+      "published_on": "2026-10-21",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "NVIDIAはGTC BerlinでIsaac OSランタイム、Isaac Lab 3.0、学習・評価用の参照ワークフローなどを発表した。",
+      "title": "Isaacの拡張：Isaac OS・Isaac Lab 3.0",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-neura-tum-robogym",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-10-22",
+      "publisher": "NEURA Robotics",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "TUM RoboGym開設と4NE1 Gen 4発表",
+      "type": "source",
+      "url": "https://neura-robotics.com/tum-robogym-munich-4ne1-gen4-launch/"
+    },
+    {
+      "claim_kind": "deployment",
+      "classification": "public",
+      "conditions": "開設面積は提供元の記載。産業適用の成功率・稼働率ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭の開設発表",
+          "source": {
+            "id": "src-neura-tum-robogym",
+            "revision": 1
+          },
+          "support": "NEURA Roboticsとミュンヘン工科大学は10月22日に2,300平方メートル超のTUM RoboGymを開設したと発表した。"
+        }
+      ],
+      "id": "clm-neura-tum-robogym-01",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NEURA Roboticsとミュンヘン工科大学は10月22日に2,300平方メートル超のTUM RoboGymを開設したと発表した。",
+      "status": "verified",
+      "title": "TUM RoboGym開設と4NE1 Gen 4発表：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "RoboGymの説明・冒頭",
+          "source": {
+            "id": "src-neura-tum-robogym",
+            "revision": 1
+          },
+          "support": "企業の具体的な作業・工程知識をロボット学習研究へ結び付ける拠点とし、新しい4NE1 Gen 4も発表した。"
+        }
+      ],
+      "id": "clm-neura-tum-robogym-02",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "企業の具体的な作業・工程知識をロボット学習研究へ結び付ける拠点とし、新しい4NE1 Gen 4も発表した。",
+      "status": "verified",
+      "title": "TUM RoboGym開設と4NE1 Gen 4発表：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "NEURA Robotics",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "TUM RoboGymに参加するロボット企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-neura-tum-robogym",
+            "revision": 1
+          },
+          "support": "TUM RoboGymに参加するロボット企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-neura-robotics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "NEURA Robotics",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "TUM",
+        "ミュンヘン工科大学"
+      ],
+      "canonical_name": "Technical University of Munich",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "TUM RoboGymの共同設立大学。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-neura-tum-robogym",
+            "revision": 1
+          },
+          "support": "TUM RoboGymの共同設立大学。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-tum",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Technical University of Munich",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "TUM RoboGym",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "企業の作業知識とロボット研究・学習を接続する拠点。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-neura-tum-robogym",
+            "revision": 1
+          },
+          "support": "企業の作業知識とロボット研究・学習を接続する拠点。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-tum-robogym",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "TUM RoboGym",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "4NE1 Gen 4",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "RoboGym開設時にNEURA Roboticsが発表したヒューマノイド機体。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-neura-tum-robogym",
+            "revision": 1
+          },
+          "support": "RoboGym開設時にNEURA Roboticsが発表したヒューマノイド機体。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-4ne1-gen-4",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "4NE1 Gen 4",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "David Reger",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "同発表時のNEURA Robotics創業者兼CEO。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "CEOコメント",
+          "source": {
+            "id": "src-neura-tum-robogym",
+            "revision": 1
+          },
+          "support": "同発表時のNEURA Robotics創業者兼CEO。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-david-reger",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "David Reger",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-neura-tum-robogym",
+            "revision": 1
+          },
+          "support": "RoboGymを共同で開設。"
+        }
+      ],
+      "id": "rel-neura-robotics-partners-with-tum",
+      "object": {
+        "id": "ent-tum",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "partners_with",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-neura-robotics",
+        "revision": 1
+      },
+      "title": "NEURA Robotics — partners_with — Technical University of Munich",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-neura-tum-robogym",
+            "revision": 1
+          },
+          "support": "TUMとNEURAによる共同拠点。"
+        }
+      ],
+      "id": "rel-tum-robogym-related-to-tum",
+      "object": {
+        "id": "ent-tum",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-tum-robogym",
+        "revision": 1
+      },
+      "title": "TUM RoboGym — related_to — Technical University of Munich",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-neura-tum-robogym",
+            "revision": 1
+          },
+          "support": "NEURAが発表。"
+        }
+      ],
+      "id": "rel-4ne1-gen-4-developed-by-neura-robotics",
+      "object": {
+        "id": "ent-neura-robotics",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-4ne1-gen-4",
+        "revision": 1
+      },
+      "title": "4NE1 Gen 4 — developed_by — NEURA Robotics",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "CEOコメント",
+          "source": {
+            "id": "src-neura-tum-robogym",
+            "revision": 1
+          },
+          "support": "発表時の創業者兼CEO。"
+        }
+      ],
+      "id": "rel-david-reger-employed-by-neura-robotics",
+      "object": {
+        "id": "ent-neura-robotics",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "employed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-david-reger",
+        "revision": 1
+      },
+      "title": "David Reger — employed_by — NEURA Robotics",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-neura-tum-robogym-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-neura-tum-robogym-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-neura-robotics",
+          "revision": 1
+        },
+        {
+          "id": "ent-tum",
+          "revision": 1
+        },
+        {
+          "id": "ent-tum-robogym",
+          "revision": 1
+        },
+        {
+          "id": "ent-4ne1-gen-4",
+          "revision": 1
+        },
+        {
+          "id": "ent-david-reger",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-10-22:neura-tum-robogym",
+      "event_kind": "deployment",
+      "id": "evt-neura-tum-robogym",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-10-22",
+      "published_on": "2026-10-22",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "NEURA Roboticsとミュンヘン工科大学は10月22日に2,300平方メートル超のTUM RoboGymを開設したと発表した。",
+      "title": "TUM RoboGym開設と4NE1 Gen 4発表",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-agibot-genie-studio-2",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-10-26",
+      "publisher": "AGIBOT",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合",
+      "type": "source",
+      "url": "https://www.agibot.com/news/newsroom/post-130"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭の発表",
+          "source": {
+            "id": "src-agibot-genie-studio-2",
+            "revision": 1
+          },
+          "support": "AGIBOTはロボットの開発、配備、運用を統合するGenie Studio 2.0を発表した。"
+        }
+      ],
+      "id": "clm-agibot-genie-studio-2-01",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "AGIBOTはロボットの開発、配備、運用を統合するGenie Studio 2.0を発表した。",
+      "status": "verified",
+      "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭の3 modulesの説明",
+          "source": {
+            "id": "src-agibot-genie-studio-2",
+            "revision": 1
+          },
+          "support": "Flywheel、Agent、Monitorの3モジュールで、モデル開発、タスクのオーケストレーション、フリート運用を担当する。"
+        }
+      ],
+      "id": "clm-agibot-genie-studio-2-02",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Flywheel、Agent、Monitorの3モジュールで、モデル開発、タスクのオーケストレーション、フリート運用を担当する。",
+      "status": "verified",
+      "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合：主張2",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "提供元の最短目安。すべての案件で7日以内に完了する保証ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭のinitial deployment and validation",
+          "source": {
+            "id": "src-agibot-genie-studio-2",
+            "revision": 1
+          },
+          "support": "新規作業環境での初期配備・検証について最短7日と説明した。"
+        }
+      ],
+      "id": "clm-agibot-genie-studio-2-03",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "新規作業環境での初期配備・検証について最短7日と説明した。",
+      "status": "verified",
+      "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合：主張3",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Genie Studio 2.0",
+      "categories": [
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "モデル開発・タスク実行・フリート運用を統合するAGIBOTのプラットフォーム。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-agibot-genie-studio-2",
+            "revision": 1
+          },
+          "support": "モデル開発・タスク実行・フリート運用を統合するAGIBOTのプラットフォーム。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-agibot-genie-studio-2-0",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Genie Studio 2.0",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "フリート管理"
+      ],
+      "canonical_name": "Fleet management",
+      "categories": [
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "複数ロボットの配備・稼働・異常等を管理する仕組み。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-agibot-genie-studio-2",
+            "revision": 1
+          },
+          "support": "複数ロボットの配備・稼働・異常等を管理する仕組み。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-fleet-management",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Fleet management",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-agibot-genie-studio-2",
+            "revision": 1
+          },
+          "support": "AGIBOTによる公式発表。"
+        }
+      ],
+      "id": "rel-agibot-genie-studio-2-0-developed-by-agibot",
+      "object": {
+        "id": "ent-agibot",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-agibot-genie-studio-2-0",
+        "revision": 1
+      },
+      "title": "Genie Studio 2.0 — developed_by — AGIBOT",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-agibot-genie-studio-2",
+            "revision": 1
+          },
+          "support": "Monitorがフリート運用を扱う。"
+        }
+      ],
+      "id": "rel-agibot-genie-studio-2-0-related-to-fleet-management",
+      "object": {
+        "id": "ent-fleet-management",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-agibot-genie-studio-2-0",
+        "revision": 1
+      },
+      "title": "Genie Studio 2.0 — related_to — Fleet management",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-agibot-genie-studio-2-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-agibot-genie-studio-2-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-agibot-genie-studio-2-03",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-agibot-genie-studio-2-0",
+          "revision": 1
+        },
+        {
+          "id": "ent-fleet-management",
+          "revision": 1
+        },
+        {
+          "id": "ent-agibot",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-10-26:agibot-genie-studio-2",
+      "event_kind": "release",
+      "id": "evt-agibot-genie-studio-2",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-10-26",
+      "published_on": "2026-10-26",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "AGIBOTはロボットの開発、配備、運用を統合するGenie Studio 2.0を発表した。",
+      "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-genie-4-research",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-10-27",
+      "publisher": "Google",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Genie 4：リアルタイムに編集可能な世界生成",
+      "type": "source",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭の研究発表",
+          "source": {
+            "id": "src-genie-4-research",
+            "revision": 1
+          },
+          "support": "Googleは自然言語によるシーンのリアルタイム変更と音声生成を備える研究モデルGenie 4を発表した。"
+        }
+      ],
+      "id": "clm-genie-4-research-01",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Googleは自然言語によるシーンのリアルタイム変更と音声生成を備える研究モデルGenie 4を発表した。",
+      "status": "verified",
+      "title": "Genie 4：リアルタイムに編集可能な世界生成：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "10月の限定提供。11月の対象利用者への提供開始とは別。",
+      "evidence": [
+        {
+          "locator": "提供状況の段落",
+          "source": {
+            "id": "src-genie-4-research",
+            "revision": 1
+          },
+          "support": "発表時には限定した信頼できるテスターへの提供を開始し、Ultra利用者やAPI早期アクセスへの展開は今後と説明した。"
+        }
+      ],
+      "id": "clm-genie-4-research-02",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "発表時には限定した信頼できるテスターへの提供を開始し、Ultra利用者やAPI早期アクセスへの展開は今後と説明した。",
+      "status": "verified",
+      "title": "Genie 4：リアルタイムに編集可能な世界生成：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Genie 4",
+      "categories": [
+        "world-models"
+      ],
+      "classification": "public",
+      "definition": "自然言語による状態変化・音声付きの対話型世界生成を対象とするGoogleの世界モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-genie-4-research",
+            "revision": 1
+          },
+          "support": "自然言語による状態変化・音声付きの対話型世界生成を対象とするGoogleの世界モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-genie-4",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Genie 4",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-genie-4-research",
+            "revision": 1
+          },
+          "support": "Google DeepMindの世界モデル研究。"
+        }
+      ],
+      "id": "rel-genie-4-developed-by-google-deepmind",
+      "object": {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-genie-4",
+        "revision": 1
+      },
+      "title": "Genie 4 — developed_by — Google DeepMind",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-genie-4-research",
+            "revision": 1
+          },
+          "support": "今後のProject Genieへの提供を予定。"
+        }
+      ],
+      "id": "rel-genie-4-related-to-project-genie",
+      "object": {
+        "id": "ent-project-genie",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "relation_type": "related_to",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-genie-4",
+        "revision": 1
+      },
+      "title": "Genie 4 — related_to — Project Genie",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-genie-4-research-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-genie-4-research-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-genie-4",
+          "revision": 1
+        },
+        {
+          "id": "ent-google-deepmind",
+          "revision": 1
+        },
+        {
+          "id": "ent-world-model",
+          "revision": 1
+        },
+        {
+          "id": "ent-project-genie",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-10-27:genie-4-research",
+      "event_kind": "research",
+      "id": "evt-genie-4-research",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-10-27",
+      "published_on": "2026-10-27",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Googleは自然言語によるシーンのリアルタイム変更と音声生成を備える研究モデルGenie 4を発表した。",
+      "title": "Genie 4：リアルタイムに編集可能な世界生成",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-pi-api-beta",
+          "revision": 1
+        },
+        {
+          "id": "evt-isaac-platform-berlin",
+          "revision": 1
+        },
+        {
+          "id": "evt-neura-tum-robogym",
+          "revision": 1
+        },
+        {
+          "id": "evt-agibot-genie-studio-2",
+          "revision": 1
+        },
+        {
+          "id": "evt-genie-4-research",
+          "revision": 1
+        }
+      ],
+      "id": "ins-202610-development",
+      "interpretation": "Pi API、Isaac OS、Genie Studioは学習・推論・運用の機能を外部の開発者が利用するための接点を示す。Genie 4は研究発表と提供開始を区別する。",
+      "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "学習・開発・運用のサービス境界",
+      "type": "insight"
+    },
+    {
+      "classification": "public",
+      "counterevidence_refs": [],
+      "id": "hyp-202610-business-research",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "refutation_condition": "メーカー提供の機能だけで十分であり、独立統合サービスの費用を正当化できない場合。",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "機体とモデルの変更を吸収する実行契約・運用監視・評価サービスの需要が生まれる可能性がある。",
+      "status": "proposed",
+      "support_refs": [
+        {
+          "id": "ins-202610-development",
+          "revision": 1
+        },
+        {
+          "id": "evt-pi-api-beta",
+          "revision": 1
+        },
+        {
+          "id": "evt-isaac-platform-berlin",
+          "revision": 1
+        },
+        {
+          "id": "evt-neura-tum-robogym",
+          "revision": 1
+        },
+        {
+          "id": "evt-agibot-genie-studio-2",
+          "revision": 1
+        },
+        {
+          "id": "evt-genie-4-research",
+          "revision": 1
+        }
+      ],
+      "test_plan": "複数モデルの配備・切替・障害復旧を対象にAPI互換性、遅延、保守工数、顧客の支払意思を検証。",
+      "title": "機体とモデルの変更を吸収する実行契約・運用監視・評価サービスの需要が生まれる可能性がある。",
+      "type": "hypothesis"
+    },
+    {
+      "caption": "Genie Studio 2.0の3機能の関係を概念化。フィードバック経路は分析上の表現。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "n0",
+          "label": "関連",
+          "relation": "association",
+          "to": "n1"
+        },
+        {
+          "from": "n1",
+          "label": "関連",
+          "relation": "association",
+          "to": "n2"
+        },
+        {
+          "from": "n2",
+          "label": "関連",
+          "relation": "association",
+          "to": "n3"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-202610-architecture",
+      "message": "学習・開発・運用のサービス境界",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "n0",
+          "label": "Flywheel：モデル開発",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "n1",
+          "label": "Agent：タスク実行",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "n2",
+          "label": "Monitor：フリート運用",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 1,
+          "id": "n3",
+          "label": "利用結果・次の開発",
+          "role": "insight",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "refs": [
+        {
+          "id": "clm-agibot-genie-studio-2-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-agibot-genie-studio-2-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-agibot-genie-studio-2-03",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "学習・開発・運用のサービス境界",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202610-architecture",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202610-backfill-standard",
+      "manifest_id": "run-4bdb9393ee1944f3f92e",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-10-31",
+        "start": "2026-10-01"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-10の選択的遡及調査。観測日2026-12-13。対象イベント5件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202610-development",
+                  "revision": 1
+                }
+              ],
+              "text": "Pi API、Isaac OS、Genie Studioは学習・推論・運用の機能を外部の開発者が利用するための接点を示す。Genie 4は研究発表と提供開始を区別する。"
+            }
+          ],
+          "heading": "結論"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-pi-api-beta-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pi-api-beta-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-10-13｜Physical Intelligenceはロボット向けモデルの学習・推論を提供するPi APIのベータを発表した。 ユーザーがデータをアップロードし、提供元管理の計算基盤で追加学習し、ホスト型ゲートウェイで推論する方式を示した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-isaac-platform-berlin-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-isaac-platform-berlin-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-10-21｜NVIDIAはGTC BerlinでIsaac OSランタイム、Isaac Lab 3.0、学習・評価用の参照ワークフローなどを発表した。 Agile RobotsはIsaac GR00TとJetson Thorを基盤とするAgile ONE SNを発表し、Halos安全スタックとの統合を計画している。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-neura-tum-robogym-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-neura-tum-robogym-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-10-22｜NEURA Roboticsとミュンヘン工科大学は10月22日に2,300平方メートル超のTUM RoboGymを開設したと発表した。 企業の具体的な作業・工程知識をロボット学習研究へ結び付ける拠点とし、新しい4NE1 Gen 4も発表した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-agibot-genie-studio-2-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agibot-genie-studio-2-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agibot-genie-studio-2-03",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-10-26｜AGIBOTはロボットの開発、配備、運用を統合するGenie Studio 2.0を発表した。 Flywheel、Agent、Monitorの3モジュールで、モデル開発、タスクのオーケストレーション、フリート運用を担当する。 新規作業環境での初期配備・検証について最短7日と説明した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-genie-4-research-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-genie-4-research-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-10-27｜Googleは自然言語によるシーンのリアルタイム変更と音声生成を備える研究モデルGenie 4を発表した。 発表時には限定した信頼できるテスターへの提供を開始し、Ultra利用者やAPI早期アクセスへの展開は今後と説明した。"
+            }
+          ],
+          "heading": "主要動向"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202610-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "機体とモデルの変更を吸収する実行契約・運用監視・評価サービスの需要が生まれる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202610-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "複数モデルの配備・切替・障害復旧を対象にAPI互換性、遅延、保守工数、顧客の支払意思を検証。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "社内需要・予算・合意は未確認。DOCOMO、Worken、DEEP Roboticsなどは未収録。"
+            }
+          ],
+          "heading": "事業・研究仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-10｜学習・開発・運用のサービス境界",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202610-architecture",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202610-backfill-research",
+      "manifest_id": "run-4bdb9393ee1944f3f92e",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-10-31",
+        "start": "2026-10-01"
+      },
+      "profile": "research",
+      "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-10の選択的遡及調査。観測日2026-12-13。対象イベント5件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202610-development",
+                  "revision": 1
+                }
+              ],
+              "text": "Pi API、Isaac OS、Genie Studioは学習・推論・運用の機能を外部の開発者が利用するための接点を示す。Genie 4は研究発表と提供開始を区別する。"
+            }
+          ],
+          "heading": "対象と研究上の論点"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-pi-api-beta-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Physical Intelligenceはロボット向けモデルの学習・推論を提供するPi APIのベータを発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-pi-api-beta-02",
+                  "revision": 1
+                }
+              ],
+              "text": "ユーザーがデータをアップロードし、提供元管理の計算基盤で追加学習し、ホスト型ゲートウェイで推論する方式を示した。 評価条件：ベータの機能説明。任意のロボット・現場での遅延、価格、SLA、適用可能性は別途確認。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-isaac-platform-berlin-01",
+                  "revision": 1
+                }
+              ],
+              "text": "NVIDIAはGTC BerlinでIsaac OSランタイム、Isaac Lab 3.0、学習・評価用の参照ワークフローなどを発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-isaac-platform-berlin-02",
+                  "revision": 1
+                }
+              ],
+              "text": "Agile RobotsはIsaac GR00TとJetson Thorを基盤とするAgile ONE SNを発表し、Halos安全スタックとの統合を計画している。 評価条件：参照機体の発表・統合計画。安全認証取得ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-neura-tum-robogym-01",
+                  "revision": 1
+                }
+              ],
+              "text": "NEURA Roboticsとミュンヘン工科大学は10月22日に2,300平方メートル超のTUM RoboGymを開設したと発表した。 評価条件：開設面積は提供元の記載。産業適用の成功率・稼働率ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-neura-tum-robogym-02",
+                  "revision": 1
+                }
+              ],
+              "text": "企業の具体的な作業・工程知識をロボット学習研究へ結び付ける拠点とし、新しい4NE1 Gen 4も発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-agibot-genie-studio-2-01",
+                  "revision": 1
+                }
+              ],
+              "text": "AGIBOTはロボットの開発、配備、運用を統合するGenie Studio 2.0を発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-agibot-genie-studio-2-02",
+                  "revision": 1
+                }
+              ],
+              "text": "Flywheel、Agent、Monitorの3モジュールで、モデル開発、タスクのオーケストレーション、フリート運用を担当する。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-agibot-genie-studio-2-03",
+                  "revision": 1
+                }
+              ],
+              "text": "新規作業環境での初期配備・検証について最短7日と説明した。 評価条件：提供元の最短目安。すべての案件で7日以内に完了する保証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-genie-4-research-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Googleは自然言語によるシーンのリアルタイム変更と音声生成を備える研究モデルGenie 4を発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-genie-4-research-02",
+                  "revision": 1
+                }
+              ],
+              "text": "発表時には限定した信頼できるテスターへの提供を開始し、Ultra利用者やAPI早期アクセスへの展開は今後と説明した。 評価条件：10月の限定提供。11月の対象利用者への提供開始とは別。"
+            }
+          ],
+          "heading": "根拠・評価条件"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202610-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "機体とモデルの変更を吸収する実行契約・運用監視・評価サービスの需要が生まれる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202610-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "複数モデルの配備・切替・障害復旧を対象にAPI互換性、遅延、保守工数、顧客の支払意思を検証。 反証条件：メーカー提供の機能だけで十分であり、独立統合サービスの費用を正当化できない場合。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "DOCOMO、Worken、DEEP Roboticsなどは未収録。"
+            }
+          ],
+          "heading": "検証すべき仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-10｜学習・開発・運用のサービス境界（研究版）",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-4bdb9393ee1944f3f92e",
+  "schema_version": "1.0"
+}

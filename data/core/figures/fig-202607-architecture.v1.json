@@ -1,0 +1,82 @@
+{
+  "caption": "Xiaomi-Robotics-1の方式を抽象化した図。データの量と有用性は別の評価軸。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "関連",
+      "relation": "association",
+      "to": "n1"
+    },
+    {
+      "from": "n1",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "関連",
+      "relation": "association",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202607-architecture",
+  "message": "学習規模と国内供給体制",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "手持ちデバイスの実演",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "機体非依存の学習データ",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "n2",
+      "label": "基盤モデル事前学習",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "n3",
+      "label": "対象機体への適応",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "refs": [
+    {
+      "id": "clm-xiaomi-robotics-1-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-1-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-1-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-1-04",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "学習規模と国内供給体制",
+  "type": "figure"
+}

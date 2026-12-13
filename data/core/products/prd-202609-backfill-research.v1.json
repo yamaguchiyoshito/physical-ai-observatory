@@ -1,0 +1,160 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202609-architecture",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202609-backfill-research",
+  "manifest_id": "run-35a3beb615dae6676f87",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-09-30",
+    "start": "2026-09-01"
+  },
+  "profile": "research",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026-09の選択的遡及調査。観測日2026-12-13。対象イベント4件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202609-development",
+              "revision": 1
+            }
+          ],
+          "text": "ugoの統合構想、PFN/PFRの空間理解、Isaac ROS 5.0の開発支援は、ロボット単体から開発・実行プロセス全体への関心の広がりを示す。"
+        }
+      ],
+      "heading": "対象と研究上の論点"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-plamo-semground-01",
+              "revision": 1
+            }
+          ],
+          "text": "PFNとPFRは屋内移動ロボット向けの環境高度理解基盤モデルPLaMo-SemGroundの共同開発を発表した。 評価条件：開発開始の発表。モデルの完成・提供開始ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-plamo-semground-02",
+              "revision": 1
+            }
+          ],
+          "text": "計画は自然言語、RGB画像、深度情報から走行可能・禁止領域等を理解する2Bパラメータ級以下の小型モデルを対象とする。 評価条件：目標モデル規模と対象能力。実測精度は未確認。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-ugo-physical-ai-fabric-01",
+              "revision": 1
+            }
+          ],
+          "text": "ugoはugo Nova、データ収集キット、ugo Data Factory、ugo Model Labからなるサービス群を発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-ugo-physical-ai-fabric-02",
+              "revision": 1
+            }
+          ],
+          "text": "サービス群は作業現場のデータ収集、学習、実機評価、改善の循環を対象とする。 評価条件：発表されたサービス構成。現場ごとの導入効果や実稼働数は未確認。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-figure-helix-2-5-01",
+              "revision": 1
+            }
+          ],
+          "text": "FigureはHelix 2.5を発表し、学習時に経験していない30の家庭環境での汎化を研究課題として評価した。 評価条件：企業の研究評価。一般家庭での全タスク自律運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-figure-helix-2-5-02",
+              "revision": 1
+            }
+          ],
+          "text": "Helix 2.5の事前学習には人間の行動データセットIndexを利用したと説明されている。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-isaac-ros-5-01",
+              "revision": 1
+            }
+          ],
+          "text": "NVIDIAはROSConでGPU対応パッケージ群Isaac ROS 5.0を公開した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-isaac-ros-5-02",
+              "revision": 1
+            }
+          ],
+          "text": "新しいエージェント型開発ワークフローとJetson上のプラットフォーム対応を発表した。 評価条件：開発支援機能。エージェントが安全性を自動保証するわけではない。"
+        }
+      ],
+      "heading": "根拠・評価条件"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-202609-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "異種機体・認識モデル・開発ツールの接続契約を共通化すれば、SIerの導入コストを低減できる可能性がある。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202609-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "2種類以上の機体と認識機能で、個別統合と共通契約利用時の開発費用と変更時の回帰評価を比較する。 反証条件：機体固有差により共通層の維持コストが個別統合より増加する場合。"
+        },
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "Digit 5、NEDO競技等は未収録。Figureの成功率は一次資料本文未確認のため保留。"
+        }
+      ],
+      "heading": "検証すべき仮説"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-09｜機体・データ・開発を接続する基盤（研究版）",
+  "type": "product"
+}

@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "Leveraging more data with diverse conditioning",
+      "source": {
+        "id": "src-pi-07",
+        "revision": 1
+      },
+      "support": "画像でサブゴールを条件付ける。"
+    }
+  ],
+  "id": "rel-pi-0-7-uses-visual-subgoal",
+  "object": {
+    "id": "ent-visual-subgoal",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "relation_type": "uses",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-pi-0-7",
+    "revision": 1
+  },
+  "title": "π0.7 — uses — Visual subgoal",
+  "type": "relation"
+}

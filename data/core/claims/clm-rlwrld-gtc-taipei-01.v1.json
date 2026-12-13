@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "6月19日掲載の発表文。展示予定・参加説明であり商用導入を意味しない。",
+  "evidence": [
+    {
+      "locator": "プレスリリース冒頭",
+      "source": {
+        "id": "src-rlwrld-gtc-taipei",
+        "revision": 1
+      },
+      "support": "RLWRLDは6月1〜4日のGTC TaipeiでRLDX-1とNVIDIA環境上の開発・運用パイプラインを展示すると公表した。"
+    }
+  ],
+  "id": "clm-rlwrld-gtc-taipei-01",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RLWRLDは6月1〜4日のGTC TaipeiでRLDX-1とNVIDIA環境上の開発・運用パイプラインを展示すると公表した。",
+  "status": "verified",
+  "title": "RLDX-1のGTC Taipei展示：主張1",
+  "type": "claim"
+}

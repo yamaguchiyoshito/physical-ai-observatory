@@ -1,0 +1,44 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202607-business-research",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "refutation_condition": "追加の機体適応が大きく、総費用または品質面で実機実演を下回る場合。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "手持ち操作データの共通化は、実機稼働時間に依存した学習データ収集を部分的に代替できる可能性がある。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "ins-202607-development",
+      "revision": 1
+    },
+    {
+      "id": "evt-xiaomi-robotics-1",
+      "revision": 1
+    },
+    {
+      "id": "evt-rynnbrain-11",
+      "revision": 1
+    },
+    {
+      "id": "evt-frontia-project",
+      "revision": 1
+    },
+    {
+      "id": "evt-noetra-investors",
+      "revision": 1
+    },
+    {
+      "id": "evt-noetra-nvidia-infrastructure",
+      "revision": 1
+    },
+    {
+      "id": "evt-gemini-robotics-2",
+      "revision": 1
+    }
+  ],
+  "test_plan": "同一タスクでロボット実演と手持ち実演の取得費用、適応費用、現場成功率を比較する。",
+  "title": "手持ち操作データの共通化は、実機稼働時間に依存した学習データ収集を部分的に代替できる可能性がある。",
+  "type": "hypothesis"
+}

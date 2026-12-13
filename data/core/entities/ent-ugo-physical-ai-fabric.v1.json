@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "ugo Physical AI Fabric",
+  "categories": [
+    "industrial-adoption"
+  ],
+  "classification": "public",
+  "definition": "データ収集からロボット基盤モデル開発までを扱う製品・サービス群。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-ugo-physical-ai-fabric",
+        "revision": 1
+      },
+      "support": "データ収集からロボット基盤モデル開発までを扱う製品・サービス群。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-ugo-physical-ai-fabric",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "ugo Physical AI Fabric",
+  "type": "entity"
+}

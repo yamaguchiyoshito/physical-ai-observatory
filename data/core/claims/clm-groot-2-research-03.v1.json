@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "対象ロボットが未経験だが他機体や人間の映像には存在する50タスク。5実演は平均3分未満/タスク、LoRA追加学習30分・RTX 5090 1台との提供元報告。",
+  "evidence": [
+    {
+      "locator": "Zero-Shot Generalization, Few-Shot Mastery",
+      "source": {
+        "id": "src-groot-2-research",
+        "revision": 1
+      },
+      "support": "対象ロボットが未経験の50タスクの評価で、ゼロショットの成功率40%に対し5実演/タスクで95%と報告した。"
+    }
+  ],
+  "id": "clm-groot-2-research-03",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "対象ロボットが未経験の50タスクの評価で、ゼロショットの成功率40%に対し5実演/タスクで95%と報告した。",
+  "status": "verified",
+  "title": "GR00T 2：世界と行動の同時予測：主張3",
+  "type": "claim"
+}

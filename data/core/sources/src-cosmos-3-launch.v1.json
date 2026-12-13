@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-cosmos-3-launch",
+  "notes": "日本語抄訳の掲載は6月2日。台湾時間の正式発表は6月1日。",
+  "published_on": "2026-06-02",
+  "publisher": "NVIDIA",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Cosmos 3の正式発表",
+  "type": "source",
+  "url": "https://blogs.nvidia.co.jp/blog/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai/"
+}

@@ -1,0 +1,200 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202603-architecture",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202603-backfill-research",
+  "manifest_id": "run-6e4fbe89aa42fc208fd5",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-03-31",
+    "start": "2026-03-01"
+  },
+  "profile": "research",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026-03の選択的遡及調査。観測日2026-12-13。対象イベント7件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202603-development",
+              "revision": 1
+            }
+          ],
+          "text": "長期記憶と追加学習の研究に加え、GTCの開発基盤と日本の国家戦略が提示された。技術研究と産業導入の条件を別々に追跡する。"
+        }
+      ],
+      "heading": "対象と研究上の論点"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-pi-mem-01",
+              "revision": 1
+            }
+          ],
+          "text": "Physical IntelligenceはMulti-scale Embodied Memory（MEM）を使い、近時の映像観測と長期の言語化された記憶を分離した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-pi-mem-02",
+              "revision": 1
+            }
+          ],
+          "text": "π0.6とMEMの組み合わせで、最大約15分の記憶を必要とするタスクへの対応を研究チームが示した。 評価条件：研究で選んだタスクの結果。15分間の全業務自律稼働を意味しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gpt-54-01",
+              "revision": 1
+            }
+          ],
+          "text": "OpenAIはGPT-5.4をChatGPT、API、Codexでリリースしたと発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gpt-54-02",
+              "revision": 1
+            }
+          ],
+          "text": "GPT-5.4は推論、コーディング、ツールを横断する業務ワークフローの改善を目的としている。 評価条件：デジタル業務モデルの発表。ロボット制御性能を測定した結果ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-nvidia-gtc-models-01",
+              "revision": 1
+            }
+          ],
+          "text": "NVIDIAはGTCでIsaac GR00T N1.7、Alpamayo 1.5、Cosmos 3を含むフィジカルAIモデル群を発表した。 評価条件：3月の発表と正式提供・重み公開を区別する。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-nvidia-gtc-models-02",
+              "revision": 1
+            }
+          ],
+          "text": "モデル群はロボットと自動運転の推論・行動生成を対象とする。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-nvidia-gtc-ecosystem-01",
+              "revision": 1
+            }
+          ],
+          "text": "NVIDIAはSkild AI、ABB Robotics、FANUC、YASKAWA、Figure、AGIBOTなどを含むロボティクス企業が自社技術を活用すると発表した。 評価条件：協業・技術活用についての企業発表。個々の導入台数や量産稼働を証明しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-nvidia-gtc-ecosystem-02",
+              "revision": 1
+            }
+          ],
+          "text": "対象には電子機器の精密組立などの産業適用が含まれる。 評価条件：発表で示された適用領域。導入実績とは区別。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-pi-rlt-01",
+              "revision": 1
+            }
+          ],
+          "text": "RL Tokens（RLT）はVLAの表現を圧縮したインターフェースを軽量の強化学習方策に渡し、全モデルを再学習せず動作を調整する方式である。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-pi-rlt-02",
+              "revision": 1
+            }
+          ],
+          "text": "4種類の精密操作の評価で、最も精度が要求される工程の速度が最大3倍になったと研究チームが報告した。 評価条件：対象4タスクの局所工程での最大値。全工程の3倍高速化ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-nedo-multimodal-call-01",
+              "revision": 1
+            }
+          ],
+          "text": "NEDOはAIロボット・フィジカルAIを見据えたマルチモーダル基盤モデル開発事業を3月24日から4月22日まで公募した。 評価条件：公募の事実。採択・モデル公開・実装成果とは別。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-meti-ai-robotics-strategy-01",
+              "revision": 1
+            }
+          ],
+          "text": "経済産業省のロボット政策ページによれば、3月26日に関係府省連絡会議でAIロボティクスの社会実装に向けた政府の方向性を決定した。 評価条件：後日改訂された政策ページで決定日を確認。初版と5月改訂版の差分は未確認。"
+        }
+      ],
+      "heading": "根拠・評価条件"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-202603-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "長期作業の記憶管理と失敗回復の評価は、モデルを横断する共通検証機能になり得る。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202603-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "長期タスクの中断・物体移動・再開を組み合わせ、同じ条件で複数モデルの回復成功率と評価工数を測る。 反証条件：既存モデル個別の評価のみで十分で、共通化の保守費用が便益を上回る場合。"
+        },
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "Skild AIのFoxconn個別導入詳細、各社のLLMの全発表、個別資本提携は保留。GTC予告と後日提供を区別。"
+        }
+      ],
+      "heading": "検証すべき仮説"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-03｜記憶・追加学習・開発基盤の共通化（研究版）",
+  "type": "product"
+}

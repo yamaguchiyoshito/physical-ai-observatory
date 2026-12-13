@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-gemini-robotics-2",
+  "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+  "published_on": "2026-07-30",
+  "publisher": "Google DeepMind",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Gemini Robotics 2：全身知能への拡張",
+  "type": "source",
+  "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/?lid=1t0ZAML2as805lyVr"
+}

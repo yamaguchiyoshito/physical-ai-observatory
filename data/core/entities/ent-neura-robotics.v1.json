@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "NEURA Robotics",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "TUM RoboGymに参加するロボット企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-neura-tum-robogym",
+        "revision": 1
+      },
+      "support": "TUM RoboGymに参加するロボット企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-neura-robotics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "NEURA Robotics",
+  "type": "entity"
+}

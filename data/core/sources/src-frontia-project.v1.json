@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-frontia-project",
+  "notes": "開催日・名称公表日は7月16日。公式イベントレポートの掲載日は確認できないためnull。",
+  "published_on": null,
+  "publisher": "FRONTia / 経済産業省",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "FRONTiaプロジェクト名称の公表",
+  "type": "source",
+  "url": "https://www.frontia-ai.go.jp/report_0716"
+}

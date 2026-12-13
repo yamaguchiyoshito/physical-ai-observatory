@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-gemini-robotics-2",
+        "revision": 1
+      },
+      "support": "全身知能を対象として発表。"
+    }
+  ],
+  "id": "rel-gemini-robotics-2-related-to-whole-body-control",
+  "object": {
+    "id": "ent-whole-body-control",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "relation_type": "related_to",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-gemini-robotics-2",
+    "revision": 1
+  },
+  "title": "Gemini Robotics 2 — related_to — Whole-body control",
+  "type": "relation"
+}

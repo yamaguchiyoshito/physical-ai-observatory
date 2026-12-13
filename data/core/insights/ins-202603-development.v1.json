@@ -1,0 +1,42 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-pi-mem",
+      "revision": 1
+    },
+    {
+      "id": "evt-gpt-54",
+      "revision": 1
+    },
+    {
+      "id": "evt-nvidia-gtc-models",
+      "revision": 1
+    },
+    {
+      "id": "evt-nvidia-gtc-ecosystem",
+      "revision": 1
+    },
+    {
+      "id": "evt-pi-rlt",
+      "revision": 1
+    },
+    {
+      "id": "evt-nedo-multimodal-call",
+      "revision": 1
+    },
+    {
+      "id": "evt-meti-ai-robotics-strategy",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202603-development",
+  "interpretation": "長期記憶と追加学習の研究に加え、GTCの開発基盤と日本の国家戦略が提示された。技術研究と産業導入の条件を別々に追跡する。",
+  "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "記憶・追加学習・開発基盤の共通化",
+  "type": "insight"
+}

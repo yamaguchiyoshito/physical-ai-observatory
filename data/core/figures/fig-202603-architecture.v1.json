@@ -1,0 +1,74 @@
+{
+  "caption": "MEMの短期・長期情報を組み合わせる概念図。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n1",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "関連",
+      "relation": "association",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202603-architecture",
+  "message": "記憶・追加学習・開発基盤の共通化",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "短期の映像観測",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "長期の言語化記憶",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "n2",
+      "label": "MEMによる状態理解",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "n3",
+      "label": "行動・再観測",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "refs": [
+    {
+      "id": "clm-pi-mem-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-mem-02",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "記憶・追加学習・開発基盤の共通化",
+  "type": "figure"
+}

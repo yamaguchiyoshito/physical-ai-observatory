@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "4月23日の発表とAPI提供開始を区別。",
+  "evidence": [
+    {
+      "locator": "2026年4月24日更新",
+      "source": {
+        "id": "src-gpt-55",
+        "revision": 1
+      },
+      "support": "API提供は4月24日の追記で開始が告知されている。"
+    }
+  ],
+  "id": "clm-gpt-55-02",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "API提供は4月24日の追記で開始が告知されている。",
+  "status": "verified",
+  "title": "GPT-5.5の発表：主張2",
+  "type": "claim"
+}

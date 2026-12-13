@@ -1,0 +1,78 @@
+{
+  "caption": "π0.7の研究内容を基にした構成的汎化の説明図。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "関連",
+      "relation": "association",
+      "to": "n1"
+    },
+    {
+      "from": "n1",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "関連",
+      "relation": "association",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202604-architecture",
+  "message": "技能合成と身体性推論の検証",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "言語による指示",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "視覚的なサブゴール",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "n2",
+      "label": "既知の操作技能",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "n3",
+      "label": "新しい技能の組合せ",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "refs": [
+    {
+      "id": "clm-pi-07-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-07-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-07-03",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "技能合成と身体性推論の検証",
+  "type": "figure"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "手持ち装置による操作軌跡。遠隔操作ロボットの稼働時間ではない。",
+  "evidence": [
+    {
+      "locator": "Data / Pre-training",
+      "source": {
+        "id": "src-xiaomi-robotics-1",
+        "revision": 1
+      },
+      "support": "Xiaomi-Robotics-1は1,700超の場面に及ぶ約100,000時間のUMI操作軌跡を事前学習に使用した。"
+    }
+  ],
+  "id": "clm-xiaomi-robotics-1-01",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Xiaomi-Robotics-1は1,700超の場面に及ぶ約100,000時間のUMI操作軌跡を事前学習に使用した。",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張1",
+  "type": "claim"
+}

@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-gpt-55",
+  "notes": "4月24日の追記を発表日と区別して記録。",
+  "published_on": "2026-04-23",
+  "publisher": "OpenAI",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "GPT-5.5の発表",
+  "type": "source",
+  "url": "https://openai.com/ja-JP/index/introducing-gpt-5-5/"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "arXivのUTC日付を採用。日本時間では11月3日。モデル公開日は別イベント。",
+  "evidence": [
+    {
+      "locator": "arXiv Date / Abstract",
+      "source": {
+        "id": "src-airoa-0-paper",
+        "revision": 1
+      },
+      "support": "AIRoA-0の研究論文はarXiv上で11月2日付（UTC）で登録され、11月6日の公式モデル公開発表に先行する。"
+    }
+  ],
+  "id": "clm-airoa-0-paper-01",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "AIRoA-0の研究論文はarXiv上で11月2日付（UTC）で登録され、11月6日の公式モデル公開発表に先行する。",
+  "status": "verified",
+  "title": "AIRoA-0技術論文：手持ち実演からの長期双腕操作：主張1",
+  "type": "claim"
+}

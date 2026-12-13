@@ -1,0 +1,1701 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-09 選択的な一次情報再検証。後日更新資料、提供計画、評価条件は注記。公開未承認。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-plamo-semground",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-09-09",
+      "publisher": "Preferred Networks / Preferred Robotics",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "PFN・PFR：PLaMo-SemGround共同開発",
+      "type": "source",
+      "url": "https://www.preferred.jp/ja/news/pr20260909?=2"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "開発開始の発表。モデルの完成・提供開始ではない。",
+      "evidence": [
+        {
+          "locator": "ニュースリリース冒頭",
+          "source": {
+            "id": "src-plamo-semground",
+            "revision": 1
+          },
+          "support": "PFNとPFRは屋内移動ロボット向けの環境高度理解基盤モデルPLaMo-SemGroundの共同開発を発表した。"
+        }
+      ],
+      "id": "clm-plamo-semground-01",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "PFNとPFRは屋内移動ロボット向けの環境高度理解基盤モデルPLaMo-SemGroundの共同開発を発表した。",
+      "status": "verified",
+      "title": "PFN・PFR：PLaMo-SemGround共同開発：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "目標モデル規模と対象能力。実測精度は未確認。",
+      "evidence": [
+        {
+          "locator": "ニュースリリース冒頭",
+          "source": {
+            "id": "src-plamo-semground",
+            "revision": 1
+          },
+          "support": "計画は自然言語、RGB画像、深度情報から走行可能・禁止領域等を理解する2Bパラメータ級以下の小型モデルを対象とする。"
+        }
+      ],
+      "id": "clm-plamo-semground-02",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "計画は自然言語、RGB画像、深度情報から走行可能・禁止領域等を理解する2Bパラメータ級以下の小型モデルを対象とする。",
+      "status": "verified",
+      "title": "PFN・PFR：PLaMo-SemGround共同開発：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [
+        "PFN"
+      ],
+      "canonical_name": "Preferred Networks",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "PLaMo-SemGroundの共同開発を発表したAI研究開発企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-plamo-semground",
+            "revision": 1
+          },
+          "support": "PLaMo-SemGroundの共同開発を発表したAI研究開発企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-preferred-networks",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Preferred Networks",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "PFR"
+      ],
+      "canonical_name": "Preferred Robotics",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "屋内移動ロボット向け基盤モデルの共同開発を発表した企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-plamo-semground",
+            "revision": 1
+          },
+          "support": "屋内移動ロボット向け基盤モデルの共同開発を発表した企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-preferred-robotics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Preferred Robotics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "PLaMo-SemGround",
+      "categories": [
+        "world-models"
+      ],
+      "classification": "public",
+      "definition": "屋内移動のために自然言語とRGB・深度情報から環境制約を理解する開発中の小型基盤モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-plamo-semground",
+            "revision": 1
+          },
+          "support": "屋内移動のために自然言語とRGB・深度情報から環境制約を理解する開発中の小型基盤モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-plamo-semground",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "PLaMo-SemGround",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "岡野原大輔",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "発表時点でPFNの代表取締役社長と記載された人物。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "企業紹介",
+          "source": {
+            "id": "src-plamo-semground",
+            "revision": 1
+          },
+          "support": "発表時点でPFNの代表取締役社長と記載された人物。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-daisuke-okanohara",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "岡野原大輔",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-plamo-semground",
+            "revision": 1
+          },
+          "support": "PFNが共同開発を開始。"
+        }
+      ],
+      "id": "rel-plamo-semground-developed-by-preferred-networks",
+      "object": {
+        "id": "ent-preferred-networks",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-plamo-semground",
+        "revision": 1
+      },
+      "title": "PLaMo-SemGround — developed_by — Preferred Networks",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-plamo-semground",
+            "revision": 1
+          },
+          "support": "PFRが共同開発を開始。"
+        }
+      ],
+      "id": "rel-plamo-semground-developed-by-preferred-robotics",
+      "object": {
+        "id": "ent-preferred-robotics",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-plamo-semground",
+        "revision": 1
+      },
+      "title": "PLaMo-SemGround — developed_by — Preferred Robotics",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-plamo-semground",
+            "revision": 1
+          },
+          "support": "両社の共同開発発表。"
+        }
+      ],
+      "id": "rel-preferred-networks-partners-with-preferred-robotics",
+      "object": {
+        "id": "ent-preferred-robotics",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "partners_with",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-preferred-networks",
+        "revision": 1
+      },
+      "title": "Preferred Networks — partners_with — Preferred Robotics",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-plamo-semground",
+            "revision": 1
+          },
+          "support": "発表資料上の代表取締役社長。"
+        }
+      ],
+      "id": "rel-daisuke-okanohara-employed-by-preferred-networks",
+      "object": {
+        "id": "ent-preferred-networks",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "employed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-daisuke-okanohara",
+        "revision": 1
+      },
+      "title": "岡野原大輔 — employed_by — Preferred Networks",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-plamo-semground-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-plamo-semground-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-preferred-networks",
+          "revision": 1
+        },
+        {
+          "id": "ent-preferred-robotics",
+          "revision": 1
+        },
+        {
+          "id": "ent-plamo-semground",
+          "revision": 1
+        },
+        {
+          "id": "ent-daisuke-okanohara",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-09-09:plamo-semground",
+      "event_kind": "announcement",
+      "id": "evt-plamo-semground",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-09-09",
+      "published_on": "2026-09-09",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "PFNとPFRは屋内移動ロボット向けの環境高度理解基盤モデルPLaMo-SemGroundの共同開発を発表した。",
+      "title": "PFN・PFR：PLaMo-SemGround共同開発",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-ugo-physical-ai-fabric",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-09-16",
+      "publisher": "ugo",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "ugo Physical AI Fabricの発表",
+      "type": "source",
+      "url": "https://ugo.plus/information/2026/09/16/ugo-physical-ai-fabric/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "ニュースリリース冒頭",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "ugoはugo Nova、データ収集キット、ugo Data Factory、ugo Model Labからなるサービス群を発表した。"
+        }
+      ],
+      "id": "clm-ugo-physical-ai-fabric-01",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "ugoはugo Nova、データ収集キット、ugo Data Factory、ugo Model Labからなるサービス群を発表した。",
+      "status": "verified",
+      "title": "ugo Physical AI Fabricの発表：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表されたサービス構成。現場ごとの導入効果や実稼働数は未確認。",
+      "evidence": [
+        {
+          "locator": "ニュースリリース冒頭",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "サービス群は作業現場のデータ収集、学習、実機評価、改善の循環を対象とする。"
+        }
+      ],
+      "id": "clm-ugo-physical-ai-fabric-02",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "サービス群は作業現場のデータ収集、学習、実機評価、改善の循環を対象とする。",
+      "status": "verified",
+      "title": "ugo Physical AI Fabricの発表：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [
+        "ｕｇｏ株式会社"
+      ],
+      "canonical_name": "ugo",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "フィジカルAIの社会実装を支援するロボット企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "フィジカルAIの社会実装を支援するロボット企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ugo",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "ugo",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "ugo Physical AI Fabric",
+      "categories": [
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "データ収集からロボット基盤モデル開発までを扱う製品・サービス群。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "データ収集からロボット基盤モデル開発までを扱う製品・サービス群。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ugo-physical-ai-fabric",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "ugo Physical AI Fabric",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "ugo Nova",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "ugo Physical AI Fabricを構成するセミヒューマノイド。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "ugo Physical AI Fabricを構成するセミヒューマノイド。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ugo-nova",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "ugo Nova",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "ugo Data Factory",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "ugo Physical AI Fabricを構成するデータ生産サービス。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "ugo Physical AI Fabricを構成するデータ生産サービス。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ugo-data-factory",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "ugo Data Factory",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "ugo Model Lab",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "ugo Physical AI Fabricを構成するモデル開発サービス。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "ugo Physical AI Fabricを構成するモデル開発サービス。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ugo-model-lab",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "ugo Model Lab",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "松井健",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "発表時点でugoの代表取締役CEOとして記載された人物。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "発表冒頭",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "発表時点でugoの代表取締役CEOとして記載された人物。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ken-matsui",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "松井健",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "ugoが製品・サービス群を発表。"
+        }
+      ],
+      "id": "rel-ugo-physical-ai-fabric-developed-by-ugo",
+      "object": {
+        "id": "ent-ugo",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-ugo-physical-ai-fabric",
+        "revision": 1
+      },
+      "title": "ugo Physical AI Fabric — developed_by — ugo",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "サービス群の構成要素。"
+        }
+      ],
+      "id": "rel-ugo-physical-ai-fabric-uses-ugo-nova",
+      "object": {
+        "id": "ent-ugo-nova",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-ugo-physical-ai-fabric",
+        "revision": 1
+      },
+      "title": "ugo Physical AI Fabric — uses — ugo Nova",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "サービス群の構成要素。"
+        }
+      ],
+      "id": "rel-ugo-physical-ai-fabric-uses-ugo-data-factory",
+      "object": {
+        "id": "ent-ugo-data-factory",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-ugo-physical-ai-fabric",
+        "revision": 1
+      },
+      "title": "ugo Physical AI Fabric — uses — ugo Data Factory",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "サービス群の構成要素。"
+        }
+      ],
+      "id": "rel-ugo-physical-ai-fabric-uses-ugo-model-lab",
+      "object": {
+        "id": "ent-ugo-model-lab",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-ugo-physical-ai-fabric",
+        "revision": 1
+      },
+      "title": "ugo Physical AI Fabric — uses — ugo Model Lab",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-ugo-physical-ai-fabric",
+            "revision": 1
+          },
+          "support": "発表時点の代表取締役CEO。"
+        }
+      ],
+      "id": "rel-ken-matsui-employed-by-ugo",
+      "object": {
+        "id": "ent-ugo",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "employed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-ken-matsui",
+        "revision": 1
+      },
+      "title": "松井健 — employed_by — ugo",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-ugo-physical-ai-fabric-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-ugo-physical-ai-fabric-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-ugo",
+          "revision": 1
+        },
+        {
+          "id": "ent-ugo-physical-ai-fabric",
+          "revision": 1
+        },
+        {
+          "id": "ent-ugo-nova",
+          "revision": 1
+        },
+        {
+          "id": "ent-ugo-data-factory",
+          "revision": 1
+        },
+        {
+          "id": "ent-ugo-model-lab",
+          "revision": 1
+        },
+        {
+          "id": "ent-ken-matsui",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-09-16:ugo-physical-ai-fabric",
+      "event_kind": "announcement",
+      "id": "evt-ugo-physical-ai-fabric",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-09-16",
+      "published_on": "2026-09-16",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "ugoはugo Nova、データ収集キット、ugo Data Factory、ugo Model Labからなるサービス群を発表した。",
+      "title": "ugo Physical AI Fabricの発表",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-figure-helix-2-5",
+      "notes": "公式サイトの検索取得本文で冒頭を確認。直接openでは本文の追加取得に失敗したため成功率や試行数の詳細は保留。",
+      "published_on": "2026-09-17",
+      "publisher": "Figure",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Helix 2.5: Zero-Shot 30-Home Generalization",
+      "type": "source",
+      "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "企業の研究評価。一般家庭での全タスク自律運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭の研究目的・記事題名",
+          "source": {
+            "id": "src-figure-helix-2-5",
+            "revision": 1
+          },
+          "support": "FigureはHelix 2.5を発表し、学習時に経験していない30の家庭環境での汎化を研究課題として評価した。"
+        }
+      ],
+      "id": "clm-figure-helix-2-5-01",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "FigureはHelix 2.5を発表し、学習時に経験していない30の家庭環境での汎化を研究課題として評価した。",
+      "status": "verified",
+      "title": "Figure Helix 2.5：未学習の家庭環境での評価：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭のIndex説明",
+          "source": {
+            "id": "src-figure-helix-2-5",
+            "revision": 1
+          },
+          "support": "Helix 2.5の事前学習には人間の行動データセットIndexを利用したと説明されている。"
+        }
+      ],
+      "id": "clm-figure-helix-2-5-02",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Helix 2.5の事前学習には人間の行動データセットIndexを利用したと説明されている。",
+      "status": "verified",
+      "title": "Figure Helix 2.5：未学習の家庭環境での評価：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Helix 2.5",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "未知の家庭環境における全身動作の汎化を対象とするFigureのロボット方策。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-figure-helix-2-5",
+            "revision": 1
+          },
+          "support": "未知の家庭環境における全身動作の汎化を対象とするFigureのロボット方策。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-helix-2-5",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Helix 2.5",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "Figure Index"
+      ],
+      "canonical_name": "Index",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "FigureがHelix 2.5の事前学習に利用した人間の行動データセット。",
+      "entity_type": "dataset",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-figure-helix-2-5",
+            "revision": 1
+          },
+          "support": "FigureがHelix 2.5の事前学習に利用した人間の行動データセット。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-figure-index",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Index",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-figure-helix-2-5",
+            "revision": 1
+          },
+          "support": "Figureの公式研究発表。"
+        }
+      ],
+      "id": "rel-helix-2-5-developed-by-figure-ai",
+      "object": {
+        "id": "ent-figure-ai",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-helix-2-5",
+        "revision": 1
+      },
+      "title": "Helix 2.5 — developed_by — Figure",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-figure-helix-2-5",
+            "revision": 1
+          },
+          "support": "Indexを事前学習に利用。"
+        }
+      ],
+      "id": "rel-helix-2-5-uses-figure-index",
+      "object": {
+        "id": "ent-figure-index",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-helix-2-5",
+        "revision": 1
+      },
+      "title": "Helix 2.5 — uses — Index",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-figure-helix-2-5-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-figure-helix-2-5-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-helix-2-5",
+          "revision": 1
+        },
+        {
+          "id": "ent-figure-index",
+          "revision": 1
+        },
+        {
+          "id": "ent-figure-ai",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-09-17:figure-helix-2-5",
+      "event_kind": "research",
+      "id": "evt-figure-helix-2-5",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-09-17",
+      "published_on": "2026-09-17",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "FigureはHelix 2.5を発表し、学習時に経験していない30の家庭環境での汎化を研究課題として評価した。",
+      "title": "Figure Helix 2.5：未学習の家庭環境での評価",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "id": "src-isaac-ros-5",
+      "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+      "published_on": "2026-09-22",
+      "publisher": "NVIDIA",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "NVIDIA Isaac ROS 5.0 Advances Agentic, Open Source Robotics Development",
+      "type": "source",
+      "url": "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭 / Available now",
+          "source": {
+            "id": "src-isaac-ros-5",
+            "revision": 1
+          },
+          "support": "NVIDIAはROSConでGPU対応パッケージ群Isaac ROS 5.0を公開した。"
+        }
+      ],
+      "id": "clm-isaac-ros-5-01",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAはROSConでGPU対応パッケージ群Isaac ROS 5.0を公開した。",
+      "status": "verified",
+      "title": "Isaac ROS 5.0：エージェント型ロボット開発：主張1",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "開発支援機能。エージェントが安全性を自動保証するわけではない。",
+      "evidence": [
+        {
+          "locator": "冒頭のnew agentic workflows",
+          "source": {
+            "id": "src-isaac-ros-5",
+            "revision": 1
+          },
+          "support": "新しいエージェント型開発ワークフローとJetson上のプラットフォーム対応を発表した。"
+        }
+      ],
+      "id": "clm-isaac-ros-5-02",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "新しいエージェント型開発ワークフローとJetson上のプラットフォーム対応を発表した。",
+      "status": "verified",
+      "title": "Isaac ROS 5.0：エージェント型ロボット開発：主張2",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Isaac ROS 5.0",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "ROS上のGPU対応ロボット向けパッケージと開発ワークフロー。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-isaac-ros-5",
+            "revision": 1
+          },
+          "support": "ROS上のGPU対応ロボット向けパッケージと開発ワークフロー。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-isaac-ros-5-0",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Isaac ROS 5.0",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "ROS"
+      ],
+      "canonical_name": "Robot Operating System",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "ロボットアプリケーションを構築・接続するためのオープンなソフトウェア枠組み。",
+      "entity_type": "standard",
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-isaac-ros-5",
+            "revision": 1
+          },
+          "support": "ロボットアプリケーションを構築・接続するためのオープンなソフトウェア枠組み。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ros",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Robot Operating System",
+      "type": "entity"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-isaac-ros-5",
+            "revision": 1
+          },
+          "support": "NVIDIAによる公開。"
+        }
+      ],
+      "id": "rel-isaac-ros-5-0-developed-by-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-isaac-ros-5-0",
+        "revision": 1
+      },
+      "title": "Isaac ROS 5.0 — developed_by — NVIDIA",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "本文",
+          "source": {
+            "id": "src-isaac-ros-5",
+            "revision": 1
+          },
+          "support": "ROS上のパッケージとして提供。"
+        }
+      ],
+      "id": "rel-isaac-ros-5-0-based-on-ros",
+      "object": {
+        "id": "ent-ros",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "relation_type": "based_on",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-isaac-ros-5-0",
+        "revision": 1
+      },
+      "title": "Isaac ROS 5.0 — based_on — Robot Operating System",
+      "type": "relation"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-isaac-ros-5-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-isaac-ros-5-02",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-isaac-ros-5-0",
+          "revision": 1
+        },
+        {
+          "id": "ent-ros",
+          "revision": 1
+        },
+        {
+          "id": "ent-nvidia",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-09-22:isaac-ros-5",
+      "event_kind": "release",
+      "id": "evt-isaac-ros-5",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-09-22",
+      "published_on": "2026-09-22",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "NVIDIAはROSConでGPU対応パッケージ群Isaac ROS 5.0を公開した。",
+      "title": "Isaac ROS 5.0：エージェント型ロボット開発",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-plamo-semground",
+          "revision": 1
+        },
+        {
+          "id": "evt-ugo-physical-ai-fabric",
+          "revision": 1
+        },
+        {
+          "id": "evt-figure-helix-2-5",
+          "revision": 1
+        },
+        {
+          "id": "evt-isaac-ros-5",
+          "revision": 1
+        }
+      ],
+      "id": "ins-202609-development",
+      "interpretation": "ugoの統合構想、PFN/PFRの空間理解、Isaac ROS 5.0の開発支援は、ロボット単体から開発・実行プロセス全体への関心の広がりを示す。",
+      "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "機体・データ・開発を接続する基盤",
+      "type": "insight"
+    },
+    {
+      "classification": "public",
+      "counterevidence_refs": [],
+      "id": "hyp-202609-business-research",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "refutation_condition": "機体固有差により共通層の維持コストが個別統合より増加する場合。",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "異種機体・認識モデル・開発ツールの接続契約を共通化すれば、SIerの導入コストを低減できる可能性がある。",
+      "status": "proposed",
+      "support_refs": [
+        {
+          "id": "ins-202609-development",
+          "revision": 1
+        },
+        {
+          "id": "evt-plamo-semground",
+          "revision": 1
+        },
+        {
+          "id": "evt-ugo-physical-ai-fabric",
+          "revision": 1
+        },
+        {
+          "id": "evt-figure-helix-2-5",
+          "revision": 1
+        },
+        {
+          "id": "evt-isaac-ros-5",
+          "revision": 1
+        }
+      ],
+      "test_plan": "2種類以上の機体と認識機能で、個別統合と共通契約利用時の開発費用と変更時の回帰評価を比較する。",
+      "title": "異種機体・認識モデル・開発ツールの接続契約を共通化すれば、SIerの導入コストを低減できる可能性がある。",
+      "type": "hypothesis"
+    },
+    {
+      "caption": "ugoの発表構成を整理。各要素の提供範囲・商用成熟度は別途確認。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "n0",
+          "label": "関連",
+          "relation": "association",
+          "to": "n2"
+        },
+        {
+          "from": "n1",
+          "label": "関連",
+          "relation": "association",
+          "to": "n2"
+        },
+        {
+          "from": "n2",
+          "label": "関連",
+          "relation": "association",
+          "to": "n3"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-202609-architecture",
+      "message": "機体・データ・開発を接続する基盤",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "n0",
+          "label": "機体：ugo Nova",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "n1",
+          "label": "データ：Data Factory",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "n2",
+          "label": "モデル：Model Lab",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 1,
+          "id": "n3",
+          "label": "導入・運用の接続",
+          "role": "insight",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "refs": [
+        {
+          "id": "clm-ugo-physical-ai-fabric-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-ugo-physical-ai-fabric-02",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "機体・データ・開発を接続する基盤",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202609-architecture",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202609-backfill-standard",
+      "manifest_id": "run-35a3beb615dae6676f87",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-09-30",
+        "start": "2026-09-01"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-09の選択的遡及調査。観測日2026-12-13。対象イベント4件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202609-development",
+                  "revision": 1
+                }
+              ],
+              "text": "ugoの統合構想、PFN/PFRの空間理解、Isaac ROS 5.0の開発支援は、ロボット単体から開発・実行プロセス全体への関心の広がりを示す。"
+            }
+          ],
+          "heading": "結論"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-plamo-semground-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-plamo-semground-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-09-09｜PFNとPFRは屋内移動ロボット向けの環境高度理解基盤モデルPLaMo-SemGroundの共同開発を発表した。 計画は自然言語、RGB画像、深度情報から走行可能・禁止領域等を理解する2Bパラメータ級以下の小型モデルを対象とする。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ugo-physical-ai-fabric-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ugo-physical-ai-fabric-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-09-16｜ugoはugo Nova、データ収集キット、ugo Data Factory、ugo Model Labからなるサービス群を発表した。 サービス群は作業現場のデータ収集、学習、実機評価、改善の循環を対象とする。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-figure-helix-2-5-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-figure-helix-2-5-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-09-17｜FigureはHelix 2.5を発表し、学習時に経験していない30の家庭環境での汎化を研究課題として評価した。 Helix 2.5の事前学習には人間の行動データセットIndexを利用したと説明されている。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-isaac-ros-5-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-isaac-ros-5-02",
+                  "revision": 1
+                }
+              ],
+              "text": "2026-09-22｜NVIDIAはROSConでGPU対応パッケージ群Isaac ROS 5.0を公開した。 新しいエージェント型開発ワークフローとJetson上のプラットフォーム対応を発表した。"
+            }
+          ],
+          "heading": "主要動向"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202609-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "異種機体・認識モデル・開発ツールの接続契約を共通化すれば、SIerの導入コストを低減できる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202609-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "2種類以上の機体と認識機能で、個別統合と共通契約利用時の開発費用と変更時の回帰評価を比較する。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "社内需要・予算・合意は未確認。Digit 5、NEDO競技等は未収録。Figureの成功率は一次資料本文未確認のため保留。"
+            }
+          ],
+          "heading": "事業・研究仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-09｜機体・データ・開発を接続する基盤",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202609-architecture",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202609-backfill-research",
+      "manifest_id": "run-35a3beb615dae6676f87",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-09-30",
+        "start": "2026-09-01"
+      },
+      "profile": "research",
+      "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026-09の選択的遡及調査。観測日2026-12-13。対象イベント4件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202609-development",
+                  "revision": 1
+                }
+              ],
+              "text": "ugoの統合構想、PFN/PFRの空間理解、Isaac ROS 5.0の開発支援は、ロボット単体から開発・実行プロセス全体への関心の広がりを示す。"
+            }
+          ],
+          "heading": "対象と研究上の論点"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-plamo-semground-01",
+                  "revision": 1
+                }
+              ],
+              "text": "PFNとPFRは屋内移動ロボット向けの環境高度理解基盤モデルPLaMo-SemGroundの共同開発を発表した。 評価条件：開発開始の発表。モデルの完成・提供開始ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-plamo-semground-02",
+                  "revision": 1
+                }
+              ],
+              "text": "計画は自然言語、RGB画像、深度情報から走行可能・禁止領域等を理解する2Bパラメータ級以下の小型モデルを対象とする。 評価条件：目標モデル規模と対象能力。実測精度は未確認。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ugo-physical-ai-fabric-01",
+                  "revision": 1
+                }
+              ],
+              "text": "ugoはugo Nova、データ収集キット、ugo Data Factory、ugo Model Labからなるサービス群を発表した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ugo-physical-ai-fabric-02",
+                  "revision": 1
+                }
+              ],
+              "text": "サービス群は作業現場のデータ収集、学習、実機評価、改善の循環を対象とする。 評価条件：発表されたサービス構成。現場ごとの導入効果や実稼働数は未確認。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-figure-helix-2-5-01",
+                  "revision": 1
+                }
+              ],
+              "text": "FigureはHelix 2.5を発表し、学習時に経験していない30の家庭環境での汎化を研究課題として評価した。 評価条件：企業の研究評価。一般家庭での全タスク自律運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-figure-helix-2-5-02",
+                  "revision": 1
+                }
+              ],
+              "text": "Helix 2.5の事前学習には人間の行動データセットIndexを利用したと説明されている。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-isaac-ros-5-01",
+                  "revision": 1
+                }
+              ],
+              "text": "NVIDIAはROSConでGPU対応パッケージ群Isaac ROS 5.0を公開した。 評価条件：発表主体による一次資料との照合。独立検証・本番運用を保証しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-isaac-ros-5-02",
+                  "revision": 1
+                }
+              ],
+              "text": "新しいエージェント型開発ワークフローとJetson上のプラットフォーム対応を発表した。 評価条件：開発支援機能。エージェントが安全性を自動保証するわけではない。"
+            }
+          ],
+          "heading": "根拠・評価条件"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202609-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "異種機体・認識モデル・開発ツールの接続契約を共通化すれば、SIerの導入コストを低減できる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202609-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "2種類以上の機体と認識機能で、個別統合と共通契約利用時の開発費用と変更時の回帰評価を比較する。 反証条件：機体固有差により共通層の維持コストが個別統合より増加する場合。"
+            },
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "Digit 5、NEDO競技等は未収録。Figureの成功率は一次資料本文未確認のため保留。"
+            }
+          ],
+          "heading": "検証すべき仮説"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-09｜機体・データ・開発を接続する基盤（研究版）",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-35a3beb615dae6676f87",
+  "schema_version": "1.0"
+}

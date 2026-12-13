@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "青木俊介",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "開設発表時点で株式会社アトムの代表取締役社長と記載された人物。",
+  "entity_type": "person",
+  "evidence": [
+    {
+      "locator": "会社概要",
+      "source": {
+        "id": "src-atom-physical-ai-foundry",
+        "revision": 1
+      },
+      "support": "開設発表時点で株式会社アトムの代表取締役社長と記載された人物。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-shunsuke-aoki",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "青木俊介",
+  "type": "entity"
+}

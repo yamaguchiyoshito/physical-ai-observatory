@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "PLaMo-SemGround",
+  "categories": [
+    "world-models"
+  ],
+  "classification": "public",
+  "definition": "屋内移動のために自然言語とRGB・深度情報から環境制約を理解する開発中の小型基盤モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-plamo-semground",
+        "revision": 1
+      },
+      "support": "屋内移動のために自然言語とRGB・深度情報から環境制約を理解する開発中の小型基盤モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-plamo-semground",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "PLaMo-SemGround",
+  "type": "entity"
+}

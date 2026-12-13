@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表時の生成仕様。長時間の物理状態保持・実環境との精密な一致を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭の生成機能",
+      "source": {
+        "id": "src-genie-4-api",
+        "revision": 1
+      },
+      "support": "入力となる指示・参照画像に基づき、720p、24fpsの世界と同期した音声を生成すると説明した。"
+    }
+  ],
+  "id": "clm-genie-4-api-02",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "入力となる指示・参照画像に基づき、720p、24fpsの世界と同期した音声を生成すると説明した。",
+  "status": "verified",
+  "title": "Genie 4：Gemini APIとAI Studioでの提供：主張2",
+  "type": "claim"
+}

@@ -1,0 +1,178 @@
+{
+  "accepted_at": "2026-12-13T12:31:29.486897+09:00",
+  "added": [
+    {
+      "id": "src-cosmos-3-launch",
+      "revision": 1
+    },
+    {
+      "id": "clm-cosmos-3-launch-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-cosmos-3-launch-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-cosmos-3-launch-03",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-coalition",
+      "revision": 1
+    },
+    {
+      "id": "ent-agile-robots",
+      "revision": 1
+    },
+    {
+      "id": "ent-black-forest-labs",
+      "revision": 1
+    },
+    {
+      "id": "rel-cosmos-3-related-to-cosmos-coalition",
+      "revision": 1
+    },
+    {
+      "id": "rel-agile-robots-related-to-cosmos-coalition",
+      "revision": 1
+    },
+    {
+      "id": "rel-black-forest-labs-related-to-cosmos-coalition",
+      "revision": 1
+    },
+    {
+      "id": "evt-cosmos-3-launch",
+      "revision": 1
+    },
+    {
+      "id": "src-isaac-reference-humanoid",
+      "revision": 1
+    },
+    {
+      "id": "clm-isaac-reference-humanoid-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-isaac-reference-humanoid-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-groot-reference-humanoid",
+      "revision": 1
+    },
+    {
+      "id": "ent-unitree-h2-plus",
+      "revision": 1
+    },
+    {
+      "id": "ent-unitree",
+      "revision": 1
+    },
+    {
+      "id": "ent-sharpa",
+      "revision": 1
+    },
+    {
+      "id": "ent-jetson-thor",
+      "revision": 1
+    },
+    {
+      "id": "rel-groot-reference-humanoid-uses-unitree-h2-plus",
+      "revision": 1
+    },
+    {
+      "id": "rel-groot-reference-humanoid-uses-jetson-thor",
+      "revision": 1
+    },
+    {
+      "id": "rel-groot-reference-humanoid-related-to-sharpa",
+      "revision": 1
+    },
+    {
+      "id": "evt-isaac-reference-humanoid",
+      "revision": 1
+    },
+    {
+      "id": "src-rlwrld-gtc-taipei",
+      "revision": 1
+    },
+    {
+      "id": "clm-rlwrld-gtc-taipei-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-rlwrld-gtc-taipei-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-robocasa-kitchen",
+      "revision": 1
+    },
+    {
+      "id": "rel-rldx-1-evaluated-on-robocasa-kitchen",
+      "revision": 1
+    },
+    {
+      "id": "evt-rlwrld-gtc-taipei",
+      "revision": 1
+    },
+    {
+      "id": "src-nedo-multimodal-selection",
+      "revision": 1
+    },
+    {
+      "id": "clm-nedo-multimodal-selection-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-nedo-multimodal-selection-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-noetra",
+      "revision": 1
+    },
+    {
+      "id": "ent-aist",
+      "revision": 1
+    },
+    {
+      "id": "rel-noetra-related-to-domestic-multimodal-program",
+      "revision": 1
+    },
+    {
+      "id": "rel-aist-related-to-domestic-multimodal-program",
+      "revision": 1
+    },
+    {
+      "id": "evt-nedo-multimodal-selection",
+      "revision": 1
+    },
+    {
+      "id": "ins-202606-development",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202606-business-research",
+      "revision": 1
+    },
+    {
+      "id": "fig-202606-architecture",
+      "revision": 1
+    },
+    {
+      "id": "prd-202606-backfill-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-202606-backfill-research",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "0e995ce8f08dcc1cd191573ef52e706a5bec29eb1dd64ccba73cf155300f7fe7",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-857fea4f8f3d5056723b",
+  "warnings": []
+}

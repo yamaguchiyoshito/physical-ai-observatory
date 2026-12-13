@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "後日更新された公式リポジトリの公開履歴。技術報告のリポジトリ掲載日は2月17日。",
+  "evidence": [
+    {
+      "locator": "README / News [2026.02.09]",
+      "source": {
+        "id": "src-rynnbrain-10",
+        "revision": 1
+      },
+      "support": "RynnBrain 1.0のコードとモデルのチェックポイントは2月9日に公開された。"
+    }
+  ],
+  "id": "clm-rynnbrain-10-01",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RynnBrain 1.0のコードとモデルのチェックポイントは2月9日に公開された。",
+  "status": "verified",
+  "title": "RynnBrain 1.0のコード・モデル公開：主張1",
+  "type": "claim"
+}

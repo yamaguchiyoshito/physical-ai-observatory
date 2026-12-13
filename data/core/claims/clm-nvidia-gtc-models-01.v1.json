@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "3月の発表と正式提供・重み公開を区別する。",
+  "evidence": [
+    {
+      "locator": "News Summary",
+      "source": {
+        "id": "src-nvidia-gtc-models",
+        "revision": 1
+      },
+      "support": "NVIDIAはGTCでIsaac GR00T N1.7、Alpamayo 1.5、Cosmos 3を含むフィジカルAIモデル群を発表した。"
+    }
+  ],
+  "id": "clm-nvidia-gtc-models-01",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAはGTCでIsaac GR00T N1.7、Alpamayo 1.5、Cosmos 3を含むフィジカルAIモデル群を発表した。",
+  "status": "verified",
+  "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5：主張1",
+  "type": "claim"
+}

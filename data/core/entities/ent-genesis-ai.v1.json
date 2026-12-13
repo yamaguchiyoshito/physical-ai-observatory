@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Genesis AI",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "ロボット機体・学習データ・身体知能を統合して開発する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-genesis-gene-265",
+        "revision": 1
+      },
+      "support": "ロボット機体・学習データ・身体知能を統合して開発する企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-genesis-ai",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Genesis AI",
+  "type": "entity"
+}

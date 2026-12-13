@@ -1,0 +1,23 @@
+{
+  "claim_kind": "policy",
+  "classification": "public",
+  "conditions": "名称公表の事実。モデルの提供開始とは別。",
+  "evidence": [
+    {
+      "locator": "7/16開催 イベントレポート",
+      "source": {
+        "id": "src-frontia-project",
+        "revision": 1
+      },
+      "support": "7月16日の政府の対外発信イベントで、国産マルチモーダル基盤モデル開発プロジェクト名FRONTiaが初めて公表された。"
+    }
+  ],
+  "id": "clm-frontia-project-01",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "7月16日の政府の対外発信イベントで、国産マルチモーダル基盤モデル開発プロジェクト名FRONTiaが初めて公表された。",
+  "status": "verified",
+  "title": "FRONTiaプロジェクト名称の公表：主張1",
+  "type": "claim"
+}

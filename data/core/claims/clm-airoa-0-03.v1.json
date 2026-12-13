@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "実機4種の検証報告。すべての機体への移植性は未確認。",
+  "evidence": [
+    {
+      "locator": "発表冒頭",
+      "source": {
+        "id": "src-airoa-0",
+        "revision": 1
+      },
+      "support": "事前・事後学習済み重みと関連コードを公開し、保有する4種類のロボットで動作を検証したと発表した。"
+    }
+  ],
+  "id": "clm-airoa-0-03",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "事前・事後学習済み重みと関連コードを公開し、保有する4種類のロボットで動作を検証したと発表した。",
+  "status": "verified",
+  "title": "AIRoA-0：ロボットを用いない操作データからの学習：主張3",
+  "type": "claim"
+}

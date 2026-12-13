@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-plamo-semground",
+        "revision": 1
+      },
+      "support": "PFNが共同開発を開始。"
+    }
+  ],
+  "id": "rel-plamo-semground-developed-by-preferred-networks",
+  "object": {
+    "id": "ent-preferred-networks",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-plamo-semground",
+    "revision": 1
+  },
+  "title": "PLaMo-SemGround — developed_by — Preferred Networks",
+  "type": "relation"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "指定モデル・機体・最適化済み推論の測定値。全制御周期や全用途の遅延ではない。",
+  "evidence": [
+    {
+      "locator": "Fast Enough to Run on the Robot",
+      "source": {
+        "id": "src-groot-2-research",
+        "revision": 1
+      },
+      "support": "GR00T 2 TurboのUnitree G1搭載Jetson Thorでの予測時間を124 msと報告した。"
+    }
+  ],
+  "id": "clm-groot-2-research-04",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "GR00T 2 TurboのUnitree G1搭載Jetson Thorでの予測時間を124 msと報告した。",
+  "status": "verified",
+  "title": "GR00T 2：世界と行動の同時予測：主張4",
+  "type": "claim"
+}

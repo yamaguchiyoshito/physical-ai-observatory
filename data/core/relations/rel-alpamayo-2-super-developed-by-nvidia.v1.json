@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-alpamayo-2-super-weights",
+        "revision": 1
+      },
+      "support": "NVIDIA名義のモデルカード。"
+    }
+  ],
+  "id": "rel-alpamayo-2-super-developed-by-nvidia",
+  "object": {
+    "id": "ent-nvidia",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-alpamayo-2-super",
+    "revision": 1
+  },
+  "title": "Alpamayo 2 Super — developed_by — NVIDIA",
+  "type": "relation"
+}

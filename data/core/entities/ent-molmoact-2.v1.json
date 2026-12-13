@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "MolmoAct 2",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "public",
+  "definition": "Ai2が公開したロボット向け基盤モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-molmoact-2",
+        "revision": 1
+      },
+      "support": "Ai2が公開したロボット向け基盤モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-molmoact-2",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "MolmoAct 2",
+  "type": "entity"
+}

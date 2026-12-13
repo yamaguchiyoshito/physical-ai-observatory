@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-frontia-project",
+        "revision": 1
+      },
+      "support": "連携事業として紹介。"
+    }
+  ],
+  "id": "rel-frontia-related-to-geniac",
+  "object": {
+    "id": "ent-geniac",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "relation_type": "related_to",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-frontia",
+    "revision": 1
+  },
+  "title": "FRONTia — related_to — GENIAC",
+  "type": "relation"
+}

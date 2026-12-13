@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "イベントレポートの登壇・参加組織の説明",
+      "source": {
+        "id": "src-frontia-project",
+        "revision": 1
+      },
+      "support": "イベントではNoetraと産総研の取り組みと、GENIAC等の採択事業者との連携が紹介された。"
+    }
+  ],
+  "id": "clm-frontia-project-02",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "イベントではNoetraと産総研の取り組みと、GENIAC等の採択事業者との連携が紹介された。",
+  "status": "verified",
+  "title": "FRONTiaプロジェクト名称の公表：主張2",
+  "type": "claim"
+}

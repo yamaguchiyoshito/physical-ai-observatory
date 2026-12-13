@@ -1,0 +1,36 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202602-business-research",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "refutation_condition": "同等の成功率を得るための総収集・適応費用が減らない場合。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "人間映像を共通学習資源として利用すると、対象機体ごとの追加実演コストを削減できる可能性がある。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "ins-202602-development",
+      "revision": 1
+    },
+    {
+      "id": "evt-claude-opus-46",
+      "revision": 1
+    },
+    {
+      "id": "evt-rynnbrain-10",
+      "revision": 1
+    },
+    {
+      "id": "evt-xiaomi-robotics-0",
+      "revision": 1
+    },
+    {
+      "id": "evt-egoscale",
+      "revision": 1
+    }
+  ],
+  "test_plan": "同一の機体・タスク・評価条件で、人間映像事前学習あり／なしを比較。実演時間、失敗率、再学習工数を測る。",
+  "title": "人間映像を共通学習資源として利用すると、対象機体ごとの追加実演コストを削減できる可能性がある。",
+  "type": "hypothesis"
+}

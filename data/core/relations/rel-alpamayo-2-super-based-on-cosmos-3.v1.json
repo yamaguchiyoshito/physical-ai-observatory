@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "Model Architecture",
+      "source": {
+        "id": "src-alpamayo-2-super-weights",
+        "revision": 1
+      },
+      "support": "モデルカードはCosmos 3 Super Reasonerを基盤として記載。"
+    }
+  ],
+  "id": "rel-alpamayo-2-super-based-on-cosmos-3",
+  "object": {
+    "id": "ent-cosmos-3",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "relation_type": "based_on",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-alpamayo-2-super",
+    "revision": 1
+  },
+  "title": "Alpamayo 2 Super — based_on — Cosmos 3",
+  "type": "relation"
+}

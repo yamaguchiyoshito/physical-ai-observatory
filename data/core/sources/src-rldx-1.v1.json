@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-rldx-1",
+  "notes": "技術記事は後日版が存在するため、5月7日の初期発表の説明のみ使用。",
+  "published_on": "2026-05-07",
+  "publisher": "RLWRLD",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "RLDX-1: A Dexterity-First Foundation Model for Robot Hands",
+  "type": "source",
+  "url": "https://www.rlwrld.ai/jp/insight/blog/14"
+}

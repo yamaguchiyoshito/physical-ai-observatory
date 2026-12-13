@@ -1,0 +1,44 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-agibot-genie-studio-2-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-genie-studio-2-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-genie-studio-2-03",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-agibot-genie-studio-2-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-fleet-management",
+      "revision": 1
+    },
+    {
+      "id": "ent-agibot",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-10-26:agibot-genie-studio-2",
+  "event_kind": "release",
+  "id": "evt-agibot-genie-studio-2",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-10-26",
+  "published_on": "2026-10-26",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "AGIBOTはロボットの開発、配備、運用を統合するGenie Studio 2.0を発表した。",
+  "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合",
+  "type": "event"
+}

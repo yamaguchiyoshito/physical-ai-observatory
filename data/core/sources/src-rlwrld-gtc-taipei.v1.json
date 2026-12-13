@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-rlwrld-gtc-taipei",
+  "notes": "記事は6月19日掲載、会期は6月1〜4日。評価の測定日自体は不明。",
+  "published_on": "2026-06-19",
+  "publisher": "RLWRLD",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "RLWRLD Debuts Robotics Foundation Model RLDX-1 at NVIDIA GTC Taipei 2026",
+  "type": "source",
+  "url": "https://www.rlwrld.ai/en/news/59"
+}

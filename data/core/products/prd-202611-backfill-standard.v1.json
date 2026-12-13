@@ -1,0 +1,202 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202611-architecture",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-airoa-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-groot2-adaptation",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202611-backfill-standard",
+  "manifest_id": "run-49441757af7807436d37",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-30",
+    "start": "2026-11-01"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026-11の選択的遡及調査。観測日2026-12-13。対象イベント7件。人によるレビュー前のdraft。検証済みは一次資料との照合であり、第三者再現ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202611-development",
+              "revision": 1
+            }
+          ],
+          "text": "AIRoA-0の手持ち実演、GR00T 2の世界と行動の同時予測、T-Rexの触覚補正は異なる失敗要因を対象とする。数値を横断順位にしない。"
+        }
+      ],
+      "heading": "結論"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-airoa-0-paper-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-airoa-0-paper-02",
+              "revision": 1
+            }
+          ],
+          "text": "2026-11-02｜AIRoA-0の研究論文はarXiv上で11月2日付（UTC）で登録され、11月6日の公式モデル公開発表に先行する。 事前学習・事後学習の双方で手持ち実演を使用し、ロボットはテスト時にのみ登場する。手首カメラの観測から連続的な動作を生成する。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-panasonic-t-rex-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-panasonic-t-rex-02",
+              "revision": 1
+            }
+          ],
+          "text": "2026-11-05｜パナソニックHD等はVLAによる動作生成に指先の触覚を統合したTactile-Reactive Dexterous Manipulation（T-Rex）を共同開発したと発表した。 接触状態の変化に応じてリアルタイムに動作を補正する方式を採用した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-airoa-0-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-airoa-0-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-airoa-0-03",
+              "revision": 1
+            }
+          ],
+          "text": "2026-11-06｜AIRoAは手持ちデバイスYUBIで取得した16,151時間の操作データを事前学習に用いたAIRoA-0を公開した。 学習データ収集環境とは異なる場所で実施した10種類の作業の平均成功率は78%で、同じデータで事後学習した4モデルの最高値は27%と報告された。 事前・事後学習済み重みと関連コードを公開し、保有する4種類のロボットで動作を検証したと発表した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gemini-robotics-2-5-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-gemini-robotics-2-5-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-gemini-robotics-2-5-03",
+              "revision": 1
+            }
+          ],
+          "text": "2026-11-10｜Google DeepMindはGemini Robotics 2.5の200種類超のタスクにわたる評価を報告した。 Mercedes-Benzの生産ラインでのPoCではApptronikのApollo 2を用いた自動車部品のピック・梱包で96%の成功率を報告した。 ロボット固有の敵対的入力に対する安全性の評価ベンチマークを導入したと説明し、ロボティクスパートナーへの展開を発表した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-genie-4-project-genie-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-genie-4-project-genie-02",
+              "revision": 1
+            }
+          ],
+          "text": "2026-11-18｜Googleは対象となるGoogle AI Ultra利用者へGenie 4をProject Genieで順次提供すると発表した。 自然言語による世界の変更と音声生成を提供すると説明した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-genie-4-api-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-genie-4-api-02",
+              "revision": 1
+            }
+          ],
+          "text": "2026-11-19｜GoogleはGenie 4をGemini APIのInteractions APIとGoogle AI Studioを通じて提供すると発表した。 入力となる指示・参照画像に基づき、720p、24fpsの世界と同期した音声を生成すると説明した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-groot-2-research-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-04",
+              "revision": 1
+            }
+          ],
+          "text": "2026-11（日未確認）｜NVIDIAは2026年11月のGR00T 2研究で、将来の映像とロボットの行動系列を同時に予測するWAM方式を示した。 事前学習には402,730時間の人間の一人称映像、10,184時間の手持ちUMI実演、23,500時間のロボット遠隔操作を用いたと報告した。 対象ロボットが未経験の50タスクの評価で、ゼロショットの成功率40%に対し5実演/タスクで95%と報告した。 GR00T 2 TurboのUnitree G1搭載Jetson Thorでの予測時間を124 msと報告した。"
+        }
+      ],
+      "heading": "主要動向"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-202611-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "データの取得方法と実機の適応条件を追跡する経験来歴管理が、技能移植の評価・再利用に役立つ可能性がある。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202611-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "機体・グリッパー・観測条件・学習資源の来歴を記録し、変更後の性能低下の原因特定工数を比較。"
+        },
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "社内需要・予算・合意は未確認。NTT物理アダプタ、Agile Robots資金調達等は未収録。GR00T 2の発表日は月単位のみ。"
+        }
+      ],
+      "heading": "事業・研究仮説"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11｜経験の転移・触覚・閉ループ行動",
+  "type": "product"
+}

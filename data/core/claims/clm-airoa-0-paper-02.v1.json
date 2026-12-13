@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者による研究結果。利用可能な機体とグリッパーの条件がある。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-airoa-0-paper",
+        "revision": 1
+      },
+      "support": "事前学習・事後学習の双方で手持ち実演を使用し、ロボットはテスト時にのみ登場する。手首カメラの観測から連続的な動作を生成する。"
+    }
+  ],
+  "id": "clm-airoa-0-paper-02",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "事前学習・事後学習の双方で手持ち実演を使用し、ロボットはテスト時にのみ登場する。手首カメラの観測から連続的な動作を生成する。",
+  "status": "verified",
+  "title": "AIRoA-0技術論文：手持ち実演からの長期双腕操作：主張2",
+  "type": "claim"
+}

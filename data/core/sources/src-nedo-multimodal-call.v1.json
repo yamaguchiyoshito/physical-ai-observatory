@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-nedo-multimodal-call",
+  "notes": "ページには5月・8月の約款更新が追記されている。公募開始情報のみ採用。",
+  "published_on": "2026-03-24",
+  "publisher": "NEDO",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "国産マルチモーダル基盤モデル開発事業の公募",
+  "type": "source",
+  "url": "https://www.nedo.go.jp/koubo/CD2_100431.html"
+}

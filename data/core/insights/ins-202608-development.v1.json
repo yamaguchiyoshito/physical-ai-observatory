@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-alpamayo-2-super-weights",
+      "revision": 1
+    },
+    {
+      "id": "evt-jhrti-kanto-factory",
+      "revision": 1
+    },
+    {
+      "id": "evt-atom-physical-ai-foundry",
+      "revision": 1
+    },
+    {
+      "id": "evt-ricoh-latent-action-model",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202608-development",
+  "interpretation": "J-HRTIとアトムのデータ収集拠点、リコーの潜在行動表現は、学習データ生産と身体適応を別の工程として設計する可能性を示す。",
+  "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "経験生産の共通インフラ化",
+  "type": "insight"
+}

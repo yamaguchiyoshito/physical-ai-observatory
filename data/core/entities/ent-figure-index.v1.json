@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "Figure Index"
+  ],
+  "canonical_name": "Index",
+  "categories": [
+    "data-and-simulation"
+  ],
+  "classification": "public",
+  "definition": "FigureがHelix 2.5の事前学習に利用した人間の行動データセット。",
+  "entity_type": "dataset",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-figure-helix-2-5",
+        "revision": 1
+      },
+      "support": "FigureがHelix 2.5の事前学習に利用した人間の行動データセット。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-figure-index",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Index",
+  "type": "entity"
+}

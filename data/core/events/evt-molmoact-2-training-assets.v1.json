@@ -1,0 +1,44 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-molmoact-2-training-assets-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-molmoact-2-training-assets-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-ai2",
+      "revision": 1
+    },
+    {
+      "id": "ent-molmoact-2",
+      "revision": 1
+    },
+    {
+      "id": "ent-lerobot",
+      "revision": 1
+    },
+    {
+      "id": "ent-hugging-face",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-05-28:molmoact-2-training-assets",
+  "event_kind": "release",
+  "id": "evt-molmoact-2-training-assets",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-05-28",
+  "published_on": "2026-05-28",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "Ai2は5月28日の追記でMolmoAct 2の追加学習スクリプト、学習データ、評価ロールアウト、トークナイザー学習手順を公開したと発表した。",
+  "title": "MolmoAct 2の学習資産公開とLeRobot統合",
+  "type": "event"
+}

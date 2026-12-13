@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "Data",
+      "source": {
+        "id": "src-xiaomi-robotics-1",
+        "revision": 1
+      },
+      "support": "事前学習データとしてUMI操作軌跡を利用。"
+    }
+  ],
+  "id": "rel-xiaomi-robotics-1-uses-umi",
+  "object": {
+    "id": "ent-umi",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "relation_type": "uses",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-xiaomi-robotics-1",
+    "revision": 1
+  },
+  "title": "Xiaomi-Robotics-1 — uses — Universal Manipulation Interface",
+  "type": "relation"
+}

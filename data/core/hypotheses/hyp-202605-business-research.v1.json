@@ -1,0 +1,40 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202605-business-research",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "refutation_condition": "タスクごとの専用設計が不可欠で、共通化が品質を損なう場合。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "身体構造と収集方式の組合せを標準化すれば、複数の用途に学習資産を転用できる可能性がある。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "ins-202605-development",
+      "revision": 1
+    },
+    {
+      "id": "evt-molmoact-2",
+      "revision": 1
+    },
+    {
+      "id": "evt-genesis-gene-265",
+      "revision": 1
+    },
+    {
+      "id": "evt-rldx-1",
+      "revision": 1
+    },
+    {
+      "id": "evt-meti-ai-robotics-strategy-revision",
+      "revision": 1
+    },
+    {
+      "id": "evt-molmoact-2-training-assets",
+      "revision": 1
+    }
+  ],
+  "test_plan": "同じ作業対象で機構・データ収集法・事後学習条件を変え、工数、成功率、再利用率を比較。",
+  "title": "身体構造と収集方式の組合せを標準化すれば、複数の用途に学習資産を転用できる可能性がある。",
+  "type": "hypothesis"
+}

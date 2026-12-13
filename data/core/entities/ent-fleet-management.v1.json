@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "フリート管理"
+  ],
+  "canonical_name": "Fleet management",
+  "categories": [
+    "industrial-adoption"
+  ],
+  "classification": "public",
+  "definition": "複数ロボットの配備・稼働・異常等を管理する仕組み。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-agibot-genie-studio-2",
+        "revision": 1
+      },
+      "support": "複数ロボットの配備・稼働・異常等を管理する仕組み。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-fleet-management",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Fleet management",
+  "type": "entity"
+}

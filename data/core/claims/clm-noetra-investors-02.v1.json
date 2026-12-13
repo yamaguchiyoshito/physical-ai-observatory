@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "報道資料冒頭",
+      "source": {
+        "id": "src-noetra-investors",
+        "revision": 1
+      },
+      "support": "ソニーグループ、ソフトバンク、日本電気、本田技研工業が中核の出資企業として記載されている。"
+    }
+  ],
+  "id": "clm-noetra-investors-02",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "ソニーグループ、ソフトバンク、日本電気、本田技研工業が中核の出資企業として記載されている。",
+  "status": "verified",
+  "title": "Noetra：国内44社からの出資を発表：主張2",
+  "type": "claim"
+}

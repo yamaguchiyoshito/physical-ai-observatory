@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "個別タスクの提供元報告。成功率や産業環境での性能を示さない。",
+  "evidence": [
+    {
+      "locator": "Research / Apr 27, 2026",
+      "source": {
+        "id": "src-xiaomi-robotics-0-posttrain",
+        "revision": 1
+      },
+      "support": "同研究項目ではイヤホンのケース挿入を20時間の事後学習データで実現したと説明している。"
+    }
+  ],
+  "id": "clm-xiaomi-robotics-0-posttrain-02",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "同研究項目ではイヤホンのケース挿入を20時間の事後学習データで実現したと説明している。",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-0の事後学習パイプライン公開：主張2",
+  "type": "claim"
+}

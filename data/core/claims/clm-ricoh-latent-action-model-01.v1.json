@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "ニュースリリース冒頭",
+      "source": {
+        "id": "src-ricoh-latent-action-model",
+        "revision": 1
+      },
+      "support": "リコーは人間やロボットの作業映像から機構・身体構成に依存しない行動表現を学習するLAM利用技術を開発したと発表した。"
+    }
+  ],
+  "id": "clm-ricoh-latent-action-model-01",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "リコーは人間やロボットの作業映像から機構・身体構成に依存しない行動表現を学習するLAM利用技術を開発したと発表した。",
+  "status": "verified",
+  "title": "リコー：潜在行動表現による機体非依存学習：主張1",
+  "type": "claim"
+}

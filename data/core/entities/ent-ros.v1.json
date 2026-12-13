@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "ROS"
+  ],
+  "canonical_name": "Robot Operating System",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "ロボットアプリケーションを構築・接続するためのオープンなソフトウェア枠組み。",
+  "entity_type": "standard",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-isaac-ros-5",
+        "revision": 1
+      },
+      "support": "ロボットアプリケーションを構築・接続するためのオープンなソフトウェア枠組み。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-ros",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Robot Operating System",
+  "type": "entity"
+}

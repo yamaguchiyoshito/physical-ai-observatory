@@ -1,0 +1,218 @@
+{
+  "accepted_at": "2026-12-13T12:31:33.217292+09:00",
+  "added": [
+    {
+      "id": "src-pi-api-beta",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-api-beta-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-api-beta-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-pi-api",
+      "revision": 1
+    },
+    {
+      "id": "rel-pi-api-developed-by-physical-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "evt-pi-api-beta",
+      "revision": 1
+    },
+    {
+      "id": "src-isaac-platform-berlin",
+      "revision": 1
+    },
+    {
+      "id": "clm-isaac-platform-berlin-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-isaac-platform-berlin-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-isaac-os",
+      "revision": 1
+    },
+    {
+      "id": "ent-isaac-lab-3-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-agile-one-sn",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia-halos",
+      "revision": 1
+    },
+    {
+      "id": "rel-isaac-os-developed-by-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-isaac-lab-3-0-developed-by-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-agile-one-sn-developed-by-agile-robots",
+      "revision": 1
+    },
+    {
+      "id": "rel-agile-one-sn-uses-jetson-thor",
+      "revision": 1
+    },
+    {
+      "id": "evt-isaac-platform-berlin",
+      "revision": 1
+    },
+    {
+      "id": "src-neura-tum-robogym",
+      "revision": 1
+    },
+    {
+      "id": "clm-neura-tum-robogym-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-neura-tum-robogym-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-neura-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-tum",
+      "revision": 1
+    },
+    {
+      "id": "ent-tum-robogym",
+      "revision": 1
+    },
+    {
+      "id": "ent-4ne1-gen-4",
+      "revision": 1
+    },
+    {
+      "id": "ent-david-reger",
+      "revision": 1
+    },
+    {
+      "id": "rel-neura-robotics-partners-with-tum",
+      "revision": 1
+    },
+    {
+      "id": "rel-tum-robogym-related-to-tum",
+      "revision": 1
+    },
+    {
+      "id": "rel-4ne1-gen-4-developed-by-neura-robotics",
+      "revision": 1
+    },
+    {
+      "id": "rel-david-reger-employed-by-neura-robotics",
+      "revision": 1
+    },
+    {
+      "id": "evt-neura-tum-robogym",
+      "revision": 1
+    },
+    {
+      "id": "src-agibot-genie-studio-2",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-genie-studio-2-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-genie-studio-2-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-genie-studio-2-03",
+      "revision": 1
+    },
+    {
+      "id": "ent-agibot-genie-studio-2-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-fleet-management",
+      "revision": 1
+    },
+    {
+      "id": "rel-agibot-genie-studio-2-0-developed-by-agibot",
+      "revision": 1
+    },
+    {
+      "id": "rel-agibot-genie-studio-2-0-related-to-fleet-management",
+      "revision": 1
+    },
+    {
+      "id": "evt-agibot-genie-studio-2",
+      "revision": 1
+    },
+    {
+      "id": "src-genie-4-research",
+      "revision": 1
+    },
+    {
+      "id": "clm-genie-4-research-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-genie-4-research-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-genie-4",
+      "revision": 1
+    },
+    {
+      "id": "rel-genie-4-developed-by-google-deepmind",
+      "revision": 1
+    },
+    {
+      "id": "rel-genie-4-related-to-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-research",
+      "revision": 1
+    },
+    {
+      "id": "ins-202610-development",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202610-business-research",
+      "revision": 1
+    },
+    {
+      "id": "fig-202610-architecture",
+      "revision": 1
+    },
+    {
+      "id": "prd-202610-backfill-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-202610-backfill-research",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "6502af87c545acd50f62a1cb751ce2eb60d52f611343c58382aa847ba129fa7f",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-4bdb9393ee1944f3f92e",
+  "warnings": []
+}

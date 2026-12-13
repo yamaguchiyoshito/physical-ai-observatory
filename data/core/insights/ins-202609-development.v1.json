@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-plamo-semground",
+      "revision": 1
+    },
+    {
+      "id": "evt-ugo-physical-ai-fabric",
+      "revision": 1
+    },
+    {
+      "id": "evt-figure-helix-2-5",
+      "revision": 1
+    },
+    {
+      "id": "evt-isaac-ros-5",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202609-development",
+  "interpretation": "ugoの統合構想、PFN/PFRの空間理解、Isaac ROS 5.0の開発支援は、ロボット単体から開発・実行プロセス全体への関心の広がりを示す。",
+  "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "機体・データ・開発を接続する基盤",
+  "type": "insight"
+}

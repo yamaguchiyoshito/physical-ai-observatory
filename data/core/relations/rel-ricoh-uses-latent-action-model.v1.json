@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-ricoh-latent-action-model",
+        "revision": 1
+      },
+      "support": "開発した技術でLAMを活用。"
+    }
+  ],
+  "id": "rel-ricoh-uses-latent-action-model",
+  "object": {
+    "id": "ent-latent-action-model",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "relation_type": "uses",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-ricoh",
+    "revision": 1
+  },
+  "title": "リコー — uses — Latent Action Model",
+  "type": "relation"
+}

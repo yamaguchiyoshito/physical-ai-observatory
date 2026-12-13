@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "提供元の研究発表。実機の安全性、汎用的な応答時間の保証ではない。",
+  "evidence": [
+    {
+      "locator": "ニュースリリース冒頭",
+      "source": {
+        "id": "src-panasonic-t-rex",
+        "revision": 1
+      },
+      "support": "接触状態の変化に応じてリアルタイムに動作を補正する方式を採用した。"
+    }
+  ],
+  "id": "clm-panasonic-t-rex-02",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "接触状態の変化に応じてリアルタイムに動作を補正する方式を採用した。",
+  "status": "verified",
+  "title": "T-Rex：触覚に即応するロボット操作AI：主張2",
+  "type": "claim"
+}

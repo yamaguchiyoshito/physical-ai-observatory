@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "GPT-5.5",
+  "categories": [
+    "agent-ai"
+  ],
+  "classification": "public",
+  "definition": "複雑なコーディング・調査・知識業務を対象とするOpenAIモデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-gpt-55",
+        "revision": 1
+      },
+      "support": "複雑なコーディング・調査・知識業務を対象とするOpenAIモデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-gpt-5-5",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "GPT-5.5",
+  "type": "entity"
+}

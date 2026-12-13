@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-cosmos-3-launch",
+      "revision": 1
+    },
+    {
+      "id": "evt-isaac-reference-humanoid",
+      "revision": 1
+    },
+    {
+      "id": "evt-rlwrld-gtc-taipei",
+      "revision": 1
+    },
+    {
+      "id": "evt-nedo-multimodal-selection",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202606-development",
+  "interpretation": "Cosmos 3と参照ヒューマノイドは仮想世界・身体・学習環境の再利用に関わる。国産基盤モデル採択は別の国内供給能力形成の動きである。",
+  "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "再利用可能な参照設計と国内基盤",
+  "type": "insight"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Apollo 2",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "Gemini Robotics 2.5のPoCに使用されたApptronikのヒューマノイド。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-gemini-robotics-2-5",
+        "revision": 1
+      },
+      "support": "Gemini Robotics 2.5のPoCに使用されたApptronikのヒューマノイド。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-apollo-2",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Apollo 2",
+  "type": "entity"
+}

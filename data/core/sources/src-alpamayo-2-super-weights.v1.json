@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-alpamayo-2-super-weights",
+  "notes": "モデルカードのRelease Dateを採用。初期発表は5月31日。",
+  "published_on": "2026-08-04",
+  "publisher": "NVIDIA",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Alpamayo 2 Super：モデル重みの公開",
+  "type": "source",
+  "url": "https://huggingface.co/nvidia/Alpamayo2-Super"
+}

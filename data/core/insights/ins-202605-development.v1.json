@@ -1,0 +1,34 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-molmoact-2",
+      "revision": 1
+    },
+    {
+      "id": "evt-genesis-gene-265",
+      "revision": 1
+    },
+    {
+      "id": "evt-rldx-1",
+      "revision": 1
+    },
+    {
+      "id": "evt-meti-ai-robotics-strategy-revision",
+      "revision": 1
+    },
+    {
+      "id": "evt-molmoact-2-training-assets",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202605-development",
+  "interpretation": "GENE-26.5とRLDX-1は巧緻操作への取組を、MolmoAct 2は学習資産の再利用を示す。手の機構、データ取得、学習方式を分けて比較する。",
+  "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "身体と学習資産を同時に設計する",
+  "type": "insight"
+}

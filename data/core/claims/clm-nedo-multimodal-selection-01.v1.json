@@ -1,0 +1,23 @@
+{
+  "claim_kind": "policy",
+  "classification": "public",
+  "conditions": "採択結果。モデル完成・事業化・予算執行の実績ではない。",
+  "evidence": [
+    {
+      "locator": "1. 内容",
+      "source": {
+        "id": "src-nedo-multimodal-selection",
+        "revision": 1
+      },
+      "support": "経済産業省はNEDOの公募でNoetra株式会社と産業技術総合研究所が採択されたと6月30日に発表した。"
+    }
+  ],
+  "id": "clm-nedo-multimodal-selection-01",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "経済産業省はNEDOの公募でNoetra株式会社と産業技術総合研究所が採択されたと6月30日に発表した。",
+  "status": "verified",
+  "title": "国産マルチモーダル基盤モデル事業の採択：主張1",
+  "type": "claim"
+}

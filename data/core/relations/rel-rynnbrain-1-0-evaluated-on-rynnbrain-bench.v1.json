@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "README / From RynnBrain 1.0",
+      "source": {
+        "id": "src-rynnbrain-10",
+        "revision": 1
+      },
+      "support": "1.0で導入された評価体系。"
+    }
+  ],
+  "id": "rel-rynnbrain-1-0-evaluated-on-rynnbrain-bench",
+  "object": {
+    "id": "ent-rynnbrain-bench",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "relation_type": "evaluated_on",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-rynnbrain-1-0",
+    "revision": 1
+  },
+  "title": "RynnBrain 1.0 — evaluated_on — RynnBrain-Bench",
+  "type": "relation"
+}

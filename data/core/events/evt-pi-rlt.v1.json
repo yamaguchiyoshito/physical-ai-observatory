@@ -1,0 +1,40 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-pi-rlt-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-rlt-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-rl-tokens",
+      "revision": 1
+    },
+    {
+      "id": "ent-physical-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "ent-vla",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-03-19:pi-rlt",
+  "event_kind": "research",
+  "id": "evt-pi-rlt",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-03-19",
+  "published_on": "2026-03-19",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "RL Tokens（RLT）はVLAの表現を圧縮したインターフェースを軽量の強化学習方策に渡し、全モデルを再学習せず動作を調整する方式である。",
+  "title": "RL Tokens：精密操作の高速な追加学習",
+  "type": "event"
+}

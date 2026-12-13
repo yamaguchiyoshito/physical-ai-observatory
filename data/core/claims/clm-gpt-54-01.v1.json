@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭の提供状況",
+      "source": {
+        "id": "src-gpt-54",
+        "revision": 1
+      },
+      "support": "OpenAIはGPT-5.4をChatGPT、API、Codexでリリースしたと発表した。"
+    }
+  ],
+  "id": "clm-gpt-54-01",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "OpenAIはGPT-5.4をChatGPT、API、Codexでリリースしたと発表した。",
+  "status": "verified",
+  "title": "GPT-5.4の発表：主張1",
+  "type": "claim"
+}

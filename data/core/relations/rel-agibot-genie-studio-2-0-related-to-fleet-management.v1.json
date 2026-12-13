@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-agibot-genie-studio-2",
+        "revision": 1
+      },
+      "support": "Monitorがフリート運用を扱う。"
+    }
+  ],
+  "id": "rel-agibot-genie-studio-2-0-related-to-fleet-management",
+  "object": {
+    "id": "ent-fleet-management",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "relation_type": "related_to",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-agibot-genie-studio-2-0",
+    "revision": 1
+  },
+  "title": "Genie Studio 2.0 — related_to — Fleet management",
+  "type": "relation"
+}

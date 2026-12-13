@@ -1,0 +1,44 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-plamo-semground-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-plamo-semground-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-preferred-networks",
+      "revision": 1
+    },
+    {
+      "id": "ent-preferred-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-plamo-semground",
+      "revision": 1
+    },
+    {
+      "id": "ent-daisuke-okanohara",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-09-09:plamo-semground",
+  "event_kind": "announcement",
+  "id": "evt-plamo-semground",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-09-09",
+  "published_on": "2026-09-09",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "PFNとPFRは屋内移動ロボット向けの環境高度理解基盤モデルPLaMo-SemGroundの共同開発を発表した。",
+  "title": "PFN・PFR：PLaMo-SemGround共同開発",
+  "type": "event"
+}

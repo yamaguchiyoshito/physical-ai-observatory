@@ -1,0 +1,34 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-pi-api-beta",
+      "revision": 1
+    },
+    {
+      "id": "evt-isaac-platform-berlin",
+      "revision": 1
+    },
+    {
+      "id": "evt-neura-tum-robogym",
+      "revision": 1
+    },
+    {
+      "id": "evt-agibot-genie-studio-2",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-research",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202610-development",
+  "interpretation": "Pi API、Isaac OS、Genie Studioは学習・推論・運用の機能を外部の開発者が利用するための接点を示す。Genie 4は研究発表と提供開始を区別する。",
+  "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "学習・開発・運用のサービス境界",
+  "type": "insight"
+}

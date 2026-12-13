@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Gemini Robotics-ER 1.6",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "public",
+  "definition": "ロボティクス向けの視覚・空間・物理推論モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-gemini-robotics-er-16",
+        "revision": 1
+      },
+      "support": "ロボティクス向けの視覚・空間・物理推論モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-gemini-robotics-er-1-6",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Gemini Robotics-ER 1.6",
+  "type": "entity"
+}

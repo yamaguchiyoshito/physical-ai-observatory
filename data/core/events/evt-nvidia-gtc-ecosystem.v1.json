@@ -1,0 +1,56 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-nvidia-gtc-ecosystem-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-nvidia-gtc-ecosystem-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-abb-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-fanuc",
+      "revision": 1
+    },
+    {
+      "id": "ent-yaskawa",
+      "revision": 1
+    },
+    {
+      "id": "ent-figure-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-agibot",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "ent-skild-ai",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-03-16:nvidia-gtc-ecosystem",
+  "event_kind": "partnership",
+  "id": "evt-nvidia-gtc-ecosystem",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-03-16",
+  "published_on": "2026-03-16",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "NVIDIAはSkild AI、ABB Robotics、FANUC、YASKAWA、Figure、AGIBOTなどを含むロボティクス企業が自社技術を活用すると発表した。",
+  "title": "GTC：ロボティクス企業との開発・導入協業",
+  "type": "event"
+}

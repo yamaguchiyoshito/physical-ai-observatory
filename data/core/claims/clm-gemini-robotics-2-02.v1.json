@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭の問題設定",
+      "source": {
+        "id": "src-gemini-robotics-2",
+        "revision": 1
+      },
+      "support": "異なる身体のロボットへの技能移植と、複雑なタスクの遂行を課題として掲げた。"
+    }
+  ],
+  "id": "clm-gemini-robotics-2-02",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "異なる身体のロボットへの技能移植と、複雑なタスクの遂行を課題として掲げた。",
+  "status": "verified",
+  "title": "Gemini Robotics 2：全身知能への拡張：主張2",
+  "type": "claim"
+}

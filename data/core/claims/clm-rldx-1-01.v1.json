@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "Introduction / Summary",
+      "source": {
+        "id": "src-rldx-1",
+        "revision": 1
+      },
+      "support": "RLWRLDは高自由度のロボットハンドによる精密作業を対象とするRLDX-1を発表した。"
+    }
+  ],
+  "id": "clm-rldx-1-01",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RLWRLDは高自由度のロボットハンドによる精密作業を対象とするRLDX-1を発表した。",
+  "status": "verified",
+  "title": "RLDX-1：巧緻性を中心とする身体知能：主張1",
+  "type": "claim"
+}

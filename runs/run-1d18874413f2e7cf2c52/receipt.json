@@ -1,0 +1,150 @@
+{
+  "accepted_at": "2026-12-13T12:31:27.948701+09:00",
+  "added": [
+    {
+      "id": "src-gemini-robotics-er-16",
+      "revision": 1
+    },
+    {
+      "id": "clm-gemini-robotics-er-16-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-gemini-robotics-er-16-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-gemini-robotics-er-1-6",
+      "revision": 1
+    },
+    {
+      "id": "ent-embodied-reasoning",
+      "revision": 1
+    },
+    {
+      "id": "ent-laura-graesser",
+      "revision": 1
+    },
+    {
+      "id": "ent-peng-xu",
+      "revision": 1
+    },
+    {
+      "id": "rel-gemini-robotics-er-1-6-developed-by-google-deepmind",
+      "revision": 1
+    },
+    {
+      "id": "evt-gemini-robotics-er-16",
+      "revision": 1
+    },
+    {
+      "id": "src-pi-07",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-07-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-07-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-pi-07-03",
+      "revision": 1
+    },
+    {
+      "id": "ent-pi-0-7",
+      "revision": 1
+    },
+    {
+      "id": "ent-compositional-generalization",
+      "revision": 1
+    },
+    {
+      "id": "ent-visual-subgoal",
+      "revision": 1
+    },
+    {
+      "id": "rel-pi-0-7-developed-by-physical-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "rel-pi-0-7-uses-visual-subgoal",
+      "revision": 1
+    },
+    {
+      "id": "rel-pi-0-7-related-to-compositional-generalization",
+      "revision": 1
+    },
+    {
+      "id": "evt-pi-07",
+      "revision": 1
+    },
+    {
+      "id": "src-gpt-55",
+      "revision": 1
+    },
+    {
+      "id": "clm-gpt-55-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-gpt-55-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-gpt-5-5",
+      "revision": 1
+    },
+    {
+      "id": "rel-gpt-5-5-developed-by-openai",
+      "revision": 1
+    },
+    {
+      "id": "evt-gpt-55",
+      "revision": 1
+    },
+    {
+      "id": "src-xiaomi-robotics-0-posttrain",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-0-posttrain-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-0-posttrain-02",
+      "revision": 1
+    },
+    {
+      "id": "evt-xiaomi-robotics-0-posttrain",
+      "revision": 1
+    },
+    {
+      "id": "ins-202604-development",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202604-business-research",
+      "revision": 1
+    },
+    {
+      "id": "fig-202604-architecture",
+      "revision": 1
+    },
+    {
+      "id": "prd-202604-backfill-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-202604-backfill-research",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "8c6b5d400b17a07e875a0802c6e026cad75ae7abc188fdb558ac52fc3050f4e4",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-1d18874413f2e7cf2c52",
+  "warnings": []
+}

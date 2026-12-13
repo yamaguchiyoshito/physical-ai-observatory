@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "フロンティア"
+  ],
+  "canonical_name": "FRONTia",
+  "categories": [
+    "market-and-policy"
+  ],
+  "classification": "public",
+  "definition": "国産マルチモーダル基盤モデル開発プロジェクトの名称。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-frontia-project",
+        "revision": 1
+      },
+      "support": "国産マルチモーダル基盤モデル開発プロジェクトの名称。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-frontia",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "FRONTia",
+  "type": "entity"
+}

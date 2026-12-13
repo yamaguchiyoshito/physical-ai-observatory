@@ -1,0 +1,42 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-panasonic-t-rex",
+      "revision": 1
+    },
+    {
+      "id": "evt-airoa-0",
+      "revision": 1
+    },
+    {
+      "id": "evt-gemini-robotics-2-5",
+      "revision": 1
+    },
+    {
+      "id": "evt-groot-2-research",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-api",
+      "revision": 1
+    },
+    {
+      "id": "evt-airoa-0-paper",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202611-development",
+  "interpretation": "AIRoA-0の手持ち実演、GR00T 2の世界と行動の同時予測、T-Rexの触覚補正は異なる失敗要因を対象とする。数値を横断順位にしない。",
+  "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "経験の転移・触覚・閉ループ行動",
+  "type": "insight"
+}

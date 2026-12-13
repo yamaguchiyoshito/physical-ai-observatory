@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "身体性推論"
+  ],
+  "canonical_name": "Embodied Reasoning",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "public",
+  "definition": "物理的・空間的な状況をロボットの行動に必要な判断へ結び付ける推論。",
+  "entity_type": "concept",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-gemini-robotics-er-16",
+        "revision": 1
+      },
+      "support": "物理的・空間的な状況をロボットの行動に必要な判断へ結び付ける推論。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-embodied-reasoning",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Embodied Reasoning",
+  "type": "entity"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "開始時台数と最大収容台数を区別。ロボットの連続稼働率は未確認。",
+  "evidence": [
+    {
+      "locator": "施設概要",
+      "source": {
+        "id": "src-jhrti-kanto-factory",
+        "revision": 1
+      },
+      "support": "施設概要には開始時35台、最大40台のロボットと、ロボット・アノテーション・テストの各領域が記載されている。"
+    }
+  ],
+  "id": "clm-jhrti-kanto-factory-02",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "施設概要には開始時35台、最大40台のロボットと、ロボット・アノテーション・テストの各領域が記載されている。",
+  "status": "verified",
+  "title": "J-HRTI関東データファクトリーの稼働開始：主張2",
+  "type": "claim"
+}

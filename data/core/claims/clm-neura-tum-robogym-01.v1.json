@@ -1,0 +1,23 @@
+{
+  "claim_kind": "deployment",
+  "classification": "public",
+  "conditions": "開設面積は提供元の記載。産業適用の成功率・稼働率ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭の開設発表",
+      "source": {
+        "id": "src-neura-tum-robogym",
+        "revision": 1
+      },
+      "support": "NEURA Roboticsとミュンヘン工科大学は10月22日に2,300平方メートル超のTUM RoboGymを開設したと発表した。"
+    }
+  ],
+  "id": "clm-neura-tum-robogym-01",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NEURA Roboticsとミュンヘン工科大学は10月22日に2,300平方メートル超のTUM RoboGymを開設したと発表した。",
+  "status": "verified",
+  "title": "TUM RoboGym開設と4NE1 Gen 4発表：主張1",
+  "type": "claim"
+}

@@ -1,0 +1,78 @@
+{
+  "caption": "Genie Studio 2.0の3機能の関係を概念化。フィードバック経路は分析上の表現。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "関連",
+      "relation": "association",
+      "to": "n1"
+    },
+    {
+      "from": "n1",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "関連",
+      "relation": "association",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202610-architecture",
+  "message": "学習・開発・運用のサービス境界",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "Flywheel：モデル開発",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "Agent：タスク実行",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "n2",
+      "label": "Monitor：フリート運用",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "n3",
+      "label": "利用結果・次の開発",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "refs": [
+    {
+      "id": "clm-agibot-genie-studio-2-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-genie-studio-2-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-genie-studio-2-03",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "学習・開発・運用のサービス境界",
+  "type": "figure"
+}

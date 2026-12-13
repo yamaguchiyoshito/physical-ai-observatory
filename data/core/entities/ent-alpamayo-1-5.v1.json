@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Alpamayo 1.5",
+  "categories": [
+    "autonomous-driving"
+  ],
+  "classification": "public",
+  "definition": "自動運転の推論・行動を対象とするAlpamayo系列モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-nvidia-gtc-models",
+        "revision": 1
+      },
+      "support": "自動運転の推論・行動を対象とするAlpamayo系列モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-alpamayo-1-5",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Alpamayo 1.5",
+  "type": "entity"
+}

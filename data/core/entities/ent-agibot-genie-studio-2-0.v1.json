@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Genie Studio 2.0",
+  "categories": [
+    "industrial-adoption"
+  ],
+  "classification": "public",
+  "definition": "モデル開発・タスク実行・フリート運用を統合するAGIBOTのプラットフォーム。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-agibot-genie-studio-2",
+        "revision": 1
+      },
+      "support": "モデル開発・タスク実行・フリート運用を統合するAGIBOTのプラットフォーム。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-agibot-genie-studio-2-0",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Genie Studio 2.0",
+  "type": "entity"
+}

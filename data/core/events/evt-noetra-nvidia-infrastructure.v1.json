@@ -1,0 +1,44 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-noetra-nvidia-infrastructure-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-noetra-nvidia-infrastructure-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-nvidia-dsx",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia-vera-rubin",
+      "revision": 1
+    },
+    {
+      "id": "ent-noetra",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-07-16:noetra-nvidia-infrastructure",
+  "event_kind": "partnership",
+  "id": "evt-noetra-nvidia-infrastructure",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-07-16",
+  "published_on": "2026-07-16",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "NVIDIAはNoetraと提携し、Vera RubinとDSXを利用するAIファクトリーの構築を発表した。",
+  "title": "NoetraとNVIDIAの計算基盤構築計画",
+  "type": "event"
+}

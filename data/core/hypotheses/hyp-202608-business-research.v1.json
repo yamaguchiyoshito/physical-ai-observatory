@@ -1,0 +1,36 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202608-business-research",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "refutation_condition": "利用条件・品質・機体差によりデータ再利用が成立せず、個別収集が低コストの場合。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "データ収集拠点の価値は収集時間だけでなく、再利用可能なデータ単位あたりの取得費用によって決まる可能性がある。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "ins-202608-development",
+      "revision": 1
+    },
+    {
+      "id": "evt-alpamayo-2-super-weights",
+      "revision": 1
+    },
+    {
+      "id": "evt-jhrti-kanto-factory",
+      "revision": 1
+    },
+    {
+      "id": "evt-atom-physical-ai-foundry",
+      "revision": 1
+    },
+    {
+      "id": "evt-ricoh-latent-action-model",
+      "revision": 1
+    }
+  ],
+  "test_plan": "タスク・環境・センサー・権利条件を保持したデータを複数の学習用途で利用し、有効データ率と再収集工数を測る。",
+  "title": "データ収集拠点の価値は収集時間だけでなく、再利用可能なデータ単位あたりの取得費用によって決まる可能性がある。",
+  "type": "hypothesis"
+}

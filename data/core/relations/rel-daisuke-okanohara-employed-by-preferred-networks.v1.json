@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-plamo-semground",
+        "revision": 1
+      },
+      "support": "発表資料上の代表取締役社長。"
+    }
+  ],
+  "id": "rel-daisuke-okanohara-employed-by-preferred-networks",
+  "object": {
+    "id": "ent-preferred-networks",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "relation_type": "employed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-daisuke-okanohara",
+    "revision": 1
+  },
+  "title": "岡野原大輔 — employed_by — Preferred Networks",
+  "type": "relation"
+}

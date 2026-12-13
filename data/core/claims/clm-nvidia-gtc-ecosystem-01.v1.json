@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "協業・技術活用についての企業発表。個々の導入台数や量産稼働を証明しない。",
+  "evidence": [
+    {
+      "locator": "News Summary",
+      "source": {
+        "id": "src-nvidia-gtc-ecosystem",
+        "revision": 1
+      },
+      "support": "NVIDIAはSkild AI、ABB Robotics、FANUC、YASKAWA、Figure、AGIBOTなどを含むロボティクス企業が自社技術を活用すると発表した。"
+    }
+  ],
+  "id": "clm-nvidia-gtc-ecosystem-01",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAはSkild AI、ABB Robotics、FANUC、YASKAWA、Figure、AGIBOTなどを含むロボティクス企業が自社技術を活用すると発表した。",
+  "status": "verified",
+  "title": "GTC：ロボティクス企業との開発・導入協業：主張1",
+  "type": "claim"
+}

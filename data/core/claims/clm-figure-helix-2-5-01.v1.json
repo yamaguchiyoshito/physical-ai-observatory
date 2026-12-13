@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "企業の研究評価。一般家庭での全タスク自律運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭の研究目的・記事題名",
+      "source": {
+        "id": "src-figure-helix-2-5",
+        "revision": 1
+      },
+      "support": "FigureはHelix 2.5を発表し、学習時に経験していない30の家庭環境での汎化を研究課題として評価した。"
+    }
+  ],
+  "id": "clm-figure-helix-2-5-01",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FigureはHelix 2.5を発表し、学習時に経験していない30の家庭環境での汎化を研究課題として評価した。",
+  "status": "verified",
+  "title": "Figure Helix 2.5：未学習の家庭環境での評価：主張1",
+  "type": "claim"
+}

@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "π"
+  ],
+  "canonical_name": "Physical Intelligence",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "ロボット基盤モデルと身体知能を研究開発する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-pi-mem",
+        "revision": 1
+      },
+      "support": "ロボット基盤モデルと身体知能を研究開発する企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-physical-intelligence",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Physical Intelligence",
+  "type": "entity"
+}

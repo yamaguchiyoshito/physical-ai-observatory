@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Black Forest Labs",
+  "categories": [
+    "world-models"
+  ],
+  "classification": "public",
+  "definition": "Cosmos Coalitionの参加企業として発表されたAI企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-cosmos-3-launch",
+        "revision": 1
+      },
+      "support": "Cosmos Coalitionの参加企業として発表されたAI企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-black-forest-labs",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Black Forest Labs",
+  "type": "entity"
+}

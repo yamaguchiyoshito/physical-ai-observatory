@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-noetra-nvidia-infrastructure",
+        "revision": 1
+      },
+      "support": "AIファクトリー構築の提携を公表。"
+    }
+  ],
+  "id": "rel-noetra-partners-with-nvidia",
+  "object": {
+    "id": "ent-nvidia",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "relation_type": "partners_with",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-noetra",
+    "revision": 1
+  },
+  "title": "Noetra — partners_with — NVIDIA",
+  "type": "relation"
+}

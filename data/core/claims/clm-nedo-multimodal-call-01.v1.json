@@ -1,0 +1,23 @@
+{
+  "claim_kind": "policy",
+  "classification": "public",
+  "conditions": "公募の事実。採択・モデル公開・実装成果とは別。",
+  "evidence": [
+    {
+      "locator": "募集要項 / 公募期間",
+      "source": {
+        "id": "src-nedo-multimodal-call",
+        "revision": 1
+      },
+      "support": "NEDOはAIロボット・フィジカルAIを見据えたマルチモーダル基盤モデル開発事業を3月24日から4月22日まで公募した。"
+    }
+  ],
+  "id": "clm-nedo-multimodal-call-01",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NEDOはAIロボット・フィジカルAIを見据えたマルチモーダル基盤モデル開発事業を3月24日から4月22日まで公募した。",
+  "status": "verified",
+  "title": "国産マルチモーダル基盤モデル開発事業の公募：主張1",
+  "type": "claim"
+}

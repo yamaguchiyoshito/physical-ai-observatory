@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭およびモデルの能力",
+      "source": {
+        "id": "src-gpt-55",
+        "revision": 1
+      },
+      "support": "OpenAIはコード、知識業務、科学研究など複雑な実務を対象とするGPT-5.5を4月23日に発表した。"
+    }
+  ],
+  "id": "clm-gpt-55-01",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "OpenAIはコード、知識業務、科学研究など複雑な実務を対象とするGPT-5.5を4月23日に発表した。",
+  "status": "verified",
+  "title": "GPT-5.5の発表：主張1",
+  "type": "claim"
+}

@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "Introducing GR00T 2",
+      "source": {
+        "id": "src-groot-2-research",
+        "revision": 1
+      },
+      "support": "世界・行動の同時予測モデルとして紹介。"
+    }
+  ],
+  "id": "rel-groot-2-related-to-world-action-model",
+  "object": {
+    "id": "ent-world-action-model",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "relation_type": "related_to",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-groot-2",
+    "revision": 1
+  },
+  "title": "GR00T 2 — related_to — World-Action Model",
+  "type": "relation"
+}

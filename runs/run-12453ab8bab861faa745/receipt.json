@@ -1,0 +1,170 @@
+{
+  "accepted_at": "2026-12-13T12:31:26.967416+09:00",
+  "added": [
+    {
+      "id": "src-claude-opus-46",
+      "revision": 1
+    },
+    {
+      "id": "clm-claude-opus-46-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-claude-opus-46-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-anthropic",
+      "revision": 1
+    },
+    {
+      "id": "ent-claude-opus-4-6",
+      "revision": 1
+    },
+    {
+      "id": "rel-claude-opus-4-6-developed-by-anthropic",
+      "revision": 1
+    },
+    {
+      "id": "evt-claude-opus-46",
+      "revision": 1
+    },
+    {
+      "id": "src-rynnbrain-10",
+      "revision": 1
+    },
+    {
+      "id": "clm-rynnbrain-10-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-rynnbrain-10-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-alibaba-damo-academy",
+      "revision": 1
+    },
+    {
+      "id": "ent-rynnbrain-1-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-rynnbrain-bench",
+      "revision": 1
+    },
+    {
+      "id": "rel-rynnbrain-1-0-developed-by-alibaba-damo-academy",
+      "revision": 1
+    },
+    {
+      "id": "rel-rynnbrain-1-0-evaluated-on-rynnbrain-bench",
+      "revision": 1
+    },
+    {
+      "id": "evt-rynnbrain-10",
+      "revision": 1
+    },
+    {
+      "id": "src-xiaomi-robotics-0",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-0-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-0-02",
+      "revision": 1
+    },
+    {
+      "id": "ent-xiaomi-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-xiaomi-robotics-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-asynchronous-execution",
+      "revision": 1
+    },
+    {
+      "id": "rel-xiaomi-robotics-0-developed-by-xiaomi-robotics",
+      "revision": 1
+    },
+    {
+      "id": "rel-xiaomi-robotics-0-uses-asynchronous-execution",
+      "revision": 1
+    },
+    {
+      "id": "evt-xiaomi-robotics-0",
+      "revision": 1
+    },
+    {
+      "id": "src-egoscale",
+      "revision": 1
+    },
+    {
+      "id": "clm-egoscale-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-egoscale-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-egoscale-03",
+      "revision": 1
+    },
+    {
+      "id": "ent-egoscale",
+      "revision": 1
+    },
+    {
+      "id": "ent-egocentric-human-video",
+      "revision": 1
+    },
+    {
+      "id": "ent-ruijie-zheng",
+      "revision": 1
+    },
+    {
+      "id": "rel-egoscale-developed-by-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-egoscale-uses-egocentric-human-video",
+      "revision": 1
+    },
+    {
+      "id": "evt-egoscale",
+      "revision": 1
+    },
+    {
+      "id": "ins-202602-development",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202602-business-research",
+      "revision": 1
+    },
+    {
+      "id": "fig-202602-architecture",
+      "revision": 1
+    },
+    {
+      "id": "prd-202602-backfill-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-202602-backfill-research",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "d02798911c48c4a158723d3507d4c732a1e195350feffde2f26345593a7cfcb2",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-12453ab8bab861faa745",
+  "warnings": []
+}

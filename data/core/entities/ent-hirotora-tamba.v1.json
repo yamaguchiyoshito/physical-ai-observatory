@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "丹波廣寅",
+  "categories": [
+    "market-and-policy"
+  ],
+  "classification": "public",
+  "definition": "2026年7月16日の発表資料でNoetraの代表取締役社長として記載された人物。",
+  "entity_type": "person",
+  "evidence": [
+    {
+      "locator": "報道資料冒頭",
+      "source": {
+        "id": "src-noetra-investors",
+        "revision": 1
+      },
+      "support": "2026年7月16日の発表資料でNoetraの代表取締役社長として記載された人物。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-hirotora-tamba",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "丹波廣寅",
+  "type": "entity"
+}

@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-xiaomi-robotics-0",
+  "notes": "4月27日の事後学習パイプライン公開追記は別イベントとして扱う。",
+  "published_on": "2026-02-12",
+  "publisher": "Xiaomi Robotics",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Xiaomi-Robotics-0の発表",
+  "type": "source",
+  "url": "https://robotics.xiaomi.com/xiaomi-robotics-0.html"
+}

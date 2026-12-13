@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "発表時点の計画。施設の完成・稼働は未確認。",
+  "evidence": [
+    {
+      "locator": "ニュース概要",
+      "source": {
+        "id": "src-noetra-nvidia-infrastructure",
+        "revision": 1
+      },
+      "support": "NVIDIAはNoetraと提携し、Vera RubinとDSXを利用するAIファクトリーの構築を発表した。"
+    }
+  ],
+  "id": "clm-noetra-nvidia-infrastructure-01",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAはNoetraと提携し、Vera RubinとDSXを利用するAIファクトリーの構築を発表した。",
+  "status": "verified",
+  "title": "NoetraとNVIDIAの計算基盤構築計画：主張1",
+  "type": "claim"
+}

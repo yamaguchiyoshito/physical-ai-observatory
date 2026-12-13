@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "ABB Robotics",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "NVIDIAのGTC発表でフィジカルAI技術を活用する企業として記載されたロボット事業主体。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-nvidia-gtc-ecosystem",
+        "revision": 1
+      },
+      "support": "NVIDIAのGTC発表でフィジカルAI技術を活用する企業として記載されたロボット事業主体。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-abb-robotics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "ABB Robotics",
+  "type": "entity"
+}

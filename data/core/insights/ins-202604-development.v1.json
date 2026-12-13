@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-gemini-robotics-er-16",
+      "revision": 1
+    },
+    {
+      "id": "evt-pi-07",
+      "revision": 1
+    },
+    {
+      "id": "evt-gpt-55",
+      "revision": 1
+    },
+    {
+      "id": "evt-xiaomi-robotics-0-posttrain",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202604-development",
+  "interpretation": "π0.7の構成的汎化とGemini Robotics-ER 1.6の身体性推論は、技能生成と状況理解を別々に改善する方向を示す。",
+  "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "技能合成と身体性推論の検証",
+  "type": "insight"
+}

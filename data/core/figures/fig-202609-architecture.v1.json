@@ -1,0 +1,74 @@
+{
+  "caption": "ugoの発表構成を整理。各要素の提供範囲・商用成熟度は別途確認。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n1",
+      "label": "関連",
+      "relation": "association",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "関連",
+      "relation": "association",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202609-architecture",
+  "message": "機体・データ・開発を接続する基盤",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "機体：ugo Nova",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "データ：Data Factory",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "n2",
+      "label": "モデル：Model Lab",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "n3",
+      "label": "導入・運用の接続",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "refs": [
+    {
+      "id": "clm-ugo-physical-ai-fabric-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-ugo-physical-ai-fabric-02",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "機体・データ・開発を接続する基盤",
+  "type": "figure"
+}

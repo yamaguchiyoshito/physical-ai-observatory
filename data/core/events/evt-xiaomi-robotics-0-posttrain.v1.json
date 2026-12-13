@@ -1,0 +1,36 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-xiaomi-robotics-0-posttrain-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-0-posttrain-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-xiaomi-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-xiaomi-robotics-0",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-04-27:xiaomi-robotics-0-posttrain",
+  "event_kind": "release",
+  "id": "evt-xiaomi-robotics-0-posttrain",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-04-27",
+  "published_on": null,
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "Xiaomi RoboticsはXiaomi-Robotics-0の事後学習パイプラインのオープンソース化を4月27日の研究項目として掲載した。",
+  "title": "Xiaomi-Robotics-0の事後学習パイプライン公開",
+  "type": "event"
+}

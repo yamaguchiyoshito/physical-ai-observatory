@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "全身制御"
+  ],
+  "canonical_name": "Whole-body control",
+  "categories": [
+    "embodied-intelligence"
+  ],
+  "classification": "public",
+  "definition": "姿勢・移動・操作を含む身体全体の運動を協調させる制御。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-gemini-robotics-2",
+        "revision": 1
+      },
+      "support": "姿勢・移動・操作を含む身体全体の運動を協調させる制御。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-whole-body-control",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Whole-body control",
+  "type": "entity"
+}

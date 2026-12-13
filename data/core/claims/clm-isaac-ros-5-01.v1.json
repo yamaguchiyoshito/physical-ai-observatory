@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "冒頭 / Available now",
+      "source": {
+        "id": "src-isaac-ros-5",
+        "revision": 1
+      },
+      "support": "NVIDIAはROSConでGPU対応パッケージ群Isaac ROS 5.0を公開した。"
+    }
+  ],
+  "id": "clm-isaac-ros-5-01",
+  "recorded_at": "2026-12-13T12:31:31.546438+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAはROSConでGPU対応パッケージ群Isaac ROS 5.0を公開した。",
+  "status": "verified",
+  "title": "Isaac ROS 5.0：エージェント型ロボット開発：主張1",
+  "type": "claim"
+}

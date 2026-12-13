@@ -1,0 +1,938 @@
+{
+  "as_of": "2026-12-13",
+  "config_files": [
+    {
+      "path": "pipelines/backfill.json",
+      "sha256": "01db018aff87c53499f5eeb83394233071c47b6091895fd4d96585c0d2a6fa86"
+    },
+    {
+      "path": "rules/registry.json",
+      "sha256": "e09c0f2eefaac20b6ba69e2908353efbffedb4eb220d04ae0b1154e52c4adbef"
+    },
+    {
+      "path": "config/observation.json",
+      "sha256": "6b975a5f48834cb82ccb01525b6a9316a52f22049382adb1393b3b602334f17f"
+    },
+    {
+      "path": "sources/registry.json",
+      "sha256": "56dbb5a21ce7854bbd55663dcf330d5cd222986c11b5199841a320bbeb1f475c"
+    },
+    {
+      "path": "design/tokens.json",
+      "sha256": "00772b71d21958d3f74374284866d99bda0f66abc5efb4500848437b69c705b9"
+    },
+    {
+      "path": "contracts/schemas/record.schema.json",
+      "sha256": "9ecda9d38afe54f9b9ff84567c6a07004f0a81f039826fcd86d8cbd1c85b9850"
+    },
+    {
+      "path": "contracts/schemas/bundle.schema.json",
+      "sha256": "fde449a2ba574f2066f1b3d1be296738e2aecbe343d6d08f734e89740e9b1cb7"
+    },
+    {
+      "path": "contracts/schemas/manifest.schema.json",
+      "sha256": "b8113ce16f28d8ab388d3321aa91de3123dd63e27ca491702010c338abb39f1f"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "a322d44b2f224ddc7e9a662907f5ce078e83dd4bd5a2b150fdd709ccdfbd1e1e"
+    },
+    {
+      "path": "rules/security.md",
+      "sha256": "1a539b23520921816e0e50e9f373edc521fa2b79f3681c3164caa8714b0d13d8"
+    },
+    {
+      "path": "rules/research.md",
+      "sha256": "c5033fffa3217ecb4a50309b7612cd40f05ffdf4e31fdf907a59504a72605fdb"
+    },
+    {
+      "path": "constitution/constitution.md",
+      "sha256": "b086d2ce27b48f46420402452afc0eb1b206f02b4b5fec432a1ba360dee8901b"
+    },
+    {
+      "path": "rules/knowledge.md",
+      "sha256": "1321f95ade6f11d96c9da0de7555c6d2e6c543e83a448d772a026a0bf70588c2"
+    },
+    {
+      "path": "rules/editorial.md",
+      "sha256": "1ca80f4ee16e8cb770d77080bde61f34cf371359c193e50f005216821bf037aa"
+    },
+    {
+      "path": "rules/figure.md",
+      "sha256": "92d14f3d28a52138b29eca91ef6f094ddb940d928dace3bc08c09a07bba96bba"
+    },
+    {
+      "path": "rules/writing.md",
+      "sha256": "84557074d270a69dc1ada31f3aab6ac3fc801291bac653218a6878eb496d8a26"
+    },
+    {
+      "path": "rules/brand.md",
+      "sha256": "94549274e3616fdf7506cd66500f3961ec6ddd4499e5faa33f9ca71e6cfdb943"
+    },
+    {
+      "path": "rules/design.md",
+      "sha256": "041ef688f73ca55fb108e67b238866fefa612a68f216172a6e97ce2f673754ed"
+    },
+    {
+      "path": "rules/distribution.md",
+      "sha256": "b8230c808f00abb5604253f196154a41047574683c202b8d1ead896a98afcaa5"
+    },
+    {
+      "path": "profiles/research.json",
+      "sha256": "564d593d14e277651124efedeba5743c00747bf15d0a593b4de7001e5672e45e"
+    },
+    {
+      "path": "profiles/daily-standard.json",
+      "sha256": "f2994fff834dc8484a82a47ae67b76e65f2742ac23b582b8b673f9fa88a667d7"
+    },
+    {
+      "path": "skills/observe/SKILL.md",
+      "sha256": "1e7a4c9b9042b60567f41cdf20878eb4cb5c940308cf6b6aac6de18e0b1dbf44"
+    },
+    {
+      "path": "skills/verify/SKILL.md",
+      "sha256": "efae355b94fa2bbdbf4c1720535a15edf74b0c38a8dcfc63f54f3fef5429a106"
+    },
+    {
+      "path": "skills/lexicon-discover/SKILL.md",
+      "sha256": "f71a68f8318aa82d69e59e2d796320434f05de9bd7f86def8bce32bc561d2a54"
+    },
+    {
+      "path": "skills/interpret/SKILL.md",
+      "sha256": "5f4e426f1e1cec71fb984d5dc8d49ac838909c2c100e40f1afc1a414e524f631"
+    },
+    {
+      "path": "skills/synthesize/SKILL.md",
+      "sha256": "93b489cd6771c8d366ef3fc7e5e801ded79ec7febf18895a094dde23147f24c2"
+    },
+    {
+      "path": "skills/figure/SKILL.md",
+      "sha256": "4d8031e2898c635a6e1d0c6fe383d6b23fdd0c26fbae02f132e53007fb805e22"
+    },
+    {
+      "path": "skills/edit/SKILL.md",
+      "sha256": "07093ba0ccd17b7a49270c0ec923fd0a27520f856bbc9a9796e5d77ac158fcae"
+    },
+    {
+      "path": "skills/review/SKILL.md",
+      "sha256": "c62f94ad771d58e207d4aa74b7ecc7d65f777069a5be6a91bc6e1407a7c3a4ed"
+    }
+  ],
+  "context_refs": [
+    {
+      "id": "can-omni-bodied-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "ent-4ne1-gen-4",
+      "revision": 1
+    },
+    {
+      "id": "ent-abb-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-agent-swarm",
+      "revision": 1
+    },
+    {
+      "id": "ent-agibot",
+      "revision": 1
+    },
+    {
+      "id": "ent-agibot-genie-studio-2-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-agile-one-sn",
+      "revision": 1
+    },
+    {
+      "id": "ent-agile-robots",
+      "revision": 1
+    },
+    {
+      "id": "ent-ai2",
+      "revision": 1
+    },
+    {
+      "id": "ent-aist",
+      "revision": 1
+    },
+    {
+      "id": "ent-alibaba-damo-academy",
+      "revision": 1
+    },
+    {
+      "id": "ent-alpamayo-1-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-alpamayo-2-super",
+      "revision": 1
+    },
+    {
+      "id": "ent-alpamayo-r1-10b",
+      "revision": 1
+    },
+    {
+      "id": "ent-alpasim",
+      "revision": 1
+    },
+    {
+      "id": "ent-anthropic",
+      "revision": 1
+    },
+    {
+      "id": "ent-asynchronous-execution",
+      "revision": 1
+    },
+    {
+      "id": "ent-atlas",
+      "revision": 1
+    },
+    {
+      "id": "ent-atom-humanoid",
+      "revision": 1
+    },
+    {
+      "id": "ent-atom-physical-ai-foundry",
+      "revision": 1
+    },
+    {
+      "id": "ent-aws-japan",
+      "revision": 1
+    },
+    {
+      "id": "ent-aws-physical-ai-development-support",
+      "revision": 1
+    },
+    {
+      "id": "ent-black-forest-labs",
+      "revision": 1
+    },
+    {
+      "id": "ent-boston-dynamics",
+      "revision": 1
+    },
+    {
+      "id": "ent-boston-dynamics-orbit",
+      "revision": 1
+    },
+    {
+      "id": "ent-carolina-parada",
+      "revision": 1
+    },
+    {
+      "id": "ent-chelsea-finn",
+      "revision": 1
+    },
+    {
+      "id": "ent-claude-opus-4-6",
+      "revision": 1
+    },
+    {
+      "id": "ent-closed-loop-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "ent-compositional-generalization",
+      "revision": 1
+    },
+    {
+      "id": "ent-contact-point-prediction",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-3",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-coalition",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-predict-2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-reason-2",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-transfer-2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-daisuke-okanohara",
+      "revision": 1
+    },
+    {
+      "id": "ent-david-reger",
+      "revision": 1
+    },
+    {
+      "id": "ent-dexterous-robot-hand",
+      "revision": 1
+    },
+    {
+      "id": "ent-domestic-multimodal-program",
+      "revision": 1
+    },
+    {
+      "id": "ent-egocentric-human-video",
+      "revision": 1
+    },
+    {
+      "id": "ent-egoscale",
+      "revision": 1
+    },
+    {
+      "id": "ent-embodied-reasoning",
+      "revision": 1
+    },
+    {
+      "id": "ent-fanuc",
+      "revision": 1
+    },
+    {
+      "id": "ent-figure-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-figure-index",
+      "revision": 1
+    },
+    {
+      "id": "ent-fleet-management",
+      "revision": 1
+    },
+    {
+      "id": "ent-frontia",
+      "revision": 1
+    },
+    {
+      "id": "ent-gemini-robotics-2",
+      "revision": 1
+    },
+    {
+      "id": "ent-gemini-robotics-er-1-6",
+      "revision": 1
+    },
+    {
+      "id": "ent-gene-26-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-genesis-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-geniac",
+      "revision": 1
+    },
+    {
+      "id": "ent-genie-3",
+      "revision": 1
+    },
+    {
+      "id": "ent-genie-4",
+      "revision": 1
+    },
+    {
+      "id": "ent-google-deepmind",
+      "revision": 1
+    },
+    {
+      "id": "ent-gpt-5-4",
+      "revision": 1
+    },
+    {
+      "id": "ent-gpt-5-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-groot-n1-6",
+      "revision": 1
+    },
+    {
+      "id": "ent-groot-n1-7",
+      "revision": 1
+    },
+    {
+      "id": "ent-groot-reference-humanoid",
+      "revision": 1
+    },
+    {
+      "id": "ent-helix-2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-hirotora-tamba",
+      "revision": 1
+    },
+    {
+      "id": "ent-honda",
+      "revision": 1
+    },
+    {
+      "id": "ent-hugging-face",
+      "revision": 1
+    },
+    {
+      "id": "ent-hyundai-motor-group",
+      "revision": 1
+    },
+    {
+      "id": "ent-insol-high",
+      "revision": 1
+    },
+    {
+      "id": "ent-isaac-lab-3-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-isaac-lab-arena",
+      "revision": 1
+    },
+    {
+      "id": "ent-isaac-os",
+      "revision": 1
+    },
+    {
+      "id": "ent-isaac-ros-5-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-j-hrti",
+      "revision": 1
+    },
+    {
+      "id": "ent-japan-ai-robotics-strategy",
+      "revision": 1
+    },
+    {
+      "id": "ent-jensen-huang",
+      "revision": 1
+    },
+    {
+      "id": "ent-jetson-thor",
+      "revision": 1
+    },
+    {
+      "id": "ent-jhrti-kanto-data-factory",
+      "revision": 1
+    },
+    {
+      "id": "ent-ken-matsui",
+      "revision": 1
+    },
+    {
+      "id": "ent-kimi-k2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-latent-action-model",
+      "revision": 1
+    },
+    {
+      "id": "ent-laura-graesser",
+      "revision": 1
+    },
+    {
+      "id": "ent-lerobot",
+      "revision": 1
+    },
+    {
+      "id": "ent-marco-pavone",
+      "revision": 1
+    },
+    {
+      "id": "ent-meti",
+      "revision": 1
+    },
+    {
+      "id": "ent-molmoact-2",
+      "revision": 1
+    },
+    {
+      "id": "ent-moonshot-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-multi-scale-embodied-memory",
+      "revision": 1
+    },
+    {
+      "id": "ent-nec",
+      "revision": 1
+    },
+    {
+      "id": "ent-nedo",
+      "revision": 1
+    },
+    {
+      "id": "ent-neura-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-noetra",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia-dsx",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia-halos",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia-osmo",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia-vera-rubin",
+      "revision": 1
+    },
+    {
+      "id": "ent-openai",
+      "revision": 1
+    },
+    {
+      "id": "ent-openai-prism",
+      "revision": 1
+    },
+    {
+      "id": "ent-peng-xu",
+      "revision": 1
+    },
+    {
+      "id": "ent-physical-ai-autonomous-vehicles",
+      "revision": 1
+    },
+    {
+      "id": "ent-physical-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "ent-pi-0-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-pi-0-6",
+      "revision": 1
+    },
+    {
+      "id": "ent-pi-0-7",
+      "revision": 1
+    },
+    {
+      "id": "ent-pi-api",
+      "revision": 1
+    },
+    {
+      "id": "ent-plamo-semground",
+      "revision": 1
+    },
+    {
+      "id": "ent-preferred-networks",
+      "revision": 1
+    },
+    {
+      "id": "ent-preferred-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "ent-ricoh",
+      "revision": 1
+    },
+    {
+      "id": "ent-rl-tokens",
+      "revision": 1
+    },
+    {
+      "id": "ent-rldx-1",
+      "revision": 1
+    },
+    {
+      "id": "ent-rlwrld",
+      "revision": 1
+    },
+    {
+      "id": "ent-robert-playter",
+      "revision": 1
+    },
+    {
+      "id": "ent-robocasa-kitchen",
+      "revision": 1
+    },
+    {
+      "id": "ent-ros",
+      "revision": 1
+    },
+    {
+      "id": "ent-ruijie-zheng",
+      "revision": 1
+    },
+    {
+      "id": "ent-rynnbrain-1-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-rynnbrain-1-1",
+      "revision": 1
+    },
+    {
+      "id": "ent-rynnbrain-bench",
+      "revision": 1
+    },
+    {
+      "id": "ent-sharpa",
+      "revision": 1
+    },
+    {
+      "id": "ent-shunsuke-aoki",
+      "revision": 1
+    },
+    {
+      "id": "ent-skild-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-skild-brain",
+      "revision": 1
+    },
+    {
+      "id": "ent-softbank",
+      "revision": 1
+    },
+    {
+      "id": "ent-sony-group",
+      "revision": 1
+    },
+    {
+      "id": "ent-tum",
+      "revision": 1
+    },
+    {
+      "id": "ent-tum-robogym",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo-data-factory",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo-model-lab",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo-nova",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo-physical-ai-fabric",
+      "revision": 1
+    },
+    {
+      "id": "ent-umi",
+      "revision": 1
+    },
+    {
+      "id": "ent-unitree",
+      "revision": 1
+    },
+    {
+      "id": "ent-unitree-h2-plus",
+      "revision": 1
+    },
+    {
+      "id": "ent-visual-subgoal",
+      "revision": 1
+    },
+    {
+      "id": "ent-vla",
+      "revision": 1
+    },
+    {
+      "id": "ent-whole-body-control",
+      "revision": 1
+    },
+    {
+      "id": "ent-world-model",
+      "revision": 1
+    },
+    {
+      "id": "ent-xiaomi-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-xiaomi-robotics-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-xiaomi-robotics-1",
+      "revision": 1
+    },
+    {
+      "id": "ent-yaskawa",
+      "revision": 1
+    },
+    {
+      "id": "rel-4ne1-gen-4-developed-by-neura-robotics",
+      "revision": 1
+    },
+    {
+      "id": "rel-abb-robotics-uses-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-agibot-genie-studio-2-0-developed-by-agibot",
+      "revision": 1
+    },
+    {
+      "id": "rel-agibot-genie-studio-2-0-related-to-fleet-management",
+      "revision": 1
+    },
+    {
+      "id": "rel-agile-one-sn-developed-by-agile-robots",
+      "revision": 1
+    },
+    {
+      "id": "rel-agile-one-sn-uses-jetson-thor",
+      "revision": 1
+    },
+    {
+      "id": "rel-agile-robots-related-to-cosmos-coalition",
+      "revision": 1
+    },
+    {
+      "id": "rel-aist-related-to-domestic-multimodal-program",
+      "revision": 1
+    },
+    {
+      "id": "src-agibot-genie-studio-2",
+      "revision": 1
+    },
+    {
+      "id": "src-alpamayo-2-super-weights",
+      "revision": 1
+    },
+    {
+      "id": "src-atom-physical-ai-foundry",
+      "revision": 1
+    },
+    {
+      "id": "src-aws-japan-physical-ai-program-20260127",
+      "revision": 1
+    },
+    {
+      "id": "src-boston-dynamics-atlas-20260105",
+      "revision": 1
+    },
+    {
+      "id": "src-claude-opus-46",
+      "revision": 1
+    },
+    {
+      "id": "src-cosmos-3-launch",
+      "revision": 1
+    },
+    {
+      "id": "src-egoscale",
+      "revision": 1
+    },
+    {
+      "id": "src-figure-helix-2-5",
+      "revision": 1
+    },
+    {
+      "id": "src-frontia-project",
+      "revision": 1
+    },
+    {
+      "id": "src-gemini-robotics-2",
+      "revision": 1
+    },
+    {
+      "id": "src-gemini-robotics-er-16",
+      "revision": 1
+    },
+    {
+      "id": "src-genesis-gene-265",
+      "revision": 1
+    },
+    {
+      "id": "src-genie-4-research",
+      "revision": 1
+    },
+    {
+      "id": "src-google-project-genie-20260129",
+      "revision": 1
+    },
+    {
+      "id": "src-gpt-54",
+      "revision": 1
+    },
+    {
+      "id": "src-gpt-55",
+      "revision": 1
+    },
+    {
+      "id": "src-isaac-platform-berlin",
+      "revision": 1
+    },
+    {
+      "id": "src-isaac-reference-humanoid",
+      "revision": 1
+    },
+    {
+      "id": "src-isaac-ros-5",
+      "revision": 1
+    },
+    {
+      "id": "src-jhrti-kanto-factory",
+      "revision": 1
+    },
+    {
+      "id": "src-kimi-agent-swarm-help",
+      "revision": 1
+    },
+    {
+      "id": "src-kimi-k25-tech",
+      "revision": 1
+    },
+    {
+      "id": "src-meti-ai-robotics-meeting-1",
+      "revision": 1
+    },
+    {
+      "id": "src-meti-ai-robotics-strategy",
+      "revision": 1
+    },
+    {
+      "id": "src-molmoact-2",
+      "revision": 1
+    },
+    {
+      "id": "src-nedo-multimodal-call",
+      "revision": 1
+    },
+    {
+      "id": "src-nedo-multimodal-selection",
+      "revision": 1
+    },
+    {
+      "id": "src-neura-tum-robogym",
+      "revision": 1
+    },
+    {
+      "id": "src-noetra-investors",
+      "revision": 1
+    },
+    {
+      "id": "src-noetra-nvidia-infrastructure",
+      "revision": 1
+    },
+    {
+      "id": "src-nvidia-alpamayo-20260105",
+      "revision": 1
+    },
+    {
+      "id": "src-nvidia-ces-2026",
+      "revision": 1
+    },
+    {
+      "id": "src-nvidia-gtc-ecosystem",
+      "revision": 1
+    },
+    {
+      "id": "src-nvidia-gtc-models",
+      "revision": 1
+    },
+    {
+      "id": "src-openai-prism-20260127",
+      "revision": 1
+    },
+    {
+      "id": "src-pi-07",
+      "revision": 1
+    },
+    {
+      "id": "src-pi-api-beta",
+      "revision": 1
+    },
+    {
+      "id": "src-pi-mem",
+      "revision": 1
+    },
+    {
+      "id": "src-pi-rlt",
+      "revision": 1
+    },
+    {
+      "id": "src-plamo-semground",
+      "revision": 1
+    },
+    {
+      "id": "src-ricoh-latent-action-model",
+      "revision": 1
+    },
+    {
+      "id": "src-rldx-1",
+      "revision": 1
+    },
+    {
+      "id": "src-rlwrld-gtc-taipei",
+      "revision": 1
+    },
+    {
+      "id": "src-rynnbrain-10",
+      "revision": 1
+    },
+    {
+      "id": "src-skild-series-c-20260114",
+      "revision": 1
+    },
+    {
+      "id": "src-ugo-physical-ai-fabric",
+      "revision": 1
+    },
+    {
+      "id": "src-xiaomi-robotics-0",
+      "revision": 1
+    },
+    {
+      "id": "src-xiaomi-robotics-1",
+      "revision": 1
+    }
+  ],
+  "context_truncated": true,
+  "git_commit": "a6a78fc0268ade692ed9155992187fafbc088295",
+  "mode": "core",
+  "period": {
+    "end": "2026-11-30",
+    "start": "2026-11-01"
+  },
+  "period_type": "backfill",
+  "profiles": [
+    "research",
+    "daily-standard"
+  ],
+  "run_id": "run-49441757af7807436d37",
+  "schema_version": "1.0",
+  "snapshot_digest": "e08155a416258dd238c4e7748cd03dc7b49913c6500a89f266dfa26fb41dc509"
+}

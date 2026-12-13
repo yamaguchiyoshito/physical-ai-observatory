@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-groot-2-research",
+  "notes": "公式研究ページにNovember 2026と記載。日単位の発表日は確認できずnull。公開コードは同ページに12月予定と記載。",
+  "published_on": null,
+  "publisher": "NVIDIA Research",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "GR00T 2：世界と行動の同時予測",
+  "type": "source",
+  "url": "https://research.nvidia.com/labs/gear/gr00t-2/"
+}

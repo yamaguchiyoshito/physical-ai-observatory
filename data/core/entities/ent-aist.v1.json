@@ -1,0 +1,33 @@
+{
+  "aliases": [
+    "産総研",
+    "AIST"
+  ],
+  "canonical_name": "産業技術総合研究所",
+  "categories": [
+    "market-and-policy"
+  ],
+  "classification": "public",
+  "definition": "国産マルチモーダル基盤モデル開発事業の採択研究機関。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-nedo-multimodal-selection",
+        "revision": 1
+      },
+      "support": "国産マルチモーダル基盤モデル開発事業の採択研究機関。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-aist",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "産業技術総合研究所",
+  "type": "entity"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "Multimodal memories",
+      "source": {
+        "id": "src-pi-mem",
+        "revision": 1
+      },
+      "support": "Physical IntelligenceはMulti-scale Embodied Memory（MEM）を使い、近時の映像観測と長期の言語化された記憶を分離した。"
+    }
+  ],
+  "id": "clm-pi-mem-01",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Physical IntelligenceはMulti-scale Embodied Memory（MEM）を使い、近時の映像観測と長期の言語化された記憶を分離した。",
+  "status": "verified",
+  "title": "MEM：ロボットの長期・短期記憶：主張1",
+  "type": "claim"
+}

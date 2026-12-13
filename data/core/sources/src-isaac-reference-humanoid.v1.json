@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-isaac-reference-humanoid",
+  "notes": "米国の資料は5月31日付、台湾での発表日を6月1日とする。日本語抄訳は6月9日掲載。",
+  "published_on": "2026-06-09",
+  "publisher": "NVIDIA",
+  "recorded_at": "2026-12-13T12:31:28.992540+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "GR00T Reference Humanoid Robot：研究用参照機体",
+  "type": "source",
+  "url": "https://blogs.nvidia.co.jp/blog/nvidia-open-humanoid-robot-reference-design/"
+}

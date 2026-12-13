@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "推論モデルの能力。物理動作の自律制御や安全認証とは別。",
+  "evidence": [
+    {
+      "locator": "冒頭の計器読取りの説明",
+      "source": {
+        "id": "src-gemini-robotics-er-16",
+        "revision": 1
+      },
+      "support": "同モデルはゲージ等の計器の読取りなどロボット向けの視覚的・物理的推論を対象とする。"
+    }
+  ],
+  "id": "clm-gemini-robotics-er-16-02",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "同モデルはゲージ等の計器の読取りなどロボット向けの視覚的・物理的推論を対象とする。",
+  "status": "verified",
+  "title": "Gemini Robotics-ER 1.6：物理環境の推論強化：主張2",
+  "type": "claim"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "提供元のタスク評価数。実案件数ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭のtested capabilities",
+      "source": {
+        "id": "src-gemini-robotics-2-5",
+        "revision": 1
+      },
+      "support": "Google DeepMindはGemini Robotics 2.5の200種類超のタスクにわたる評価を報告した。"
+    }
+  ],
+  "id": "clm-gemini-robotics-2-5-01",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Google DeepMindはGemini Robotics 2.5の200種類超のタスクにわたる評価を報告した。",
+  "status": "verified",
+  "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張1",
+  "type": "claim"
+}

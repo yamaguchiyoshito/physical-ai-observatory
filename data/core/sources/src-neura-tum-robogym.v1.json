@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-neura-tum-robogym",
+  "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+  "published_on": "2026-10-22",
+  "publisher": "NEURA Robotics",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "TUM RoboGym開設と4NE1 Gen 4発表",
+  "type": "source",
+  "url": "https://neura-robotics.com/tum-robogym-munich-4ne1-gen4-launch/"
+}

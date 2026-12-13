@@ -1,0 +1,48 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202603-business-research",
+  "recorded_at": "2026-12-13T12:31:27.093585+09:00",
+  "refutation_condition": "既存モデル個別の評価のみで十分で、共通化の保守費用が便益を上回る場合。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "長期作業の記憶管理と失敗回復の評価は、モデルを横断する共通検証機能になり得る。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "ins-202603-development",
+      "revision": 1
+    },
+    {
+      "id": "evt-pi-mem",
+      "revision": 1
+    },
+    {
+      "id": "evt-gpt-54",
+      "revision": 1
+    },
+    {
+      "id": "evt-nvidia-gtc-models",
+      "revision": 1
+    },
+    {
+      "id": "evt-nvidia-gtc-ecosystem",
+      "revision": 1
+    },
+    {
+      "id": "evt-pi-rlt",
+      "revision": 1
+    },
+    {
+      "id": "evt-nedo-multimodal-call",
+      "revision": 1
+    },
+    {
+      "id": "evt-meti-ai-robotics-strategy",
+      "revision": 1
+    }
+  ],
+  "test_plan": "長期タスクの中断・物体移動・再開を組み合わせ、同じ条件で複数モデルの回復成功率と評価工数を測る。",
+  "title": "長期作業の記憶管理と失敗回復の評価は、モデルを横断する共通検証機能になり得る。",
+  "type": "hypothesis"
+}

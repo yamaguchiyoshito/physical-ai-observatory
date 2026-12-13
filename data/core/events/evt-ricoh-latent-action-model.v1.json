@@ -1,0 +1,40 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-ricoh-latent-action-model-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-ricoh-latent-action-model-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-ricoh",
+      "revision": 1
+    },
+    {
+      "id": "ent-latent-action-model",
+      "revision": 1
+    },
+    {
+      "id": "ent-aws-japan",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-08-31:ricoh-latent-action-model",
+  "event_kind": "research",
+  "id": "evt-ricoh-latent-action-model",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-08-31",
+  "published_on": "2026-08-31",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "リコーは人間やロボットの作業映像から機構・身体構成に依存しない行動表現を学習するLAM利用技術を開発したと発表した。",
+  "title": "リコー：潜在行動表現による機体非依存学習",
+  "type": "event"
+}

@@ -1,0 +1,38 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-xiaomi-robotics-1",
+      "revision": 1
+    },
+    {
+      "id": "evt-rynnbrain-11",
+      "revision": 1
+    },
+    {
+      "id": "evt-frontia-project",
+      "revision": 1
+    },
+    {
+      "id": "evt-noetra-investors",
+      "revision": 1
+    },
+    {
+      "id": "evt-noetra-nvidia-infrastructure",
+      "revision": 1
+    },
+    {
+      "id": "evt-gemini-robotics-2",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202607-development",
+  "interpretation": "Xiaomiの機体非依存データ学習、Gemini Robotics 2の全身制御、FRONTiaとNoetraの動きは、データ・機体適応・計算資源を個別に評価する必要性を示す。",
+  "limitations": "本月の選択的な一次情報に基づく解釈。全市場・事業成立・経済性・因果を実証したものではない。",
+  "recorded_at": "2026-12-13T12:31:29.734296+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "学習規模と国内供給体制",
+  "type": "insight"
+}

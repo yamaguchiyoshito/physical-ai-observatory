@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-ricoh-latent-action-model",
+  "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+  "published_on": "2026-08-31",
+  "publisher": "リコー",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "リコー：潜在行動表現による機体非依存学習",
+  "type": "source",
+  "url": "https://jp.ricoh.com/release/2026/0831_1"
+}

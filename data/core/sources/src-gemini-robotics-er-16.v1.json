@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-gemini-robotics-er-16",
+  "notes": "発表主体による資料。2026-12-13に遡及確認。公開日・計画・研究結果の区別はClaimを参照。",
+  "published_on": "2026-04-14",
+  "publisher": "Google DeepMind",
+  "recorded_at": "2026-12-13T12:31:27.555470+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Gemini Robotics-ER 1.6: Powering real-world robotics tasks through enhanced embodied reasoning",
+  "type": "source",
+  "url": "https://deepmind.google/blog/gemini-robotics-er-1-6/"
+}

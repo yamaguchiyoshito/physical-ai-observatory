@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-molmoact-2",
+  "notes": "同記事の5月28日追記は別イベントで記録。",
+  "published_on": "2026-05-05",
+  "publisher": "Ai2",
+  "recorded_at": "2026-12-13T12:31:28.152789+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "MolmoAct 2: An open foundation for robots that work in the real world",
+  "type": "source",
+  "url": "https://allenai.org/blog/molmoact2"
+}

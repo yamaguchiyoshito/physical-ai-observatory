@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "ニュースリリース冒頭",
+      "source": {
+        "id": "src-panasonic-t-rex",
+        "revision": 1
+      },
+      "support": "パナソニックHD等はVLAによる動作生成に指先の触覚を統合したTactile-Reactive Dexterous Manipulation（T-Rex）を共同開発したと発表した。"
+    }
+  ],
+  "id": "clm-panasonic-t-rex-01",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "パナソニックHD等はVLAによる動作生成に指先の触覚を統合したTactile-Reactive Dexterous Manipulation（T-Rex）を共同開発したと発表した。",
+  "status": "verified",
+  "title": "T-Rex：触覚に即応するロボット操作AI：主張1",
+  "type": "claim"
+}

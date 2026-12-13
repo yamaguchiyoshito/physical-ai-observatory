@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "AIRoA",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "AIRoA-0の開発・公開主体。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "本文",
+      "source": {
+        "id": "src-airoa-0",
+        "revision": 1
+      },
+      "support": "AIRoA-0の開発・公開主体。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-airoa",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "AIRoA",
+  "type": "entity"
+}

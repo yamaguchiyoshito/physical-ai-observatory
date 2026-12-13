@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表主体による一次資料との照合。独立検証・本番運用を保証しない。",
+  "evidence": [
+    {
+      "locator": "RoboGymの説明・冒頭",
+      "source": {
+        "id": "src-neura-tum-robogym",
+        "revision": 1
+      },
+      "support": "企業の具体的な作業・工程知識をロボット学習研究へ結び付ける拠点とし、新しい4NE1 Gen 4も発表した。"
+    }
+  ],
+  "id": "clm-neura-tum-robogym-02",
+  "recorded_at": "2026-12-13T12:31:32.545543+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "企業の具体的な作業・工程知識をロボット学習研究へ結び付ける拠点とし、新しい4NE1 Gen 4も発表した。",
+  "status": "verified",
+  "title": "TUM RoboGym開設と4NE1 Gen 4発表：主張2",
+  "type": "claim"
+}

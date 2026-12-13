@@ -1,0 +1,44 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-alpamayo-2-super-weights-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-alpamayo-2-super-weights-02",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-alpamayo-2-super",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-3",
+      "revision": 1
+    },
+    {
+      "id": "ent-vla",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-08-04:alpamayo-2-super-weights",
+  "event_kind": "release",
+  "id": "evt-alpamayo-2-super-weights",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-08-04",
+  "published_on": "2026-08-04",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "Alpamayo 2 SuperのHugging Faceモデルカードには重みのリリース日が8月4日と記載されている。",
+  "title": "Alpamayo 2 Super：モデル重みの公開",
+  "type": "event"
+}

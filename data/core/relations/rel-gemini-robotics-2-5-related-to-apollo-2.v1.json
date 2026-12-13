@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "Reliability",
+      "source": {
+        "id": "src-gemini-robotics-2-5",
+        "revision": 1
+      },
+      "support": "生産ラインPoCで利用。"
+    }
+  ],
+  "id": "rel-gemini-robotics-2-5-related-to-apollo-2",
+  "object": {
+    "id": "ent-apollo-2",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "relation_type": "related_to",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-gemini-robotics-2-5",
+    "revision": 1
+  },
+  "title": "Gemini Robotics 2.5 — related_to — Apollo 2",
+  "type": "relation"
+}

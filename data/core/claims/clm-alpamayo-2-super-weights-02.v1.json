@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "モデルカード上の構成。自動運転の安全認証・公道での無人運転実績ではない。",
+  "evidence": [
+    {
+      "locator": "Model Architecture",
+      "source": {
+        "id": "src-alpamayo-2-super-weights",
+        "revision": 1
+      },
+      "support": "モデルカードはCosmos 3 Super Reasonerを基盤とするVLAで、32Bのバックボーンと2.3Bの行動生成部を示している。"
+    }
+  ],
+  "id": "clm-alpamayo-2-super-weights-02",
+  "recorded_at": "2026-12-13T12:31:30.651044+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "モデルカードはCosmos 3 Super Reasonerを基盤とするVLAで、32Bのバックボーンと2.3Bの行動生成部を示している。",
+  "status": "verified",
+  "title": "Alpamayo 2 Super：モデル重みの公開：主張2",
+  "type": "claim"
+}

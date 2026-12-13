@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "Reliability",
+      "source": {
+        "id": "src-gemini-robotics-2-5",
+        "revision": 1
+      },
+      "support": "ApptronikのApollo 2として記載。"
+    }
+  ],
+  "id": "rel-apollo-2-developed-by-apptronik",
+  "object": {
+    "id": "ent-apptronik",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-apollo-2",
+    "revision": 1
+  },
+  "title": "Apollo 2 — developed_by — Apptronik",
+  "type": "relation"
+}

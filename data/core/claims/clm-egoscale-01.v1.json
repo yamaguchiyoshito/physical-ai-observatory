@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "映像・手首運動・リターゲットされた手の動作。ロボット遠隔操作時間とは異なる。",
+  "evidence": [
+    {
+      "locator": "Human-to-Robot Learning Framework",
+      "source": {
+        "id": "src-egoscale",
+        "revision": 1
+      },
+      "support": "EgoScaleは20,854時間の一人称視点の人間動作映像を事前学習に使った。"
+    }
+  ],
+  "id": "clm-egoscale-01",
+  "recorded_at": "2026-12-13T12:31:26.752367+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "EgoScaleは20,854時間の一人称視点の人間動作映像を事前学習に使った。",
+  "status": "verified",
+  "title": "EgoScale：人間の映像による身体知能のスケーリング：主張1",
+  "type": "claim"
+}

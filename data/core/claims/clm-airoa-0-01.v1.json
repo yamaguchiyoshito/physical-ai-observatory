@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "ロボット遠隔操作や強化学習、実機での動作修正によるデータ収集なし。データ時間はYUBIによる人の操作記録。",
+  "evidence": [
+    {
+      "locator": "開発の背景",
+      "source": {
+        "id": "src-airoa-0",
+        "revision": 1
+      },
+      "support": "AIRoAは手持ちデバイスYUBIで取得した16,151時間の操作データを事前学習に用いたAIRoA-0を公開した。"
+    }
+  ],
+  "id": "clm-airoa-0-01",
+  "recorded_at": "2026-12-13T12:31:33.569286+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "AIRoAは手持ちデバイスYUBIで取得した16,151時間の操作データを事前学習に用いたAIRoA-0を公開した。",
+  "status": "verified",
+  "title": "AIRoA-0：ロボットを用いない操作データからの学習：主張1",
+  "type": "claim"
+}

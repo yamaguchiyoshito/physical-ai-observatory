@@ -65,8 +65,24 @@ def check_reader_evidence(page, product, data):
         todo.extend(direct(records[k])-closure)
     reader=page.locator('.reader-article')
     expect(reader).to_be_visible()
+    expect(reader).to_have_attribute('data-record',key(product))
+    expected_markers=[]
+    def collect(refs):
+        expected_markers.extend(dict.fromkeys(key(x) for x in refs if key(x) in records))
+    placement=data["presentation"]["figure_placements"].get(key(product),{})
+    rendered=[f for f in product["figure_refs"] if key(f) in records and key(f) in data["figures"]]
+    for i,section in enumerate(product["sections"]):
+        for block in section["blocks"]:
+            collect(block["refs"])
+        for f in rendered:
+            if placement.get(key(f))==i:
+                collect(records[key(f)]["refs"])
+    for f in rendered:
+        if key(f) not in placement:
+            collect(records[key(f)]["refs"])
     markers=reader.locator('.citation-marker').evaluate_all(
         '(nodes)=>nodes.map(n=>[n.dataset.record,n.textContent])')
+    assert [k for k,_ in markers]==expected_markers
     numbered=dict(markers)
     assert all(v==numbered[k] for k,v in markers)
     expected_numbers=list(dict.fromkeys(k for k,_ in markers))
@@ -97,9 +113,11 @@ def check_reader_evidence(page, product, data):
     assert set(details.locator('.reader-sources > li').evaluate_all('(nodes)=>nodes.map(n=>n.dataset.record)'))==sources-set(numbered)
     source_links=details.locator('.evidence-entry:has(.reader-source-meta)').evaluate_all(
         '(nodes)=>nodes.map(n=>[n.dataset.record,n.querySelector("a").getAttribute("href")])')
-    assert dict(source_links)=={k:records[k]["url"] for k in sources|{k for k in numbered if records[k]["type"]=="source"}}
+    expected_urls={k:records[k]["url"] for k in sources|{k for k in numbered if records[k]["type"]=="source"}}
+    assert dict(source_links)==page.evaluate('(urls)=>Object.fromEntries(Object.entries(urls).map(([k,v])=>[k,new URL(v).href]))',expected_urls)
     jump.click()
     expect(details.locator('summary')).to_be_focused()
+    assert details.locator('summary').evaluate('(el)=>el.tabIndex')==0
     assert details.evaluate('(el)=>el.open')
     expect(details.locator('.evidence-entry').first).to_be_visible()
     entry=details.locator('.reference-title').first
@@ -111,7 +129,8 @@ def check_reader_evidence(page, product, data):
     expect(page.locator('#detail')).not_to_be_visible()
     expect(entry).to_be_focused()
     assert details.evaluate('(el)=>el.open')
-    details.locator('summary').click()
+    details.locator('summary').focus()
+    details.locator('summary').press('Enter')
     assert details.evaluate('(el)=>!el.open')
     expect(details.locator('.evidence-entry').first).not_to_be_visible()
 
@@ -346,7 +365,8 @@ def main():
                 elif isinstance(value,dict):
                     for v in value.values(): strip_refs(v)
             strip_refs(product)
-            fixture_html=re.sub(r'(<script id="knowledge" type="application/json">).*?(</script>)',lambda m:m[1]+json.dumps(fixture,ensure_ascii=True).replace('<','\\u003c')+m[2],html,flags=re.S,count=1)
+            fixture_json=json.dumps(fixture,ensure_ascii=True).replace('<',chr(92)+'u003c').replace('>',chr(92)+'u003e').replace('&',chr(92)+'u0026')
+            fixture_html=re.sub(r'(<script id="knowledge" type="application/json">).*?(</script>)',lambda m:m[1]+fixture_json+m[2],html,flags=re.S,count=1)
             empty=browser.new_page()
             empty.on('pageerror',lambda err:errors.append(str(err)))
             empty.set_content(fixture_html)

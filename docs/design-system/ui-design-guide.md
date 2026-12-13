@@ -185,4 +185,4 @@ Global Shell、Reader/Reading Focus、Explorationの基本構造は実装済み�
 | OMIT | 重複するSource、描画済みFigの重複リンク、空見出し、参照件数、目次/章移動への重複登録 |
 | DIAGNOSTIC | 技術情報は閲覧UI外 |
 
-出典は版単位で重複排除。出典種別・発行元・公開日・元URLと版・状態は必要時に確認できる。出典一覧がない場合はtoggleも到達操作も作らない。UI-52〜54。[実装レビュー](ui-evidence-disclosure.md)参照。
+出典は版単位で重複排除。出典種別・発行元・公開日・元URLと版・状態は必要時に確認できる。集約対象がない場合はtoggleも到達操作も作らない。UI-52〜54。[実装レビュー](ui-evidence-disclosure.md)参照。

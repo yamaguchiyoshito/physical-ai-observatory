@@ -589,7 +589,7 @@
     details.append(body);return details;
   }
   function readerView(r){
-    const article=e('article','reader-article');
+    const article=e('article','reader-article');article.dataset.record=id(r);
     article.setAttribute('aria-labelledby','reader-title');
     const controls=e('div','reader-controls');
     controls.append(profileLabel(r.profile));
@@ -701,7 +701,7 @@
   }
   function readerJump(target){
     const el=$(target);
-    if(el){el.tabIndex=-1;el.focus({preventScroll:true});const bar=$('content').querySelector('.reader-toolbar');const offset=(bar?.getBoundingClientRect().height||0)+12;window.scrollTo(0,Math.max(0,window.scrollY+el.getBoundingClientRect().top-offset));}
+    if(el){if(el.tagName!=='SUMMARY')el.tabIndex=-1;el.focus({preventScroll:true});const bar=$('content').querySelector('.reader-toolbar');const offset=(bar?.getBoundingClientRect().height||0)+12;window.scrollTo(0,Math.max(0,window.scrollY+el.getBoundingClientRect().top-offset));}
   }
   function syncReaderNavigation(){
     document.querySelector('.shell').classList.toggle('reading-focus',!!readerProduct()&&!readerNavigation);

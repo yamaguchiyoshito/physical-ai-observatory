@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "request": "evidence-on-demand-v1.6-2026-12-13",
+  "request": "november-2026-daily-monthly-backfill-2026-12-13",
   "include_unapproved": true,
-  "reason": "Owner requested Pages update for UI-52–54 after PR #23 quality gates passed; existing public Core scope retained."
+  "reason": "Owner requested Pages release after PR #38 validation and merge; retain existing public Core preview scope."
 }

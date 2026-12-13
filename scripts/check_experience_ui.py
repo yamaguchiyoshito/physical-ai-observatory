@@ -54,6 +54,34 @@ def main():
             page.locator('.card button').first.click()
             page.locator('#detail img').first.scroll_into_view_if_needed()
             page.wait_for_function('document.querySelector("#detail img").naturalWidth > 0')
+        if data['counts'].get('product', 0):
+            page.locator('#nav button[data-view="reports"]').click()
+            expect(page.locator('#content h1')).to_have_text('レポート')
+            page.get_by_role('button', name='高密度', exact=True).click()
+            expect(page.locator('.report-list')).to_have_attribute('data-density','compact')
+            page.get_by_role('button', name='標準', exact=True).click()
+            page.locator('.report-title').first.click()
+            expect(page.locator('.reader-article h1')).to_be_visible()
+            expect(page.locator('#detail')).not_to_be_visible()
+            assert page.locator('.reader-article').evaluate('(el)=>el.getBoundingClientRect().width') <= 802
+            assert page.locator('.reader-paragraph').first.evaluate('(el)=>getComputedStyle(el).fontSize') == '17px'
+            if page.locator('.citation-marker').count():
+                marker = page.locator('.citation-marker').first
+                marker.scroll_into_view_if_needed()
+                before = page.evaluate('window.scrollY')
+                page.evaluate('window.readerTestNode=document.querySelector(".reader-article")')
+                marker.click()
+                expect(page.locator('#detail')).to_be_visible()
+                assert page.evaluate('document.querySelector(".reader-article")===window.readerTestNode')
+                assert abs(page.evaluate('window.scrollY')-before) <= 2
+                page.keyboard.press('Escape')
+                expect(page.locator('#detail')).not_to_be_visible()
+                expect(marker).to_be_focused()
+            if page.locator('.reader-figure').count():
+                page.locator('.reader-figure summary').filter(has_text='原寸表示').first.click()
+                expect(page.locator('.figure-native').first).to_be_visible()
+            page.get_by_role('button',name='← 一覧に戻る',exact=True).click()
+            expect(page.locator('#content h1')).to_have_text('レポート')
         for width in (320, 390, 768, 1024, 1440, 1920):
             mobile = browser.new_page(viewport={'width':width,'height':844})
             mobile.on('pageerror',lambda err:errors.append(str(err)))
@@ -68,6 +96,12 @@ def main():
                 mobile.locator('#nav button[data-view="timeline"]').click()
                 expect(mobile.locator('#content h1')).to_have_text('タイムライン')
                 expect(mobile.locator('#nav')).not_to_be_visible()
+                assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth')
+            products = [r for r in data['records'] if r['type']=='product']
+            if products:
+                r = products[0]
+                mobile.evaluate("(key)=>location.hash='#view=reports&record='+key",r['id']+'.v'+str(r['revision']))
+                expect(mobile.locator('.reader-article h1')).to_be_visible()
                 assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth')
             mobile.close()
         if args.approved_site:

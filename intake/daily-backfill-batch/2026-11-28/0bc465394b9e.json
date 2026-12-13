@@ -1,0 +1,3169 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "0bc465394b9ee7087286406b280c34b9d9f4d343",
+  "period_type": "daily-backfill-batch",
+  "period": {
+    "start": "2026-11-01",
+    "end": "2026-11-28"
+  },
+  "as_of": "2026-12-13",
+  "packets": [
+    {
+      "schema_version": "1.0",
+      "base_commit": "0bc465394b9ee7087286406b280c34b9d9f4d343",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-01",
+        "end": "2026-11-01"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-id-logistics-terra-robotics-202611",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "ID Logistics and Terra Robotics Pave the Way for Humanoid Robotics in Contract Logistics",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.id-logistics.com/media/2026/11/PR-ID-Logistics-Humanoid-Robots-Germany.pdf",
+          "publisher": "ID Logistics",
+          "source_kind": "primary",
+          "published_on": null,
+          "retrieved_on": "2026-12-13",
+          "notes": "2026年11月付の公式PDFの検索取得本文（1・2頁）を照合。協業発効日は11/1。直接PDF再取得は失敗したため、公表日の厳密な日付はnull。11/2の報道も確認。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-id-logistics-terra-effective",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "物流の戦略提携の発効日",
+          "type": "claim",
+          "status": "verified",
+          "statement": "ID LogisticsとTerra Roboticsは物流での人型ロボット活用を検討する戦略提携を2026年11月1日発効とした。",
+          "conditions": "企業発表。11月付資料の正確な公表日は未確認。発効と公表を区別する。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-id-logistics-terra-robotics-202611",
+                "revision": 1
+              },
+              "locator": "1頁冒頭",
+              "support": "ID LogisticsとTerra Roboticsは物流での人型ロボット活用を検討する戦略提携を2026年11月1日発効とした。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-id-logistics-terra-sorting-trials",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "二拠点の同型機体で仕分けを検証",
+          "type": "claim",
+          "status": "verified",
+          "statement": "両社はドイツのGriesheimとLöhneでUnitree G1 EDU6を各1台使い、段ボール箱と袋状荷物を識別・仕分けする初期検証を行ったと公表した。",
+          "conditions": "企業報告の限定的な試験。成功試行数、処理能力、連続稼働、商用導入は未確認。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-id-logistics-terra-robotics-202611",
+                "revision": 1
+              },
+              "locator": "1〜2頁の初期試験",
+              "support": "両社はドイツのGriesheimとLöhneでUnitree G1 EDU6を各1台使い、段ボール箱と袋状荷物を識別・仕分けする初期検証を行ったと公表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-id-logistics-terra-pilot",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "実物流拠点での試験計画",
+          "type": "claim",
+          "status": "verified",
+          "statement": "両社は4〜5の候補業務と技術・運用要件を検討し、6か月以内にドイツのID Logistics拠点で最初の現場試験を行う計画を示した。",
+          "conditions": "候補の検討と試験予定。実機の調達・本稼働・導入効果の実績ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-id-logistics-terra-robotics-202611",
+                "revision": 1
+              },
+              "locator": "2頁のpilot計画",
+              "support": "両社は4〜5の候補業務と技術・運用要件を検討し、6か月以内にドイツのID Logistics拠点で最初の現場試験を行う計画を示した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-id-logistics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "ID Logistics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "ID Logistics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "物流施設の運営と契約物流サービスを提供する企業。",
+          "identity_uris": [],
+          "categories": [
+            "logistics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-id-logistics-terra-robotics-202611",
+                "revision": 1
+              },
+              "locator": "発表本文",
+              "support": "物流施設の運営と契約物流サービスを提供する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-terra-robotics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "Terra Robotics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Terra Robotics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "物流向け人型ロボットの応用検討でID Logisticsと提携する企業。",
+          "identity_uris": [],
+          "categories": [
+            "system-integration"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-id-logistics-terra-robotics-202611",
+                "revision": 1
+              },
+              "locator": "発表本文",
+              "support": "物流向け人型ロボットの応用検討でID Logisticsと提携する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-id-logistics-terra-partnership",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "ID Logistics・Terra Robotics：倉庫内の人型ロボット活用に向けた提携",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-01:id-logistics-terra-partnership",
+          "event_kind": "partnership",
+          "published_on": null,
+          "occurred_on": "2026-11-01",
+          "observed_on": "2026-12-13",
+          "summary": "11/1発効。二拠点での仕分け検証と現場pilot計画。",
+          "claim_refs": [
+            {
+              "id": "clm-id-logistics-terra-effective",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-sorting-trials",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-pilot",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-id-logistics",
+              "revision": 1
+            },
+            {
+              "id": "ent-terra-robotics",
+              "revision": 1
+            },
+            {
+              "id": "ent-unitree",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261101-lab-to-warehouse",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "同一機体の技能開発と実拠点での業務適合を分ける",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "同型機体を使った共同開発はプログラムの差分を検証しやすくする一方、現場の荷物分布、周辺設備、作業基準、例外処理を別に検証する必要がある。",
+          "evidence_refs": [
+            {
+              "id": "evt-id-logistics-terra-partnership",
+              "revision": 1
+            }
+          ],
+          "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261101-warehouse-pilot-gates",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "共同開発から現場pilotへ移す検証段階",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "共同開発から現場pilotへ移す検証段階",
+          "caption": "発表された計画を整理した概念図。pilot完了・商用稼働を示さない。",
+          "refs": [
+            {
+              "id": "clm-id-logistics-terra-sorting-trials",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-pilot",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261101-lab-to-warehouse",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "test",
+              "label": "二拠点の初期試験",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "req",
+              "label": "候補業務・要件",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "pilot",
+              "label": "実物流拠点の試験",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "decision",
+              "label": "導入判断",
+              "column": 3,
+              "row": 0,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "test",
+              "to": "req",
+              "relation": "information-flow",
+              "label": "技能の結果"
+            },
+            {
+              "from": "req",
+              "to": "pilot",
+              "relation": "dependency",
+              "label": "条件設定"
+            },
+            {
+              "from": "pilot",
+              "to": "decision",
+              "relation": "association",
+              "label": "実績評価"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261101-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-01｜物流ロボットの共同開発を実業務の評価へつなぐ",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-01",
+            "end": "2026-11-01"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "対象は11/1に発効した物流提携。企業資料は11月付で日単位の公表日が確認できず、11/2の報道は補助的に照合した。後日確認した事象を当日知っていた情報とはみなさない。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "ID LogisticsとTerra Roboticsは11月1日発効の戦略提携を公表し、人型ロボットの物流業務への適用を検討する。ドイツのGriesheimとLöhneに同型のUnitree G1 EDU6を各1台用意し、段ボール箱と袋状の荷物を識別して仕分けする初期検証を行ったと説明している。二つの開発拠点で同型機体を使うことでプログラミング方法を合わせ、共同で仕分け工程を開発したという。企業発表の試験結果であり、実際の倉庫で商用稼働を開始した報告ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-id-logistics-terra-effective",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-id-logistics-terra-sorting-trials",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "今後は候補となる4〜5の業務を洗い出し、技術・運用要件を決め、6か月以内にドイツの物流拠点で最初のpilotを行う計画である。pilot用の機体の選択と実際のプログラム開発・稼働評価はこれからの工程とされる。今回の資料からは試行の成功率、処理量、連続稼働時間、導入費用や労働時間の削減量を確定できない。",
+                  "refs": [
+                    {
+                      "id": "clm-id-logistics-terra-pilot",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "物流業務でロボットを活用する際は、物品の認識、把持・配置、上位設備との連携、業務上の例外処理を分けて検討する必要がある。箱と袋を区別して所定位置に置けることは、対象作業を実機で検証できる一つの段階である。ただし物流現場の荷物は重量、形状、外観、変形しやすさ、入荷間隔などが異なる。ある条件で仕分けできたという結果が、荷物の流れ全体を自律的に処理できることを示すわけではない。業務への適用には、先行工程からの供給、後続工程の受け入れ条件、異常品や詰まりが発生した際の人の対応を含めて試験する必要がある。",
+                  "refs": [
+                    {
+                      "id": "ins-20261101-lab-to-warehouse",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-id-logistics-terra-sorting-trials",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "同一の機体を二拠点で使う方式は、機構・制御仕様をそろえた状態で共同開発を進める方法として理解できる。変更前後のプログラム、試験対象物、環境条件、校正状態を記録すれば、観測された性能差がプログラムの違いか実機の個体差かを調べやすくなる。実拠点で別の機体を採用する場合は、把持器、到達可能な範囲、制御周期、停止時の挙動などの差を再評価する必要がある。同型機体で技能を開発した成果を、機種間の移植性へ自動的に一般化することはできない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261101-lab-to-warehouse",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-id-logistics-terra-sorting-trials",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-id-logistics-terra-pilot",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "事業判断では、対象業務の選定からpilot、安定稼働までを別々の状態にする。候補業務を選ぶ段階では人手の作業量や例外の頻度、対象の標準化可能性を把握する。pilotでは実際の処理量と作業品質、停止・復旧、人との安全な役割分担を測る。その結果に基づいて保守・導入・監督に必要な費用を含めて経済性を判断する。提携の発効日や予定期間は事業開発の進行を知る情報であり、経済効果を計測した結果ではない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261101-lab-to-warehouse",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-id-logistics-terra-effective",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-id-logistics-terra-pilot",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "公式PDFは検索取得本文までの照合。直接再取得できなかった。独立再現、全試験条件、導入後の結果、正確な公表日は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "二拠点で使う共通の作業定義・試験データ、荷物別の成功率と処理時間、例外処理、pilotの対象工程と機体選択、現場稼働時の保守・監督負担を追跡する。",
+                  "refs": [
+                    {
+                      "id": "clm-id-logistics-terra-sorting-trials",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-id-logistics-terra-pilot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261101-lab-to-warehouse",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261101-warehouse-pilot-gates",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261101-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-01｜60秒 Brief：物流ロボットの共同開発を実業務の評価へつなぐ",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-01",
+            "end": "2026-11-01"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "11/1発効のID Logistics・Terra Robotics提携。二拠点で同型G1を使った仕分け検証と現場pilot計画を公表。",
+                  "refs": [
+                    {
+                      "id": "clm-id-logistics-terra-effective",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-id-logistics-terra-sorting-trials",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-id-logistics-terra-pilot",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "技能開発・現場適合・商用稼働を別々に評価する。",
+                  "refs": [
+                    {
+                      "id": "ins-20261101-lab-to-warehouse",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "対象業務、処理量、例外、pilotの実績を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-id-logistics-terra-sorting-trials",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-id-logistics-terra-pilot",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13の選択的遡及調査。公式取得本文・開催後報告・規則変更履歴に基づく。事象日と公表日を区別し、直接再取得失敗を明記。全探索枠、全文精査、独立再現は未完了。11/7は限定形式。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "0bc465394b9ee7087286406b280c34b9d9f4d343",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-07",
+        "end": "2026-11-07"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261107-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-07｜観測限定：研究の初出と再掲、教育企画を区別する",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-07",
+            "end": "2026-11-07"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "観測範囲と根拠の不足",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "2026年12月13日の遡及調査で、11月7日付のロボティクス・Physical AIニュースを検索した。選択的に確認した二次集約にはVFlashとPyRUA-REALが含まれたが、原論文の初回投稿はそれぞれ11/5 UTC（https://arxiv.org/abs/2611.08449）、11/4 UTC（https://arxiv.org/abs/2611.06768）である。11/7の独立した初出として重複登録しない。NVIDIAのCoRL関連フォーラムは11/9の既存発表と関連し、新規製品・研究成果とは区別した。玉川大学の10/30付案内（https://www.tamagawa.ac.jp/college_of_engineering/news/detail/detail_20261029.html）は11/7の特別講義と7〜8日の展示を予定するが、今回の取得資料は事前告知であり、実施結果を確定できない。このため当日の重要な新規事象を正本へ追加していない。観測不足は事象がなかったことを意味しない。次回は主催機関の開催報告、研究の原資料と版履歴、製品発表を追加確認する。30検索枠の全実行や全媒体の網羅はしていない。",
+                  "refs": []
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261107-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-07｜60秒 Brief：観測限定：研究の初出と再掲、教育企画を区別する",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-07",
+            "end": "2026-11-07"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "観測範囲と根拠の不足",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/7の二次紹介にあるVFlash・PyRUA-REALは原論文が11/5・11/4 UTC初出。教育企画は事前案内のみ確認。独立した重要新規事象は未確定。開催後報告と原資料を追う。",
+                  "refs": []
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13の選択的遡及調査。公式取得本文・開催後報告・規則変更履歴に基づく。事象日と公表日を区別し、直接再取得失敗を明記。全探索枠、全文精査、独立再現は未完了。11/7は限定形式。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "0bc465394b9ee7087286406b280c34b9d9f4d343",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-08",
+        "end": "2026-11-08"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-nvidia-korea-physical-ai-ecosystem",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "Korea Advances Physical AI Across Industries With NVIDIA",
+          "type": "source",
+          "status": "verified",
+          "url": "https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem/",
+          "publisher": "NVIDIA",
+          "source_kind": "primary",
+          "published_on": "2026-11-08",
+          "retrieved_on": "2026-12-13",
+          "notes": "個別ブログの表示日11/8。AI Day Seoulのライブ更新は11/9 UTCに同記事を紹介（https://blogs.nvidia.com/ai-day-seoul-2026/）。個別記事の日付で整理し公表時刻の差を保持。直接openは失敗し検索取得本文を照合。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-nvidia-korea-samsung-physics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "半導体設計・材料解析へのAI物理モデル",
+          "type": "claim",
+          "status": "verified",
+          "statement": "NVIDIAはSamsungとの連携で疎線形系を扱うcuISS・cuDSSや物理AIを半導体工程・材料・デバイスの解析に利用する取り組みを公表した。",
+          "conditions": "企業の技術連携説明。全工程での採用・性能改善を意味しない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-nvidia-korea-physical-ai-ecosystem",
+                "revision": 1
+              },
+              "locator": "Samsung Advances Semiconductor Engineering",
+              "support": "NVIDIAはSamsungとの連携で疎線形系を扱うcuISS・cuDSSや物理AIを半導体工程・材料・デバイスの解析に利用する取り組みを公表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-nvidia-korea-samsung-homogenization",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "特定熱・機械解析の計算時間",
+          "type": "claim",
+          "status": "verified",
+          "statement": "NVIDIAはAIで推定した有効材料特性と粗格子・GPUを組み合わせるSamsungの事例で、32コアCPUの細格子計算約18時間に対しGPU粗格子計算41秒、約1600倍と報告した。",
+          "conditions": "格子・計算方法・ハードウェアを同時に変えた個別事例。GPUの単独性能比較、同精度の保証、全解析への一般化ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-nvidia-korea-physical-ai-ecosystem",
+                "revision": 1
+              },
+              "locator": "Samsung / PhysicsNeMo",
+              "support": "NVIDIAはAIで推定した有効材料特性と粗格子・GPUを組み合わせるSamsungの事例で、32コアCPUの細格子計算約18時間に対しGPU粗格子計算41秒、約1600倍と報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-nvidia-korea-lg-cloid-flywheel",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "工場ロボットの学習・評価ループ",
+          "type": "claim",
+          "status": "verified",
+          "statement": "NVIDIAとLGはCLOiDを用いたGR00Tベースの製造作業を実工場で実演し、実データ取得、Cosmosによる拡張、GR00T学習、Jetson AGX Thorでの実行、仮想評価をつなぐ工程を説明した。",
+          "conditions": "企業報告の実演と開発工程。商用継続稼働、実験分母、省力化効果は未確認。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-nvidia-korea-physical-ai-ecosystem",
+                "revision": 1
+              },
+              "locator": "LG Electronics Advances Robot Learning and Factory Simulation",
+              "support": "NVIDIAとLGはCLOiDを用いたGR00Tベースの製造作業を実工場で実演し、実データ取得、Cosmosによる拡張、GR00T学習、Jetson AGX Thorでの実行、仮想評価をつなぐ工程を説明した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-nvidia-korea-kakao-l4",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "自動運転開発の連携計画",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Kakao Mobilityは独自の運転ソフトとNVIDIAの車載計算・安全関連基盤を組み合わせ、Kiaの用途別車両でL4システムを開発する計画を示した。",
+          "conditions": "計画。無人運行の実績、認証、商用化の確定日ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-nvidia-korea-physical-ai-ecosystem",
+                "revision": 1
+              },
+              "locator": "Kakao Mobility Collaborates",
+              "support": "Kakao Mobilityは独自の運転ソフトとNVIDIAの車載計算・安全関連基盤を組み合わせ、Kiaの用途別車両でL4システムを開発する計画を示した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-samsung-electronics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "Samsung Electronics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Samsung Electronics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "半導体・電子機器を開発製造する企業。",
+          "identity_uris": [],
+          "categories": [
+            "semiconductor"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-nvidia-korea-physical-ai-ecosystem",
+                "revision": 1
+              },
+              "locator": "発表本文",
+              "support": "半導体・電子機器を開発製造する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-lg-electronics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "LG Electronics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "LG Electronics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "電子機器とロボットの開発を行う企業。",
+          "identity_uris": [],
+          "categories": [
+            "robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-nvidia-korea-physical-ai-ecosystem",
+                "revision": 1
+              },
+              "locator": "発表本文",
+              "support": "電子機器とロボットの開発を行う企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-kakao-mobility",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "Kakao Mobility",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Kakao Mobility",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "モビリティサービスと運転システムの開発を行う企業。",
+          "identity_uris": [],
+          "categories": [
+            "autonomous-driving"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-nvidia-korea-physical-ai-ecosystem",
+                "revision": 1
+              },
+              "locator": "発表本文",
+              "support": "モビリティサービスと運転システムの開発を行う企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-lg-cloid",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "CLOiD",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "CLOiD",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "LGが製造作業の学習・実演に用いるロボット。",
+          "identity_uris": [],
+          "categories": [
+            "robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-nvidia-korea-physical-ai-ecosystem",
+                "revision": 1
+              },
+              "locator": "発表本文",
+              "support": "LGが製造作業の学習・実演に用いるロボット。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-nvidia-korea-physical-ai-ecosystem",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "NVIDIA・韓国企業：物理解析とロボット学習・運転システム",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-08:nvidia-korea-physical-ai-ecosystem",
+          "event_kind": "announcement",
+          "published_on": "2026-11-08",
+          "occurred_on": null,
+          "observed_on": "2026-12-13",
+          "summary": "半導体解析、工場作業の学習・実演、自動運転開発計画を発表。",
+          "claim_refs": [
+            {
+              "id": "clm-nvidia-korea-samsung-physics",
+              "revision": 1
+            },
+            {
+              "id": "clm-nvidia-korea-samsung-homogenization",
+              "revision": 1
+            },
+            {
+              "id": "clm-nvidia-korea-lg-cloid-flywheel",
+              "revision": 1
+            },
+            {
+              "id": "clm-nvidia-korea-kakao-l4",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-nvidia",
+              "revision": 1
+            },
+            {
+              "id": "ent-samsung-electronics",
+              "revision": 1
+            },
+            {
+              "id": "ent-lg-electronics",
+              "revision": 1
+            },
+            {
+              "id": "ent-kakao-mobility",
+              "revision": 1
+            },
+            {
+              "id": "ent-lg-cloid",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261108-physics-and-deployment",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "物理解析・経験生成・実機評価を別々の計算工程として改善する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "材料・熱解析、ロボット方策の学習と検証、車載での実行はいずれも物理世界に対応するが、評価対象と制約が異なる。計算の高速化を実機・事業の成果へ外挿せず、近似精度と実行条件を管理する。",
+          "evidence_refs": [
+            {
+              "id": "evt-nvidia-korea-physical-ai-ecosystem",
+              "revision": 1
+            }
+          ],
+          "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261108-cloid-data-flywheel",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "現場データ・仮想経験・方策学習・実機評価の循環",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "現場データ・仮想経験・方策学習・実機評価の循環",
+          "caption": "NVIDIA・LG発表の開発工程を概念化。製造ラインの実運用仕様や成果を示さない。",
+          "refs": [
+            {
+              "id": "clm-nvidia-korea-lg-cloid-flywheel",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "data",
+              "label": "現場のデータ取得",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "aug",
+              "label": "Cosmosで拡張",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "train",
+              "label": "GR00T学習",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "exec",
+              "label": "機体での実行",
+              "column": 3,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "eval",
+              "label": "仮想・実機の評価",
+              "column": 3,
+              "row": 2,
+              "role": "knowledge"
+            }
+          ],
+          "edges": [
+            {
+              "from": "data",
+              "to": "aug",
+              "relation": "information-flow",
+              "label": "経験"
+            },
+            {
+              "from": "aug",
+              "to": "train",
+              "relation": "information-flow",
+              "label": "学習資産"
+            },
+            {
+              "from": "train",
+              "to": "exec",
+              "relation": "sequence",
+              "label": "方策"
+            },
+            {
+              "from": "exec",
+              "to": "eval",
+              "relation": "information-flow",
+              "label": "結果"
+            },
+            {
+              "from": "eval",
+              "to": "data",
+              "relation": "feedback",
+              "label": "次の収集"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261108-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-08｜産業の物理解析とロボット学習を計算・検証基盤で支える",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-08",
+            "end": "2026-11-08"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/8表示のNVIDIA公式ブログを遡及確認。11/9 UTCのイベント更新にも同記事が載るため、公表時刻に差があることを記録した。別途の11/9 CoRL発表と混同しない。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "NVIDIAは韓国の企業とのPhysical AI連携について、Samsungの半導体設計と材料解析へのGPU・AI物理技術の適用を説明した。特定の熱・機械解析ではAIによる有効材料特性の推定、格子の粗化、GPU計算を組み合わせ、32コアCPUによる細格子計算約18時間に対して41秒と報告する。比較は計算方式と格子・ハードウェアを同時に変えた結果であり、GPU単体の高速化倍率ではない。解析結果の許容誤差、精度の再現性は別に評価する必要がある。",
+                  "refs": [
+                    {
+                      "id": "clm-nvidia-korea-samsung-physics",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-samsung-homogenization",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "LGとの連携ではCLOiDによる製造作業の実演と、現場データの収集、Cosmosによる経験の拡張、GR00Tの学習、Jetson AGX Thorでの機体実行、シミュレーション評価をつなぐ開発工程を報告した。今後も反復的に方策を検証・改善すると説明する。Kakao Mobilityとの連携は独自運転ソフトと車載計算・安全関連技術を統合し、L4運転システムを開発する計画である。二つの事象はいずれも特定用途の研究・開発の進展であり、継続した商用運用を保証するものではない。",
+                  "refs": [
+                    {
+                      "id": "clm-nvidia-korea-lg-cloid-flywheel",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-kakao-l4",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "Physical AIを扱う計算資源は用途別に制約が異なる。物理解析では、数値的な近似をどの精度で許容するかと計算時間の関係が重要になる。高精度な細格子解析に代わって粗格子と推定特性を使えば時間を短縮できる可能性があるが、必要な評価精度を満たすことが成立条件である。比較時はハードウェアの変更による効果とモデル・数値手法の変更による効果を分けて管理する。解析が速くなること自体を設計品質の向上や半導体製造の歩留まり改善として評価してはならない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261108-physics-and-deployment",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-samsung-physics",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-samsung-homogenization",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "ロボット学習の工程も、経験を収集する能力、観測から追加データを生成する能力、方策を訓練する能力、実機で結果を確認する能力に分けられる。実機のデータを使うことで仮想環境が実際の作業に近づく可能性があるが、生成データの妥当性と実機評価の精度を別に検証する必要がある。工場ごとの設備・機体・対象部品が変わる場合、データの再利用範囲、変更時の再学習・再試験、検証の責任境界を記録することが重要になる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261108-physics-and-deployment",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-lg-cloid-flywheel",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "車載システムでは学習時の計算資源と車両上で判断を実行する計算資源を分け、安全関連の設計・試験を独立に行う必要がある。工場ロボットにも同様に、学習・仮想評価の高速化と実行時の停止条件は別の問題として存在する。産業全体で共通基盤を導入する意義は、計算能力の規模に加えてデータ、評価環境、制御インターフェース、検証結果を再利用できることにある。今回の企業発表だけからその再利用効果を定量的に確定することはできない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261108-physics-and-deployment",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-lg-cloid-flywheel",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-kakao-l4",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "企業ブログの検索取得本文に限定。直接再取得、数値解析の精度・実機の試行条件・継続稼働、安全認証の独立検証は未実施。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "熱・機械解析は同等精度での時間と誤差、ロボットは仮想・実機の成功率・再学習工数、車両は適用範囲・検証手順・安全評価を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-nvidia-korea-samsung-homogenization",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-lg-cloid-flywheel",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-kakao-l4",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261108-cloid-data-flywheel",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261108-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-08｜60秒 Brief：産業の物理解析とロボット学習を計算・検証基盤で支える",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-08",
+            "end": "2026-11-08"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "NVIDIAは韓国企業との半導体物理解析、LGの工場ロボット学習・実演、Kakao MobilityのL4開発計画を公表。",
+                  "refs": [
+                    {
+                      "id": "clm-nvidia-korea-samsung-physics",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-samsung-homogenization",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-lg-cloid-flywheel",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-kakao-l4",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "物理解析の近似精度、経験生成、実機検証を分ける。",
+                  "refs": [
+                    {
+                      "id": "ins-20261108-physics-and-deployment",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "同等条件の解析時間と現場検証を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-nvidia-korea-samsung-homogenization",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-lg-cloid-flywheel",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-nvidia-korea-kakao-l4",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13の選択的遡及調査。公式取得本文・開催後報告・規則変更履歴に基づく。事象日と公表日を区別し、直接再取得失敗を明記。全探索枠、全文精査、独立再現は未完了。11/7は限定形式。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "0bc465394b9ee7087286406b280c34b9d9f4d343",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-14",
+        "end": "2026-11-14"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-ictu-physical-ai-convention-2026",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "Physical AI Convention 2026: Highlights",
+          "type": "source",
+          "status": "verified",
+          "url": "https://pai.quanrobotics.org/",
+          "publisher": "QuanRobotics × ICTU",
+          "source_kind": "primary",
+          "published_on": null,
+          "retrieved_on": "2026-12-13",
+          "notes": "主催者の開催後記録。11/14のHub開設、11/15の実機ワークショップを確認。開催後ページの初回掲載日は未確認。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-robodojo-leaderboard-governance",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "RoboDojo Leaderboard — Robot Manipulation Policy Rankings",
+          "type": "source",
+          "status": "verified",
+          "url": "https://robodojo-benchmark.com/leaderboard?bench=sim",
+          "publisher": "RoboDojo",
+          "source_kind": "primary",
+          "published_on": null,
+          "retrieved_on": "2026-12-13",
+          "notes": "2026-12-13取得時点の公式更新履歴。11/14および11/28の規則変更記載を区別する。後日の順位表を11/14の順位として使用しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-ictu-physical-ai-hub-launch",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "研究・産学連携拠点の開設",
+          "type": "claim",
+          "status": "verified",
+          "statement": "主催者は11月14日にベトナムのICTUでQuanSkillと協力するAI Research and Innovation Hubを開設し、研究から実装への移行を扱う討論・講演を開催したと報告した。",
+          "conditions": "開催後の主催者報告。長期的な研究成果、産業導入実績、投資額は未確認。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ictu-physical-ai-convention-2026",
+                "revision": 1
+              },
+              "locator": "Highlights / What's next",
+              "support": "主催者は11月14日にベトナムのICTUでQuanSkillと協力するAI Research and Innovation Hubを開設し、研究から実装への移行を扱う討論・講演を開催したと報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-robodojo-agent-rules-20261114",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "エージェント評価条件の明文化",
+          "type": "claim",
+          "status": "verified",
+          "statement": "RoboDojoは11月14日の公式更新履歴でAgent Trackの評価規則・課題記述の公開、タスク指示の標準化、更新規則から外れる既存提出のアスタリスク表示と説明を公表した。",
+          "conditions": "ベンチマーク運営者の評価規則の更新。個別モデルの性能改善・不正認定ではない。規則の条文全文は未精査。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robodojo-leaderboard-governance",
+                "revision": 1
+              },
+              "locator": "News 2026/11/14",
+              "support": "RoboDojoは11月14日の公式更新履歴でAgent Trackの評価規則・課題記述の公開、タスク指示の標準化、更新規則から外れる既存提出のアスタリスク表示と説明を公表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-ictu-thai-nguyen",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "Thai Nguyen University of Information and Communication Technology",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Thai Nguyen University of Information and Communication Technology",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "ベトナムで情報通信技術の教育研究とPhysical AI研究拠点を運営する大学。",
+          "identity_uris": [],
+          "categories": [
+            "education"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ictu-physical-ai-convention-2026",
+                "revision": 1
+              },
+              "locator": "発表本文",
+              "support": "ベトナムで情報通信技術の教育研究とPhysical AI研究拠点を運営する大学。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-quanrobotics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "QuanRobotics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "QuanRobotics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "ロボットのシミュレーション・知覚・データ・評価基盤を扱いICTUの会議を主催する企業。",
+          "identity_uris": [],
+          "categories": [
+            "robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ictu-physical-ai-convention-2026",
+                "revision": 1
+              },
+              "locator": "発表本文",
+              "support": "ロボットのシミュレーション・知覚・データ・評価基盤を扱いICTUの会議を主催する企業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-robodojo",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "RoboDojo",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "RoboDojo",
+          "entity_type": "benchmark",
+          "aliases": [],
+          "definition": "汎用ロボット操作方策を仮想・実機で評価するベンチマーク。",
+          "identity_uris": [],
+          "categories": [
+            "evaluation"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robodojo-leaderboard-governance",
+                "revision": 1
+              },
+              "locator": "発表本文",
+              "support": "汎用ロボット操作方策を仮想・実機で評価するベンチマーク。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-ictu-physical-ai-hub-launch",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "ICTU・QuanSkill：Physical AI研究拠点を開設",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-14:ictu-physical-ai-hub-launch",
+          "event_kind": "announcement",
+          "published_on": null,
+          "occurred_on": "2026-11-14",
+          "observed_on": "2026-12-13",
+          "summary": "11/14の開設と研究・産業界の交流を主催者が事後報告。",
+          "claim_refs": [
+            {
+              "id": "clm-ictu-physical-ai-hub-launch",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-ictu-thai-nguyen",
+              "revision": 1
+            },
+            {
+              "id": "ent-quanrobotics",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-robodojo-agent-rules-20261114",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "RoboDojo：Agent Trackの評価条件を標準化",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-14:robodojo-agent-rules-20261114",
+          "event_kind": "announcement",
+          "published_on": "2026-11-14",
+          "occurred_on": "2026-11-14",
+          "observed_on": "2026-12-13",
+          "summary": "規則・課題記述を公開し、旧条件からの差異を表示。",
+          "claim_refs": [
+            {
+              "id": "clm-robodojo-agent-rules-20261114",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-robodojo",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261114-shared-research-infrastructure",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "研究の普及に必要な共有実験環境と評価規約",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "研究拠点の開設は実装能力の共有、評価規則の明文化は比較可能な知識の共有に関わる。人材・環境・評価条件を独立した研究基盤として整備する必要がある。",
+          "evidence_refs": [
+            {
+              "id": "evt-ictu-physical-ai-hub-launch",
+              "revision": 1
+            },
+            {
+              "id": "evt-robodojo-agent-rules-20261114",
+              "revision": 1
+            }
+          ],
+          "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261114-evaluation-contract",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "評価条件を記録して結果の比較可能性を維持する",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "評価条件を記録して結果の比較可能性を維持する",
+          "caption": "規則の更新内容に基づく概念図。個別の評価・採点手順の全仕様ではない。",
+          "refs": [
+            {
+              "id": "clm-robodojo-agent-rules-20261114",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261114-shared-research-infrastructure",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "rules",
+              "label": "規則・課題記述",
+              "column": 0,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "run",
+              "label": "評価実行",
+              "column": 1,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "meta",
+              "label": "条件・逸脱を記録",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "result",
+              "label": "比較対象の選択",
+              "column": 3,
+              "row": 0,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "rules",
+              "to": "run",
+              "relation": "dependency",
+              "label": "評価条件"
+            },
+            {
+              "from": "run",
+              "to": "meta",
+              "relation": "information-flow",
+              "label": "試験記録"
+            },
+            {
+              "from": "meta",
+              "to": "result",
+              "relation": "association",
+              "label": "条件で区分"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261114-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-14｜研究拠点と評価規則をPhysical AIの共有基盤にする",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-14",
+            "end": "2026-11-14"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/14の研究拠点開設は主催者の開催後報告で確認した。RoboDojoの規則変更は運営者の公式更新履歴に日付が明記される。提供日と観測日を区別し、後日の順位表の結果を当日の実績として利用しない。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "ベトナムのICTUでは11月14日、QuanSkillとのAI Research and Innovation Hubが開設され、QuanRobotics等の関係者が参加するPhysical AI Conventionが開催されたと主催者が事後報告した。研究から実環境での利用へ移行する際の検証や技術基盤、人材育成を扱う講演・討論を行ったという。拠点は応用研究、学生の開発、大学・産業界の連携を継続するための場として説明される。これは研究活動の実施基盤に関する事象であり、新たなロボットモデルの性能改善や商用化の実績とは異なる。",
+                  "refs": [
+                    {
+                      "id": "clm-ictu-physical-ai-hub-launch",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "RoboDojoは11月14日の更新でAgent Trackの公式評価規則とタスク記述を公開し、評価要件を明確にしてタスク指示を標準化したと説明した。最新規則に合わない既存の提出にはアスタリスクと説明を付ける方針も公表した。評価に使う手段や課題指示が変わる場合、結果の得点だけでは厳密に比較できないため、提出条件を明示する必要がある。今回確認したのは規則公開・変更履歴であり、個々の提出の適合性や再評価の結果を検証したものではない。",
+                  "refs": [
+                    {
+                      "id": "clm-robodojo-agent-rules-20261114",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "Physical AIの技術を普及させるには、研究者が実機・仮想環境を利用できること、別の研究者が同じ試験を再実行できること、研究成果と現場の課題を結び付ける場があることが必要になる。研究拠点の開設は、個々の研究結果を供給するというより、それらを繰り返し生産し検証する環境を形成する事象として観測できる。一方、ベンチマークの評価規則は、計測した結果を他者が理解し利用するための契約になる。機材や人材の整備と評価条件の共有は、同じ研究基盤の異なる側面である。",
+                  "refs": [
+                    {
+                      "id": "ins-20261114-shared-research-infrastructure",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ictu-physical-ai-hub-launch",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robodojo-agent-rules-20261114",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "特にエージェントによるロボット制御は、固定された学習済み方策による評価と異なる条件が生じる場合がある。許可される情報、モデル呼び出し、試験中に変更できるコードや技能、課題記述の粒度が違えば、同じ成功率でも示している能力の意味が変わる。比較に使用する規則と評価実行の版を関連付け、旧条件の結果を無条件に現行結果と混在させないことが重要になる。旧規則で得た結果を保持することと、新規則に準拠した結果と同等に扱うことも別の判断である。",
+                  "refs": [
+                    {
+                      "id": "clm-robodojo-agent-rules-20261114",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261114-shared-research-infrastructure",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "産学連携でも同じ考え方を適用できる。教育・共同研究で作成した技能や試験を次のチームが利用するには、ソースコードだけでなく機体・センサーの構成、データの取得方法、試験条件、許容される変更範囲を保存する必要がある。研究拠点の継続活動を評価する際は、参加者数・講演数ではなく、再利用可能な研究資産の形成、第三者の再現、共同研究の継続と現場検証への接続を別々に追いたい。これは主催者が報告した成果ではなく、観測上の評価軸の提案である。",
+                  "refs": [
+                    {
+                      "id": "ins-20261114-shared-research-infrastructure",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ictu-physical-ai-hub-launch",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robodojo-agent-rules-20261114",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "主催者と運営者の一次公開資料の範囲。研究成果や個別提出の独立検証、規則の全条文、産業実装効果は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "研究拠点は公開された研究資産、共同研究、実機検証の成果を追う。RoboDojoは規則版、提出条件、例外表示、同一条件による再評価と11/28の続報を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-ictu-physical-ai-hub-launch",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robodojo-agent-rules-20261114",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261114-evaluation-contract",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261114-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-14｜60秒 Brief：研究拠点と評価規則をPhysical AIの共有基盤にする",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-14",
+            "end": "2026-11-14"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "ICTUは研究拠点の開設を事後報告。RoboDojoはAgent Trackの規則・課題記述を公開した。",
+                  "refs": [
+                    {
+                      "id": "clm-ictu-physical-ai-hub-launch",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robodojo-agent-rules-20261114",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "研究環境の共有と評価条件の共有を独立した基盤として整える。",
+                  "refs": [
+                    {
+                      "id": "ins-20261114-shared-research-infrastructure",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "再現資産、規則版、例外を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-ictu-physical-ai-hub-launch",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robodojo-agent-rules-20261114",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13の選択的遡及調査。公式取得本文・開催後報告・規則変更履歴に基づく。事象日と公表日を区別し、直接再取得失敗を明記。全探索枠、全文精査、独立再現は未完了。11/7は限定形式。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "0bc465394b9ee7087286406b280c34b9d9f4d343",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-15",
+        "end": "2026-11-15"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "clm-ictu-physical-ai-workshop-20261115",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "実機演習の開催",
+          "type": "claim",
+          "status": "verified",
+          "statement": "主催者は11月15日にICTUで実機ワークショップを開催し、学生が小グループでセンサーを配線し移動ロボットを組み立て、動作をプログラムして試験したと報告した。",
+          "conditions": "開催後の主催者記録。教育の到達率、参加人数、実験結果の独立評価ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-ictu-physical-ai-convention-2026",
+                "revision": 1
+              },
+              "locator": "Highlights / Workshops / Day 02",
+              "support": "主催者は11月15日にICTUで実機ワークショップを開催し、学生が小グループでセンサーを配線し移動ロボットを組み立て、動作をプログラムして試験したと報告した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-ictu-physical-ai-workshop-20261115",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "ICTU：Physical AIの実機ハンズオンを開催",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-15:ictu-physical-ai-workshop-20261115",
+          "event_kind": "other",
+          "published_on": null,
+          "occurred_on": "2026-11-15",
+          "observed_on": "2026-12-13",
+          "summary": "前日に開設した研究拠点で実機演習を実施。",
+          "claim_refs": [
+            {
+              "id": "clm-ictu-physical-ai-workshop-20261115",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-ictu-thai-nguyen",
+              "revision": 1
+            },
+            {
+              "id": "ent-quanrobotics",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261115-embodied-engineering-skills",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "センサーから物理動作までの検証を人材育成の単位とする",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "実機演習では概念理解に加え、観測・判断・指令・物理動作・再計測の接続と、異常時の原因特定を経験できる。学習成果は参加者数でなく再現・変更・検証能力でも評価すべきである。",
+          "evidence_refs": [
+            {
+              "id": "evt-ictu-physical-ai-workshop-20261115",
+              "revision": 1
+            },
+            {
+              "id": "evt-ictu-physical-ai-hub-launch",
+              "revision": 1
+            }
+          ],
+          "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261115-robotics-learning-loop",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "実機演習で確認する観測・制御・再検証のループ",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "実機演習で確認する観測・制御・再検証のループ",
+          "caption": "実機教育の概念図。主催者の具体的カリキュラムや試験手順そのものではない。",
+          "refs": [
+            {
+              "id": "clm-ictu-physical-ai-workshop-20261115",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261115-embodied-engineering-skills",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "sensor",
+              "label": "センサー入力",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "program",
+              "label": "処理・判断",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "drive",
+              "label": "モータの動作",
+              "column": 2,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "test",
+              "label": "結果の確認",
+              "column": 2,
+              "row": 2,
+              "role": "knowledge"
+            },
+            {
+              "id": "fix",
+              "label": "配線・設定の修正",
+              "column": 0,
+              "row": 2,
+              "role": "knowledge"
+            }
+          ],
+          "edges": [
+            {
+              "from": "sensor",
+              "to": "program",
+              "relation": "information-flow",
+              "label": "観測"
+            },
+            {
+              "from": "program",
+              "to": "drive",
+              "relation": "command-flow",
+              "label": "指令"
+            },
+            {
+              "from": "drive",
+              "to": "test",
+              "relation": "information-flow",
+              "label": "結果"
+            },
+            {
+              "from": "test",
+              "to": "fix",
+              "relation": "feedback",
+              "label": "原因確認"
+            },
+            {
+              "from": "fix",
+              "to": "sensor",
+              "relation": "sequence",
+              "label": "再試験"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261115-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-15｜実機演習からPhysical AIの実装・検証能力を形成する",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-15",
+            "end": "2026-11-15"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/15のICTUワークショップは主催者の開催後記録で確認。11/14の研究拠点開設とは活動の内容を区別し、同じ出典を参照する。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "ICTUで11月15日にPhysical AI・ロボティクスの実機ワークショップが開催された。主催者は学生が小グループでセンサーを配線し、移動ロボットを組み立て、動作をプログラムして試験する活動を行ったと事後報告する。11月14日の研究拠点開設と討論に続き、参加者が物理的なシステムを構成して実行する教育活動として位置付けられる。開催後の写真や説明から実施は確認できるが、参加者の能力がどの程度向上したか、全チームが同じ課題を達成したかを示す評価は確認できない。",
+                  "refs": [
+                    {
+                      "id": "clm-ictu-physical-ai-workshop-20261115",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "Physical AIの人材育成では、モデルを呼び出して出力を得る操作だけではなく、観測された信号が実際の物理動作へつながる条件を理解する必要がある。例えば移動ロボットが想定した経路を通らないとき、プログラムの誤り、センサーの取り付けや配線、モータの状態、電源、環境の違いなどを個別に調べることになる。システムを組み立てて結果を観測する演習は、このような原因の切り分けを実際の身体と環境を使って学ぶ機会になり得る。",
+                  "refs": [
+                    {
+                      "id": "ins-20261115-embodied-engineering-skills",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ictu-physical-ai-workshop-20261115",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "演習の成果を評価する際、完成したロボットの台数や参加人数は活動量の指標になるが、実装能力の獲得を直接表さない。試験条件を自分で定め、同じ条件で再実行できること、入力を変更して結果の差を説明できること、失敗時に原因を特定して修正できることなどを別に確認する必要がある。高度な身体知能モデルを使う場合も、機体固有の設定とソフトウェアの変更を分け、仮想環境の結果を実機で検証する能力が必要になる。これは当日のワークショップにおける実測結果ではなく、教育活動を追跡するための評価軸である。",
+                  "refs": [
+                    {
+                      "id": "ins-20261115-embodied-engineering-skills",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "11月13日のNTT西日本等による実機教育の計画、14日のICTU研究拠点開設と併せて見ると、Physical AIに必要な人材や開発環境の供給を技術モデルの更新と別に観測する意義がある。人材を増やしたという報告だけでなく、教育で形成された試験コード、データ、実機の設定、失敗の知識が次の研究や開発で再利用できるかを追う。教育を個人の技能獲得だけでなく、共同で開発・検証できる組織的な能力の形成として捉えることが重要である。",
+                  "refs": [
+                    {
+                      "id": "ins-20261115-embodied-engineering-skills",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-ictu-physical-ai-workshop-20261115",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "主催者の開催後記録に基づく。演習の詳しい課題、参加人数、学習成果、再利用可能な教材・コードの公開状況は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "使用機体と教材、参加チームの課題、再現手順、失敗からの修正記録、演習後の共同研究・実装への継続性を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-ictu-physical-ai-workshop-20261115",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261115-embodied-engineering-skills",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261115-robotics-learning-loop",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261115-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-15｜60秒 Brief：実機演習からPhysical AIの実装・検証能力を形成する",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-15",
+            "end": "2026-11-15"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "ICTUは11/15にセンサー配線・移動ロボットの組立・プログラム・試験を行う実機演習を開催したと報告。",
+                  "refs": [
+                    {
+                      "id": "clm-ictu-physical-ai-workshop-20261115",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "実機での観測・制御・原因特定を学習成果として捉える。",
+                  "refs": [
+                    {
+                      "id": "ins-20261115-embodied-engineering-skills",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "教材・再現手順・演習後の活動を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-ictu-physical-ai-workshop-20261115",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13の選択的遡及調査。公式取得本文・開催後報告・規則変更履歴に基づく。事象日と公表日を区別し、直接再取得失敗を明記。全探索枠、全文精査、独立再現は未完了。11/7は限定形式。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "0bc465394b9ee7087286406b280c34b9d9f4d343",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-27",
+        "end": "2026-11-27"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "AI 로봇이 배우는 동작 데이터, 국가표준(KS)으로 체계화 추진",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172462/view?mno=&pageIndex=1",
+          "publisher": "韓国産業通商部 国家技術標準院（KATS）",
+          "source_kind": "primary",
+          "published_on": "2026-11-27",
+          "retrieved_on": "2026-12-13",
+          "notes": "公式HTML発表とKDI政策資料 https://eiec.kdi.re.kr/policy/materialView.do?depth1=L0000&depth2=L0200&device=&num=290297&pg=&pp=&search_txt=&topic=&J を照合。11/27公開・意見募集開始。標準案の全条文は未確認。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-kats-robot-dataset-consultation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "ロボット操作学習データセットの国家標準案",
+          "type": "claim",
+          "status": "verified",
+          "statement": "韓国国家技術標準院は11月27日からロボット操作学習用データセットのKS制定案を60日間予告公示し、産業界の意見を募集すると発表した。",
+          "conditions": "標準案・意見募集。最終的なKS制定や国際標準の成立を意味しない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "韓国国家技術標準院は11月27日からロボット操作学習用データセットのKS制定案を60日間予告公示し、産業界の意見を募集すると発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-kats-robot-dataset-lifecycle",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "生成工程とデータ構造の標準化",
+          "type": "claim",
+          "status": "verified",
+          "statement": "案はデータセットの計画、収集、前処理、保存に関する要求と、作業環境・内容・過程の記録構造を定める方向を示す。",
+          "conditions": "政府発表に記載された案の範囲。最終的な必須フィールド・実装仕様は未確定。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+                "revision": 1
+              },
+              "locator": "標準案の内容",
+              "support": "案はデータセットの計画、収集、前処理、保存に関する要求と、作業環境・内容・過程の記録構造を定める方向を示す。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-kats-robot-dataset-synchronization",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "センサーと行動データの時系列対応",
+          "type": "claim",
+          "status": "verified",
+          "statement": "案は映像・音声等のセンサー情報とロボットの状態・行動データを時間順で対応させ、保存方法とメタデータ形式を整理する方針を示す。",
+          "conditions": "案の概要。同期精度の数値要件、通信プロトコル、各機体の相互運用性は未確認。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+                "revision": 1
+              },
+              "locator": "標準案の内容",
+              "support": "案は映像・音声等のセンサー情報とロボットの状態・行動データを時間順で対応させ、保存方法とメタデータ形式を整理する方針を示す。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-kats-robot-dataset-standard-roadmap",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "標準の制定・品質評価・国際提案の計画",
+          "type": "claim",
+          "status": "verified",
+          "statement": "国家技術標準院は産業界の意見を反映し2027年上半期のKS制定を目指し、学習データの品質検証・評価に関する標準を2027年初めに開発して国際標準へ提案する計画を示した。",
+          "conditions": "政府の計画。制定日・国際採択・実際の採用は未確認。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+                "revision": 1
+              },
+              "locator": "今後の予定",
+              "support": "国家技術標準院は産業界の意見を反映し2027年上半期のKS制定を目指し、学習データの品質検証・評価に関する標準を2027年初めに開発して国際標準へ提案する計画を示した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-kats",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "Korean Agency for Technology and Standards",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Korean Agency for Technology and Standards",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "韓国の国家標準策定を担う機関。",
+          "identity_uris": [],
+          "categories": [
+            "standardization"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+                "revision": 1
+              },
+              "locator": "発表本文",
+              "support": "韓国の国家標準策定を担う機関。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-ks-robot-manipulation-learning-dataset-proposal",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "KS robot manipulation learning dataset proposal",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "KS robot manipulation learning dataset proposal",
+          "entity_type": "standard",
+          "aliases": [],
+          "definition": "ロボット操作学習データの生成・記録・保存・メタデータの共通化を目指す韓国の国家標準案。",
+          "identity_uris": [],
+          "categories": [
+            "robot-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+                "revision": 1
+              },
+              "locator": "発表本文",
+              "support": "ロボット操作学習データの生成・記録・保存・メタデータの共通化を目指す韓国の国家標準案。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-kats-robot-manipulation-dataset-ks-proposal",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "韓国KATS：ロボット操作学習データの国家標準案を公表",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-27:kats-robot-manipulation-dataset-ks-proposal",
+          "event_kind": "policy",
+          "published_on": "2026-11-27",
+          "occurred_on": "2026-11-27",
+          "observed_on": "2026-12-13",
+          "summary": "11/27から60日間の意見募集を開始。データ生成工程、時系列対応、保存・メタデータを対象。",
+          "claim_refs": [
+            {
+              "id": "clm-kats-robot-dataset-consultation",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-lifecycle",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-synchronization",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-standard-roadmap",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-kats",
+              "revision": 1
+            },
+            {
+              "id": "ent-ks-robot-manipulation-learning-dataset-proposal",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261127-robot-data-interoperability",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "学習データを再利用可能な契約として扱う",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "身体ごとに異なる観測・状態・行動の記録仕様を共通化する動きは、学習資産の交換と再評価の条件を明示する取り組み。形式の共通化と、身体差・品質・利用条件の解消を区別する。",
+          "evidence_refs": [
+            {
+              "id": "evt-kats-robot-manipulation-dataset-ks-proposal",
+              "revision": 1
+            },
+            {
+              "id": "evt-robocap-10k-paper",
+              "revision": 1
+            },
+            {
+              "id": "evt-airoa-0",
+              "revision": 1
+            },
+            {
+              "id": "evt-ropedia-xperience-2",
+              "revision": 1
+            }
+          ],
+          "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261127-data-standard-lifecycle",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "計画・収集・同期・前処理・保存のデータ契約",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "計画・収集・同期・前処理・保存のデータ契約",
+          "caption": "政府発表の概要を基にした概念図。KS案の正式な規格構造や全要求ではない。",
+          "refs": [
+            {
+              "id": "clm-kats-robot-dataset-lifecycle",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-synchronization",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261127-robot-data-interoperability",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "plan",
+              "label": "計測・作業の計画",
+              "column": 0,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "capture",
+              "label": "観測・状態・行動",
+              "column": 1,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "sync",
+              "label": "時間の対応付け",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "process",
+              "label": "前処理・保存",
+              "column": 3,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "meta",
+              "label": "メタデータ・来歴",
+              "column": 2,
+              "row": 2,
+              "role": "knowledge"
+            },
+            {
+              "id": "reuse",
+              "label": "学習・評価で再利用",
+              "column": 3,
+              "row": 2,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "plan",
+              "to": "capture",
+              "relation": "dependency",
+              "label": "収集条件"
+            },
+            {
+              "from": "capture",
+              "to": "sync",
+              "relation": "information-flow",
+              "label": "時系列"
+            },
+            {
+              "from": "sync",
+              "to": "process",
+              "relation": "sequence",
+              "label": "整形"
+            },
+            {
+              "from": "process",
+              "to": "meta",
+              "relation": "information-flow",
+              "label": "属性"
+            },
+            {
+              "from": "meta",
+              "to": "reuse",
+              "relation": "association",
+              "label": "条件確認"
+            },
+            {
+              "from": "process",
+              "to": "reuse",
+              "relation": "information-flow",
+              "label": "データ"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261127-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-27｜ロボット操作学習データの共有を支える国家標準案",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-27",
+            "end": "2026-11-27"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/27付の韓国国家技術標準院の公式発表と政策資料を遡及確認した。国家標準の制定案であり、確定規格ではない。川崎重工とBeckhoffの11/27日本側資料は11/26の既存MOUに関連するため別事象に数えない。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "韓国産業通商部の国家技術標準院は、人型ロボット等の操作学習データを共有・活用しやすくする目的で、ロボット操作学習用データセットの国家標準（KS）制定案を公表した。11月27日から60日間の予告公示を行い、産業界から意見を募集する。企業や機体によって記録の構造や属性が異なり、データの共有・再利用が難しいことを背景として挙げている。現時点で標準の成立や規制上の義務化を示すものではない。",
+                  "refs": [
+                    {
+                      "id": "clm-kats-robot-dataset-consultation",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "政府発表は、データセットの計画、収集、前処理、保存などの生成工程の要求を示し、作業を行う環境、作業内容、過程を記録するデータ構造を定義する方向を説明している。作業中の画像・音声などのセンサー情報と、ロボットの状態・行動のデータを時間順で対応させること、保存とメタデータの形式を整理することを含む。産業界の意見を反映して2027年上半期のKS制定を目指し、品質検証や評価に関する標準を2027年初めに開発して国際標準へ提案する計画も示した。具体的なフィールド、同期誤差の数値要件、品質基準の全条文は今回の資料から確定しない。",
+                  "refs": [
+                    {
+                      "id": "clm-kats-robot-dataset-lifecycle",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-synchronization",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-standard-roadmap",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "11月のAIRoA-0、Ropedia、RoboCap-10kでは、人の実演、環境の3D計測、一人称作業データをロボット学習へ利用する取り組みを観測した。これらはそれぞれ収集装置、観測表現、タスクの構成、機体への変換方式が異なる。データを企業や開発環境を越えて利用するには、画像・動作のファイルを渡すだけでは足りない。どの機体・センサー・座標系・時刻・作業条件で記録されたか、どの前処理を行ったかを判断できる必要がある。記録形式を共通化することは、その判断のために必要な情報を相互に解釈できる状態へ近づける。",
+                  "refs": [
+                    {
+                      "id": "ins-20261127-robot-data-interoperability",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-lifecycle",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-synchronization",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "ただし同じ形式で記録したデータが、そのまま異なる身体へ適用できるわけではない。状態や行動を表す座標、把持器の構造、関節の可動範囲、センサー精度、記録周期が違うと、同じ作業でも動作の変換が必要になる。また映像と行動が同期していても、対象物の位置・力・接触状態が必要な精度で得られているかは別の評価である。標準化の効果を測る際は、形式変換工数、必要な属性が欠損する割合、機体間の変換誤差、追加実演や再学習に必要な負担を分ける。データ交換可能性と技能移植の成功を同一視しない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261127-robot-data-interoperability",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-lifecycle",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-synchronization",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "組織横断でPhysical AI開発を行う場合、この種の標準を学習データのインターフェース契約として捉えることができる。収集前に作業の定義・機体設定・計測方法を明記し、生成後に版・変換履歴・品質の検査結果・利用条件を保持する。学習資産を更新したとき、どのモデルと評価がその版を使ったかを追跡できれば、データの誤りや仕様変更に起因する影響を特定しやすい。国際標準化の提案と実際の採用時期は不確実であり、現時点で特定形式へ固定するのではなく、データ契約と変換層を独立に設計することが望ましい。",
+                  "refs": [
+                    {
+                      "id": "ins-20261127-robot-data-interoperability",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-standard-roadmap",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "政府公式の発表概要に基づく。制定案全文・最終条文、国際採択、各企業の採用・性能・費用への効果は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "予告公示後の改訂内容と最終KS、同期・メタデータ・品質評価の要求、国際提案、実際の企業間データ交換・再学習工数を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-kats-robot-dataset-consultation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-lifecycle",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-synchronization",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-standard-roadmap",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261127-data-standard-lifecycle",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261127-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-27｜60秒 Brief：ロボット操作学習データの共有を支える国家標準案",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-27",
+            "end": "2026-11-27"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "韓国KATSは11/27からロボット操作学習データのKS制定案について60日間の意見募集を開始。生成工程・時系列同期・保存・メタデータを対象とする。",
+                  "refs": [
+                    {
+                      "id": "clm-kats-robot-dataset-consultation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-lifecycle",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-synchronization",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "形式の共通化と身体間の技能移植・品質を分ける。",
+                  "refs": [
+                    {
+                      "id": "ins-20261127-robot-data-interoperability",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "最終規格・品質評価・企業の採用を確認。",
+                  "refs": [
+                    {
+                      "id": "clm-kats-robot-dataset-standard-roadmap",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13の選択的遡及調査。公式取得本文・開催後報告・規則変更履歴に基づく。事象日と公表日を区別し、直接再取得失敗を明記。全探索枠、全文精査、独立再現は未完了。11/7は限定形式。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "0bc465394b9ee7087286406b280c34b9d9f4d343",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-28",
+        "end": "2026-11-28"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "clm-robodojo-agent-track-update-20261128",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "移行期の提出結果を区別して掲載",
+          "type": "claim",
+          "status": "verified",
+          "statement": "RoboDojoは11月28日に、11/14以前に評価待ちとなっていた最新規則非準拠のAgent Track提出について、逸脱の説明と強調したアスタリスクを付けて評価を行う方針を示した。",
+          "conditions": "運営者の移行方針。非準拠は自動的に不正を意味しない。個別提出の適合性を独立検証していない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robodojo-leaderboard-governance",
+                "revision": 1
+              },
+              "locator": "News 2026/11/28",
+              "support": "RoboDojoは11月28日に、11/14以前に評価待ちとなっていた最新規則非準拠のAgent Track提出について、逸脱の説明と強調したアスタリスクを付けて評価を行う方針を示した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-robodojo-agent-track-separate-mixed",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "規則準拠結果と移行期結果の表示区分",
+          "type": "claim",
+          "status": "verified",
+          "statement": "RoboDojoはSeparate表示のRoboDojo-Agentと、例外付き提出を順位に含めるMixed表示のRoboDojo-Agent*を区別し、アスタリスク結果は完全準拠の公式Agent Track結果ではないと説明した。",
+          "conditions": "表示・集計規則の更新。Mixed内の順位と準拠結果の順位を同じ比較条件として扱わない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robodojo-leaderboard-governance",
+                "revision": 1
+              },
+              "locator": "News 2026/11/28",
+              "support": "RoboDojoはSeparate表示のRoboDojo-Agentと、例外付き提出を順位に含めるMixed表示のRoboDojo-Agent*を区別し、アスタリスク結果は完全準拠の公式Agent Track結果ではないと説明した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-robodojo-agent-track-update-20261128",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "RoboDojo：評価規則移行期の結果表示を区分",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-28:robodojo-agent-track-update-20261128",
+          "event_kind": "announcement",
+          "published_on": "2026-11-28",
+          "occurred_on": "2026-11-28",
+          "observed_on": "2026-12-13",
+          "summary": "旧条件で待機していたAgent Track提出の評価継続とSeparate/Mixed表示を発表。",
+          "claim_refs": [
+            {
+              "id": "clm-robodojo-agent-track-update-20261128",
+              "revision": 1
+            },
+            {
+              "id": "clm-robodojo-agent-track-separate-mixed",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-robodojo",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261128-evaluation-version-governance",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "評価規則の変更履歴を性能結果と一緒に保存する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "11/14の評価規則明文化と11/28の例外表示は、評価資産の版・実行条件・移行期の扱いが得点の意味を左右することを示す。研究の継続性と比較可能性の両方を維持する設計が必要。",
+          "evidence_refs": [
+            {
+              "id": "evt-robodojo-agent-track-update-20261128",
+              "revision": 1
+            },
+            {
+              "id": "evt-robodojo-agent-rules-20261114",
+              "revision": 1
+            }
+          ],
+          "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261128-evaluation-migration",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "評価規則の版と例外を分離する結果管理",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "評価規則の版と例外を分離する結果管理",
+          "caption": "RoboDojoの移行方針を示す説明図。個別提出の採点手順や適合性判定の実装を表すものではない。",
+          "refs": [
+            {
+              "id": "clm-robodojo-agent-track-update-20261128",
+              "revision": 1
+            },
+            {
+              "id": "clm-robodojo-agent-track-separate-mixed",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261128-evaluation-version-governance",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "old",
+              "label": "旧条件の提出",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "new",
+              "label": "現行条件の提出",
+              "column": 0,
+              "row": 2,
+              "role": "observation"
+            },
+            {
+              "id": "tag",
+              "label": "逸脱条件を明記",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "check",
+              "label": "準拠条件を確認",
+              "column": 1,
+              "row": 2,
+              "role": "knowledge"
+            },
+            {
+              "id": "mixed",
+              "label": "Mixed表示",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "official",
+              "label": "Separate表示",
+              "column": 2,
+              "row": 2,
+              "role": "knowledge"
+            }
+          ],
+          "edges": [
+            {
+              "from": "old",
+              "to": "tag",
+              "relation": "information-flow",
+              "label": "例外記録"
+            },
+            {
+              "from": "new",
+              "to": "check",
+              "relation": "information-flow",
+              "label": "検証"
+            },
+            {
+              "from": "tag",
+              "to": "mixed",
+              "relation": "association",
+              "label": "区分掲載"
+            },
+            {
+              "from": "check",
+              "to": "mixed",
+              "relation": "association",
+              "label": "比較候補"
+            },
+            {
+              "from": "check",
+              "to": "official",
+              "relation": "dependency",
+              "label": "準拠結果"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261128-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-28｜ロボット評価の規則変更と過去結果の再利用を両立する",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-28",
+            "end": "2026-11-28"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11/28のRoboDojo公式更新履歴を確認した。11/14の規則公開を先行事象として参照する。最新の順位表を当日の結果として遡及利用しない。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "RoboDojoは11月28日、11月14日以前から評価の順番を待っていたAgent Track提出のうち最新の規則に適合しないものについても、費やされた開発努力を考慮し評価する方針を公表した。逸脱内容を説明し、アスタリスクを強調して表示する。評価条件をそろえるための新しい規則と、移行期に提出された成果を保持することを分けて扱う運営上の変更である。非準拠という分類は、個別の提出者の不正や性能の低さを意味しない。",
+                  "refs": [
+                    {
+                      "id": "clm-robodojo-agent-track-update-20261128",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "運営者は、SeparateモードのRoboDojo-Agentと、例外付きの提出も順位表示に含めるMixedモードのRoboDojo-Agent*を区分すると説明した。アスタリスク付きの結果は完全に現行規則へ準拠した公式Agent Trackの結果ではないと明記する。11月14日の評価規則・課題記述の公開から続く運用上の更新であり、新しいモデルの成功率の報告とは別の事象である。",
+                  "refs": [
+                    {
+                      "id": "clm-robodojo-agent-track-separate-mixed",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "ベンチマークの評価値は、モデルの能力だけではなく、そのモデルに与えられた情報と実行条件の組合せに対する観測である。例えばエージェントが試行中に利用できる外部情報や計算資源、技能を再利用できる範囲、試験時に変更できるコードの条件が異なれば、得点が同じでも評価対象が同じとは限らない。新規則を設ける場合、過去の得点を破棄してしまうと研究の変遷を追跡しにくくなる。一方、過去結果と現行条件の結果を同一順位に並べると比較可能性が損なわれる。条件と結果を一緒に保存し、閲覧・分析時に対象を選択できるようにする設計が必要になる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261128-evaluation-version-governance",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robodojo-agent-track-update-20261128",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robodojo-agent-track-separate-mixed",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "Physical AIの開発プロセスでは、評価環境や物理エンジンの更新によって、同じ方策の評価値が変化することがある。データの収集・前処理条件の変更でも同様の問題が生じる。評価規則の版、課題集合、モデル・技能版、実行資源、許可された操作、試行回数を対応付けて保存することが、結果を比較する前提になる。現行条件から逸脱する結果を例外として保管するときは、どの条件が異なるかを明示し、同一条件の回帰試験を優先する。例外付きの順位は探索の参考になっても、規則に準拠した比較を置き換えない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261128-evaluation-version-governance",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robodojo-agent-track-separate-mixed",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "11月25日のRegHarnessは実行時の統制と技能改訂を分離する研究として観測した。この研究の評価値を別のベンチマークへ転用して順位を作ることはできないが、技能の変更をどの条件で認めるかという問題は共通する。開発側が実行結果から技能を更新する能力と、評価側がその更新の許容範囲を明示する能力を別々に設計する。27日の韓国のデータ標準案も記録の共通化を扱うが、評価規則の準拠・性能比較とは別の範囲を対象にしている。データ契約・実行契約・評価契約を独立した知識資産として管理する観点が重要になる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261128-evaluation-version-governance",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robodojo-agent-track-update-20261128",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-regharness-governance",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-kats-robot-dataset-lifecycle",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "運営者の公式更新履歴に基づく。評価規則全文と個別の逸脱記録、再評価・独立再現は未確認。北九州の実機ハッカソンは事前案内と参加者の後日記録を確認したが、主催者の結果資料未確認のため別の技術Eventとしては追加していない。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "規則版、Separate/Mixedの表示条件、提出ごとの例外、再評価時の条件一致、運営者による評価プロトコル改訂を追跡する。",
+                  "refs": [
+                    {
+                      "id": "clm-robodojo-agent-track-update-20261128",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robodojo-agent-track-separate-mixed",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261128-evaluation-version-governance",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261128-evaluation-migration",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261128-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T19:30:46+09:00",
+          "classification": "public",
+          "title": "2026-11-28｜60秒 Brief：ロボット評価の規則変更と過去結果の再利用を両立する",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-28",
+            "end": "2026-11-28"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "RoboDojoは11/28に旧条件提出の評価継続とSeparate/Mixed表示の区分を公表。",
+                  "refs": [
+                    {
+                      "id": "clm-robodojo-agent-track-update-20261128",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robodojo-agent-track-separate-mixed",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "旧結果を保持しても現行規則の結果と同じ条件で比較しない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261128-evaluation-version-governance",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "規則版、逸脱、再評価を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-robodojo-agent-track-update-20261128",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robodojo-agent-track-separate-mixed",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13の選択的遡及調査。公式取得本文・開催後報告・規則変更履歴に基づく。事象日と公表日を区別し、直接再取得失敗を明記。全探索枠、全文精査、独立再現は未完了。11/7は限定形式。"
+    }
+  ],
+  "notes": "不足日の追加調査。1,7,8,14,15,27,28の7日。11/1は提携発効日、11/8は個別記事表示日、11/14・15は開催日、11/27は国家標準案、11/14・28は評価規則の独立した更新。11/7は根拠不足、11/21は次の独立処理。未承認・未公開。"
+}

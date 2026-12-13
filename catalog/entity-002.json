@@ -1,6 +1,18 @@
 [
   {
     "aliases": [
+      "Figure Index"
+    ],
+    "canonical_name": "Index",
+    "entity_type": "dataset",
+    "id": "ent-figure-index",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Index"
+  },
+  {
+    "aliases": [
       "フリート管理"
     ],
     "canonical_name": "Fleet management",
@@ -188,6 +200,16 @@
     "title": "GPT-5.5"
   },
   {
+    "aliases": [],
+    "canonical_name": "Green Logistics",
+    "entity_type": "organization",
+    "id": "ent-green-logistics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Green Logistics"
+  },
+  {
     "aliases": [
       "Isaac GR00T 2"
     ],
@@ -274,6 +296,16 @@
     "revision": 1,
     "status": "verified",
     "title": "丹波廣寅"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Hitachi",
+    "entity_type": "organization",
+    "id": "ent-hitachi",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Hitachi"
   },
   {
     "aliases": [
@@ -430,6 +462,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "J-POWER",
+    "entity_type": "organization",
+    "id": "ent-jpower",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "J-POWER"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Kei Ota",
     "entity_type": "person",
     "id": "ent-kei-ota",
@@ -503,6 +545,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "Macnica",
+    "entity_type": "organization",
+    "id": "ent-macnica",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Macnica"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Marco Pavone",
     "entity_type": "person",
     "id": "ent-marco-pavone",
@@ -572,59 +624,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Michał Niezgoda"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "mimic robotics",
-    "entity_type": "organization",
-    "id": "ent-mimic-robotics",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "mimic robotics"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "MolmoAct 2",
-    "entity_type": "model",
-    "id": "ent-molmoact-2",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "MolmoAct 2"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Moonshot AI",
-    "entity_type": "organization",
-    "id": "ent-moonshot-ai",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Moonshot AI"
-  },
-  {
-    "aliases": [
-      "マルチロボット協調制御"
-    ],
-    "canonical_name": "Multi-robot coordination",
-    "entity_type": "technology",
-    "id": "ent-multi-robot-coordination",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Multi-robot coordination"
-  },
-  {
-    "aliases": [
-      "MEM"
-    ],
-    "canonical_name": "Multi-scale Embodied Memory",
-    "entity_type": "technology",
-    "id": "ent-multi-scale-embodied-memory",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Multi-scale Embodied Memory"
   }
 ]

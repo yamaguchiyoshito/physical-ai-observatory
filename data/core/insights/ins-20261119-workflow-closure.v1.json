@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-genie-4-api",
+      "revision": 1
+    },
+    {
+      "id": "evt-jpower-hitachi-macnica-physical-ai",
+      "revision": 1
+    },
+    {
+      "id": "evt-mujin-green-logistics-20261119",
+      "revision": 1
+    },
+    {
+      "id": "evt-familymart-tx-ghost-20261119",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261119-workflow-closure",
+  "interpretation": "Genie 4の生成世界、インフラ向け仮想検証・現場推論構想、Mujinの倉庫制御とケース処理、ファミリーマートの棚とロボットの結合はそれぞれ異なる段階にある。シミュレーション忠実度、設備統合、工程全体のスループット、人手介入と責任分界を別々に評価する必要がある。",
+  "limitations": "各社の相互連携は示していない。計画・事例・評価指標の母集団は異なる。生成世界を認証済み物理シミュレーターとみなさない。",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "物理AIの価値はモデル・設備・業務・運用の結合に宿る",
+  "type": "insight"
+}

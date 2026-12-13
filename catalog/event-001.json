@@ -629,6 +629,35 @@
   {
     "claim_refs": [
       {
+        "id": "clm-familymart-tx-ghost-rollout",
+        "revision": 1
+      },
+      {
+        "id": "clm-familymart-tx-ghost-labor",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-familymart",
+        "revision": 1
+      },
+      {
+        "id": "ent-telexistence",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-19:familymart-tx-ghost-20261119",
+    "id": "evt-familymart-tx-ghost-20261119",
+    "occurred_on": null,
+    "published_on": "2026-11-19",
+    "revision": 1,
+    "status": "verified",
+    "title": "ファミリーマート：TX GHOSTの順次本格導入計画"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-far-1-navigation-01",
         "revision": 1
       },
@@ -1351,6 +1380,43 @@
   {
     "claim_refs": [
       {
+        "id": "clm-jpower-hitachi-macnica-agreement",
+        "revision": 1
+      },
+      {
+        "id": "clm-jpower-hitachi-macnica-loop",
+        "revision": 1
+      },
+      {
+        "id": "clm-jpower-hitachi-macnica-edge",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-jpower",
+        "revision": 1
+      },
+      {
+        "id": "ent-hitachi",
+        "revision": 1
+      },
+      {
+        "id": "ent-macnica",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-19:jpower-hitachi-macnica-physical-ai",
+    "id": "evt-jpower-hitachi-macnica-physical-ai",
+    "occurred_on": null,
+    "published_on": "2026-11-19",
+    "revision": 1,
+    "status": "verified",
+    "title": "Jパワー・日立・マクニカ：重要インフラ向け開発基盤の共同検討"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-kimi-k25-release-date",
         "revision": 1
       },
@@ -1554,6 +1620,39 @@
     "revision": 1,
     "status": "verified",
     "title": "MolmoAct 2の学習資産公開とLeRobot統合"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-mujin-green-logistics-cells",
+        "revision": 1
+      },
+      {
+        "id": "clm-mujin-green-logistics-control",
+        "revision": 1
+      },
+      {
+        "id": "clm-mujin-green-logistics-throughput",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-mujin",
+        "revision": 1
+      },
+      {
+        "id": "ent-green-logistics",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-19:mujin-green-logistics-20261119",
+    "id": "evt-mujin-green-logistics-20261119",
+    "occurred_on": null,
+    "published_on": "2026-11-19",
+    "revision": 1,
+    "status": "verified",
+    "title": "Mujin：グリーンロジスティクスの出荷ピッキング自動化"
   },
   {
     "claim_refs": [
@@ -2243,112 +2342,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Project Genie：生成世界の探索"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-ricoh-latent-action-model-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-ricoh-latent-action-model-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-ricoh",
-        "revision": 1
-      },
-      {
-        "id": "ent-latent-action-model",
-        "revision": 1
-      },
-      {
-        "id": "ent-aws-japan",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-08-31:ricoh-latent-action-model",
-    "id": "evt-ricoh-latent-action-model",
-    "occurred_on": "2026-08-31",
-    "published_on": "2026-08-31",
-    "revision": 1,
-    "status": "verified",
-    "title": "リコー：潜在行動表現による機体非依存学習"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-rldx-1-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-rldx-1-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-rlwrld",
-        "revision": 1
-      },
-      {
-        "id": "ent-rldx-1",
-        "revision": 1
-      },
-      {
-        "id": "ent-dexterous-robot-hand",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-05-07:rldx-1",
-    "id": "evt-rldx-1",
-    "occurred_on": "2026-05-07",
-    "published_on": "2026-05-07",
-    "revision": 1,
-    "status": "verified",
-    "title": "RLDX-1：巧緻性を中心とする身体知能"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-rlwrld-gtc-taipei-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-rlwrld-gtc-taipei-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-robocasa-kitchen",
-        "revision": 1
-      },
-      {
-        "id": "ent-rlwrld",
-        "revision": 1
-      },
-      {
-        "id": "ent-rldx-1",
-        "revision": 1
-      },
-      {
-        "id": "ent-nvidia",
-        "revision": 1
-      },
-      {
-        "id": "ent-groot-n1-6",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-06-01:rlwrld-gtc-taipei",
-    "id": "evt-rlwrld-gtc-taipei",
-    "occurred_on": "2026-06-01",
-    "published_on": "2026-06-19",
-    "revision": 1,
-    "status": "verified",
-    "title": "RLDX-1のGTC Taipei展示"
   }
 ]

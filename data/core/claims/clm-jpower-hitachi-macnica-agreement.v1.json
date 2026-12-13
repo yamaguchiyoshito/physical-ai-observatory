@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "共同検討。開発基盤構築完了、発注、導入実績ではない。",
+  "evidence": [
+    {
+      "locator": "発表冒頭",
+      "source": {
+        "id": "src-jpower-hitachi-macnica-physical-ai",
+        "revision": 1
+      },
+      "support": "Jパワー、日立、マクニカは重要社会インフラ向けフィジカルAI開発基盤の構築に向けた共同検討を公表した。"
+    }
+  ],
+  "id": "clm-jpower-hitachi-macnica-agreement",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Jパワー、日立、マクニカは重要社会インフラ向けフィジカルAI開発基盤の構築に向けた共同検討を公表した。",
+  "status": "verified",
+  "title": "インフラ開発基盤の共同検討",
+  "type": "claim"
+}

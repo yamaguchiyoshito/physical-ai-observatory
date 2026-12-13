@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-familymart-tx-ghost-20261119",
+  "notes": "公式発表の検索取得本文・見出しに照合し、ITmediaの同日報道で先行店舗の業務削減対象を補足確認。直接open再取得は失敗。",
+  "published_on": "2026-11-19",
+  "publisher": "ファミリーマート",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "飲料補充ロボットの2027年1月からの順次導入",
+  "type": "source",
+  "url": "https://www.family.co.jp/company/news_releases/2026/20261119_02.html"
+}

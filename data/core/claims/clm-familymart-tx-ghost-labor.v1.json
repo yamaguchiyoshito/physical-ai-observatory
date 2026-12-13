@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "発表見出しに基づく先行導入の報告。店舗全業務や全店舗の効果ではない。評価母集団・測定期間・遠隔介入負担の詳細は未確認。",
+  "evidence": [
+    {
+      "locator": "発表見出し／先行導入の効果",
+      "source": {
+        "id": "src-familymart-tx-ghost-20261119",
+        "revision": 1
+      },
+      "support": "ファミリーマートは飲料補充の業務について1日当たり約7割削減する効果を報告した。"
+    }
+  ],
+  "id": "clm-familymart-tx-ghost-labor",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "ファミリーマートは飲料補充の業務について1日当たり約7割削減する効果を報告した。",
+  "status": "verified",
+  "title": "先行店舗の飲料補充業務削減",
+  "type": "claim"
+}

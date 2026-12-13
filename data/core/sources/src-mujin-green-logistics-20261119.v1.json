@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-mujin-green-logistics-20261119",
+  "notes": "公式発表の検索取得本文と照合。直接open再取得は失敗。導入日ではなく事例公開日。ベンダー報告の性能値。",
+  "published_on": "2026-11-19",
+  "publisher": "Mujin",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "グリーンロジスティクスの出荷ピッキング自動化の導入事例",
+  "type": "source",
+  "url": "https://media.mujin.co.jp/news/11657/"
+}

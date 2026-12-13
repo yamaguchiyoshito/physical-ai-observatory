@@ -308,6 +308,20 @@
     "title": "EgoScale：人間の映像による身体知能のスケーリング：主張3"
   },
   {
+    "claim_kind": "commercial-result",
+    "id": "clm-familymart-tx-ghost-labor",
+    "revision": 1,
+    "status": "verified",
+    "title": "先行店舗の飲料補充業務削減"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-familymart-tx-ghost-rollout",
+    "revision": 1,
+    "status": "verified",
+    "title": "飲料補充自動化の導入計画"
+  },
+  {
     "claim_kind": "research-result",
     "id": "clm-far-1-navigation-01",
     "revision": 1,
@@ -404,19 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-gemini-robotics-2-5-03",
-    "revision": 1,
-    "status": "verified",
-    "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張3"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-gemini-robotics-er-16-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Gemini Robotics-ER 1.6：物理環境の推論強化：主張1"
   }
 ]

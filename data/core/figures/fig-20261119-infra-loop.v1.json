@@ -1,0 +1,80 @@
+{
+  "caption": "Jパワー・日立・マクニカの共同発表を整理した概念図。実稼働システムの構成を示すものではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "field",
+      "label": "環境を再現",
+      "relation": "information-flow",
+      "to": "twin"
+    },
+    {
+      "from": "twin",
+      "label": "学習・試験",
+      "relation": "sequence",
+      "to": "test"
+    },
+    {
+      "from": "test",
+      "label": "適用",
+      "relation": "sequence",
+      "to": "edge"
+    },
+    {
+      "from": "edge",
+      "label": "実データ",
+      "relation": "feedback",
+      "to": "field"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261119-infra-loop",
+  "message": "現場データと仮想検証を反復し、検証済みモデルを実機へ適用する構想。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "field",
+      "label": "現場・設備データ",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "twin",
+      "label": "仮想環境・学習",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "test",
+      "label": "モデル検証",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "edge",
+      "label": "現場エッジ実行",
+      "role": "observation",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "refs": [
+    {
+      "id": "clm-jpower-hitachi-macnica-loop",
+      "revision": 1
+    },
+    {
+      "id": "clm-jpower-hitachi-macnica-edge",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "インフラ向けSim2Realの開発構想",
+  "type": "figure"
+}

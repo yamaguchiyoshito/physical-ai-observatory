@@ -1,0 +1,85 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261119-brief",
+  "manifest_id": "run-d808d615c706b64a4e36",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-19",
+    "start": "2026-11-19"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-jpower-hitachi-macnica-agreement",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujin-green-logistics-cells",
+              "revision": 1
+            },
+            {
+              "id": "clm-familymart-tx-ghost-rollout",
+              "revision": 1
+            },
+            {
+              "id": "clm-genie-4-api-01",
+              "revision": 1
+            }
+          ],
+          "text": "11月19日、Jパワー・日立・マクニカはインフラ向けPhysical AI基盤の共同検討を発表。Mujinは自動倉庫直結6台の導入事例を公開。ファミマは飲料補充ロボの2027年1月からの順次導入を発表した。Genie 4のAPI提供も既報。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261119-workflow-closure",
+              "revision": 1
+            }
+          ],
+          "text": "生成・学習・検証だけでなく、設備制御と業務工程を接続する能力が価値を決める。計画と稼働実績を分ける。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-jpower-hitachi-macnica-edge",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujin-green-logistics-throughput",
+              "revision": 1
+            },
+            {
+              "id": "clm-familymart-tx-ghost-labor",
+              "revision": 1
+            }
+          ],
+          "text": "現場での復旧、処理量、人手介入、保守負担を確認する。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-19｜60秒 Brief：Physical AIを業務へ接続する",
+  "type": "product"
+}

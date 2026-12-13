@@ -1,0 +1,23 @@
+{
+  "claim_kind": "deployment",
+  "classification": "public",
+  "conditions": "ベンダーによる導入事例の説明。任意物品への汎化を保証しない。",
+  "evidence": [
+    {
+      "locator": "導入システムのポイント",
+      "source": {
+        "id": "src-mujin-green-logistics-20261119",
+        "revision": 1
+      },
+      "support": "MujinはMujinOSで約1000種類のケースを3Dビジョン認識し、積み付け位置と動作をリアルタイム計算する構成を説明した。"
+    }
+  ],
+  "id": "clm-mujin-green-logistics-control",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "MujinはMujinOSで約1000種類のケースを3Dビジョン認識し、積み付け位置と動作をリアルタイム計算する構成を説明した。",
+  "status": "verified",
+  "title": "3D認識と動的積み付け",
+  "type": "claim"
+}

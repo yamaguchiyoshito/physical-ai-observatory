@@ -1,6 +1,62 @@
 [
   {
     "claim_kind": "research-result",
+    "id": "clm-panasonic-t-rex-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Rex：触覚に即応するロボット操作AI：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-panasonic-t-rex-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Rex：触覚に即応するロボット操作AI：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-07-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7：多様な技能の構成的汎化：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-07-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7：多様な技能の構成的汎化：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-07-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7：多様な技能の構成的汎化：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-pi-api-beta-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Pi API beta：基盤モデルの学習・推論サービス：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-pi-api-beta-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Pi API beta：基盤モデルの学習・推論サービス：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-mem-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "MEM：ロボットの長期・短期記憶：主張1"
+  },
+  {
+    "claim_kind": "research-result",
     "id": "clm-pi-mem-02",
     "revision": 1,
     "status": "verified",

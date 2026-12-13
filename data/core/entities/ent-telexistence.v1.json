@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Telexistence",
+  "categories": [
+    "robotics",
+    "retail"
+  ],
+  "classification": "public",
+  "definition": "ファミリーマートとの飲料補充自動化の開発企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表冒頭",
+      "source": {
+        "id": "src-familymart-tx-ghost-20261119",
+        "revision": 1
+      },
+      "support": "Telexistenceの名称と事業上の役割が発表に記載されている。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-telexistence",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Telexistence",
+  "type": "entity"
+}

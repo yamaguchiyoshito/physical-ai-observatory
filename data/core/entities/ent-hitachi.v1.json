@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Hitachi",
+  "categories": [
+    "industrial-ai",
+    "system-integration"
+  ],
+  "classification": "public",
+  "definition": "OT・IT・AIの技術を活用する日立製作所。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "企業別役割",
+      "source": {
+        "id": "src-jpower-hitachi-macnica-physical-ai",
+        "revision": 1
+      },
+      "support": "Hitachiの名称と事業上の役割が発表に記載されている。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-hitachi",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Hitachi",
+  "type": "entity"
+}

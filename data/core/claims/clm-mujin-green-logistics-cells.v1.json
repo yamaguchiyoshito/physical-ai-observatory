@@ -1,0 +1,23 @@
+{
+  "claim_kind": "deployment",
+  "classification": "public",
+  "conditions": "実際の稼働開始日、対象期間、稼働率は発表抜粋では確定しない。",
+  "evidence": [
+    {
+      "locator": "導入事例本文",
+      "source": {
+        "id": "src-mujin-green-logistics-20261119",
+        "revision": 1
+      },
+      "support": "Mujinはグリーンロジスティクスの新物流センターで、自動倉庫と直結した知能ロボットセル6台による出荷ピッキング自動化の導入事例を公開した。"
+    }
+  ],
+  "id": "clm-mujin-green-logistics-cells",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Mujinはグリーンロジスティクスの新物流センターで、自動倉庫と直結した知能ロボットセル6台による出荷ピッキング自動化の導入事例を公開した。",
+  "status": "verified",
+  "title": "自動倉庫とロボットセルの連携",
+  "type": "claim"
+}

@@ -1,0 +1,44 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-jpower-hitachi-macnica-agreement",
+      "revision": 1
+    },
+    {
+      "id": "clm-jpower-hitachi-macnica-loop",
+      "revision": 1
+    },
+    {
+      "id": "clm-jpower-hitachi-macnica-edge",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-jpower",
+      "revision": 1
+    },
+    {
+      "id": "ent-hitachi",
+      "revision": 1
+    },
+    {
+      "id": "ent-macnica",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-19:jpower-hitachi-macnica-physical-ai",
+  "event_kind": "partnership",
+  "id": "evt-jpower-hitachi-macnica-physical-ai",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-19",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "共同検討と送電線点検ドローンを起点とする検証構想を公表。",
+  "title": "Jパワー・日立・マクニカ：重要インフラ向け開発基盤の共同検討",
+  "type": "event"
+}

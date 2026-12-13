@@ -1,0 +1,2330 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "f8e0fd8b1998e43210dc0796a2c705bdc49e4d7d",
+  "period_type": "monthly",
+  "period": {
+    "start": "2026-11-01",
+    "end": "2026-11-30"
+  },
+  "as_of": "2026-12-13",
+  "model": "GPT-6.2",
+  "records": [
+    {
+      "schema_version": "1.0",
+      "id": "ins-202611-monthly-experience-learning",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "経験データ・学習：11月の観測構造",
+      "type": "insight",
+      "status": "draft",
+      "interpretation": "67件を主論点で排他的に整理したうち10件。人間実演、動画、3D環境、仮想強化学習、合成データを、ロボット本体の保有台数から独立して調達・生成する方向が見える。ただしデータ量、行動表現への変換、計算資源、未知環境での妥当性は異なる変数であり、収集規模だけで実機の転移性能を予測できない。",
+      "evidence_refs": [
+        {
+          "id": "evt-airoa-0",
+          "revision": 1
+        },
+        {
+          "id": "evt-airoa-0-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-pyrua-datafarm-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-groot-2-research",
+          "revision": 2
+        },
+        {
+          "id": "evt-pear-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-ropedia-xperience-2",
+          "revision": 1
+        },
+        {
+          "id": "evt-robocap-10k-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-gigaworld-policy-06-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-rhoda-mobile-dva",
+          "revision": 1
+        },
+        {
+          "id": "evt-wall-oss-10-announcement",
+          "revision": 1
+        }
+      ],
+      "limitations": "今回の編集上の主分類であり、事象の複数の意味や既存Entity taxonomyを変更しない。選択的遡及観測の件数であり、技術市場のシェア・研究の優劣・発表の全数ではない。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ins-202611-monthly-skill-control",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "技能・機体・制御：11月の観測構造",
+      "type": "insight",
+      "status": "draft",
+      "interpretation": "67件を主論点で排他的に整理したうち17件。認識と目的表現、接触情報、候補行動の選択、推論時間、機体の運動制約を分離する技術と、作業技能を機体アダプタから切り離す製品・構想が並行して進む。身体間の再利用は接続・制御・停止・復旧・機体別試験の代替ではない。",
+      "evidence_refs": [
+        {
+          "id": "evt-3dtouch-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-dexlink-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-fluent-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-foveawam-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-franka-fr3-duo-gemini",
+          "revision": 1
+        },
+        {
+          "id": "evt-jepa-dots-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-ntt-physical-control-adapter",
+          "revision": 1
+        },
+        {
+          "id": "evt-panasonic-t-rex",
+          "revision": 1
+        },
+        {
+          "id": "evt-pudu-european-summit",
+          "revision": 1
+        },
+        {
+          "id": "evt-renesas-rzt2n",
+          "revision": 1
+        },
+        {
+          "id": "evt-sensenova-roborsi-full-release",
+          "revision": 1
+        },
+        {
+          "id": "evt-xpeng-groundingpi",
+          "revision": 1
+        },
+        {
+          "id": "evt-xpeng-turing-physical-ai",
+          "revision": 1
+        },
+        {
+          "id": "evt-forcesteed-leivor-release",
+          "revision": 1
+        },
+        {
+          "id": "evt-vstone-airzero-release",
+          "revision": 1
+        },
+        {
+          "id": "evt-arcadian-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-kawasaki-beckhoff-mou",
+          "revision": 1
+        }
+      ],
+      "limitations": "今回の編集上の主分類であり、事象の複数の意味や既存Entity taxonomyを変更しない。選択的遡及観測の件数であり、技術市場のシェア・研究の優劣・発表の全数ではない。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ins-202611-monthly-evaluation-development",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "仮想環境・開発・評価：11月の観測構造",
+      "type": "insight",
+      "status": "draft",
+      "interpretation": "67件を主論点で排他的に整理したうち16件。シミュレーションと試験環境の生成、実機からの較正、評価規則の更新、技能の改訂管理を独立した開発対象として観測できる。生成世界の視覚品質は物理忠実度ではなく、ベンチマークの順位・条件成立率は業務全体の稼働実績や安全性ではない。",
+      "evidence_refs": [
+        {
+          "id": "evt-deconav-act-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-ff-omnimind-robocoliseum",
+          "revision": 1
+        },
+        {
+          "id": "evt-genie-4-api",
+          "revision": 1
+        },
+        {
+          "id": "evt-genie-4-project-genie",
+          "revision": 1
+        },
+        {
+          "id": "evt-hololab-robot-simulation-kit",
+          "revision": 1
+        },
+        {
+          "id": "evt-lerobot-v070",
+          "revision": 1
+        },
+        {
+          "id": "evt-mujoco-v400",
+          "revision": 1
+        },
+        {
+          "id": "evt-mujoco-v401",
+          "revision": 1
+        },
+        {
+          "id": "evt-openai-physical-engineering",
+          "revision": 1
+        },
+        {
+          "id": "evt-regharness-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-rlwrld-dexbench",
+          "revision": 1
+        },
+        {
+          "id": "evt-robodojo-agent-rules-20261114",
+          "revision": 1
+        },
+        {
+          "id": "evt-robodojo-agent-track-update-20261128",
+          "revision": 1
+        },
+        {
+          "id": "evt-robouniverse-10k-release",
+          "revision": 1
+        },
+        {
+          "id": "evt-tutor-ti01",
+          "revision": 1
+        },
+        {
+          "id": "evt-weride-wrd3-competition",
+          "revision": 1
+        }
+      ],
+      "limitations": "今回の編集上の主分類であり、事象の複数の意味や既存Entity taxonomyを変更しない。選択的遡及観測の件数であり、技術市場のシェア・研究の優劣・発表の全数ではない。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ins-202611-monthly-industrial-operation",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "産業実装・現場運用：11月の観測構造",
+      "type": "insight",
+      "status": "draft",
+      "interpretation": "67件を主論点で排他的に整理したうち17件。製造、物流、店舗、インフラ、介護、建設への導入では、機体の単体能力から施設設備との連携、作業標準、例外処理、保守、持続稼働へ評価対象が広がる。提携、発注意向、試験、納入、稼働、収益を別状態として扱う。",
+      "evidence_refs": [
+        {
+          "id": "evt-boston-dynamics-globalfoundries",
+          "revision": 1
+        },
+        {
+          "id": "evt-familymart-tx-ghost-20261119",
+          "revision": 1
+        },
+        {
+          "id": "evt-gemini-robotics-2-5",
+          "revision": 1
+        },
+        {
+          "id": "evt-gxo-apptronik-loi",
+          "revision": 1
+        },
+        {
+          "id": "evt-id-logistics-terra-partnership",
+          "revision": 1
+        },
+        {
+          "id": "evt-iris-jilby-unidy",
+          "revision": 1
+        },
+        {
+          "id": "evt-iris-ntt-west-multi-robot",
+          "revision": 1
+        },
+        {
+          "id": "evt-jpower-hitachi-macnica-physical-ai",
+          "revision": 1
+        },
+        {
+          "id": "evt-mujin-green-logistics-20261119",
+          "revision": 1
+        },
+        {
+          "id": "evt-nvidia-korea-physical-ai-ecosystem",
+          "revision": 1
+        },
+        {
+          "id": "evt-robotera-china-post-test",
+          "revision": 1
+        },
+        {
+          "id": "evt-sompo-ntt-care-agreement",
+          "revision": 1
+        },
+        {
+          "id": "evt-stretch-gen2",
+          "revision": 1
+        },
+        {
+          "id": "evt-tges-macnica-inspection",
+          "revision": 1
+        },
+        {
+          "id": "evt-ugo-mini-g2-canon-ems",
+          "revision": 1
+        },
+        {
+          "id": "evt-ugo-nova-ntt-west",
+          "revision": 1
+        },
+        {
+          "id": "evt-xnova-genbaken-expo",
+          "revision": 1
+        }
+      ],
+      "limitations": "今回の編集上の主分類であり、事象の複数の意味や既存Entity taxonomyを変更しない。選択的遡及観測の件数であり、技術市場のシェア・研究の優劣・発表の全数ではない。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ins-202611-monthly-institutions-economics",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "標準・人材・資本：11月の観測構造",
+      "type": "insight",
+      "status": "draft",
+      "interpretation": "67件を主論点で排他的に整理したうち7件。学習データの規約、実機を使える研究・教育環境、供給と開発への資本、運用・データ事業の収益は、モデルと機体の外にある補完能力である。標準案は成立済み規格ではなく、教育開催は技能獲得の実測ではなく、調達額・売上は導入の利益や顧客の投資回収ではない。",
+      "evidence_refs": [
+        {
+          "id": "evt-agile-robots-series-f",
+          "revision": 1
+        },
+        {
+          "id": "evt-ictu-physical-ai-hub-launch",
+          "revision": 1
+        },
+        {
+          "id": "evt-ictu-physical-ai-workshop-20261115",
+          "revision": 1
+        },
+        {
+          "id": "evt-kats-robot-manipulation-dataset-ks-proposal",
+          "revision": 1
+        },
+        {
+          "id": "evt-ntt-west-kyoto-physical-ai-training",
+          "revision": 1
+        },
+        {
+          "id": "evt-path-robotics-series-e",
+          "revision": 1
+        },
+        {
+          "id": "evt-weride-q3-2026",
+          "revision": 1
+        }
+      ],
+      "limitations": "今回の編集上の主分類であり、事象の複数の意味や既存Entity taxonomyを変更しない。選択的遡及観測の件数であり、技術市場のシェア・研究の優劣・発表の全数ではない。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ins-202611-monthly-development-system",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "Physical AIの開発対象は方策から反復可能な開発・運用システムへ広がる",
+      "type": "insight",
+      "status": "draft",
+      "interpretation": "経験を獲得・生成する工程、身体に対応する方策と制御、仮想・実機の検証基盤、施設と業務を接続する運用、これらを持続させるデータ契約・人材・資本を独立した開発対象として整理できる。11月の67件は、この各層に関する異なる発展を示す。AIによる自動学習が進んでも、物理評価の正しさ、変更の承認、現場の安全・復旧、事業採算の条件を独立に満たす必要がある。実験結果と現場成果を連結するための変更来歴・試験資産の管理を、今後の重要な検証課題とする。",
+      "evidence_refs": [
+        {
+          "id": "ins-202611-monthly-experience-learning",
+          "revision": 1
+        },
+        {
+          "id": "ins-202611-monthly-skill-control",
+          "revision": 1
+        },
+        {
+          "id": "ins-202611-monthly-evaluation-development",
+          "revision": 1
+        },
+        {
+          "id": "ins-202611-monthly-industrial-operation",
+          "revision": 1
+        },
+        {
+          "id": "ins-202611-monthly-institutions-economics",
+          "revision": 1
+        }
+      ],
+      "limitations": "この構造は観測事象を横断する解釈であり、67件の企業間の連携や業界全体の因果を証明しない。発表・計画・研究・商用実績を区別する。11/7・21は根拠不足。全日30探索枠・独立再現・全資料の精読は未完了。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "hyp-202611-monthly-regression-service",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "実機と仮想の回帰評価・変更来歴を共有するサービスの需要仮説",
+      "type": "hypothesis",
+      "status": "proposed",
+      "statement": "異種ロボットを導入するSIerや設備運用者に、機体・センサー・方策・仮想環境の変更を追跡し、影響する試験を選び直す支援を提供すると、現場条件に適合する検証の準備・原因特定・再実行にかかる工数を削減できる可能性がある。顧客需要と支払意思は未確認。",
+      "support_refs": [
+        {
+          "id": "clm-tutor-trace-closed-loop",
+          "revision": 1
+        },
+        {
+          "id": "clm-mujoco-v401-regression",
+          "revision": 1
+        },
+        {
+          "id": "clm-iris-ntt-west-heterogeneous",
+          "revision": 1
+        },
+        {
+          "id": "clm-regharness-governance",
+          "revision": 1
+        },
+        {
+          "id": "clm-forcesteed-leivor-adapters",
+          "revision": 1
+        },
+        {
+          "id": "clm-robodojo-agent-track-separate-mixed",
+          "revision": 1
+        }
+      ],
+      "counterevidence_refs": [],
+      "test_plan": "異なる機体または環境構成を持つ導入関係者を探索し、既存の検証手順と問題をヒアリングする。公開可能な2構成×12課題を用意し、機体・センサー設定、方策、シミュレーターの変更を1要素ずつ加える。手動の現行手順と来歴付き回帰支援を同じ変更・課題で比較し、影響特定人時、試験準備人時、見逃し、失敗復旧、安全関連試験の欠落を測る。30%人時削減は提案するPoC判定値であり実測ではない。実機安全試験の権限は現場責任者に残す。",
+      "refutation_condition": "複数の導入主体で変更来歴の問題が反復的に発生していない、既存手順より負担が増える、削減した試験が重大な見逃しを生む、または利用できるデータ・実機・運営主体が得られない場合は対象を縮小または停止する。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "hyp-202611-monthly-data-contract",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "機体間の学習データ変換・品質評価に関する需要仮説",
+      "type": "hypothesis",
+      "status": "proposed",
+      "statement": "人間実演・シミュレーション・実機データを収集する組織に、時刻・座標・身体構成・作業条件・変換履歴・利用条件を管理するデータ契約と品質検査を提供すると、同じ経験を別の方策・機体・試験へ再利用する際の再計測・手修正・条件確認を減らせる可能性がある。国家標準の採用や顧客契約は未確認。",
+      "support_refs": [
+        {
+          "id": "clm-airoa-0-paper-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-robocap-10k-limitations",
+          "revision": 1
+        },
+        {
+          "id": "clm-ropedia-xperience2-reuse",
+          "revision": 1
+        },
+        {
+          "id": "clm-kats-robot-dataset-lifecycle",
+          "revision": 1
+        },
+        {
+          "id": "clm-kats-robot-dataset-synchronization",
+          "revision": 1
+        },
+        {
+          "id": "clm-forcesteed-leivor-adapters",
+          "revision": 1
+        }
+      ],
+      "counterevidence_refs": [],
+      "test_plan": "利用権が明確な公開または許可済みのデータで、2つの記録形式・2構成への変換を試す。同期誤差、必須属性の欠損、変換工数、実機での検証可能な軌跡割合、再利用に必要な追加実演を比較する。標準案は変更可能な変換層として扱い、最終規格と顧客固有要求を追う。",
+      "refutation_condition": "形式変換が実際の律速ではない、身体差・計測品質が支配的で再利用可能量が増えない、利用権や検証先が確保できない、既存のデータ基盤で問題が解決済みの場合は独立サービス化を停止する。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "hyp-202611-monthly-physical-handoff",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "物理状態の引き渡し契約による異種機体連携の改善仮説",
+      "type": "hypothesis",
+      "status": "proposed",
+      "statement": "複数ロボットの作業を単なる開始・終了通知で連携する方式に対し、後続機体の作業開始に必要な物理状態を観測可能な条件として記述し、条件未達時の復旧を定義すれば、引き渡し失敗の原因特定と例外処理を改善できる可能性がある。",
+      "support_refs": [
+        {
+          "id": "clm-deconav-act-handoff-metrics",
+          "revision": 1
+        },
+        {
+          "id": "clm-deconav-act-evaluation-gap",
+          "revision": 1
+        },
+        {
+          "id": "clm-iris-ntt-west-platform",
+          "revision": 1
+        },
+        {
+          "id": "clm-iris-ntt-west-heterogeneous",
+          "revision": 1
+        },
+        {
+          "id": "clm-mujin-green-logistics-cells",
+          "revision": 1
+        }
+      ],
+      "counterevidence_refs": [],
+      "test_plan": "仮想の異種機体2構成で、物品受渡しや共有領域を含む12課題を設定し、完了通知のみの基準方式と、物体姿勢・占有領域・引き渡し条件を検査する方式を比較する。到達率、引き渡し成功率、全体所要時間、再試行、介入時間、条件検査の誤判定を測る。現実に不可逆な作業を巻き戻せるとは仮定しない。安全に実施できる実機確認は別の許可・試験とする。",
+      "refutation_condition": "条件記述の追加工数・誤検知・待ち時間が利点を上回る、実測可能な状態が得られない、または引き渡し失敗が主要因ではない場合は方式を見直す。"
+    },
+    {
+      "schema_version": "1.0",
+      "id": "fig-202611-monthly-development-loop",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "経験・技能・検証・運用を反復する開発システム",
+      "type": "figure",
+      "status": "draft",
+      "figure_kind": "architecture",
+      "evidence_type": "conceptual",
+      "message": "経験・技能・検証・運用を反復する開発システム",
+      "caption": "67事象を横断して抽出した編集上の概念図。特定企業の実装済み構成・因果・実測効果ではない。",
+      "refs": [
+        {
+          "id": "ins-202611-monthly-development-system",
+          "revision": 1
+        },
+        {
+          "id": "ins-202611-monthly-experience-learning",
+          "revision": 1
+        },
+        {
+          "id": "ins-202611-monthly-skill-control",
+          "revision": 1
+        },
+        {
+          "id": "ins-202611-monthly-evaluation-development",
+          "revision": 1
+        },
+        {
+          "id": "ins-202611-monthly-industrial-operation",
+          "revision": 1
+        },
+        {
+          "id": "ins-202611-monthly-institutions-economics",
+          "revision": 1
+        }
+      ],
+      "nodes": [
+        {
+          "id": "experience",
+          "label": "実世界の経験",
+          "column": 0,
+          "row": 0,
+          "role": "observation"
+        },
+        {
+          "id": "assets",
+          "label": "学習・環境資産",
+          "column": 1,
+          "row": 0,
+          "role": "knowledge"
+        },
+        {
+          "id": "skill",
+          "label": "方策・技能",
+          "column": 2,
+          "row": 0,
+          "role": "knowledge"
+        },
+        {
+          "id": "test",
+          "label": "仮想・実機試験",
+          "column": 2,
+          "row": 2,
+          "role": "knowledge"
+        },
+        {
+          "id": "operation",
+          "label": "現場の実行",
+          "column": 0,
+          "row": 2,
+          "role": "observation"
+        }
+      ],
+      "edges": [
+        {
+          "from": "experience",
+          "to": "assets",
+          "relation": "information-flow",
+          "label": "計測・変換"
+        },
+        {
+          "from": "assets",
+          "to": "skill",
+          "relation": "information-flow",
+          "label": "学習"
+        },
+        {
+          "from": "skill",
+          "to": "test",
+          "relation": "sequence",
+          "label": "検証"
+        },
+        {
+          "from": "test",
+          "to": "operation",
+          "relation": "dependency",
+          "label": "導入条件"
+        },
+        {
+          "from": "operation",
+          "to": "experience",
+          "relation": "feedback",
+          "label": "運用結果"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "fig-202611-monthly-three-contracts",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "データ・実行・評価の契約を独立させる",
+      "type": "figure",
+      "status": "draft",
+      "figure_kind": "architecture",
+      "evidence_type": "conceptual",
+      "message": "データ・実行・評価の契約を独立させる",
+      "caption": "月次の分類提案を概念化した図。既存の標準案の条文や採用済みのシステム規格ではない。",
+      "refs": [
+        {
+          "id": "ins-202611-monthly-development-system",
+          "revision": 1
+        },
+        {
+          "id": "hyp-202611-monthly-regression-service",
+          "revision": 1
+        },
+        {
+          "id": "hyp-202611-monthly-data-contract",
+          "revision": 1
+        },
+        {
+          "id": "hyp-202611-monthly-physical-handoff",
+          "revision": 1
+        }
+      ],
+      "nodes": [
+        {
+          "id": "data",
+          "label": "データ契約",
+          "column": 0,
+          "row": 0,
+          "role": "knowledge"
+        },
+        {
+          "id": "execution",
+          "label": "実行契約",
+          "column": 1,
+          "row": 0,
+          "role": "knowledge"
+        },
+        {
+          "id": "evaluation",
+          "label": "評価契約",
+          "column": 2,
+          "row": 0,
+          "role": "knowledge"
+        },
+        {
+          "id": "change",
+          "label": "変更と来歴の管理",
+          "column": 1,
+          "row": 2,
+          "role": "insight"
+        }
+      ],
+      "edges": [
+        {
+          "from": "data",
+          "to": "change",
+          "relation": "association",
+          "label": "収集・変換"
+        },
+        {
+          "from": "execution",
+          "to": "change",
+          "relation": "association",
+          "label": "機体・技能"
+        },
+        {
+          "from": "evaluation",
+          "to": "change",
+          "relation": "association",
+          "label": "条件・結果"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "fig-202611-monthly-adoption-gates",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "技術実証から事業継続までの判断ゲート",
+      "type": "figure",
+      "status": "draft",
+      "figure_kind": "architecture",
+      "evidence_type": "conceptual",
+      "message": "技術実証から事業継続までの判断ゲート",
+      "caption": "観測事象を基にした提案上の判断段階。契約・導入・予算承認・採算成立を保証しない。",
+      "refs": [
+        {
+          "id": "ins-202611-monthly-industrial-operation",
+          "revision": 1
+        },
+        {
+          "id": "ins-202611-monthly-institutions-economics",
+          "revision": 1
+        },
+        {
+          "id": "hyp-202611-monthly-regression-service",
+          "revision": 1
+        }
+      ],
+      "nodes": [
+        {
+          "id": "need",
+          "label": "対象業務と需要",
+          "column": 0,
+          "row": 0,
+          "role": "knowledge"
+        },
+        {
+          "id": "test",
+          "label": "限定実証",
+          "column": 1,
+          "row": 0,
+          "role": "observation"
+        },
+        {
+          "id": "operate",
+          "label": "現場で継続運用",
+          "column": 2,
+          "row": 0,
+          "role": "observation"
+        },
+        {
+          "id": "economics",
+          "label": "採算・継続判断",
+          "column": 3,
+          "row": 0,
+          "role": "insight"
+        }
+      ],
+      "edges": [
+        {
+          "from": "need",
+          "to": "test",
+          "relation": "dependency",
+          "label": "要件設定"
+        },
+        {
+          "from": "test",
+          "to": "operate",
+          "relation": "dependency",
+          "label": "安全・品質"
+        },
+        {
+          "from": "operate",
+          "to": "economics",
+          "relation": "dependency",
+          "label": "収益・原価"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "prd-202611-monthly-academy",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "2026-11｜ロボットはどのように経験から仕事を覚え、現場で使えるようになるか",
+      "type": "product",
+      "status": "draft",
+      "profile": "academy",
+      "period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "sections": [
+        {
+          "heading": "何を学ぶか",
+          "blocks": [
+            {
+              "kind": "context",
+              "text": "ロボットにAIを搭載すれば、直ちに人間の仕事を代行できるのだろうか。11月の観測を通じて、AIが身体を使って仕事をするために何を学び、どこで動作を検証し、どう現場へ接続するかを理解する。既存のソフトウェア開発と異なる点は、実行した行動が周囲の物理状態を変え、その変化が次の判断の入力になることである。",
+              "refs": []
+            },
+            {
+              "kind": "context",
+              "text": "2026年12月13日に遡及整理した11月1〜30日の観測。日別の事象日または公表日で重複を除いた67件、参照する版付きClaimは144件、観測事象が配置された日は28日である。11/7・21は一次根拠不足の限定形式。月全体を探索したが毎日の全探索枠を消化したものではなく、研究者・企業による報告、一部の原論文要旨・公式資料取得本文に依拠する。後日入手した資料と当時の発表を区別し、製品・投資・計画を実績へ置き換えない。",
+              "refs": []
+            },
+            {
+              "kind": "context",
+              "text": "説明のための主分類は経験データ・学習10件、技能・機体・制御17件、仮想環境・開発・評価16件、産業実装・現場運用17件、標準・人材・資本7件。これは記事を理解するための整理であり、同じ事象に含まれる複数の意味を否定しない。",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "heading": "仕組みと具体例",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "まず仕事を覚えるための経験が必要である。AIRoA-0は人が手持ち装置YUBIで記録した16,151時間の操作データを事前学習に使い、別環境の10作業で平均78%の成功率と、同じ事後学習データを用いた4比較モデルの最高27%を報告した。RoboCap-10kは11か国の職業作業を一人称映像・頭部や手の3D姿勢・言語注釈で記録し、調査時点のカードで10,008時間と説明する。人の動作を学習へ利用する事例だが、時間数の多さはロボットができる作業数を表さない。",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-scale",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-metric",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-distribution",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "経験を集める工程には、実機遠隔操作、人の実演、仮想環境での試行、合成データの生成などの選択肢がある。録画を増やすだけでは機体が使える行動にはならない。対象物の位置、視点、身体の可動範囲、接触する部位、記録された時刻を対応させ、実機への変換と品質の確認を行う。データの利用条件も把握する。異なる身体で同じ仕事を学ばせるには、経験に含まれる仕事の意味と身体固有の動きを区別する必要がある。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-experience-learning",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "次に行動を生成するモデルがある。GR00T 2は映像と行動を同時に扱い、対象機体が未経験の同一50課題で追加実演なし40%、1実演71%、5実演95%の成功率を報告した。JEPA Dotsは目的の表現と物理変化の予測を分け、3DTouchは視覚点群と五指の触覚を共通座標で扱う方式を提案した。これらの成功率や方法はそれぞれの条件内の研究であり、共通の性能順位ではない。",
+              "refs": [
+                {
+                  "id": "clm-groot-2-research-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-one-shot-adaptation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-jepa-dots-dual-latent",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-3dtouch-shared-geometry",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "方策とは、観測と目的から行動を選ぶ規則やモデルのことである。カップを取る仕事を考えると、カップがどこにあるかを認識し、手をどこまで伸ばせるかを判断し、接触したときに力を調整する必要がある。手が物体を隠してしまえば視覚だけでは状態を確認できない。そこで触覚や関節状態を使う。また、対象が動く間に計算が終わらなければ、正しい予測であっても実行時点では古くなる。認識、判断、制御、再観測を別の責任として扱う理由である。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-skill-control",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-panasonic-t-rex-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-foveawam-latency",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-3dtouch-shared-geometry",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "行動の試験には仮想環境も使われる。TutorのTRACEは同期画像と実機状態から仮想環境を較正し、学習と実機評価を反復する。MuJoCoは11月6日の4.0.0で予測接触などを追加し、11日の4.0.1でソルバー等の不具合を修正した。RegHarnessの研究では実行時のステップの統制と、失敗から技能を改訂する工程を分けている。",
+              "refs": [
+                {
+                  "id": "clm-tutor-trace-reconstruction",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-tutor-trace-closed-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v400-speculative-contact",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v401-regression",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-regharness-governance",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "仮想世界は、実機を何度も動かす前に失敗条件を探す手段になる。一方、見た目が現実に似ていても摩擦、重量、接触の計算が正しいとは限らない。試験環境自体が更新されると同じ方策の結果も変わるため、何を使って学習し、何を使って評価したかを残す必要がある。仮想環境で行った動作の巻き戻しは、現実の物理状態を元に戻せるという意味ではない。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-evaluation-development",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "現場では複数の設備や人と作業を分担する。アイリス・NTT西日本は施設カメラからJILBYへ指示する連携と、JILBY・ugo Novaの情報共有を検証した。GlobalFoundriesとBoston Dynamicsはシンガポール拠点のSpot2台で9万件超の点検、ミッション成功率99%と報告した。Forcesteed-LEIVORは作業プログラムと機種固有の接続をAdapterで分け、対応425機種には試験提供中や実機未検証も含むと説明した。",
+              "refs": [
+                {
+                  "id": "clm-iris-ntt-west-camera-robot",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-iris-ntt-west-heterogeneous",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-singapore-missions",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "一つの機体が仕事をできることと、施設全体の仕事が成立することは違う。先に物品を移動した機体が完了を報告しても、後続機体が使える位置に置けたかを検査する必要がある。加えて停止・再開、人との分担、保守、継続的な運用を設計する。これらがモデルの能力を現場の価値へ変換する工程である。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-industrial-operation",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "その工程を支える基盤も整備されている。韓国KATSはロボット操作学習データの国家標準案を11/27に公表し、60日間の意見募集を開始した。ICTUでは研究拠点開設と実機演習が事後報告された。標準案は確定規格ではなく、教育の実施は技能向上の測定ではない。",
+              "refs": [
+                {
+                  "id": "clm-kats-robot-dataset-consultation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-kats-robot-dataset-lifecycle",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-kats-robot-dataset-synchronization",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ictu-physical-ai-hub-launch",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ictu-physical-ai-workshop-20261115",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "経験の記録、技能と機体の接続、評価条件を共通化すれば知識や実験を再利用しやすくなる可能性がある。変更に伴う試験や安全管理はなくならない。Physical AIを一つのAIモデルではなく、人・データ・計算・機械・業務を組み合わせて反復的に改善するシステムとして捉えることが重要である。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-development-system",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-institutions-economics",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "用語と理解の確認",
+          "blocks": [
+            {
+              "kind": "context",
+              "text": "VLAは視覚・言語・行動を扱う方策モデル。世界行動モデルは将来の世界状態と行動を関連付けて予測する方式。Sim2Realは仮想で得た能力を実機へ移す工程。Adapterは機体固有の接続や変換を担う層。回帰評価は変更後に既存の要件を満たしているか確認する試験である。モデルごとの定義と対象範囲は各出典で確認する。",
+              "refs": []
+            },
+            {
+              "kind": "action",
+              "text": "理解確認：①点検ミッション成功率99%は異常検知精度99%を意味するか。②仮想で学習した方策の成功率が高くても実機で再評価が必要なのはなぜか。③対応機種数と実機で検証した機種数をどう分けるか。答えは順に、別の指標である、身体と環境・観測・接触条件に差がある、接続・基本動作・業務試験・継続稼働を別状態として数える、である。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-development-system",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-singapore-missions",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pear-libero-real",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "figure_refs": [
+        {
+          "id": "fig-202611-monthly-development-loop",
+          "revision": 1
+        },
+        {
+          "id": "fig-202611-monthly-three-contracts",
+          "revision": 1
+        },
+        {
+          "id": "fig-202611-airoa-evaluation",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "prd-202611-backfill-research",
+      "revision": 2,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "2026-11｜Physical AIの開発システム：経験・身体・評価・運用（研究版 v2）",
+      "type": "product",
+      "status": "draft",
+      "profile": "research",
+      "period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "sections": [
+        {
+          "heading": "研究課題",
+          "blocks": [
+            {
+              "kind": "context",
+              "text": "2026年12月13日に遡及整理した11月1〜30日の観測。日別の事象日または公表日で重複を除いた67件、参照する版付きClaimは144件、観測事象が配置された日は28日である。11/7・21は一次根拠不足の限定形式。月全体を探索したが毎日の全探索枠を消化したものではなく、研究者・企業による報告、一部の原論文要旨・公式資料取得本文に依拠する。後日入手した資料と当時の発表を区別し、製品・投資・計画を実績へ置き換えない。",
+              "refs": []
+            },
+            {
+              "kind": "context",
+              "text": "研究上の問いは三つ。第一に、経験を生成する方法が変わったとき何を有効な経験として測るか。第二に、仮想環境と方策を変更したとき、実機での成功・失敗をどこまで予測できるか。第三に、単体の能力を複数の身体・設備・人が関わる業務に変換するとき、どの状態を検証すべきか。",
+              "refs": []
+            },
+            {
+              "kind": "analysis",
+              "text": "主分類は経験データ・学習10件、技能・機体・制御17件、仮想環境・開発・評価16件、産業実装・現場運用17件、標準・人材・資本7件。全67件の最新版Eventを五つのInsightへ割り当て、編集上の主論点の索引とした。分類内でも研究・発表・実装・計画は混在するため、件数から成熟度や注目度を推定しない。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-experience-learning",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-skill-control",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-evaluation-development",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-industrial-operation",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-institutions-economics",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "暫定的な統合モデルは、経験獲得→データ変換・生成→技能学習→仮想と実機での検証→運用→次の経験獲得、という反復に、機体差・制御周期・現場責任・評価規約・利用権を接続する構造である。五つの分類は既存の語彙を上書きするものではなく、研究上の問いを作るための横断的な観測軸である。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-development-system",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "方法とデータ",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "1. 経験の生産。11/2のAIRoA-0論文は人の手持ち実演を事前・事後学習に利用し、11/6のモデル公開ではYUBIによる16,151時間のデータを報告した。11/3のPyRUA-DataFarmは較正実演1件をもとに仮想環境、制御器、成功判定器、行動ラベル付き動画を構成する。11/12のRopedia Xperience 2は実寸3Dスキャン1,589件と74タスクの一人称記録4,230件・131時間を対応付け、シミュレーション化・機体軌道への変換を提案する。11/20のRoboCap-10kは職業作業約1万時間を計測・注釈する。これらは経験の獲得装置、行動表現、評価条件、配布形態が異なる。",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-paper-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pyrua-datafarm-method",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ropedia-xperience2-dataset",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ropedia-xperience2-reuse",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-scale",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-metric",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "GR00T 2は世界と行動を同時に予測し、人間の動画や実演から得た経験を他の身体へ適応する方式を報告する。PEARは27B推論モデルを実演なしのシミュレーション強化学習で事後学習し、実機へ転移する方式を提案する。WALL-OSS-1.0は視覚・言語・行動の統一事前学習と実行インターフェースを発表した。GigaWorld-Policy-0.6は人の腕と手の動作をロボット互換の空間に置き、映像と行動を共同学習し、時間圧縮した教師信号を用いる。事後学習条件を基盤モデルの全学習履歴と混同しない。",
+              "refs": [
+                {
+                  "id": "clm-groot-2-research-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pear-simulation-rl",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-wall-oss-10-pretraining",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-wall-oss-10-interface",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gigaworld-policy-06-action-representation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gigaworld-policy-06-temporal-compression",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "比較するデータの単位を、記録時間、エピソード数、タスク種類、物理環境、実行先の身体に分ける。RoboCapのように映像・姿勢推定があっても触覚を含まないデータでは、接触の力や滑りを観測する別の手段が必要になる。成功判定器のある合成環境も、判定が業務上の成功条件と一致するかを別途確認する。人間の技能を再利用する場合、センサーと行動を同期させるだけでなく、機体差を変換できる表現とその誤差を管理する。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-experience-learning",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-limitations",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pyrua-datafarm-method",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "2. 身体と制御。T-RexはVLAによる行動生成へ指先の触覚と接触変化への補正を統合する。3DTouchは視覚点群、五指の触覚位置・力を機体基準座標で扱う。JEPA Dotsは言語の目的と物理変化を予測する表現を分ける。FoveaWAMは接触対象を高精度で、周囲の物体を疎な3D運動として、静止物を現観測として扱う。FLUENTは反復モデルの早期予測の学習と終了深度の選択を扱う。NTTの物理制御アダプタは位置・向き・速度・重量等を推定し、物理法則を映像予測に反映する。DexLinkは手と物体の相対関係を表す接触テンプレートを変換し、残差強化学習で閉ループ方策を生成する。",
+              "refs": [
+                {
+                  "id": "clm-panasonic-t-rex-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-panasonic-t-rex-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-3dtouch-shared-geometry",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-jepa-dots-dual-latent",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-foveawam-representation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fluent-early-exit",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ntt-physical-control-adapter-method",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-dexlink-template-transfer",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "機体との接続に関して、FrankaはFR3 DuoがGemini Robotics 2.5の学習機体の一つで多くの方策が追加学習なしで動くと説明し、LEIVORは作業プログラムと機体のAdapterを分離する。Puduは共通知能と用途別機体を組み合わせる戦略、川崎重工・Beckhoffはオープン制御技術に関するMOUを発表した。Arcadianは研究教育用ヒューマノイドの設計・組立資料・学習コードの公開を報告した。機体を接続できることと、技能を実際に移植できることは別である。",
+              "refs": [
+                {
+                  "id": "clm-franka-fr3-duo-native",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pudu-one-brain-strategy",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-kawasaki-beckhoff-open-control",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-arcadian-open-resources",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "機体差の扱いを、知覚表現、身体制約を伴う行動表現、機体の低水準制御、作業の成功・停止・復旧条件に分解する。モデル推論時間は、観測取得から指令伝達・駆動・接触応答までの端から端の遅延とは異なる。共通方策やAdapterの変更を評価する際は、機体別の接続試験、能力試験、業務シナリオ試験、安全関連試験を別の集合として保持する。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-skill-control",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "3. 仮想世界と評価の生産。TRACEは実機テレメトリから仮想環境を較正し、仮想学習・蒸留・実機評価を反復する。MuJoCo 4.0.0は予測接触と弾塑性変形を追加し、4.0.1で疎Cholesky分解・接触の問題を修正した。RoboUniverse-10Kは10,807環境と500課題を公表し、DexBenchは4産業環境15タスクを扱う。ホロラボは現場の外観表現と衝突判定メッシュを分けて仮想環境へ取り込む導入支援を提供開始した。Genie 4の対話的世界生成の提供は、認証済み物理シミュレーターの提供ではない。",
+              "refs": [
+                {
+                  "id": "clm-tutor-trace-reconstruction",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-tutor-trace-closed-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v400-speculative-contact",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v400-plasticity",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v401-regression",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robouniverse-10k-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-rlwrld-dexbench-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-hololab-simulation-scan",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-genie-4-project-genie-02",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "評価条件の統制に関してRegHarnessは実行ステップの採否と技能改訂を分離する。RoboDojoは11/14にAgent Trackの規則と課題記述を公開し、11/28に旧条件の提出の扱いとSeparate/Mixed表示を区分した。DeCoNav-Actは同種350・異種150の計500課題を用いて複数ロボットの物理状態の引き渡しを評価する。研究用の評価と実機運用の責任は別である。",
+              "refs": [
+                {
+                  "id": "clm-regharness-governance",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robodojo-agent-rules-20261114",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robodojo-agent-track-update-20261128",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robodojo-agent-track-separate-mixed",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-task-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-handoff-metrics",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "評価環境は固定された客観的な真理ではなく、モデル・課題・物理エンジン・採点方法・利用可能な情報・計算資源の組合せである。4.0.0から4.0.1への修正は、同じ方策を異なるエンジン版で評価したときの再現性を検討する材料となる。エージェントが評価中に技能やコードを変更する場合、変更可能な範囲と適用のタイミングを記録し、評価条件の違う結果を同一ランキングに扱わない。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-evaluation-development",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "4. 実環境。アイリス・NTT西日本はカメラによる状況把握と異種ロボット連携、Jパワー・日立・マクニカは重要インフラの仮想学習・検証と現場エッジ推論の共同検討を発表した。Mujinは自動倉庫直結6セルの出荷ピッキング事例と単体毎時約500ケースを報告し、ROBOTERAは中国郵政の試験配置45台と特定試験時間の毎時約1,200件を報告した。ファミリーマートは2027年1月からの導入計画と先行店舗の飲料補充業務の削減を発表した。これらの規模と処理量は集計対象・時間・作業条件が違う。",
+              "refs": [
+                {
+                  "id": "clm-iris-ntt-west-platform",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-iris-ntt-west-heterogeneous",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-jpower-hitachi-macnica-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-jpower-hitachi-macnica-edge",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujin-green-logistics-cells",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujin-green-logistics-throughput",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robotera-china-post-fleet",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robotera-china-post-throughput",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-familymart-tx-ghost-rollout",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-familymart-tx-ghost-labor",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "現場評価を工程上の成功率だけに縮約しない。先行工程での供給、共有領域の占有、後続工程が必要とする物体の位置・姿勢、再試行・人の確認、保守・障害時の復旧を含む。DeCoNav-Actの問題設定は、作業完了通知と物理的な引き渡し条件を独立に検査する必要を示す研究上の材料となる。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-industrial-operation",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "5. 研究・産業基盤。KATSのKS案はデータの計画・収集・前処理・保存、センサーと状態・行動の時系列対応、メタデータを対象とし、11/27に60日間の意見募集を始めた。ICTUの研究拠点と実機演習、NTT西日本・京都大学等の教育計画も観測した。Path Roboticsは3億ドルの調達、Agile Robotsは本文11/12付で5億ドルの調達を公表した。WeRideは9/30終了四半期の未監査連結売上3億2150万元とデータ基盤事業の収益拡大を報告した。",
+              "refs": [
+                {
+                  "id": "clm-kats-robot-dataset-consultation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-kats-robot-dataset-lifecycle",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-kats-robot-dataset-synchronization",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ictu-physical-ai-hub-launch",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ictu-physical-ai-workshop-20261115",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ntt-west-kyoto-training",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-path-robotics-series-e",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agile-robots-series-f",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-weride-q3-2026-revenue",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-weride-q3-2026-robotaxi",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "標準案・研究拠点・資金調達は技術能力を生産する補完資産に関する観測であり、採用や実証成果の確定ではない。データ交換、実験再現、技術者による設定・障害特定、機体供給、顧客の稼働・原価を別の状態として記録する。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-institutions-economics",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "評価条件と比較",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "AIRoA-0は学習データとは異なる場所で実施した10作業の平均78%に対し、同じ事後学習データでの4比較モデルの最高27%を報告した。GR00T 2は対象機体が未経験の50課題で0/1/5実演の成功率40/71/95%を報告した。50課題中40課題で1回以上成功という別指標を試行成功率と混同しない。二つの研究間の数値は比較しない。",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-one-shot-adaptation",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "PyRUA-DataFarmの実機5作業では同じ学習エピソード数を用いた比較で、既知場面の93/100対84/100、外観変更の87/100対46/100を報告した。追加1エピソード平均0.80ドル、3視点データ1時間平均107ドルという報告値は、全工程の人件費・機体保守・安全試験を含む総費用ではない。",
+              "refs": [
+                {
+                  "id": "clm-pyrua-datafarm-evaluation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pyrua-datafarm-cost",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "NTTは小型ロボットで棚積みを模した試験において73.1%から92.3%への改善を報告した。空港手荷物への適用は実証方針である。RegHarnessはLIBERO-PROの180対試行で基準71成功、実行統制のみ105、技能改訂のみ135、両方158と報告した。前者は実機の特定試験、後者はシミュレーションであり、横断的な優劣を付けない。",
+              "refs": [
+                {
+                  "id": "clm-ntt-physical-control-adapter-shelf",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ntt-physical-control-adapter-deployment",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-regharness-libero-pro",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "PEARの調査時点のv2要旨ではLIBEROが1.6%から74.4%、未学習の双腕実機が0%から60%と報告された。3DTouchは実機5作業で対応するVLA基準に対する42ポイント改善を報告した。FLUENTは実機試験の成功率62.3%から74.6%、成功試行の平均時間69秒から31秒と報告した。成功試行のみの時間統計を、失敗・復旧を含む平均業務時間に読み替えない。",
+              "refs": [
+                {
+                  "id": "clm-pear-libero-real",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-3dtouch-real-evaluation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fluent-robot-time",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "DeCoNav-Actの著者要旨は指定条件のCoMoMaで物理依存条件の成立26.5%、成功4.1%を報告した。WALL-OSS-1.0は312実機課題のゼロショット評価で55.1%を報告する。GlobalFoundriesのSpot2台については9万件超の点検とミッション成功率99%の企業報告がある。課題、試行、ミッション、点検点は別の集計単位であり、モデルの能力を比較する同一分母にしない。",
+              "refs": [
+                {
+                  "id": "clm-deconav-act-evaluation-gap",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-wall-oss-10-zero-shot",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-singapore-missions",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "横断評価には正規化した単一スコアより、実験の同一性を確認するメタデータが必要である。各結果について、①対象機体とセンサー、②学習データと追加実演、③物理環境・ソフトウェア版、④課題・成功定義・分母、⑤計算・通信・制御時間、⑥失敗時の扱い、⑦著者報告か第三者再現か、を記録する。分母が分からない場合は補完せず、検証待ちとする。性能値の改善を実運用の安全性や経済性へ直接外挿しない。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-development-system",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "反証材料として重視するのは、仮想環境の学習成績が高いことと実機の転移が成立することの隔たり、物理依存条件が成立しても引き渡しが成功しないケース、対応機種数に実機未検証が含まれること、評価規則の変更で順位の意味が変わることである。これらは個別技術が無価値であることを意味せず、能力を実際に使用できる状態へ変換する際の独立した制約を示す。",
+              "refs": [
+                {
+                  "id": "clm-pear-libero-real",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-evaluation-gap",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robodojo-agent-track-separate-mixed",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-development-system",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "限界と再現計画",
+          "blocks": [
+            {
+              "kind": "context",
+              "text": "67件は選択的な遡及観測による最新Eventの件数であり、月内の世界の発表総数ではない。11/7・21は限定記事。原資料の直接取得に失敗した場合は取得できた企業本文・著者要旨・既存Claimを使用し、独立再現や評価表全文の確認は未完了とした。初回UTC日付とJST、発生日と公表日、後日の改訂版の評価値を区別した。主分類は探索と分析用で、既存の分類・意味定義は変更していない。",
+              "refs": []
+            },
+            {
+              "kind": "hypothesis",
+              "text": "経験の来歴と変換条件を揃えたデータ契約は、機体別の再利用と評価準備の負担を減らせる可能性がある。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "hypothesis",
+              "text": "変更来歴に基づく回帰評価支援は、機体・モデル・評価環境を変更したときの影響特定工数を減らせる可能性がある。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "hypothesis",
+              "text": "物理状態の引き渡し条件を独立に検査する方式は、複数機体の協調で失敗の原因を特定しやすくする可能性がある。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "action",
+              "text": "再現計画A：経験の変換を評価する。利用条件が確認できた二つの記録形式と機体構成を固定し、共通の作業・センサー・時刻・座標・変換条件を記録する。同期誤差、必要属性の欠損、軌跡変換の誤差、追加実演人時、同一作業の実機試行結果を測る。データ形式を共通化しても再利用可能量が増えない場合は、身体差や計測品質を主要な改善対象とする。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "action",
+              "text": "再現計画B：変更の影響を評価する。2構成×12課題を試案とし、モデル・機体・センサー・エンジンのうち一つだけを変更して同一条件の試験を行う。現行手順と来歴付き回帰支援の比較で影響特定・準備・再試験の人時、重大失敗の見逃し、復旧の負担を記録する。提案する判定値は人時30%減と重大な見逃し増加なし。既存の安全関連試験を省略して達成しない。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "action",
+              "text": "再現計画C：共有世界での引き渡しを評価する。仮想の二構成で同一課題を使い、完了通知のみと物理条件を検査する方式を比較する。条件到達、実際の引き渡し、全体所要時間、例外の再試行・介入、検査の誤判定を測る。条件の記述工数や待ちが利益を上回る場合は方式を再設計する。実機の安全確認と権限は別の段階とする。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "action",
+              "text": "次の観測では、各研究の原論文評価表・公開データ・コードの版、KATSの標準案と品質評価の続報、実拠点での稼働・介入・保守の分母、意向書から契約・稼働に変わる時点を優先する。研究上の定量値に結論を限定し、業務・資本・人材の未確認条件を残す。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-development-system",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "figure_refs": [
+        {
+          "id": "fig-202611-monthly-development-loop",
+          "revision": 1
+        },
+        {
+          "id": "fig-202611-monthly-three-contracts",
+          "revision": 1
+        },
+        {
+          "id": "fig-20261109-groot-adaptation",
+          "revision": 1
+        },
+        {
+          "id": "fig-20261103-datafarm-trials",
+          "revision": 1
+        },
+        {
+          "id": "fig-20261111-ntt-shelf",
+          "revision": 1
+        },
+        {
+          "id": "fig-20261125-regharness-trials",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "prd-202611-monthly-executive",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "2026-11｜モデル投資と実装・検証能力への資源配分",
+      "type": "product",
+      "status": "draft",
+      "profile": "executive",
+      "period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "sections": [
+        {
+          "heading": "判断すべきこと",
+          "blocks": [
+            {
+              "kind": "context",
+              "text": "Physical AIに対する技術開発・事業開発の資源配分を検討する。モデル自体の開発競争へ参加するか、実世界の経験を学習資産へ変換する能力を持つか、機体・設備・現場を接続して反復検証する能力を持つかを分ける。ここでは公開情報だけを根拠とし、特定企業の社内予算、人員、既存能力、顧客需要、投資合意は未確認である。",
+              "refs": []
+            },
+            {
+              "kind": "context",
+              "text": "2026年12月13日に遡及整理した11月1〜30日の観測。日別の事象日または公表日で重複を除いた67件、参照する版付きClaimは144件、観測事象が配置された日は28日である。11/7・21は一次根拠不足の限定形式。月全体を探索したが毎日の全探索枠を消化したものではなく、研究者・企業による報告、一部の原論文要旨・公式資料取得本文に依拠する。後日入手した資料と当時の発表を区別し、製品・投資・計画を実績へ置き換えない。",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "heading": "根拠と選択肢",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "11月の観測では研究モデルの進展と並行して開発基盤が拡張した。TRACEは仮想・実機の反復較正、LeRobot 0.7はデータの直接利用と実行時の対話、LEIVORは共通の開発環境と機種別Adapterを提示した。KATSは学習データの標準案を公表した。これらは学習・評価・接続の作業自体を共通化する事象であるが、相互運用性や生産性の実測を一括して証明しない。",
+              "refs": [
+                {
+                  "id": "clm-tutor-trace-closed-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-lerobot-v070-streaming",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-lerobot-v070-interactive",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-unified-dev",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-kats-robot-dataset-consultation",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "産業側ではGlobalFoundriesのSpot点検で9万件超・ミッション成功率99%の企業報告があり、Mujinは自動倉庫とロボット6セルの接続事例を公表した。Jパワー等の重要インフラ基盤、TGES等の設備点検、SOMPO・NTTの介護間接業務、GXO・Apptronikの物流は共同検討や運用試験・条件付き計画を含む。GXOの最大1,000台は条件付き意向であって発注実績ではない。",
+              "refs": [
+                {
+                  "id": "clm-bd-gf-singapore-missions",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujin-green-logistics-cells",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-jpower-hitachi-macnica-agreement",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-tges-macnica-inspection-agreement",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-sompo-ntt-care-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gxo-apptronik-rollout",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "選択肢Aは基盤モデル・機体の独自研究である。高い技術差別化を目指せる一方、学習データ、計算資源、実機、評価研究の持続的な投入が必要になり、顧客業務との接続が遅れる可能性がある。選択肢Bは既存の方策・機体を活用し、データ契約、機体Adapter、変更来歴、仮想・実機の回帰評価を再利用可能な開発資産として整えること。選択肢Cは特定の業務に絞った統合・運用支援である。顧客の作業標準・施設設備・安全責任と近い一方、個別設定が大きければ横展開が難しい。選択肢Dは観測と実験環境の維持に限定し、事業の開始条件が揃うまで待つことである。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-development-system",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-experience-learning",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-evaluation-development",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-industrial-operation",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "現段階ではBを軸にCの具体的業務で検証する構成を優先候補とする。業務で発生する検証・接続・復旧の知識を抽出して再利用できれば、特定モデルや機体の改良を待つだけでなく、複数の開発・運用主体へ提供できる可能性がある。ただし汎用基盤を先に全面開発すると、実際の需要と運用条件を外すリスクがある。技術基盤の範囲は公開可能または許可済みの実験条件と、顧客の反復的な負担の検証結果によって決める。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-industrial-operation",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "必要資源とリスク",
+          "blocks": [
+            {
+              "kind": "analysis",
+              "text": "起動時に必要なのは、対象業務を定義できる現場側の責任者、ロボット・制御・データを接続する技術者、評価条件と結果を管理する担当、利用権を確認したデータ、仮想・実機の検証環境である。初期の技術検証と導入後の運用主体は同一とは限らない。起動資本に対し、持続資本として検証環境の保守、機体の故障・交換、モデル・データ更新、顧客サポート、現場での安全確認に必要な費用・人員・責任を別に見積もる。特定の予算や契約額は公開情報から推定しない。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-institutions-economics",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "最大のリスクは、技術デモを採算の見通しに読み替えること、共通基盤を作った結果として回帰評価の範囲が過大になること、利用権や現場の安全責任を後から確定しようとすることである。研究の成功率、機体対応数、試験配置台数、条件付き発注意向、事業売上は異なる指標である。資本調達の規模から自組織の事業機会や優位性を確定しない。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-development-system",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-gxo-apptronik-rollout",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-path-robotics-series-e",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-agile-robots-series-f",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "着手判断は可逆性を重視する。最初に顧客業務の状態・試験・変更来歴の記録を作り、共通化すべき範囲を二つ以上の構成で検証する。特定ベンダーに閉じるアダプタ投資、再配布できないデータ取得、実機運用の安全責任を伴う契約は検証後の段階で判断する。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "判断条件と次の審議",
+          "blocks": [
+            {
+              "kind": "action",
+              "text": "提案する第一ゲートは4週間程度の限定調査・技術試験である。複数の導入主体から、検証準備、環境差、変更影響、復旧が反復的な負担かを確認する。第二ゲートでは公開・許可済みの2構成×12課題を同一条件で比較し、試験関連の人時30%削減（提案値）、重大な見逃し増加なし、利用できるデータ・検証環境・運営主体の存在を判定条件とする。工数削減と安全関連の合否を交換条件にしない。第三ゲートで継続利用意向、導入・保守の原価、事業運営主体と資金負担を確認し、継続・対象縮小・休眠・撤退を審議する。現時点で実行予算・人員・顧客合意は承認していない。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "action",
+              "text": "次の月次ではKATSの最終規格と企業の採用、GXO等の条件付き計画の実績化、実運用の停止・介入・保守の測定、研究基盤の利用実績を追う。新たな情報が投資仮説を支持しない場合は優先順位を再評価する。",
+              "refs": [
+                {
+                  "id": "ins-202611-monthly-industrial-operation",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-institutions-economics",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "figure_refs": [
+        {
+          "id": "fig-202611-monthly-development-loop",
+          "revision": 1
+        },
+        {
+          "id": "fig-202611-monthly-adoption-gates",
+          "revision": 1
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "prd-202611-monthly-business",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:42:50+09:00",
+      "classification": "public",
+      "title": "2026-11｜Physical AIの検証・データ・機体連携における事業仮説",
+      "type": "product",
+      "status": "draft",
+      "profile": "business",
+      "period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "sections": [
+        {
+          "heading": "顧客課題と提供価値",
+          "blocks": [
+            {
+              "kind": "context",
+              "text": "対象は物理AIの導入を担うSIer、設備・物流の運用者、ロボット・学習基盤の提供者である。以下は観測に基づく事業仮説であり、顧客の実需要、支払意思、予算、営業案件、事業運営者の確定を意味しない。",
+              "refs": []
+            },
+            {
+              "kind": "hypothesis",
+              "text": "機会A：機体・センサー・方策・仮想環境の変更で既存の試験結果が使えなくなり、現場適合のための再試験・障害特定が反復的な負担となっている場合、変更来歴付きの仮想・実機回帰評価支援を提供できる可能性がある。利用者はロボット開発・検証担当、費用を負担する主体は導入・運用の責任部門という仮の整理を置く。実際の購入者・決裁者はヒアリングで確定する。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "hypothesis",
+              "text": "機会B：人の実演、仮想環境、実機データを別の方策・機体に再利用するとき、データの時刻・座標・行動・品質・利用条件が揃わず前処理と再収集が負担になる場合、データ契約、変換・検査、来歴管理を提供できる可能性がある。単なるファイル形式の変換ではなく、再利用可能な経験の量と検証工数を成果指標にする。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "hypothesis",
+              "text": "機会C：異種機体と施設設備を連携する業務で、前工程の完了通知だけでは次工程が動作できず例外処理が増える場合、物理状態の引き渡し条件、再計画、復旧を業務仕様と試験へ変換する支援が成立する可能性がある。人と設備の安全責任・実行権限は顧客の運用体制と分離できないため、先に責任境界を定める。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "技術的根拠",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "TRACEは実機テレメトリを使った仮想環境の較正と再学習・評価の反復、MuJoCo 4.0.1は前版の物理計算の不具合修正を扱う。RegHarnessは実行時の採否と技能の改訂を分離する。RoboDojoは評価規則の変更に伴い旧条件の結果を区分して掲載する。これらは、評価環境・方策・試験条件の版を結び付けて管理することが必要となる事例である。",
+              "refs": [
+                {
+                  "id": "clm-tutor-trace-reconstruction",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-tutor-trace-closed-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujoco-v401-regression",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-regharness-governance",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robodojo-agent-track-separate-mixed",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "AIRoA-0は手持ち実演、Ropediaは3D環境と人間動作の共同取得、RoboCap-10kは職業作業の計測と注釈を扱う。KATSは11/27にデータセットの生成工程・時系列対応・保存・メタデータを対象とするKS案を公表した。LEIVORは機体固有の接続をAdapterで分ける製品版を提供開始したが、対応425機種には実機未検証等も含む。",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-paper-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ropedia-xperience2-dataset",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-metric",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-kats-robot-dataset-consultation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-kats-robot-dataset-lifecycle",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-kats-robot-dataset-synchronization",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-forcesteed-leivor-adapters",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "fact",
+              "text": "アイリス・NTT西日本は異種機体の情報共有と作業分担、Jパワー等は仮想環境・実機適用・現場データによる再学習の共同検討を発表した。Mujinは倉庫設備との接続事例を公表し、DeCoNav-Actは共同物理環境での引き渡し条件を評価する。いずれも当該事例の範囲であり、これらの企業が新サービスの顧客であるという根拠ではない。",
+              "refs": [
+                {
+                  "id": "clm-iris-ntt-west-heterogeneous",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-jpower-hitachi-macnica-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-mujin-green-logistics-cells",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-deconav-act-handoff-metrics",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "窓と成立条件",
+          "blocks": [
+            {
+              "kind": "analysis",
+              "text": "市場の窓をカレンダー上の時期で確定することはできない。観測できるのは、共同実証・製品提供・研究基盤・標準案・機体供給が並行して進んでいることである。案件側で検証の反復負担が顕在化し、顧客が変更管理・品質評価の責任主体とデータへのアクセスを確保し、既存のツールだけでは負担を解消できないと確認されたとき、機会AまたはBを試す条件が揃う。機会Cは特定の連携業務で引き渡し失敗の頻度・負担が測れることを追加条件とする。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-industrial-operation",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-202611-monthly-institutions-economics",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "優先順位はAを入口、Bを再利用資産、Cを業務検証の具体的な適用先とする。ただしこれは未検証のポートフォリオ仮説である。Aは既存の開発・検証手順と比較することで人時と失敗の変化を測りやすい。Bはデータ権利・形式差・機体差の実測が必要で、標準案の最終化を前提にしない。Cは現場設備と安全に関わるため、実運用の責任と試験許可を得られるまで仮想環境と仕様の検証に限定する。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "analysis",
+              "text": "提供方法は、最初から大規模共通基盤を販売するのではなく、①対象業務・実験・変更条件の整理、②再現可能な試験資産・データ変換の作成、③運用時の継続評価・更新支援、の順に価値を検証する。初期の技術検証費と継続支援の原価は別々に見積もる。潜在顧客の支払意思、導入に要する設備費、保守・安全対応、利用量、競合サービスの価格・実績は未確認であり、売上予測・ROIは算出しない。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "次の検証と撤退条件",
+          "blocks": [
+            {
+              "kind": "action",
+              "text": "第1段階：複数の導入主体に、直近の機体・データ・モデル変更、試験準備と再実行、障害特定、顧客への報告に要した人時を確認する。誰が利用し、誰が費用を負担し、誰が継続を決めるかを分けて記録する。公開事象の企業名は調査候補の例に留め、既存の顧客関係を推定しない。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "action",
+              "text": "第2段階：2構成×12課題で手動の現行手順と来歴付き回帰支援を比較する。提案する判定値は検証関連人時30%減、重大な見逃し増加なし、再現条件と実機試験の境界が明記されること。データ契約は二つの記録形式で変換工数、欠損、同期誤差、利用可能な経験量を確認する。引き渡し条件は仮想環境で全体成功・再試行・介入時間・待ちを測り、追加の条件検査が総負担を増やさないか確認する。いずれも試案であり実証済み数値ではない。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            },
+            {
+              "kind": "action",
+              "text": "第3段階：現場の負担が反復的であり、再利用可能な資産が形成され、継続利用の意向と負担主体、許可された実機環境・データ・安全責任が確保された場合に限り次フェーズを提案する。既存の製品で解決済み、手作業より負担が増える、重大な失敗を見逃す、権利・安全・運営主体を確保できない場合は対象を縮小または撤退する。標準の最終化や特定機体の供給を待てば成立する場合は休眠条件と再観測日を人が設定する。",
+              "refs": [
+                {
+                  "id": "hyp-202611-monthly-regression-service",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-data-contract",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-monthly-physical-handoff",
+                  "revision": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "figure_refs": [
+        {
+          "id": "fig-202611-monthly-three-contracts",
+          "revision": 1
+        },
+        {
+          "id": "fig-202611-monthly-adoption-gates",
+          "revision": 1
+        }
+      ]
+    }
+  ],
+  "notes": "11月全67日付付きEvent・144版付きClaimを主論点の5分類へ全件割り当て、4 Profileの独立記事へ編集。分類は提案であり既存語彙taxonomyを変更しない。旧研究版のrevision2と新規3 Profile。旧月次daily-standardは本monthly pipelineの対象外として保持。日次11/7・21は限定形式。全資料全文精査、独立再現、全探索枠の消化、顧客需要・支払意思・社内投資決定は未確認。未承認・未公開。"
+}

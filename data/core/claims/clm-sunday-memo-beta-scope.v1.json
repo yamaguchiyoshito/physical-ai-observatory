@@ -1,0 +1,23 @@
+{
+  "claim_kind": "deployment",
+  "classification": "public",
+  "conditions": "早期利用者のベータ。一般販売、全家庭での安全性・自律性、独立評価ではない。",
+  "evidence": [
+    {
+      "locator": "opening paragraph and note 1",
+      "source": {
+        "id": "src-sunday-memo-beta",
+        "revision": 1
+      },
+      "support": "選定家庭での利用。"
+    }
+  ],
+  "id": "clm-sunday-memo-beta-scope",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Sunday Roboticsは2026年秋から選定したベータ参加家庭の実際の住環境でMemoを利用していると12月3日に報告した。",
+  "status": "verified",
+  "title": "家庭内ベータの範囲",
+  "type": "claim"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者説明。データ選別と他タスクへの再利用性は別検証。",
+  "evidence": [
+    {
+      "locator": "Models / Neso-RL",
+      "source": {
+        "id": "src-neso-code",
+        "revision": 1
+      },
+      "support": "成功軌跡による蒸留と継続強化学習。"
+    }
+  ],
+  "id": "clm-neso-distillation",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "4Bモデルは27Bの成功軌跡約1.8万件を蒸留し、さらに強化学習で調整された。",
+  "status": "verified",
+  "title": "成功軌跡の再利用",
+  "type": "claim"
+}

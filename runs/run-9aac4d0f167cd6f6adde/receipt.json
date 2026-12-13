@@ -1,0 +1,74 @@
+{
+  "accepted_at": "2026-12-13T21:32:14.941632+09:00",
+  "added": [
+    {
+      "id": "src-kawasaki-home-leo-pilot",
+      "revision": 1
+    },
+    {
+      "id": "src-we-dream-paper",
+      "revision": 1
+    },
+    {
+      "id": "clm-kawasaki-home-leo-pilot-period",
+      "revision": 1
+    },
+    {
+      "id": "clm-kawasaki-home-leo-pilot-scope",
+      "revision": 1
+    },
+    {
+      "id": "clm-kawasaki-home-leo-market-plan",
+      "revision": 1
+    },
+    {
+      "id": "clm-we-dream-pretraining",
+      "revision": 1
+    },
+    {
+      "id": "clm-we-dream-benchmark",
+      "revision": 1
+    },
+    {
+      "id": "clm-we-dream-routing",
+      "revision": 1
+    },
+    {
+      "id": "ent-home-leo",
+      "revision": 1
+    },
+    {
+      "id": "ent-we-dream",
+      "revision": 1
+    },
+    {
+      "id": "evt-kawasaki-home-leo-pilot",
+      "revision": 1
+    },
+    {
+      "id": "evt-we-dream",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261207-validation-layers",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261207-validation-layers",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261207-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261207-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "394201ff7126133808b63ebec5b1a0e5754a04595f975d8ec65d93f5c660ce37",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-9aac4d0f167cd6f6adde",
+  "warnings": []
+}

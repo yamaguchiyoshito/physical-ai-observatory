@@ -1,6 +1,56 @@
 [
   {
     "aliases": [],
+    "canonical_name": "Human-1M",
+    "entity_type": "dataset",
+    "id": "ent-human-1m",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Human-1M"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Hyundai Motor Group",
+    "entity_type": "organization",
+    "id": "ent-hyundai-motor-group",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Hyundai Motor Group"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Thai Nguyen University of Information and Communication Technology",
+    "entity_type": "organization",
+    "id": "ent-ictu-thai-nguyen",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Thai Nguyen University of Information and Communication Technology"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ID Logistics",
+    "entity_type": "organization",
+    "id": "ent-id-logistics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ID Logistics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "INSOL-HIGH",
+    "entity_type": "organization",
+    "id": "ent-insol-high",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "INSOL-HIGH"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Iris Ohyama",
     "entity_type": "organization",
     "id": "ent-iris-ohyama",
@@ -377,6 +427,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "MolinX",
+    "entity_type": "organization",
+    "id": "ent-molinx",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "MolinX"
+  },
+  {
+    "aliases": [],
     "canonical_name": "MolmoAct 2",
     "entity_type": "model",
     "id": "ent-molmoact-2",
@@ -465,6 +525,18 @@
   },
   {
     "aliases": [],
+    "canonical_name": "Neso",
+    "entity_type": "model",
+    "id": "ent-neso",
+    "identity_uris": [
+      "https://molinx.com/research/neso/index.html"
+    ],
+    "revision": 1,
+    "status": "verified",
+    "title": "Neso"
+  },
+  {
+    "aliases": [],
     "canonical_name": "NEURA Robotics",
     "entity_type": "organization",
     "id": "ent-neura-robotics",
@@ -545,77 +617,5 @@
     "revision": 1,
     "status": "verified",
     "title": "NVIDIA"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "NVIDIA DSX",
-    "entity_type": "product",
-    "id": "ent-nvidia-dsx",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "NVIDIA DSX"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "NVIDIA Halos",
-    "entity_type": "product",
-    "id": "ent-nvidia-halos",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "NVIDIA Halos"
-  },
-  {
-    "aliases": [
-      "OSMO"
-    ],
-    "canonical_name": "NVIDIA OSMO",
-    "entity_type": "product",
-    "id": "ent-nvidia-osmo",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "NVIDIA OSMO"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "NVIDIA Vera Rubin",
-    "entity_type": "product",
-    "id": "ent-nvidia-vera-rubin",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "NVIDIA Vera Rubin"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "OnTimeBench",
-    "entity_type": "benchmark",
-    "id": "ent-ontimebench",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "OnTimeBench"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "OpenAI",
-    "entity_type": "organization",
-    "id": "ent-openai",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "OpenAI"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Prism",
-    "entity_type": "product",
-    "id": "ent-openai-prism",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Prism"
   }
 ]

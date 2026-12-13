@@ -458,6 +458,16 @@
     "title": "Closed-loop evaluation"
   },
   {
+    "aliases": [],
+    "canonical_name": "Cognex Corporation",
+    "entity_type": "organization",
+    "id": "ent-cognex",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Cognex Corporation"
+  },
+  {
     "aliases": [
       "構成的汎化"
     ],
@@ -528,6 +538,16 @@
     "revision": 1,
     "status": "verified",
     "title": "Cosmos Transfer 2.5"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Counterpoint Research",
+    "entity_type": "organization",
+    "id": "ent-counterpoint-research",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Counterpoint Research"
   },
   {
     "aliases": [],
@@ -602,29 +622,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Digital twin"
-  },
-  {
-    "aliases": [
-      "分散AI計算"
-    ],
-    "canonical_name": "Distributed AI compute",
-    "entity_type": "concept",
-    "id": "ent-distributed-ai-compute",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Distributed AI compute"
-  },
-  {
-    "aliases": [
-      "AIロボット・フィジカルAIを見据えたマルチモーダル基盤モデル開発事業"
-    ],
-    "canonical_name": "国産マルチモーダル基盤モデル開発事業",
-    "entity_type": "product",
-    "id": "ent-domestic-multimodal-program",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "国産マルチモーダル基盤モデル開発事業"
   }
 ]

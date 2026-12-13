@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-counterpoint-humanoid-q3-2026",
+  "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。 調査機関自身の市場推計。",
+  "published_on": "2026-12-03",
+  "publisher": "Counterpoint Research",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026",
+  "type": "source",
+  "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service?cat=top-stories"
+}

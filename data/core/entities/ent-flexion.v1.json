@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Flexion",
+  "categories": [
+    "robot-learning"
+  ],
+  "classification": "public",
+  "definition": "ロボット技能の強化学習・転移を開発する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "introduction",
+      "source": {
+        "id": "src-flexion-fuse",
+        "revision": 1
+      },
+      "support": "FUSEの発表主体。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-flexion",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Flexion",
+  "type": "entity"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Sunday Robotics",
+  "categories": [
+    "home-robotics"
+  ],
+  "classification": "public",
+  "definition": "家庭向けロボットMemoを開発する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "opening",
+      "source": {
+        "id": "src-sunday-memo-beta",
+        "revision": 1
+      },
+      "support": "家庭内ベータの発表主体。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-sunday-robotics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Sunday Robotics",
+  "type": "entity"
+}

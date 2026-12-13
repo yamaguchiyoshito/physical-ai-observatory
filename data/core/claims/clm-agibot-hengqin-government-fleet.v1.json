@@ -1,0 +1,23 @@
+{
+  "claim_kind": "deployment",
+  "classification": "public",
+  "conditions": "12月10日の後日資料。企業発表との対象範囲・時点・定義が一致するか未確認。",
+  "evidence": [
+    {
+      "locator": "paragraph on Chimelong Spaceship Park",
+      "source": {
+        "id": "src-hengqin-agibot-cooperation",
+        "revision": 1
+      },
+      "support": "300台超という政府報告。"
+    }
+  ],
+  "id": "clm-agibot-hengqin-government-fleet",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "横琴政府の12月10日付資料は同施設で300台超が稼働していると記載した。",
+  "status": "verified",
+  "title": "政府による施設稼働台数の説明",
+  "type": "claim"
+}

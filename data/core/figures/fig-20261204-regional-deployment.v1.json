@@ -1,0 +1,70 @@
+{
+  "caption": "企業の運用主体設立計画に基づく概念図。実際の企業内組織・履行状況を示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "工程",
+      "relation": "sequence",
+      "to": "n1"
+    },
+    {
+      "from": "n1",
+      "label": "工程",
+      "relation": "sequence",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "工程",
+      "relation": "sequence",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261204-regional-deployment",
+  "message": "供給から継続運用までには統合・保守の工程が必要となる。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "機体の供給",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "現地用途・接続",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "n2",
+      "label": "保守・運用",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "n3",
+      "label": "継続稼働の評価",
+      "role": "insight",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "refs": [
+    {
+      "id": "clm-agibot-macao-local-operations",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "地域で機体を運用するための工程",
+  "type": "figure"
+}

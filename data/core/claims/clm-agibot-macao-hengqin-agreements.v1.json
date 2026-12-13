@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "覚書及び枠組み協定。確定発注・売上・稼働効果ではない。",
+  "evidence": [
+    {
+      "locator": "opening",
+      "source": {
+        "id": "src-agibot-macao-hengqin",
+        "revision": 1
+      },
+      "support": "二つの協力文書。"
+    }
+  ],
+  "id": "clm-agibot-macao-hengqin-agreements",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "AGIBOTはマカオの経済科技発展局と横琴の産業発展局との協力文書締結を12月4日に公表した。",
+  "status": "verified",
+  "title": "地域協力の締結",
+  "type": "claim"
+}

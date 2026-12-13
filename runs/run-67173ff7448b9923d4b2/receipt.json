@@ -1,0 +1,54 @@
+{
+  "accepted_at": "2026-12-13T21:32:04.345377+09:00",
+  "added": [
+    {
+      "id": "src-agibot-macao-hengqin",
+      "revision": 1
+    },
+    {
+      "id": "src-hengqin-agibot-cooperation",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-macao-hengqin-agreements",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-macao-local-operations",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-hengqin-company-fleet",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-hengqin-government-fleet",
+      "revision": 1
+    },
+    {
+      "id": "evt-agibot-macao-hengqin-cooperation",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261204-regional-deployment",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261204-regional-deployment",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261204-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261204-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "1eceb0dfbc56f78be223c1facc9b6baf5c77d89b01a23a245c7bd1d2c8c5bb95",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-67173ff7448b9923d4b2",
+  "warnings": []
+}

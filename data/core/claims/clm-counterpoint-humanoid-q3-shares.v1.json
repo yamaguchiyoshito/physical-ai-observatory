@@ -1,0 +1,23 @@
+{
+  "claim_kind": "other",
+  "classification": "public",
+  "conditions": "市場調査の対象期間・定義内の値。個別機体の技術力や売上シェアではない。",
+  "evidence": [
+    {
+      "locator": "key findings",
+      "source": {
+        "id": "src-counterpoint-humanoid-q3-2026",
+        "revision": 1
+      },
+      "support": "5社の推計出荷シェア。"
+    }
+  ],
+  "id": "clm-counterpoint-humanoid-q3-shares",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "同調査でQ3出荷シェアはAGIBOT 28.8%、Unitree 26.1%、UBTECH 19.8%、Booster Robotics 5.3%、Galbot 5.0%とされた。",
+  "status": "verified",
+  "title": "Q3出荷の推計シェア",
+  "type": "claim"
+}

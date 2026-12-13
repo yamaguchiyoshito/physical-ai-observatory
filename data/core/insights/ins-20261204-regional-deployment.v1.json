@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "clm-agibot-macao-hengqin-agreements",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-macao-local-operations",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-hengqin-company-fleet",
+      "revision": 1
+    },
+    {
+      "id": "clm-agibot-hengqin-government-fleet",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261204-regional-deployment",
+  "interpretation": "ロボットを持ち込むだけでは継続稼働は成立しない。用途開発、設備接続、監視、保守と復旧を提供する地域運用能力は機体の供給と別の資産になる。",
+  "limitations": "覚書と計画から需要、利益、稼働効果を確定しない。異なる台数記載を統合しない。",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "機体の供給と地域運用資産を分ける",
+  "type": "insight"
+}

@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-hengqin-agibot-cooperation",
+  "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。 後日公表資料。",
+  "published_on": "2026-12-10",
+  "publisher": "Hengqin government",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Hengqin and Macao sign cooperation agreements with embodied AI leader AGIBOT",
+  "type": "source",
+  "url": "https://www.hengqin.gov.cn/macao_en/xwbb/content/post_3966133.html"
+}

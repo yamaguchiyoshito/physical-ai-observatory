@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "投資家報告。保有・稼働・同時稼働台数、現場ごとの採算の独立確認なし。",
+  "evidence": [
+    {
+      "locator": "本文前半",
+      "source": {
+        "id": "src-terrafirma-felicis",
+        "revision": 1
+      },
+      "support": "18件超、3大陸、80台の記述。"
+    }
+  ],
+  "id": "clm-terrafirma-fleet",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FelicisはTerraFirmaが3大陸18件超の土工案件に携わり、7月から機体数を倍増して80台にしたと記載した。",
+  "status": "verified",
+  "title": "導入実績の投資家報告",
+  "type": "claim"
+}

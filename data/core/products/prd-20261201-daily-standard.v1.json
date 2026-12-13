@@ -1,0 +1,202 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261201-neso-libero",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261201-experience-loop",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261201-daily-standard",
+  "manifest_id": "run-6300ef73453fb0a34653",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-01",
+    "start": "2026-12-01"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "12月1日に発表または発生した事象を12月13日に遡及観測した。12月2日付のCognex法定開示は、12月1日の取得完了を示すためこの日に配置する。Nesoのプロジェクト発表日表記は12月1日、論文初回投稿はUTCで1日・JSTで2日。過去の日付で実行した調査ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-amazon-discovery-labs-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-amazon-discovery-labs-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-amazon-discovery-labs-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-amazon-discovery-labs-cloud",
+              "revision": 1
+            }
+          ],
+          "text": "Amazon Discovery Labsは、材料開発に最大1億ドルを投じる計画を発表した。冷却材、低炭素燃料等を対象とし、AIが実験条件を選び、Lila Sciencesのロボット設備で試験し、結果を次の探索へ返す。AWSは企業別の研究データを分離した環境の初期提供を2027年後半に予定する。これは研究計画と提供予定であり、材料の商用化や投資全額の実行を示さない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-neso-model",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-rl",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-compute",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-distillation",
+              "revision": 1
+            }
+          ],
+          "text": "MolinXのNesoは指示・画像・機体状態を受け、エンドエフェクタ指令を反復生成する。27Bはシミュレーション内で専門家実演なしの強化学習を行い、課題の段階化と途中の達成度を利用する。4Bは27Bの成功軌跡約1.8万件を蒸留して再学習した。著者は27Bの事後学習を約1000 H100相当GPU時間と換算している。これは理論ピーク演算性能での換算で、実際のH100費用ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-neso-libero",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-openarm",
+              "revision": 1
+            }
+          ],
+          "text": "LIBERO-Spatialにおける27Bの成功率は事後学習前0.2%、後70.6%。4Bは71.6%と著者が報告した。一方、OpenArmの未知4タスクを各10回試した実機実験では27Bが12回成功し、成功率は30%だった。試行数と課題数を区別し、シミュレーションの改善をそのまま実世界での成功率と解釈しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-terrafirma-series-b",
+              "revision": 1
+            },
+            {
+              "id": "clm-terrafirma-mixed-autonomy",
+              "revision": 1
+            },
+            {
+              "id": "clm-terrafirma-fleet",
+              "revision": 1
+            }
+          ],
+          "text": "TerraFirmaは既存重機の改造と遠隔監督による土工事業を展開し、Felicisが2.9億ドルのSeries B主導を発表した。同投資家は18件超の案件と80台の機体を報告している。現場判断が必要な場合は人間が制御する混合自律方式であり、全台が完全自律稼働していることを意味しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-cognex-realsense-closing",
+              "revision": 1
+            },
+            {
+              "id": "clm-cognex-realsense-scope",
+              "revision": 1
+            }
+          ],
+          "text": "Cognexは12月1日にRealSenseの買収を約5億ドルで完了したと翌日の法定開示で説明した。産業用マシンビジョンに深度センシングとロボット知覚の技術を加える戦略だが、統合製品の性能や買収の相乗効果は未実証である。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261201-experience-economics",
+              "revision": 1
+            }
+          ],
+          "text": "四つの事象が示すのは、Physical AIの技術価値をモデルのサイズや単体精度だけでは説明できないということだ。材料研究では、探索候補の計算が速くても実験設備が律速すれば成果は出ない。ロボット学習では、仮想環境から成功軌跡を生産して別モデルへ移す工程と、実世界の物理差を検証する工程が分かれる。重機では自動化率よりも、人間による判断をどれだけの頻度・時間で必要とするかが運用設計を左右する。深度センサーはその前提となる世界の観測手段である。各社が接続済みという事実ではなく、別々の産業活動から抽出した技術構造である。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-neso-distillation",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-libero",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-openarm",
+              "revision": 1
+            },
+            {
+              "id": "clm-amazon-discovery-labs-loop",
+              "revision": 1
+            }
+          ],
+          "text": "Nesoの事例は特に、学習経験の獲得コストと実機での妥当性を別の変数として扱う必要性を示す。軌跡の蒸留は経験を再利用する手段だが、同じ環境の評価改善が分布外の動作成功を保証するわけではない。従ってモデルの更新を評価する際には、シミュレーション内の成功率と、未知の機体・環境・物体での試験を独立したゲートにする。材料探索でも同様に、仮説・実験・実用条件を分離して管理する方が、どこで知識が失われたかを追跡しやすい。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "研究結果は著者の自己報告、企業事象は当事者・投資家の公表または法定開示に基づく。比較対象が異なる実験の成功率を同一グラフに載せない。今回の探索は4事象を先行照合した選択的調査で、30検索枠の実行完了や国内外の全件網羅を意味しない。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-neso-compute",
+              "revision": 1
+            },
+            {
+              "id": "clm-neso-openarm",
+              "revision": 1
+            },
+            {
+              "id": "clm-amazon-discovery-labs-cloud",
+              "revision": 1
+            },
+            {
+              "id": "clm-terrafirma-mixed-autonomy",
+              "revision": 1
+            },
+            {
+              "id": "clm-cognex-realsense-scope",
+              "revision": 1
+            }
+          ],
+          "text": "Nesoは仮想経験1件あたりの計算・評価コスト、未知環境での試行分母、失敗の復旧率を追う。Amazonは実験の反復単価、実環境適合条件、企業別データの隔離仕様を確認する。TerraFirmaは操作者1人あたりの監督機体数、介入時間、工事品質と原価を分離して比較する。Cognexは深度知覚製品の統合仕様、対応機体、供給と保守の変更を追う。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-01｜物理世界から経験を得る仕組みの産業化",
+  "type": "product"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "企業報告。混雑環境に限定し、安全性や配達完了率の改善と同一視しない。",
+  "evidence": [
+    {
+      "locator": "initial rollout results",
+      "source": {
+        "id": "src-serve-shared-space-model",
+        "revision": 1
+      },
+      "support": "混雑環境の速度変化。"
+    }
+  ],
+  "id": "clm-serve-shared-space-model-speed",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Serveは初期展開で難しい混雑環境での移動速度が50%超向上したと報告した。",
+  "status": "verified",
+  "title": "混雑環境での移動速度",
+  "type": "claim"
+}

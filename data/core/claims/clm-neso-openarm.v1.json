@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者による実機実験。40は試行数でありタスク数ではない。実環境全体の信頼性を示さない。",
+  "evidence": [
+    {
+      "locator": "Experimental Results / Table 3",
+      "source": {
+        "id": "src-neso-project",
+        "revision": 1
+      },
+      "support": "4タスク、各10回、合計12/40。"
+    }
+  ],
+  "id": "clm-neso-openarm",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Neso-27BはOpenArmで未知の4タスクを各10試行し、計12/40成功（30%）と報告した。",
+  "status": "verified",
+  "title": "未学習実機タスクへの転移",
+  "type": "claim"
+}

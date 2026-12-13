@@ -1,0 +1,85 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261203-brief",
+  "manifest_id": "run-ceb74ad874504818ad2c",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-03",
+    "start": "2026-12-03"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-flexion-fuse-experience",
+              "revision": 1
+            },
+            {
+              "id": "clm-flexion-fuse-skills",
+              "revision": 1
+            },
+            {
+              "id": "clm-sunday-memo-beta-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-counterpoint-humanoid-q3-shipments",
+              "revision": 1
+            }
+          ],
+          "text": "FlexionはFUSEで仮想経験を1日約300ロボット年生成し、今年の技能獲得91件（新規51、移植40）を報告。Memoは選定家庭でベータ。Q3世界出荷は調査機関推計で1.6万台超。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261203-skill-production",
+              "revision": 1
+            }
+          ],
+          "text": "基盤モデルの能力、技能の獲得、家庭での適合、出荷を別工程として管理する。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-flexion-fuse-intervention",
+              "revision": 1
+            },
+            {
+              "id": "clm-sunday-memo-beta-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-counterpoint-humanoid-q3-shipments",
+              "revision": 1
+            }
+          ],
+          "text": "技能あたりの人時と実機再作業、出荷後の稼働を確認する。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-03｜60秒 Brief：技能を量産する工程",
+  "type": "product"
+}

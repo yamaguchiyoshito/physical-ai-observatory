@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-neso-code",
+  "notes": "著者リポジトリのREADME。GPU時間は理論ピーク演算性能による換算。取得時点の内容。",
+  "published_on": null,
+  "publisher": "MolinX Team",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Neso official repository",
+  "type": "source",
+  "url": "https://github.com/molinx-ai/Neso"
+}

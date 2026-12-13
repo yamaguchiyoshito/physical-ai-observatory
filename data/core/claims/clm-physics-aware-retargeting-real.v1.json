@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者の実験構成での学習時間・処理時間・動作例。商用稼働や安全認証ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-physics-aware-retargeting-paper",
+        "revision": 1
+      },
+      "support": "15分、3.9ms/step、7セグメント。"
+    }
+  ],
+  "id": "clm-physics-aware-retargeting-real",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者は1GPUで約15分学習した方策をUnitree G1に適用し、機上処理3.9ms/step、実機で7動作セグメントを実行したと報告した。",
+  "status": "verified",
+  "title": "実機動作と学習時間",
+  "type": "claim"
+}

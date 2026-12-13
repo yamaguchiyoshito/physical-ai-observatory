@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "並列シミュレーションの経験時間を年で集計した企業指標。実機稼働年数ではない。",
+  "evidence": [
+    {
+      "locator": "Practice in, skills out",
+      "source": {
+        "id": "src-flexion-fuse",
+        "revision": 1
+      },
+      "support": "仮想経験の時間換算。"
+    }
+  ],
+  "id": "clm-flexion-fuse-experience",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Flexionは1日約300ロボット年相当のシミュレーション内練習を生成すると報告した。",
+  "status": "verified",
+  "title": "仮想経験の生成量",
+  "type": "claim"
+}

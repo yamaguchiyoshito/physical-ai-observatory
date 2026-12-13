@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "購入価格は通常の調整条件付き。公表は12月2日。",
+  "evidence": [
+    {
+      "locator": "Item 8.01",
+      "source": {
+        "id": "src-cognex-realsense-8k",
+        "revision": 1
+      },
+      "support": "完了日、約5億ドル、資金源。"
+    }
+  ],
+  "id": "clm-cognex-realsense-closing",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "CognexはForm 8-K Item 8.01で2026年12月1日にRealSenseを約5億ドルで取得し、既存現金・投資資産で資金を賄ったと開示した。",
+  "status": "verified",
+  "title": "RealSense取得の完了",
+  "type": "claim"
+}

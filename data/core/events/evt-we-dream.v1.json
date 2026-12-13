@@ -1,0 +1,40 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-we-dream-pretraining",
+      "revision": 1
+    },
+    {
+      "id": "clm-we-dream-benchmark",
+      "revision": 1
+    },
+    {
+      "id": "clm-we-dream-routing",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-we-dream",
+      "revision": 1
+    },
+    {
+      "id": "ent-unitree",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-12-07:we-dream",
+  "event_kind": "research",
+  "id": "evt-we-dream",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-12-07",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "潜在行動事前学習、行動推論、9家庭タスクの実機研究評価を報告した。",
+  "title": "WE-Dream：人の経験から全身行動を学ぶ世界行動モデル",
+  "type": "event"
+}

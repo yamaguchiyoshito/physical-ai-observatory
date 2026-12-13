@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Counterpoint Research",
+  "categories": [
+    "market-research"
+  ],
+  "classification": "public",
+  "definition": "技術市場の調査・推計を行う調査機関。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "research announcement",
+      "source": {
+        "id": "src-counterpoint-humanoid-q3-2026",
+        "revision": 1
+      },
+      "support": "調査の発表主体。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-counterpoint-research",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Counterpoint Research",
+  "type": "entity"
+}

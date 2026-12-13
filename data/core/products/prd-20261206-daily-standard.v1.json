@@ -1,0 +1,141 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261206-retargeting-collision",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261206-daily-standard",
+  "manifest_id": "run-7c2e510dd2a710641d7a",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-06",
+    "start": "2026-12-06"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-physics-aware-retargeting-method",
+              "revision": 1
+            }
+          ],
+          "text": "12月6日初回投稿の研究は、人の動作を対象ロボットにリターゲティングする際、関節摩擦と自己衝突を考慮したモデルで参照動作を生成し、同様の物理効果を含む学習環境でInstantTrackを用いる方式を提案した。著者はUnitree G1で検証した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-physics-aware-retargeting-collision",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-survival",
+              "revision": 1
+            }
+          ],
+          "text": "自己貫通する参照フレーム率は理想化モデルの26.9%から物理考慮型の0.5%へ減った。外乱を含む独立シミュレーションモデルでの生存評価は178/180対165/180と報告された。自己貫通は参照動作上の指標、生存はシミュレーション試行の結果であり、両者は異なる分母を持つ。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-physics-aware-retargeting-real",
+              "revision": 1
+            }
+          ],
+          "text": "著者は1GPUで約15分学習した方策について、実機上の処理時間3.9ms/stepと7動作セグメントの実行を報告した。任意動作を安全に再現できることや、全用途で15分で学習できることは確認されていない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-physics-aware-retargeting-method",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-collision",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261206-physical-consistency",
+              "revision": 1
+            }
+          ],
+          "text": "リターゲティングは異なる身体の間で動作を移す変換工程である。人間の骨格をロボットの関節へ対応付けても、関節の可動域、摩擦、機体同士の干渉、重心と支持状態が異なる。見た目の整った参照姿勢でも実際のロボットが追従できなければ、学習器にとって達成不能な目標になる。動作を学習する前のデータ品質が方策の評価と不可分である。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-physics-aware-retargeting-method",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-survival",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-real",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261206-physical-consistency",
+              "revision": 1
+            }
+          ],
+          "text": "本研究の特徴は、参照動作の生成側と方策学習側の物理条件を実機に近づけることにある。これは単にシミュレーションを高精度化するという説明より具体的である。参照動作の妥当性、学習環境の物理モデル、転移後の制御処理を別工程として測れば、誤差が生じた箇所を切り分けられる可能性がある。学習時間の短縮は実験の反復を速め得るが、実機試験や評価条件の作成時間を自動的に短縮するとは限らない。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "原論文のarXiv要旨を検索結果で確認した。独立再現・実機の全試行数・長時間の運用・異なる機体への移植は未確認。自己貫通の指標は安全認証ではない。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-physics-aware-retargeting-method",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-collision",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-survival",
+              "revision": 1
+            },
+            {
+              "id": "clm-physics-aware-retargeting-real",
+              "revision": 1
+            }
+          ],
+          "text": "機体差、動作の種類、接触・外乱・遅延条件を固定した比較を追加し、参照動作の自己貫通率、シミュレーション失敗率、実機追従誤差、停止・復旧を独立に記録する。学習時間に前処理・評価工数も加える。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-06｜人間動作を物理的に実行可能な参照動作へ変換する",
+  "type": "product"
+}

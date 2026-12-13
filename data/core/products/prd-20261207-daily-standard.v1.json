@@ -1,0 +1,187 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261207-validation-layers",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261207-daily-standard",
+  "manifest_id": "run-9aac4d0f167cd6f6adde",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-07",
+    "start": "2026-12-07"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-amd-robotec-acquisition-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-amd-robotec-acquisition-02",
+              "revision": 1
+            }
+          ],
+          "text": "AMDはRobotec.aiの買収を発表した。既存正本は、物理シミュレーション、デジタルツイン、Hardware-in-the-loop（実際の制御機器を試験環境に接続する方式）を統合する同社の技術を記録している。買収額や顧客の開発費削減実績は明らかでない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-we-dream-pretraining",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-benchmark",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-routing",
+              "revision": 1
+            }
+          ],
+          "text": "WE-Dreamの研究は最大1万時間の一人称動画を用いる16B世界行動モデルを提示した。Unitree G1の9家庭タスクで分布内、新規の位置・物体・背景、未経験の技能組合せという条件を設け、各条件の最強外部比較方式をそれぞれ42.2、51.7、65.0ポイント上回る成功率差を報告した。絶対成功率ではなく条件ごとの差である。行動のみの推論は将来動画生成を省き、特定構成で約260msの遅延と30Hzの連続行動出力を報告した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-kawasaki-home-leo-pilot-period",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-pilot-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-market-plan",
+              "revision": 1
+            }
+          ],
+          "text": "川崎重工は12月7〜11日のHome LEO介護施設実証を開始したと発表した。会話、付き添い、生活記録の機能確認と職員・利用者のニーズ収集を行う。市場投入は2028年度を目指す計画であり、職員負担の削減量や安全性の評価結果は開始発表からは確定しない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-we-dream-pretraining",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-benchmark",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261207-validation-layers",
+              "revision": 1
+            }
+          ],
+          "text": "世界行動モデルは世界の状態変化と行動を対応付ける学習を行う。WE-Dreamの潜在行動表現は、映像に明示的なロボット関節指令が含まれなくても、状態変化から行動に関連する表現を得ようとする研究である。人とロボットの身体差を越えて経験を利用するには、映像上の動きと機体が出せる制御指令をつなぐことが必要になる。仮想環境と実機で同じ行動が成立するとは限らないため、データ、機体差、接触条件の評価は分けて行う。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-we-dream-routing",
+              "revision": 1
+            },
+            {
+              "id": "clm-amd-robotec-acquisition-02",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261207-validation-layers",
+              "revision": 1
+            }
+          ],
+          "text": "行動推論の遅延と出力頻度も別の指標である。一回の推論で複数時点の行動を生成して連続実行する場合、出力周波数が高くても推論の時点から実行までに環境が変化することがある。モデル評価に加え、制御器との接続、センサーの時刻、遅延や外乱の試験が必要になる。Hardware-in-the-loopはこのような機器・試験条件の接続を検証する一つの手段であり、AMDの買収は試験環境側の資産に関する観測である。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-kawasaki-home-leo-pilot-period",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-pilot-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-benchmark",
+              "revision": 1
+            },
+            {
+              "id": "clm-amd-robotec-acquisition-02",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261207-validation-layers",
+              "revision": 1
+            }
+          ],
+          "text": "介護現場ではタスクが成功したかだけでなく、利用者が望む支援であるか、職員が監督や記録の訂正に割く時間、停止後の対応、プライバシー、運用責任が重要になる。会話や生活記録の自動化によって職員が直接的ケアへ時間を振り向けられるかは、現場で測るべき仮説である。家庭タスクの研究成功率や計算速度を介護の費用削減や安全性へ直接外挿してはいけない。三つの事例はモデル、試験基盤、現場という検証層を考える材料であり、相互の製品連携を示すものではない。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "AMDは既存正本、WE-DreamはarXiv要旨、Home LEOは企業発表本文抜粋に依拠する。モデル比較の詳細分母・実験再現、施設実証の終了後の結果、実稼働の安全・負担指標は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-we-dream-pretraining",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-benchmark",
+              "revision": 1
+            },
+            {
+              "id": "clm-we-dream-routing",
+              "revision": 1
+            },
+            {
+              "id": "clm-amd-robotec-acquisition-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-pilot-period",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-home-leo-pilot-scope",
+              "revision": 1
+            }
+          ],
+          "text": "世界モデルは学習データの利用条件と実機条件ごとの成功率、試験基盤は遅延・外乱・機器接続と再現性、介護実証は職員の監督・訂正人時、利用者の受容、停止・復旧・記録精度を追う。各層の合否を別々に残す。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-07｜世界モデル・試験環境・介護実証を異なる検証層として捉える",
+  "type": "product"
+}

@@ -1,0 +1,822 @@
+{
+  "model": "GPT-6.2",
+  "notes": "PR #24の編集原稿を入力として照合。選択的遡及観測であり、毎日の30探索枠全消化を意味しない。 FUSE公式記事、Sunday公式記事、Counterpointの発表本文を照合。FAR-1既存参照を保持。 再提出: 企業を指すidentity_urisと製品・技術に関する出典を分離。企業・製品の識別に不適切な記事URLはidentity_urisから除外し、evidence参照を保持。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-flexion-fuse",
+      "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。",
+      "published_on": "2026-12-03",
+      "publisher": "Flexion",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "FUSE: A New Post-Training Paradigm for Robot Learning",
+      "type": "source",
+      "url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning"
+    },
+    {
+      "classification": "public",
+      "id": "src-sunday-memo-beta",
+      "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。",
+      "published_on": "2026-12-03",
+      "publisher": "Sunday Robotics",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Bringing Intelligence Home",
+      "type": "source",
+      "url": "https://www.sunday.ai/blog/beta"
+    },
+    {
+      "classification": "public",
+      "id": "src-counterpoint-humanoid-q3-2026",
+      "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。 調査機関自身の市場推計。",
+      "published_on": "2026-12-03",
+      "publisher": "Counterpoint Research",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026",
+      "type": "source",
+      "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service?cat=top-stories"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "企業の方式説明。全工程の完全自動化や全機体での適用を保証しない。",
+      "evidence": [
+        {
+          "locator": "The Unified Skill Engine",
+          "source": {
+            "id": "src-flexion-fuse",
+            "revision": 1
+          },
+          "support": "工程の統合。"
+        }
+      ],
+      "id": "clm-flexion-fuse-process",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "FlexionはFUSEで実環境の取り込み、変種生成、タスク定義、並列強化学習、実機転移、評価を一つの技能生産工程に統合したと説明した。",
+      "status": "verified",
+      "title": "技能生産の統合工程",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "並列シミュレーションの経験時間を年で集計した企業指標。実機稼働年数ではない。",
+      "evidence": [
+        {
+          "locator": "Practice in, skills out",
+          "source": {
+            "id": "src-flexion-fuse",
+            "revision": 1
+          },
+          "support": "仮想経験の時間換算。"
+        }
+      ],
+      "id": "clm-flexion-fuse-experience",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Flexionは1日約300ロボット年相当のシミュレーション内練習を生成すると報告した。",
+      "status": "verified",
+      "title": "仮想経験の生成量",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "企業独自の技能獲得定義。91種類の別タスクと同じ意味ではない。",
+      "evidence": [
+        {
+          "locator": "Figure 6 and accompanying text",
+          "source": {
+            "id": "src-flexion-fuse",
+            "revision": 1
+          },
+          "support": "91件の内訳。"
+        }
+      ],
+      "id": "clm-flexion-fuse-skills",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Flexionは2026年に91件の技能を獲得したと報告し、その内訳を新規51件と別機体への移植40件とした。",
+      "status": "verified",
+      "title": "技能生産の内訳",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "企業内部の四半期別コホート比較。技能構成や難易度が同一とは限らない。",
+      "evidence": [
+        {
+          "locator": "Less engineering in every skill / Figure 7",
+          "source": {
+            "id": "src-flexion-fuse",
+            "revision": 1
+          },
+          "support": "介入3回以内の割合。"
+        }
+      ],
+      "id": "clm-flexion-fuse-intervention",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Flexionは3回以内の技術者介入で学習目標に達した技能の割合がQ1開始分6%、Q4開始分38%と報告した。",
+      "status": "verified",
+      "title": "少数介入で獲得できた技能",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "deployment",
+      "classification": "public",
+      "conditions": "早期利用者のベータ。一般販売、全家庭での安全性・自律性、独立評価ではない。",
+      "evidence": [
+        {
+          "locator": "opening paragraph and note 1",
+          "source": {
+            "id": "src-sunday-memo-beta",
+            "revision": 1
+          },
+          "support": "選定家庭での利用。"
+        }
+      ],
+      "id": "clm-sunday-memo-beta-scope",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Sunday Roboticsは2026年秋から選定したベータ参加家庭の実際の住環境でMemoを利用していると12月3日に報告した。",
+      "status": "verified",
+      "title": "家庭内ベータの範囲",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "other",
+      "classification": "public",
+      "conditions": "市場調査機関による出荷推計。設置・稼働・売上・安全性とは別。",
+      "evidence": [
+        {
+          "locator": "key findings",
+          "source": {
+            "id": "src-counterpoint-humanoid-q3-2026",
+            "revision": 1
+          },
+          "support": "Q3及び年初来累計。"
+        }
+      ],
+      "id": "clm-counterpoint-humanoid-q3-shipments",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Counterpointは2026年Q3の世界ヒューマノイド出荷が1.6万台超、Q1〜Q3累計が3.8万台超と推計した。",
+      "status": "verified",
+      "title": "ヒューマノイド出荷の推計",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "other",
+      "classification": "public",
+      "conditions": "市場調査の対象期間・定義内の値。個別機体の技術力や売上シェアではない。",
+      "evidence": [
+        {
+          "locator": "key findings",
+          "source": {
+            "id": "src-counterpoint-humanoid-q3-2026",
+            "revision": 1
+          },
+          "support": "5社の推計出荷シェア。"
+        }
+      ],
+      "id": "clm-counterpoint-humanoid-q3-shares",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "同調査でQ3出荷シェアはAGIBOT 28.8%、Unitree 26.1%、UBTECH 19.8%、Booster Robotics 5.3%、Galbot 5.0%とされた。",
+      "status": "verified",
+      "title": "Q3出荷の推計シェア",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Flexion",
+      "categories": [
+        "robot-learning"
+      ],
+      "classification": "public",
+      "definition": "ロボット技能の強化学習・転移を開発する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "introduction",
+          "source": {
+            "id": "src-flexion-fuse",
+            "revision": 1
+          },
+          "support": "FUSEの発表主体。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-flexion",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Flexion",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "FUSE",
+      "categories": [
+        "reinforcement-learning",
+        "simulation"
+      ],
+      "classification": "public",
+      "definition": "Flexion Unified Skill Engine。仮想経験から技能を生産する統合事後学習工程。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "The Unified Skill Engine",
+          "source": {
+            "id": "src-flexion-fuse",
+            "revision": 1
+          },
+          "support": "正式名称と工程。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-flexion-fuse",
+      "identity_uris": [
+        "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning"
+      ],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "FUSE",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Sunday Robotics",
+      "categories": [
+        "home-robotics"
+      ],
+      "classification": "public",
+      "definition": "家庭向けロボットMemoを開発する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "opening",
+          "source": {
+            "id": "src-sunday-memo-beta",
+            "revision": 1
+          },
+          "support": "家庭内ベータの発表主体。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-sunday-robotics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Sunday Robotics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Memo",
+      "categories": [
+        "home-robotics"
+      ],
+      "classification": "public",
+      "definition": "Sunday Roboticsの家庭向けロボット。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "opening",
+          "source": {
+            "id": "src-sunday-memo-beta",
+            "revision": 1
+          },
+          "support": "家庭内ベータの対象。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-sunday-memo",
+      "identity_uris": [
+        "https://www.sunday.ai/blog/beta"
+      ],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Memo",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Counterpoint Research",
+      "categories": [
+        "market-research"
+      ],
+      "classification": "public",
+      "definition": "技術市場の調査・推計を行う調査機関。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "research announcement",
+          "source": {
+            "id": "src-counterpoint-humanoid-q3-2026",
+            "revision": 1
+          },
+          "support": "調査の発表主体。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-counterpoint-research",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Counterpoint Research",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-flexion-fuse-process",
+          "revision": 1
+        },
+        {
+          "id": "clm-flexion-fuse-experience",
+          "revision": 1
+        },
+        {
+          "id": "clm-flexion-fuse-skills",
+          "revision": 1
+        },
+        {
+          "id": "clm-flexion-fuse-intervention",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-flexion",
+          "revision": 1
+        },
+        {
+          "id": "ent-flexion-fuse",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-03:flexion-fuse",
+      "event_kind": "release",
+      "id": "evt-flexion-fuse",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-12-03",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "シミュレーション事後学習工程と技能生産・技術者介入の指標を公表した。",
+      "title": "Flexion：技能生産工程FUSE",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-sunday-memo-beta-scope",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-sunday-robotics",
+          "revision": 1
+        },
+        {
+          "id": "ent-sunday-memo",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-03:sunday-memo-beta",
+      "event_kind": "deployment",
+      "id": "evt-sunday-memo-beta",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-12-03",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "秋からの選定家庭での利用を報告した。",
+      "title": "Sunday：Memo家庭内ベータ",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-counterpoint-humanoid-q3-shipments",
+          "revision": 1
+        },
+        {
+          "id": "clm-counterpoint-humanoid-q3-shares",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-counterpoint-research",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-03:counterpoint-humanoid-q3-2026",
+      "event_kind": "announcement",
+      "id": "evt-counterpoint-humanoid-q3-2026",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-12-03",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "世界出荷台数と企業別シェアの推計を公表した。",
+      "title": "Counterpoint：2026年Q3ヒューマノイド出荷推計",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "clm-amazon-far-1-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-flexion-fuse-process",
+          "revision": 1
+        },
+        {
+          "id": "clm-flexion-fuse-experience",
+          "revision": 1
+        },
+        {
+          "id": "clm-flexion-fuse-skills",
+          "revision": 1
+        },
+        {
+          "id": "clm-flexion-fuse-intervention",
+          "revision": 1
+        },
+        {
+          "id": "clm-sunday-memo-beta-scope",
+          "revision": 1
+        },
+        {
+          "id": "clm-counterpoint-humanoid-q3-shipments",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261203-skill-production",
+      "interpretation": "基盤モデルの表現力、技能を再現可能に生成・検証する工程、家庭での運用、供給台数は異なる状態変数である。技能の生産工程が反復可能になれば学習済み資産の再利用を測れるが、顧客環境で成立するかは別の評価が必要。",
+      "limitations": "技能数、仮想経験、出荷数は分母が異なる。収益性や家庭での一般化を推定しない。",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "モデル更新と技能生産を異なる工程として捉える",
+      "type": "insight"
+    },
+    {
+      "caption": "Flexionの2026年自己報告。移植を含む分類であり91種類の新規タスクではない。",
+      "classification": "public",
+      "data": [
+        {
+          "label": "新規技能",
+          "value": 51
+        },
+        {
+          "label": "別機体への移植",
+          "value": 40
+        }
+      ],
+      "evaluation_conditions": "2026年12月3日公表時点。企業の定義。",
+      "evidence_type": "measured",
+      "figure_kind": "quantitative",
+      "id": "fig-20261203-fuse-skill-breakdown",
+      "message": "91件には新規技能と別機体への移植が含まれる。",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "refs": [
+        {
+          "id": "clm-flexion-fuse-skills",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "FUSEの技能獲得件数の内訳",
+      "type": "figure",
+      "unit": "件"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261203-fuse-skill-breakdown",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261203-daily-standard",
+      "manifest_id": "run-ceb74ad874504818ad2c",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-03",
+        "start": "2026-12-03"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-amazon-far-1-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-amazon-far-1-02",
+                  "revision": 1
+                }
+              ],
+              "text": "既存のFAR-1はテキスト、画像、深度、セグメンテーション、ロボット行動を扱うany-to-any自己回帰モデルとして公表された。異種の表現を一つのモデルで扱う研究であり、未経験の機体や家庭での安全な実行が成立したという意味ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-flexion-fuse-process",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-flexion-fuse-experience",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-flexion-fuse-skills",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-flexion-fuse-intervention",
+                  "revision": 1
+                }
+              ],
+              "text": "FlexionはFUSEとReflect v1.5を公表し、実環境の取り込みから変種生成、学習、実機転移、評価までを統合した技能生産工程を説明した。1日約300ロボット年の仮想練習を生成し、2026年に新規51件、別機体への移植40件の計91件を獲得したという。技術者介入が3回以内の技能割合はQ1開始分6%、Q4開始分38%と報告された。企業独自の定義とコホートに依存する値で、実世界の稼働時間や人時削減率ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-sunday-memo-beta-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-counterpoint-humanoid-q3-shipments",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-counterpoint-humanoid-q3-shares",
+                  "revision": 1
+                }
+              ],
+              "text": "Sunday Roboticsは選定した家庭にMemoを導入するベータを秋から実施したと報告した。一方Counterpoint Researchは2026年Q3の世界ヒューマノイド出荷を1.6万台超、年初来累計3.8万台超と推計し、AGIBOT、Unitree、UBTECHが上位とした。出荷は家庭での自律稼働実績を表すものではない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-amazon-far-1-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-flexion-fuse-process",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261203-skill-production",
+                  "revision": 1
+                }
+              ],
+              "text": "FAR-1とFUSEの違いは、何を再利用可能にしようとしているかにある。前者は複数の情報形式を共通のモデルで処理する。後者は特定作業を実行できる状態まで到達する過程を再現可能にしようとする。後者では作業の目的、初期状態の生成、許容誤差、成功判定器、訓練環境、転移時の接続、評価結果が一つの技能の資産になる。次の類似技能がその資産を利用できれば、試行錯誤の一部を再実行せずに済む可能性がある。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-flexion-fuse-experience",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-flexion-fuse-skills",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-flexion-fuse-intervention",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261203-skill-production",
+                  "revision": 1
+                }
+              ],
+              "text": "技能生産を工場に見立てる場合、出力件数に加えて原料と不良率を測る必要がある。300ロボット年は仮想経験の投入量である。経験の分布が実環境と離れていれば、有効な経験の割合は低くなる。技術者の介入回数は工程の摩擦を示す可能性があるが、一回の介入時間や難易度が揃っていない。新規技能と移植を分離して、実機で必要となった再作業や検証工数を確認することが必要である。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-sunday-memo-beta-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-counterpoint-humanoid-q3-shipments",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-counterpoint-humanoid-q3-shares",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261203-skill-production",
+                  "revision": 1
+                }
+              ],
+              "text": "家庭は作業対象だけでなく部屋の構造、物品配置、人の習慣が異なるため、試験時に想定しなかった状況を観測する場になる。選定家庭のベータは事業化の重要な検証段階だが、全家庭に対する適用範囲を保証しない。供給量の伸びと、設置後に役立つ技能の増加は別々に追うべきである。出荷から実稼働までに必要な設備、導入、学習、監督、復旧、保守の負担を記録して初めて技術と市場を接続できる。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "FUSEとMemoの企業発表および市場調査機関の推計を検索結果本文で照合し、FAR-1の既存Claimを利用した。実機の技能別分母、ベータ家庭数、出荷定義の詳細、独立検証は未確認。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-flexion-fuse-skills",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-flexion-fuse-intervention",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-sunday-memo-beta-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-counterpoint-humanoid-q3-shipments",
+                  "revision": 1
+                }
+              ],
+              "text": "新規技能と移植を別に集計し、技能獲得までの人時・計算量、実機試験の失敗率、環境変更に要する再作業を測る。家庭ベータの適用範囲、実稼働率、出荷から利用開始までの時間を追跡する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12-03｜汎用モデルと技能生産工程を分けて設計する",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261203-brief",
+      "manifest_id": "run-ceb74ad874504818ad2c",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-03",
+        "start": "2026-12-03"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-flexion-fuse-experience",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-flexion-fuse-skills",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-sunday-memo-beta-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-counterpoint-humanoid-q3-shipments",
+                  "revision": 1
+                }
+              ],
+              "text": "FlexionはFUSEで仮想経験を1日約300ロボット年生成し、今年の技能獲得91件（新規51、移植40）を報告。Memoは選定家庭でベータ。Q3世界出荷は調査機関推計で1.6万台超。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261203-skill-production",
+                  "revision": 1
+                }
+              ],
+              "text": "基盤モデルの能力、技能の獲得、家庭での適合、出荷を別工程として管理する。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-flexion-fuse-intervention",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-sunday-memo-beta-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-counterpoint-humanoid-q3-shipments",
+                  "revision": 1
+                }
+              ],
+              "text": "技能あたりの人時と実機再作業、出荷後の稼働を確認する。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12-03｜60秒 Brief：技能を量産する工程",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-ceb74ad874504818ad2c",
+  "schema_version": "1.0"
+}

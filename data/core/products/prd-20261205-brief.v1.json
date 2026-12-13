@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261205-brief",
+  "manifest_id": "run-627c292ddba9e0e60af8",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-05",
+    "start": "2026-12-05"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "12月5日の研究・企業発表を選択的に再探索したが、当日固有の重要な一次根拠を確認できなかった。展示会期間や他の日の事象は再登録しない。事後の公式報告と論文初回投稿日を次に確認する。"
+        }
+      ],
+      "heading": "観測範囲と根拠の不足"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-05｜60秒 Brief：根拠不足",
+  "type": "product"
+}

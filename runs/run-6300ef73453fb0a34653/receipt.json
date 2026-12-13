@@ -1,0 +1,138 @@
+{
+  "accepted_at": "2026-12-13T21:31:53.933399+09:00",
+  "added": [
+    {
+      "id": "src-neso-project",
+      "revision": 1
+    },
+    {
+      "id": "src-neso-code",
+      "revision": 1
+    },
+    {
+      "id": "src-terrafirma-felicis",
+      "revision": 1
+    },
+    {
+      "id": "src-cognex-realsense-8k",
+      "revision": 1
+    },
+    {
+      "id": "src-cognex-realsense-ex99",
+      "revision": 1
+    },
+    {
+      "id": "clm-amazon-discovery-labs-loop",
+      "revision": 1
+    },
+    {
+      "id": "clm-amazon-discovery-labs-cloud",
+      "revision": 1
+    },
+    {
+      "id": "clm-neso-model",
+      "revision": 1
+    },
+    {
+      "id": "clm-neso-rl",
+      "revision": 1
+    },
+    {
+      "id": "clm-neso-compute",
+      "revision": 1
+    },
+    {
+      "id": "clm-neso-distillation",
+      "revision": 1
+    },
+    {
+      "id": "clm-neso-libero",
+      "revision": 1
+    },
+    {
+      "id": "clm-neso-openarm",
+      "revision": 1
+    },
+    {
+      "id": "clm-terrafirma-series-b",
+      "revision": 1
+    },
+    {
+      "id": "clm-terrafirma-mixed-autonomy",
+      "revision": 1
+    },
+    {
+      "id": "clm-terrafirma-fleet",
+      "revision": 1
+    },
+    {
+      "id": "clm-cognex-realsense-closing",
+      "revision": 1
+    },
+    {
+      "id": "clm-cognex-realsense-scope",
+      "revision": 1
+    },
+    {
+      "id": "ent-molinx",
+      "revision": 1
+    },
+    {
+      "id": "ent-neso",
+      "revision": 1
+    },
+    {
+      "id": "ent-terrafirma",
+      "revision": 1
+    },
+    {
+      "id": "ent-cognex",
+      "revision": 1
+    },
+    {
+      "id": "ent-realsense",
+      "revision": 1
+    },
+    {
+      "id": "evt-amazon-discovery-labs",
+      "revision": 2
+    },
+    {
+      "id": "evt-molinx-neso",
+      "revision": 1
+    },
+    {
+      "id": "evt-terrafirma-series-b",
+      "revision": 1
+    },
+    {
+      "id": "evt-cognex-realsense-acquisition",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261201-experience-economics",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261201-neso-libero",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261201-experience-loop",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261201-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261201-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "3a2f8e55f8bd59d695c872fff0afe6152baa1c04824d8e10203649aa174e9587",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-6300ef73453fb0a34653",
+  "warnings": []
+}

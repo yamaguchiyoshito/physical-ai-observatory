@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "換算GPU時間であり、実際のH100稼働時間、費用、消費電力ではない。",
+  "evidence": [
+    {
+      "locator": "Introduction / Neso-RL",
+      "source": {
+        "id": "src-neso-code",
+        "revision": 1
+      },
+      "support": "H100相当GPU時間、32 H20、換算条件の記述。"
+    }
+  ],
+  "id": "clm-neso-compute",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者リポジトリは27Bの事後学習を約1000 H100相当GPU時間と説明する。実機は32基のH20で、理論ピーク演算性能による換算である。",
+  "status": "verified",
+  "title": "事後学習計算量の著者換算",
+  "type": "claim"
+}

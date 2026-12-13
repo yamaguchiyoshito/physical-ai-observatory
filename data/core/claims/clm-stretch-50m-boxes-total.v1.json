@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "全顧客現場の累積値。個別機体の能力・稼働率・採算ではない。",
+  "evidence": [
+    {
+      "locator": "2026-12-02 release, opening",
+      "source": {
+        "id": "src-stretch-50m-boxes",
+        "revision": 1
+      },
+      "support": "商用顧客現場で5,000万箱超。"
+    }
+  ],
+  "id": "clm-stretch-50m-boxes-total",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Boston DynamicsはStretchの商用顧客現場で累計5,000万箱超を自動荷下ろししたと公表した。",
+  "status": "verified",
+  "title": "商用現場の累計荷下ろし実績",
+  "type": "claim"
+}

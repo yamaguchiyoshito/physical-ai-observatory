@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "同じ学習手順の著者評価。実機試験の成功率ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-physics-aware-retargeting-paper",
+        "revision": 1
+      },
+      "support": "独立モデル・外乱下の180試行。"
+    }
+  ],
+  "id": "clm-physics-aware-retargeting-survival",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "独立ロボットモデルで外乱を含むsim-to-sim評価において、物理考慮型参照動作の方策は178/180、理想化モデルの参照動作を用いた方策は165/180の生存を報告した。",
+  "status": "verified",
+  "title": "外乱下のシミュレーション評価",
+  "type": "claim"
+}

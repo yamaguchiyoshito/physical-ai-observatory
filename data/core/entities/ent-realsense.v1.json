@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "RealSense",
+  "categories": [
+    "depth-sensing",
+    "robotic-perception"
+  ],
+  "classification": "public",
+  "definition": "ロボット知覚用の深度カメラと視覚技術を開発する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "Exhibit 99.1",
+      "source": {
+        "id": "src-cognex-realsense-ex99",
+        "revision": 1
+      },
+      "support": "RealSenseの事業領域。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-realsense",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "RealSense",
+  "type": "entity"
+}

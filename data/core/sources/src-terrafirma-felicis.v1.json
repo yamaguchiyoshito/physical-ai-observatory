@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-terrafirma-felicis",
+  "notes": "主導投資家による発表。投資先の実績記述は独立監査値ではない。",
+  "published_on": "2026-12-01",
+  "publisher": "Felicis",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Breaking Ground",
+  "type": "source",
+  "url": "https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment"
+}

@@ -35,6 +35,34 @@
     "title": "AGIBOT Genie Studio 2.0：学習・実行・運用統合：主張3"
   },
   {
+    "claim_kind": "deployment",
+    "id": "clm-agibot-hengqin-company-fleet",
+    "revision": 1,
+    "status": "verified",
+    "title": "企業による施設稼働台数の説明"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-agibot-hengqin-government-fleet",
+    "revision": 1,
+    "status": "verified",
+    "title": "政府による施設稼働台数の説明"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-agibot-macao-hengqin-agreements",
+    "revision": 1,
+    "status": "verified",
+    "title": "地域協力の締結"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-agibot-macao-local-operations",
+    "revision": 1,
+    "status": "verified",
+    "title": "地域運用主体の設立計画"
+  },
+  {
     "claim_kind": "announcement",
     "id": "clm-agile-robots-series-f",
     "revision": 1,
@@ -131,6 +159,20 @@
     "revision": 1,
     "status": "verified",
     "title": "Amazon Discovery Labs：AIとロボットによる材料研究：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-amazon-discovery-labs-cloud",
+    "revision": 1,
+    "status": "verified",
+    "title": "企業向け環境の提供計画"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-amazon-discovery-labs-loop",
+    "revision": 1,
+    "status": "verified",
+    "title": "実験の選択と実行の閉ループ"
   },
   {
     "claim_kind": "research-result",
@@ -330,6 +372,20 @@
   },
   {
     "claim_kind": "announcement",
+    "id": "clm-cognex-realsense-closing",
+    "revision": 1,
+    "status": "verified",
+    "title": "RealSense取得の完了"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-cognex-realsense-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "ロボット知覚への事業拡張"
+  },
+  {
+    "claim_kind": "announcement",
     "id": "clm-cosmos-3-launch-01",
     "revision": 1,
     "status": "verified",
@@ -350,73 +406,17 @@
     "title": "Cosmos 3の正式発表：主張3"
   },
   {
-    "claim_kind": "research-result",
-    "id": "clm-deconav-act-evaluation-gap",
+    "claim_kind": "other",
+    "id": "clm-counterpoint-humanoid-q3-shares",
     "revision": 1,
     "status": "verified",
-    "title": "条件成立と引き渡し成功の隔たり"
+    "title": "Q3出荷の推計シェア"
   },
   {
-    "claim_kind": "research-result",
-    "id": "clm-deconav-act-handoff-metrics",
+    "claim_kind": "other",
+    "id": "clm-counterpoint-humanoid-q3-shipments",
     "revision": 1,
     "status": "verified",
-    "title": "物理的な引き渡しの指標"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-deconav-act-task-scope",
-    "revision": 1,
-    "status": "verified",
-    "title": "共同物理状態の評価"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-dexlink-template-transfer",
-    "revision": 1,
-    "status": "verified",
-    "title": "接触テンプレートの移植"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-egoscale-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "EgoScale：人間の映像による身体知能のスケーリング：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-egoscale-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "EgoScale：人間の映像による身体知能のスケーリング：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-egoscale-03",
-    "revision": 1,
-    "status": "verified",
-    "title": "EgoScale：人間の映像による身体知能のスケーリング：主張3"
-  },
-  {
-    "claim_kind": "commercial-result",
-    "id": "clm-familymart-tx-ghost-labor",
-    "revision": 1,
-    "status": "verified",
-    "title": "先行店舗の飲料補充業務削減"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-familymart-tx-ghost-rollout",
-    "revision": 1,
-    "status": "verified",
-    "title": "飲料補充自動化の導入計画"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-far-1-navigation-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表：主張1"
+    "title": "ヒューマノイド出荷の推計"
   }
 ]

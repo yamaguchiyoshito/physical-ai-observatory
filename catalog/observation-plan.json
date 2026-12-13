@@ -16,197 +16,197 @@
     "strategy": 0
   },
   "eligible_candidates": 1,
-  "eligible_established": 274,
+  "eligible_established": 287,
   "eligible_open_queries": 12,
   "note": "検索計画のみ。社内方針なしのため戦略枠を既知/探索へ比例再配分。URL自動巡回・外部送信なし。",
   "queries": [
     {
       "entity_ref": {
-        "id": "ent-kawasaki-heavy-industries",
+        "id": "ent-nvidia-osmo",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Kawasaki Heavy Industries\" physical AI robotics",
+      "query": "\"NVIDIA OSMO\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-kei-ota",
+        "id": "ent-nvidia-vera-rubin",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Kei Ota\" physical AI robotics",
+      "query": "\"NVIDIA Vera Rubin\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-ken-matsui",
+        "id": "ent-ontimebench",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"松井健\" physical AI robotics",
+      "query": "\"OnTimeBench\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-kimi-k2-5",
+        "id": "ent-openai",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Kimi K2.5\" physical AI robotics",
+      "query": "\"OpenAI\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-ks-robot-manipulation-learning-dataset-proposal",
+        "id": "ent-openai-prism",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"KS robot manipulation learning dataset proposal\" physical AI robotics",
+      "query": "\"Prism\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-kyoto-university",
+        "id": "ent-panasonic-hd",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Kyoto University\" physical AI robotics",
+      "query": "\"パナソニック ホールディングス\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-latent-action-model",
+        "id": "ent-path-robotics",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Latent Action Model\" physical AI robotics",
+      "query": "\"Path Robotics\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-laura-graesser",
+        "id": "ent-pear-robot-use-rl",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Laura Graesser\" physical AI robotics",
+      "query": "\"PEAR\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-lerobot",
+        "id": "ent-peng-xu",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"LeRobot\" physical AI robotics",
+      "query": "\"Peng Xu\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-lg-cloid",
+        "id": "ent-physical-ai-autonomous-vehicles",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"CLOiD\" physical AI robotics",
+      "query": "\"PhysicalAI-Autonomous-Vehicles\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-lg-electronics",
+        "id": "ent-physical-intelligence",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"LG Electronics\" physical AI robotics",
+      "query": "\"Physical Intelligence\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-lila-sciences",
+        "id": "ent-pi-0-5",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Lila Sciences\" physical AI robotics",
+      "query": "\"π0.5\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-macnica",
+        "id": "ent-pi-0-6",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Macnica\" physical AI robotics",
+      "query": "\"π0.6\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-marco-pavone",
+        "id": "ent-pi-0-7",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Marco Pavone\" physical AI robotics",
+      "query": "\"π0.7\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-memories-action0",
+        "id": "ent-pi-api",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Action0\" physical AI robotics",
+      "query": "\"Pi API\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-memories-ai",
+        "id": "ent-plamo-semground",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Memories.ai\" physical AI robotics",
+      "query": "\"PLaMo-SemGround\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-memories-replay",
+        "id": "ent-preferred-networks",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Memories Replay\" physical AI robotics",
+      "query": "\"Preferred Networks\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-mercedes-benz",
+        "id": "ent-preferred-robotics",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Mercedes-Benz\" physical AI robotics",
+      "query": "\"Preferred Robotics\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-meti",
+        "id": "ent-project-genie",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"経済産業省\" physical AI robotics",
+      "query": "\"Project Genie\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-michal-niezgoda",
+        "id": "ent-pudu-robotics",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Michał Niezgoda\" physical AI robotics",
+      "query": "\"Pudu Robotics\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-mimic-robotics",
+        "id": "ent-pyrua-datafarm",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"mimic robotics\" physical AI robotics",
+      "query": "\"PyRUA-DataFarm\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {

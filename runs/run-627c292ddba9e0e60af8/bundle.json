@@ -1,0 +1,68 @@
+{
+  "model": "GPT-6.2",
+  "notes": "PR #24の編集原稿を入力として照合。選択的遡及観測であり、毎日の30探索枠全消化を意味しない。 当日付の新規一次資料不足につき限定形式。二次的な論文紹介・展示会期間を新規イベントとしない。",
+  "records": [
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261205-daily-standard",
+      "manifest_id": "run-627c292ddba9e0e60af8",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-05",
+        "start": "2026-12-05"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "12月5日を対象に既存の12月研究原稿、ロボティクス・フィジカルAIの当日付研究・企業発表を再探索した。選択的検索で当日を新規の公表日・事象日と確認できる重要な一次資料を得られなかった。12月5日付の論文紹介は複数日の論文をまとめた二次資料であり、当日発表と同一視しない。12月10日付横琴政府資料は展示会の開催期間を12月3〜5日と記述するが、5日固有の新規契約や導入実績を示さない。次は企業・研究機関の事後発表、日付付き公式出展報告、論文初回投稿日、継続的な稼働条件を照合する。新規事象がないことを証明したわけではなく、全検索枠を消化していない。"
+            }
+          ],
+          "heading": "観測範囲と根拠の不足"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12-05｜観測範囲と根拠の不足：展示と継続稼働を区別する",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261205-brief",
+      "manifest_id": "run-627c292ddba9e0e60af8",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-05",
+        "start": "2026-12-05"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T21:23:00+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "12月5日の研究・企業発表を選択的に再探索したが、当日固有の重要な一次根拠を確認できなかった。展示会期間や他の日の事象は再登録しない。事後の公式報告と論文初回投稿日を次に確認する。"
+            }
+          ],
+          "heading": "観測範囲と根拠の不足"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12-05｜60秒 Brief：根拠不足",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-627c292ddba9e0e60af8",
+  "schema_version": "1.0"
+}

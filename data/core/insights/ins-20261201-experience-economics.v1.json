@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-amazon-discovery-labs",
+      "revision": 2
+    },
+    {
+      "id": "evt-molinx-neso",
+      "revision": 1
+    },
+    {
+      "id": "evt-terrafirma-series-b",
+      "revision": 1
+    },
+    {
+      "id": "evt-cognex-realsense-acquisition",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261201-experience-economics",
+  "interpretation": "Amazonは実験を選択・実行する設備、Nesoは仮想経験の生成と再利用、TerraFirmaは実環境の運用、Cognexは物理状態の知覚に投資する。これらを一つの製品の構成要素と見なすのではなく、Physical AIの経験獲得・制御・評価に必要な別の能力と捉える。",
+  "limitations": "事象間に協業関係は確認していない。資本投入や研究結果から現場の利益、安全性、技術の優劣は推定しない。",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "経験を獲得する工程が独立した投資・開発対象になる",
+  "type": "insight"
+}

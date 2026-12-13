@@ -1,5 +1,166 @@
 [
   {
+    "claim_kind": "research-result",
+    "id": "clm-neso-compute",
+    "revision": 1,
+    "status": "verified",
+    "title": "事後学習計算量の著者換算"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-neso-distillation",
+    "revision": 1,
+    "status": "verified",
+    "title": "成功軌跡の再利用"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-neso-libero",
+    "revision": 1,
+    "status": "verified",
+    "title": "LIBERO-Spatial内の成功率"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-neso-model",
+    "revision": 1,
+    "status": "verified",
+    "title": "閉ループ操作を行うロボット使用エージェント"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-neso-openarm",
+    "revision": 1,
+    "status": "verified",
+    "title": "未学習実機タスクへの転移"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-neso-rl",
+    "revision": 1,
+    "status": "verified",
+    "title": "実演なしのシミュレーション事後学習"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-neura-tum-robogym-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym開設と4NE1 Gen 4発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-neura-tum-robogym-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym開設と4NE1 Gen 4発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-niantic-vega-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-niantic-vega-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-niantic-vega-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-noetra-investors-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Noetra：国内44社からの出資を発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-noetra-investors-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Noetra：国内44社からの出資を発表：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-noetra-nvidia-infrastructure-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "NoetraとNVIDIAの計算基盤構築計画：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-noetra-nvidia-infrastructure-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "NoetraとNVIDIAの計算基盤構築計画：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-ntt-physical-control-adapter-deployment",
+    "revision": 1,
+    "status": "verified",
+    "title": "適用領域"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ntt-physical-control-adapter-method",
+    "revision": 1,
+    "status": "verified",
+    "title": "物理量と映像による事前予測"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ntt-physical-control-adapter-shelf",
+    "revision": 1,
+    "status": "verified",
+    "title": "棚積み作業の比較評価"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-ntt-west-kyoto-training",
+    "revision": 1,
+    "status": "verified",
+    "title": "実機演習を含む人材育成計画"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-nvidia-gtc-ecosystem-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：ロボティクス企業との開発・導入協業：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-nvidia-gtc-ecosystem-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：ロボティクス企業との開発・導入協業：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-nvidia-gtc-models-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-nvidia-gtc-models-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5：主張2"
+  },
+  {
     "claim_kind": "plan",
     "id": "clm-nvidia-korea-kakao-l4",
     "revision": 1,
@@ -75,6 +236,34 @@
     "revision": 1,
     "status": "verified",
     "title": "実演なしの事後学習"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-physics-aware-retargeting-collision",
+    "revision": 1,
+    "status": "verified",
+    "title": "参照動作の自己貫通率"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-physics-aware-retargeting-method",
+    "revision": 1,
+    "status": "verified",
+    "title": "実機に対応した参照動作と学習環境"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-physics-aware-retargeting-real",
+    "revision": 1,
+    "status": "verified",
+    "title": "実機動作と学習時間"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-physics-aware-retargeting-survival",
+    "revision": 1,
+    "status": "verified",
+    "title": "外乱下のシミュレーション評価"
   },
   {
     "claim_kind": "research-result",
@@ -229,194 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "制御装置の実装構成"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-renesas-rzt2n-integration",
-    "revision": 1,
-    "status": "verified",
-    "title": "モータ制御とアプリケーション処理の統合"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-rhoda-mobile-dva-policy",
-    "revision": 1,
-    "status": "verified",
-    "title": "移動と操作の統合方策"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-ricoh-latent-action-model-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "リコー：潜在行動表現による機体非依存学習：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-ricoh-latent-action-model-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "リコー：潜在行動表現による機体非依存学習：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-rldx-1-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "RLDX-1：巧緻性を中心とする身体知能：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-rldx-1-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "RLDX-1：巧緻性を中心とする身体知能：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-rlwrld-dexbench-scope",
-    "revision": 1,
-    "status": "verified",
-    "title": "巧緻操作の評価範囲"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-rlwrld-gtc-taipei-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "RLDX-1のGTC Taipei展示：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-rlwrld-gtc-taipei-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "RLDX-1のGTC Taipei展示：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-robocap-10k-distribution",
-    "revision": 1,
-    "status": "verified",
-    "title": "配布形式と取得条件"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-robocap-10k-limitations",
-    "revision": 1,
-    "status": "verified",
-    "title": "データの選別と制約"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-robocap-10k-metric",
-    "revision": 1,
-    "status": "verified",
-    "title": "カメラ・IMUと3Dラベル"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-robocap-10k-scale",
-    "revision": 1,
-    "status": "verified",
-    "title": "職業作業の一人称データ規模"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-robodojo-agent-rules-20261114",
-    "revision": 1,
-    "status": "verified",
-    "title": "エージェント評価条件の明文化"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-robodojo-agent-track-separate-mixed",
-    "revision": 1,
-    "status": "verified",
-    "title": "規則準拠結果と移行期結果の表示区分"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-robodojo-agent-track-update-20261128",
-    "revision": 1,
-    "status": "verified",
-    "title": "移行期の提出結果を区別して掲載"
-  },
-  {
-    "claim_kind": "deployment",
-    "id": "clm-robotera-china-post-fleet",
-    "revision": 1,
-    "status": "verified",
-    "title": "郵便拠点での試験配置"
-  },
-  {
-    "claim_kind": "commercial-result",
-    "id": "clm-robotera-china-post-throughput",
-    "revision": 1,
-    "status": "verified",
-    "title": "特定試験時間の処理能力"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-robouniverse-10k-scope",
-    "revision": 1,
-    "status": "verified",
-    "title": "物理環境の生成と検証"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-robouniverse-10k-sft",
-    "revision": 1,
-    "status": "verified",
-    "title": "事後学習による評価改善"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-ropedia-xperience2-dataset",
-    "revision": 1,
-    "status": "verified",
-    "title": "環境と人の作業の共同取得"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-ropedia-xperience2-reuse",
-    "revision": 1,
-    "status": "verified",
-    "title": "取得データの再利用"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-rynnbrain-10-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "RynnBrain 1.0のコード・モデル公開：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-rynnbrain-10-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "RynnBrain 1.0のコード・モデル公開：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-rynnbrain-11-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-rynnbrain-11-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-sensenova-roborsi-real",
-    "revision": 1,
-    "status": "verified",
-    "title": "シミュレーション学習から実機への転移"
   }
 ]

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者の特定構成の推論評価。260msは制御周期30Hzの逆数と同じ指標ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract, inference",
+      "source": {
+        "id": "src-we-dream-paper",
+        "revision": 1
+      },
+      "support": "action-only推論の遅延、比較、出力頻度。"
+    }
+  ],
+  "id": "clm-we-dream-routing",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "WE-Dreamの著者はrouted attentionによって将来動画を生成せず行動のみを推論し、FP8量子化とリアルタイムチャンク処理でRTX 5090単体約260ms、同条件の共同推論方式比2.9倍の高速化、30Hz連続行動ストリームを報告した。",
+  "status": "verified",
+  "title": "行動のみの推論方式",
+  "type": "claim"
+}

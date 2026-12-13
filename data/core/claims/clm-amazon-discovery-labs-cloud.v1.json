@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "提供予定。一般利用可能性、価格、隔離の検証は未確認。",
+  "evidence": [
+    {
+      "locator": "How other companies could benefit",
+      "source": {
+        "id": "src-amazon-discovery-labs",
+        "revision": 1
+      },
+      "support": "企業ごとに研究データを分離し、2027年後半の初期提供を計画する記述。"
+    }
+  ],
+  "id": "clm-amazon-discovery-labs-cloud",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "AWSは企業別の研究データを分離する仕組みを設計し、他企業のAWSアカウントでLilaの技術を利用可能にする初期提供を2027年後半に予定している。",
+  "status": "verified",
+  "title": "企業向け環境の提供計画",
+  "type": "claim"
+}

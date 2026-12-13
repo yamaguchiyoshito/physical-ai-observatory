@@ -1,0 +1,23 @@
+{
+  "claim_kind": "deployment",
+  "classification": "public",
+  "conditions": "投資家による運用説明。完全自律、介入率、無人安全性の証明ではない。",
+  "evidence": [
+    {
+      "locator": "Nobody wants to buy a robot / 本文",
+      "source": {
+        "id": "src-terrafirma-felicis",
+        "revision": 1
+      },
+      "support": "既存機械と遠隔監督、判断が必要な場面の介入。"
+    }
+  ],
+  "id": "clm-terrafirma-mixed-autonomy",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "TerraFirmaは既存建機を改造し、Texasの遠隔運用拠点から複数現場を監督、必要に応じて操作者が直接制御する方式を採るとFelicisは説明した。",
+  "status": "verified",
+  "title": "建設現場の混合自律運用",
+  "type": "claim"
+}

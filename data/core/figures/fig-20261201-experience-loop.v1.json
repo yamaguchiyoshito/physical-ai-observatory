@@ -1,0 +1,76 @@
+{
+  "caption": "Amazonの発表をもとにした工程の概念図。実際の内部システム構成や速度を示すものではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "choose",
+      "label": "実験指示",
+      "relation": "command-flow",
+      "to": "run"
+    },
+    {
+      "from": "run",
+      "label": "測定",
+      "relation": "physical-effect",
+      "to": "result"
+    },
+    {
+      "from": "result",
+      "label": "結果",
+      "relation": "information-flow",
+      "to": "update"
+    },
+    {
+      "from": "update",
+      "label": "次の候補",
+      "relation": "feedback",
+      "to": "choose"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261201-experience-loop",
+  "message": "実験の結果を次の実験選択に接続する。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "choose",
+      "label": "次の実験を選択",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "run",
+      "label": "ロボット実験",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "result",
+      "label": "結果を観測",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "update",
+      "label": "仮説・条件を更新",
+      "role": "knowledge",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "refs": [
+    {
+      "id": "clm-amazon-discovery-labs-loop",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "物理実験の閉ループ",
+  "type": "figure"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "論文著者の室内実機ベンチマーク。各条件のベースラインは同一とは限らず、絶対成功率ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract, ID/L1/L2 benchmark",
+      "source": {
+        "id": "src-we-dream-paper",
+        "revision": 1
+      },
+      "support": "3条件の比較差。"
+    }
+  ],
+  "id": "clm-we-dream-benchmark",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者はUnitree G1の9種類の長時間家庭タスクで、分布内・新規位置/物体/背景・未経験の技能組合せの各条件において最強外部比較方式を42.2、51.7、65.0ポイント上回る成功率差を報告した。",
+  "status": "verified",
+  "title": "家庭タスクでの比較",
+  "type": "claim"
+}

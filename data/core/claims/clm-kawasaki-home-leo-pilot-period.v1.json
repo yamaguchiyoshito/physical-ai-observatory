@@ -1,0 +1,23 @@
+{
+  "claim_kind": "deployment",
+  "classification": "public",
+  "conditions": "実証開始時点の発表。終了結果・工数削減効果は未確認。",
+  "evidence": [
+    {
+      "locator": "本実証の概要",
+      "source": {
+        "id": "src-kawasaki-home-leo-pilot",
+        "revision": 1
+      },
+      "support": "実証期間と場所。"
+    }
+  ],
+  "id": "clm-kawasaki-home-leo-pilot-period",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "川崎重工は12月7日から11日まで神戸市の介護施設でHome LEOの実証を開始したと発表した。",
+  "status": "verified",
+  "title": "介護施設での実証開始",
+  "type": "claim"
+}

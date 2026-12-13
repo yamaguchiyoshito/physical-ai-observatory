@@ -1,0 +1,73 @@
+{
+  "caption": "複数の公開事例を説明する概念図。実際の連携構成や因果関係を示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "工程",
+      "relation": "sequence",
+      "to": "n1"
+    },
+    {
+      "from": "n1",
+      "label": "工程",
+      "relation": "sequence",
+      "to": "n2"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261207-validation-layers",
+  "message": "モデル能力と実環境における業務の成立を別工程で検証する。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "世界・行動の学習",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "仮想・機器接続試験",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "n2",
+      "label": "実機・業務の検証",
+      "role": "insight",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "refs": [
+    {
+      "id": "clm-we-dream-pretraining",
+      "revision": 1
+    },
+    {
+      "id": "clm-we-dream-benchmark",
+      "revision": 1
+    },
+    {
+      "id": "clm-amd-robotec-acquisition-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-kawasaki-home-leo-pilot-period",
+      "revision": 1
+    },
+    {
+      "id": "clm-kawasaki-home-leo-pilot-scope",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "世界表現・試験・現場検証",
+  "type": "figure"
+}

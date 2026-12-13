@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "発表された検証対象。介護の全面自動化や安全認証ではない。",
+  "evidence": [
+    {
+      "locator": "本実証の概要、実証目的",
+      "source": {
+        "id": "src-kawasaki-home-leo-pilot",
+        "revision": 1
+      },
+      "support": "会話、付き添い、生活記録。"
+    }
+  ],
+  "id": "clm-kawasaki-home-leo-pilot-scope",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "実証は会話、移動への付き添い、生活記録を対象とし、職員・利用者の現場ニーズを収集する。",
+  "status": "verified",
+  "title": "実証の対象機能",
+  "type": "claim"
+}

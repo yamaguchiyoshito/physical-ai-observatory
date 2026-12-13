@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-we-dream-paper",
+  "notes": "2026-12-13の検索結果に表示された一次資料本文・要旨に照合。直接再取得は失敗したため取得範囲を限定。独立再現なし。 arXiv初回投稿日12月7日、要旨範囲。",
+  "published_on": "2026-12-07",
+  "publisher": "WE-Dream authors",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2612.10741"
+}

@@ -1,0 +1,42 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "clm-amd-robotec-acquisition-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-amd-robotec-acquisition-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-we-dream-pretraining",
+      "revision": 1
+    },
+    {
+      "id": "clm-we-dream-benchmark",
+      "revision": 1
+    },
+    {
+      "id": "clm-we-dream-routing",
+      "revision": 1
+    },
+    {
+      "id": "clm-kawasaki-home-leo-pilot-period",
+      "revision": 1
+    },
+    {
+      "id": "clm-kawasaki-home-leo-pilot-scope",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261207-validation-layers",
+  "interpretation": "モデルが状態・行動を表現する能力、機体・物理環境との接続を再現する試験基盤、現場で人と仕事を分担する運用は異なる検証層である。各層の合否を接続する設計が必要となる。",
+  "limitations": "各事例に直接の技術・取引関係があるとは主張しない。介護実証の効果は未確認。",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "物理AIの検証を世界表現・試験環境・業務の三層に分ける",
+  "type": "insight"
+}

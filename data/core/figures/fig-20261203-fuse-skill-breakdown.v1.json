@@ -1,0 +1,32 @@
+{
+  "caption": "Flexionの2026年自己報告。移植を含む分類であり91種類の新規タスクではない。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "新規技能",
+      "value": 51
+    },
+    {
+      "label": "別機体への移植",
+      "value": 40
+    }
+  ],
+  "evaluation_conditions": "2026年12月3日公表時点。企業の定義。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-20261203-fuse-skill-breakdown",
+  "message": "91件には新規技能と別機体への移植が含まれる。",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "refs": [
+    {
+      "id": "clm-flexion-fuse-skills",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "FUSEの技能獲得件数の内訳",
+  "type": "figure",
+  "unit": "件"
+}

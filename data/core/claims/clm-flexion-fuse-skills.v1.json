@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "企業独自の技能獲得定義。91種類の別タスクと同じ意味ではない。",
+  "evidence": [
+    {
+      "locator": "Figure 6 and accompanying text",
+      "source": {
+        "id": "src-flexion-fuse",
+        "revision": 1
+      },
+      "support": "91件の内訳。"
+    }
+  ],
+  "id": "clm-flexion-fuse-skills",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Flexionは2026年に91件の技能を獲得したと報告し、その内訳を新規51件と別機体への移植40件とした。",
+  "status": "verified",
+  "title": "技能生産の内訳",
+  "type": "claim"
+}

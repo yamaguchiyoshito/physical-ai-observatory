@@ -1,0 +1,33 @@
+{
+  "aliases": [],
+  "canonical_name": "Neso",
+  "categories": [
+    "robot-use-agent",
+    "reinforcement-learning"
+  ],
+  "classification": "public",
+  "definition": "閉ループのロボット操作を対象とする4B/27Bモデル群。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-neso-project",
+        "revision": 1
+      },
+      "support": "モデル群の名称、規模、用途。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-neso",
+  "identity_uris": [
+    "https://molinx.com/research/neso/index.html"
+  ],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Neso",
+  "type": "entity"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "集計期間・設置台数・現場別分布は本文から確定しない。",
+  "evidence": [
+    {
+      "locator": "release, deployment paragraph",
+      "source": {
+        "id": "src-stretch-50m-boxes",
+        "revision": 1
+      },
+      "support": "顧客現場横断の週間処理量。"
+    }
+  ],
+  "id": "clm-stretch-50m-boxes-weekly",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "同社は発表時点の顧客現場全体で週約80万ケースを処理すると説明した。",
+  "status": "verified",
+  "title": "商用現場の週間処理量",
+  "type": "claim"
+}

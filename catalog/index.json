@@ -1,9 +1,9 @@
 {
   "as_of": "2026-12-13",
   "note": "派生索引。根拠・定義・版の正本はdata/core。観測計画はas_of時点の参考であり検索実績ではない。",
-  "records": 1187,
+  "records": 1293,
   "schema_version": "1.0",
-  "snapshot_digest": "6294560db9f633442d07e140358e19fac698e7ce5bd8205e4c43bad7b849ef7e",
+  "snapshot_digest": "d586bbb3327d962bbc79d4ebf444f2207f3b7eada57c167a83394b86e1d5f77c",
   "types": {
     "candidate": {
       "count": 1,
@@ -12,17 +12,18 @@
       ]
     },
     "claim": {
-      "count": 284,
+      "count": 323,
       "pages": [
         "claim-001.json",
         "claim-002.json",
         "claim-003.json",
         "claim-004.json",
-        "claim-005.json"
+        "claim-005.json",
+        "claim-006.json"
       ]
     },
     "entity": {
-      "count": 274,
+      "count": 287,
       "pages": [
         "entity-001.json",
         "entity-002.json",
@@ -32,7 +33,7 @@
       ]
     },
     "event": {
-      "count": 129,
+      "count": 141,
       "pages": [
         "event-001.json",
         "event-002.json",
@@ -40,7 +41,7 @@
       ]
     },
     "figure": {
-      "count": 62,
+      "count": 68,
       "pages": [
         "figure-001.json",
         "figure-002.json"
@@ -53,13 +54,13 @@
       ]
     },
     "insight": {
-      "count": 46,
+      "count": 52,
       "pages": [
         "insight-001.json"
       ]
     },
     "product": {
-      "count": 92,
+      "count": 106,
       "pages": [
         "product-001.json",
         "product-002.json"
@@ -74,7 +75,7 @@
       ]
     },
     "source": {
-      "count": 127,
+      "count": 142,
       "pages": [
         "source-001.json",
         "source-002.json",

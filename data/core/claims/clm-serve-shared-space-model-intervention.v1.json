@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "企業報告。介入の定義・母集団・期間・事故率は提示された抜粋から未確認。",
+  "evidence": [
+    {
+      "locator": "initial rollout results",
+      "source": {
+        "id": "src-serve-shared-space-model",
+        "revision": 1
+      },
+      "support": "人的介入の減少。"
+    }
+  ],
+  "id": "clm-serve-shared-space-model-intervention",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Serveは初期展開で人的介入が約3分の1減少したと報告した。",
+  "status": "verified",
+  "title": "人的介入の変化",
+  "type": "claim"
+}

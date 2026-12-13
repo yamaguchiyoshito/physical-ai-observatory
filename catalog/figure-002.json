@@ -1,5 +1,41 @@
 [
   {
+    "id": "fig-20261201-neso-libero",
+    "revision": 1,
+    "status": "draft",
+    "title": "NesoのLIBERO-Spatial評価"
+  },
+  {
+    "id": "fig-20261203-fuse-skill-breakdown",
+    "revision": 1,
+    "status": "draft",
+    "title": "FUSEの技能獲得件数の内訳"
+  },
+  {
+    "id": "fig-20261204-regional-deployment",
+    "revision": 1,
+    "status": "draft",
+    "title": "地域で機体を運用するための工程"
+  },
+  {
+    "id": "fig-20261206-retargeting-collision",
+    "revision": 1,
+    "status": "draft",
+    "title": "参照フレームの自己貫通率"
+  },
+  {
+    "id": "fig-20261207-validation-layers",
+    "revision": 1,
+    "status": "draft",
+    "title": "世界表現・試験・現場検証"
+  },
+  {
+    "id": "fig-special-20261213-decision-gates",
+    "revision": 1,
+    "status": "draft",
+    "title": "研究投資から事業化判断までのゲート"
+  },
+  {
     "id": "fig-special-20261213-learning-loop",
     "revision": 1,
     "status": "draft",

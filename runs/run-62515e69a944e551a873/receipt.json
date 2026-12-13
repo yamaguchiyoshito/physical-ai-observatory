@@ -1,0 +1,62 @@
+{
+  "accepted_at": "2026-12-13T21:31:57.364875+09:00",
+  "added": [
+    {
+      "id": "src-stretch-50m-boxes",
+      "revision": 1
+    },
+    {
+      "id": "src-serve-shared-space-model",
+      "revision": 1
+    },
+    {
+      "id": "clm-stretch-50m-boxes-total",
+      "revision": 1
+    },
+    {
+      "id": "clm-stretch-50m-boxes-weekly",
+      "revision": 1
+    },
+    {
+      "id": "clm-serve-shared-space-model-method",
+      "revision": 1
+    },
+    {
+      "id": "clm-serve-shared-space-model-intervention",
+      "revision": 1
+    },
+    {
+      "id": "clm-serve-shared-space-model-speed",
+      "revision": 1
+    },
+    {
+      "id": "ent-serve-shared-space-foundation-model",
+      "revision": 1
+    },
+    {
+      "id": "evt-stretch-50m-boxes",
+      "revision": 1
+    },
+    {
+      "id": "evt-serve-shared-space-model",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261202-generalization-to-operation",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261202-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261202-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "f55107710c7f011457158ab614da37b1906e0cd15f47b3c0cf674cfb31a4aff1",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-62515e69a944e551a873",
+  "warnings": []
+}

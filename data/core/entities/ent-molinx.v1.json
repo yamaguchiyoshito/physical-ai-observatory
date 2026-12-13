@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "MolinX",
+  "categories": [
+    "robot-learning"
+  ],
+  "classification": "public",
+  "definition": "Nesoの開発・公開を行う研究チーム。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "著者表記",
+      "source": {
+        "id": "src-neso-project",
+        "revision": 1
+      },
+      "support": "MolinX Team"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-molinx",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:39:45+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "MolinX",
+  "type": "entity"
+}

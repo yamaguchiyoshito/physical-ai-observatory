@@ -1,0 +1,42 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "clm-amazon-far-1-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-flexion-fuse-process",
+      "revision": 1
+    },
+    {
+      "id": "clm-flexion-fuse-experience",
+      "revision": 1
+    },
+    {
+      "id": "clm-flexion-fuse-skills",
+      "revision": 1
+    },
+    {
+      "id": "clm-flexion-fuse-intervention",
+      "revision": 1
+    },
+    {
+      "id": "clm-sunday-memo-beta-scope",
+      "revision": 1
+    },
+    {
+      "id": "clm-counterpoint-humanoid-q3-shipments",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261203-skill-production",
+  "interpretation": "基盤モデルの表現力、技能を再現可能に生成・検証する工程、家庭での運用、供給台数は異なる状態変数である。技能の生産工程が反復可能になれば学習済み資産の再利用を測れるが、顧客環境で成立するかは別の評価が必要。",
+  "limitations": "技能数、仮想経験、出荷数は分母が異なる。収益性や家庭での一般化を推定しない。",
+  "recorded_at": "2026-12-13T21:23:00+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "モデル更新と技能生産を異なる工程として捉える",
+  "type": "insight"
+}

@@ -297,6 +297,160 @@
     "title": "2026-12（13日まで）｜学習・世界表現・実行・事業の統合"
   },
   {
+    "id": "prd-20261201-brief",
+    "period": {
+      "end": "2026-12-01",
+      "start": "2026-12-01"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-01｜60秒 Brief：経験の生産と実世界の評価"
+  },
+  {
+    "id": "prd-20261201-daily-standard",
+    "period": {
+      "end": "2026-12-01",
+      "start": "2026-12-01"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-01｜物理世界から経験を得る仕組みの産業化"
+  },
+  {
+    "id": "prd-20261202-brief",
+    "period": {
+      "end": "2026-12-02",
+      "start": "2026-12-02"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-02｜60秒 Brief：研究の汎化と現場の継続性"
+  },
+  {
+    "id": "prd-20261202-daily-standard",
+    "period": {
+      "end": "2026-12-02",
+      "start": "2026-12-02"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-02｜汎化の研究指標と物流・配送の運用指標を接続する"
+  },
+  {
+    "id": "prd-20261203-brief",
+    "period": {
+      "end": "2026-12-03",
+      "start": "2026-12-03"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-03｜60秒 Brief：技能を量産する工程"
+  },
+  {
+    "id": "prd-20261203-daily-standard",
+    "period": {
+      "end": "2026-12-03",
+      "start": "2026-12-03"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-03｜汎用モデルと技能生産工程を分けて設計する"
+  },
+  {
+    "id": "prd-20261204-brief",
+    "period": {
+      "end": "2026-12-04",
+      "start": "2026-12-04"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-04｜60秒 Brief：地域の運用基盤"
+  },
+  {
+    "id": "prd-20261204-daily-standard",
+    "period": {
+      "end": "2026-12-04",
+      "start": "2026-12-04"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-04｜機体の供給から地域の導入・保守基盤へ"
+  },
+  {
+    "id": "prd-20261205-brief",
+    "period": {
+      "end": "2026-12-05",
+      "start": "2026-12-05"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-05｜60秒 Brief：根拠不足"
+  },
+  {
+    "id": "prd-20261205-daily-standard",
+    "period": {
+      "end": "2026-12-05",
+      "start": "2026-12-05"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-05｜観測範囲と根拠の不足：展示と継続稼働を区別する"
+  },
+  {
+    "id": "prd-20261206-brief",
+    "period": {
+      "end": "2026-12-06",
+      "start": "2026-12-06"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-06｜60秒 Brief：物理制約を学習前に反映"
+  },
+  {
+    "id": "prd-20261206-daily-standard",
+    "period": {
+      "end": "2026-12-06",
+      "start": "2026-12-06"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-06｜人間動作を物理的に実行可能な参照動作へ変換する"
+  },
+  {
+    "id": "prd-20261207-brief",
+    "period": {
+      "end": "2026-12-07",
+      "start": "2026-12-07"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-07｜60秒 Brief：モデル・試験環境・介護現場"
+  },
+  {
+    "id": "prd-20261207-daily-standard",
+    "period": {
+      "end": "2026-12-07",
+      "start": "2026-12-07"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-07｜世界モデル・試験環境・介護実証を異なる検証層として捉える"
+  },
+  {
     "id": "prd-special-20261213-experience-academy",
     "period": {
       "end": "2026-12-13",

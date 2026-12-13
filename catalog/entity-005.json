@@ -1,5 +1,131 @@
 [
   {
+    "aliases": [],
+    "canonical_name": "Stretch Gen 2",
+    "entity_type": "product",
+    "id": "ent-stretch-gen2",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Stretch Gen 2"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Memo",
+    "entity_type": "product",
+    "id": "ent-sunday-memo",
+    "identity_uris": [
+      "https://www.sunday.ai/blog/beta"
+    ],
+    "revision": 1,
+    "status": "verified",
+    "title": "Memo"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Sunday Robotics",
+    "entity_type": "organization",
+    "id": "ent-sunday-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Sunday Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "T-Mobile",
+    "entity_type": "organization",
+    "id": "ent-t-mobile",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Mobile"
+  },
+  {
+    "aliases": [
+      "T-Rex"
+    ],
+    "canonical_name": "Tactile-Reactive Dexterous Manipulation",
+    "entity_type": "technology",
+    "id": "ent-t-rex",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Tactile-Reactive Dexterous Manipulation"
+  },
+  {
+    "aliases": [
+      "触覚フィードバック"
+    ],
+    "canonical_name": "Tactile feedback",
+    "entity_type": "technology",
+    "id": "ent-tactile-feedback",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Tactile feedback"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Telexistence",
+    "entity_type": "organization",
+    "id": "ent-telexistence",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Telexistence"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Terra Robotics",
+    "entity_type": "organization",
+    "id": "ent-terra-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Terra Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "TerraFirma",
+    "entity_type": "organization",
+    "id": "ent-terrafirma",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "TerraFirma"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Tokyo Gas Engineering Solutions",
+    "entity_type": "organization",
+    "id": "ent-tges",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Tokyo Gas Engineering Solutions"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "TI-0.1",
+    "entity_type": "model",
+    "id": "ent-ti-01",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "TI-0.1"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "TRACE",
+    "entity_type": "technology",
+    "id": "ent-trace-tutor",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "TRACE"
+  },
+  {
     "aliases": [
       "TUM",
       "ミュンヘン工科大学"
@@ -181,6 +307,18 @@
     "revision": 1,
     "status": "verified",
     "title": "WALL-OSS-1.0"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "WE-Dream",
+    "entity_type": "model",
+    "id": "ent-we-dream",
+    "identity_uris": [
+      "https://arxiv.org/abs/2612.10741"
+    ],
+    "revision": 1,
+    "status": "verified",
+    "title": "WE-Dream"
   },
   {
     "aliases": [],

@@ -64,6 +64,39 @@
   {
     "claim_refs": [
       {
+        "id": "clm-agibot-macao-hengqin-agreements",
+        "revision": 1
+      },
+      {
+        "id": "clm-agibot-macao-local-operations",
+        "revision": 1
+      },
+      {
+        "id": "clm-agibot-hengqin-company-fleet",
+        "revision": 1
+      },
+      {
+        "id": "clm-agibot-hengqin-government-fleet",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-agibot",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-04:agibot-macao-hengqin-cooperation",
+    "id": "evt-agibot-macao-hengqin-cooperation",
+    "occurred_on": "2026-12-04",
+    "published_on": "2026-12-04",
+    "revision": 1,
+    "status": "verified",
+    "title": "AGIBOT：マカオ・横琴の地域協力"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-agile-robots-series-f",
         "revision": 1
       },
@@ -275,6 +308,14 @@
       {
         "id": "clm-amazon-discovery-labs-02",
         "revision": 1
+      },
+      {
+        "id": "clm-amazon-discovery-labs-loop",
+        "revision": 1
+      },
+      {
+        "id": "clm-amazon-discovery-labs-cloud",
+        "revision": 1
       }
     ],
     "entity_refs": [
@@ -295,7 +336,7 @@
     "id": "evt-amazon-discovery-labs",
     "occurred_on": "2026-12-01",
     "published_on": "2026-12-01",
-    "revision": 1,
+    "revision": 2,
     "status": "verified",
     "title": "Amazon Discovery Labs：AIとロボットによる材料研究"
   },
@@ -647,6 +688,35 @@
   {
     "claim_refs": [
       {
+        "id": "clm-cognex-realsense-closing",
+        "revision": 1
+      },
+      {
+        "id": "clm-cognex-realsense-scope",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-cognex",
+        "revision": 1
+      },
+      {
+        "id": "ent-realsense",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-01:cognex-realsense-acquisition",
+    "id": "evt-cognex-realsense-acquisition",
+    "occurred_on": "2026-12-01",
+    "published_on": "2026-12-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "CognexによるRealSense買収完了"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-cosmos-3-launch-01",
         "revision": 1
       },
@@ -696,6 +766,31 @@
     "revision": 1,
     "status": "verified",
     "title": "Cosmos 3の正式発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-counterpoint-humanoid-q3-shipments",
+        "revision": 1
+      },
+      {
+        "id": "clm-counterpoint-humanoid-q3-shares",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-counterpoint-research",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-03:counterpoint-humanoid-q3-2026",
+    "id": "evt-counterpoint-humanoid-q3-2026",
+    "occurred_on": null,
+    "published_on": "2026-12-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Counterpoint：2026年Q3ヒューマノイド出荷推計"
   },
   {
     "claim_refs": [
@@ -927,6 +1022,43 @@
     "revision": 1,
     "status": "verified",
     "title": "Figure Helix 2.5：未学習の家庭環境での評価"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-flexion-fuse-process",
+        "revision": 1
+      },
+      {
+        "id": "clm-flexion-fuse-experience",
+        "revision": 1
+      },
+      {
+        "id": "clm-flexion-fuse-skills",
+        "revision": 1
+      },
+      {
+        "id": "clm-flexion-fuse-intervention",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-flexion",
+        "revision": 1
+      },
+      {
+        "id": "ent-flexion-fuse",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-03:flexion-fuse",
+    "id": "evt-flexion-fuse",
+    "occurred_on": null,
+    "published_on": "2026-12-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Flexion：技能生産工程FUSE"
   },
   {
     "claim_refs": [
@@ -2038,129 +2170,5 @@
     "revision": 1,
     "status": "verified",
     "title": "韓国KATS：ロボット操作学習データの国家標準案を公表"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-kawasaki-beckhoff-open-control",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-kawasaki-heavy-industries",
-        "revision": 1
-      },
-      {
-        "id": "ent-beckhoff-automation",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-11-26:kawasaki-beckhoff-mou",
-    "id": "evt-kawasaki-beckhoff-mou",
-    "occurred_on": null,
-    "published_on": "2026-11-26",
-    "revision": 1,
-    "status": "verified",
-    "title": "川崎重工・Beckhoff：オープン制御の共同検討"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-kimi-k25-release-date",
-        "revision": 1
-      },
-      {
-        "id": "clm-kimi-k25-swarm-limit",
-        "revision": 1
-      },
-      {
-        "id": "clm-kimi-k25-swarm-speed",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-moonshot-ai",
-        "revision": 1
-      },
-      {
-        "id": "ent-kimi-k2-5",
-        "revision": 1
-      },
-      {
-        "id": "ent-agent-swarm",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-01-27:kimi-k25-20260127",
-    "id": "evt-kimi-k25-20260127",
-    "occurred_on": "2026-01-27",
-    "published_on": "2026-01-27",
-    "revision": 1,
-    "status": "verified",
-    "title": "Kimi K2.5：Agent Swarm"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-lerobot-v070-streaming",
-        "revision": 1
-      },
-      {
-        "id": "clm-lerobot-v070-interactive",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-lerobot",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-11-05:lerobot-v070",
-    "id": "evt-lerobot-v070",
-    "occurred_on": null,
-    "published_on": "2026-11-05",
-    "revision": 1,
-    "status": "verified",
-    "title": "LeRobot v0.7.0：学習データ・実行インターフェースの拡張"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-memories-replay-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-memories-replay-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-memories-ai",
-        "revision": 1
-      },
-      {
-        "id": "ent-memories-replay",
-        "revision": 1
-      },
-      {
-        "id": "ent-memories-action0",
-        "revision": 1
-      },
-      {
-        "id": "ent-egocentric-human-video",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-12-08:memories-replay",
-    "id": "evt-memories-replay",
-    "occurred_on": "2026-12-08",
-    "published_on": "2026-12-08",
-    "revision": 1,
-    "status": "verified",
-    "title": "Memories Replay：人間の作業映像のアノテーション"
   }
 ]

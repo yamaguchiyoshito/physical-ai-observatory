@@ -3,8 +3,10 @@ from pathlib import Path
 
 import pytest
 
-from observatory.pages import build_pages, _payload, DEMO
-from observatory.store import CORE, ContractError, read_store, record_path, write_json
+from observatory.pages import build_pages, _payload
+from observatory.store import CORE, ROOT, ContractError, read_store, record_path, write_json
+
+DEMO = ROOT / "examples/demo/data"
 
 
 def test_pages_build_respects_release_boundary(tmp_path):
@@ -16,13 +18,9 @@ def test_pages_build_respects_release_boundary(tmp_path):
     assert _payload(out / "index.html")["records"] == [
         r for _, r in sorted(approved.items())]
     assert not _payload(out / "index.html")["preview"]
-    data = _payload(out / "demo/index.html")
-    assert data["mode"] == "demo" and data["preview"]
-    assert all(r["classification"] == "demo" for r in data["records"])
-    assert "架空データでUIを試す" in (out / "index.html").read_text()
-    assert "架空データ・検証専用" in (out / "demo/index.html").read_text()
+    assert "架空データ" not in (out / "index.html").read_text()
     assert {p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file()} == {
-        "index.html", "demo/index.html"}
+        "index.html"}
     with pytest.raises(ContractError, match="new or empty"):
         build_pages(out, png=False)
 
@@ -47,3 +45,35 @@ def test_pages_excludes_unapproved_and_keeps_approved(tmp_path):
     released = _payload(second / "index.html")["records"]
     assert not any(r["type"] == "candidate" for r in released)
     assert any(r["type"] == "product" and r["status"] == "approved" for r in released)
+
+
+def test_pages_unapproved_opt_in_is_labelled_and_keeps_status(tmp_path):
+    out = tmp_path / "pages"
+    core = read_store(CORE)
+    result = build_pages(out, png=False, include_unapproved=True)
+    data = _payload(out / "index.html")
+    assert data["preview"] and data["mode"] == "core"
+    assert data["records"] == [r for _, r in sorted(core.items())]
+    assert result["root_records"] == len(core)
+    assert all(r["classification"] == "public" for r in data["records"])
+    html = (out / "index.html").read_text()
+    assert "公開プレビュー・未承認を含む" in html and "非公開プレビュー" not in html
+
+
+def test_pages_unapproved_rejects_non_public(tmp_path):
+    records = deepcopy(read_store(DEMO))
+    core = tmp_path / "core"
+    for r in records.values():
+        write_json(core / record_path(r), r)
+    with pytest.raises(ContractError):
+        build_pages(tmp_path / "out", core=core, png=False, include_unapproved=True)
+
+
+def test_pages_hides_internal_views_without_dropping_records(tmp_path):
+    out = tmp_path / "pages"
+    build_pages(out, png=False, include_unapproved=True)
+    data = _payload(out / "index.html")
+    shown = [v["id"] for g in data["presentation"]["navigation"] for v in g["views"]]
+    assert shown == ["today", "timeline", "reports", "lexicon", "players"]
+    assert [g["label"] for g in data["presentation"]["navigation"]] == ["観測", "読む", "探索"]
+    assert data["record_count"] == len(read_store(CORE))

@@ -4,7 +4,7 @@ Observe the world. Reveal its structure. Enable action.
 
 外部技術の観測から知識の形成・認識伝播・事業成立条件の探索までを支援する、Gitベースの知識生産基盤。
 
-**現在の状態: v0.7.0 / Knowledge Experience**。2026年1月〜12月13日の初期知識資産を収録。`examples/demo/` は架空の検証データ。リポジトリは公開（public）。社内機密情報・組織Overlay・CRMデータは格納しない。GitHub Pages配信は承認済み知識と架空デモのみ。CRM連携は未有効化。定期実行の実績は運用記録を参照。
+**現在の状態: v0.7.0 / Knowledge Experience**。2026年1月〜12月13日の初期知識資産を収録。`examples/demo/` は架空の検証データ。リポジトリは公開（public）。社内機密情報・組織Overlay・CRMデータは格納しない。GitHub Pages配信は実データ（public分類のCore全体、未承認を含む旨を明示）。CRM連携は未有効化。定期実行の実績は運用記録を参照。
 
 ## まず動かす
 
@@ -96,4 +96,4 @@ open build/knowledge-experience/index.html
 
 ## GitHub Pages（公開版）
 
-[Pages運用手順](docs/operations/github-pages.md)。`Publish Knowledge Experience` はmainの手動実行のみ。承認済み知識と分離した架空デモを生成する。private previewの実データは配信しない。初回のみ Settings → Pages の Source を GitHub Actions に設定してから実行する。
+[Pages運用手順](docs/operations/github-pages.md)。`Publish Knowledge Experience` はmainの手動実行のみ。既定入力 `include_unapproved` で未承認を含む実データを「公開プレビュー・未承認を含む」と明示して配信する（状態は変更しない）。オフにすると承認済みの参照閉包のみ。架空デモは配信しない。初回のみ Settings → Pages の Source を GitHub Actions に設定してから実行する。

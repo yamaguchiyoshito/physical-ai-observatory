@@ -1,0 +1,186 @@
+{
+  "version": "1.0.0",
+  "limited_heading": "観測範囲と根拠の不足",
+  "profiles": {
+    "brief": {
+      "objective": "把握",
+      "max_body_characters": 600,
+      "max_figures": 1,
+      "min_figures": 0,
+      "sections": [
+        {
+          "heading": "重要な差分",
+          "required_kinds": [
+            "fact"
+          ]
+        },
+        {
+          "heading": "なぜ重要か",
+          "required_kinds": [
+            "analysis"
+          ]
+        },
+        {
+          "heading": "追跡事項",
+          "required_kinds": [
+            "action"
+          ]
+        }
+      ]
+    },
+    "daily-standard": {
+      "objective": "変化の理解",
+      "max_body_characters": 4500,
+      "max_figures": 3,
+      "min_figures": 1,
+      "sections": [
+        {
+          "heading": "重要な変化",
+          "required_kinds": [
+            "fact"
+          ]
+        },
+        {
+          "heading": "技術構造と意味",
+          "required_kinds": [
+            "analysis"
+          ]
+        },
+        {
+          "heading": "限界と次の観測",
+          "required_kinds": [
+            "context",
+            "action"
+          ]
+        }
+      ]
+    },
+    "academy": {
+      "objective": "理解",
+      "max_body_characters": 4500,
+      "max_figures": 3,
+      "min_figures": 1,
+      "sections": [
+        {
+          "heading": "何を学ぶか",
+          "required_kinds": [
+            "context"
+          ]
+        },
+        {
+          "heading": "仕組みと具体例",
+          "required_kinds": [
+            "fact",
+            "analysis"
+          ]
+        },
+        {
+          "heading": "用語と理解の確認",
+          "required_kinds": [
+            "context",
+            "action"
+          ]
+        }
+      ]
+    },
+    "research": {
+      "objective": "検証",
+      "max_body_characters": 10000,
+      "max_figures": 6,
+      "min_figures": 1,
+      "sections": [
+        {
+          "heading": "研究課題",
+          "required_kinds": [
+            "context"
+          ]
+        },
+        {
+          "heading": "方法とデータ",
+          "required_kinds": [
+            "fact"
+          ]
+        },
+        {
+          "heading": "評価条件と比較",
+          "required_kinds": [
+            "fact"
+          ]
+        },
+        {
+          "heading": "限界と再現計画",
+          "required_kinds": [
+            "context",
+            "action"
+          ]
+        }
+      ]
+    },
+    "executive": {
+      "objective": "判断",
+      "max_body_characters": 4500,
+      "max_figures": 3,
+      "min_figures": 0,
+      "sections": [
+        {
+          "heading": "判断すべきこと",
+          "required_kinds": [
+            "context"
+          ]
+        },
+        {
+          "heading": "根拠と選択肢",
+          "required_kinds": [
+            "fact",
+            "analysis"
+          ]
+        },
+        {
+          "heading": "必要資源とリスク",
+          "required_kinds": [
+            "analysis"
+          ]
+        },
+        {
+          "heading": "判断条件と次の審議",
+          "required_kinds": [
+            "action"
+          ]
+        }
+      ]
+    },
+    "business": {
+      "objective": "行動",
+      "max_body_characters": 4500,
+      "max_figures": 3,
+      "min_figures": 0,
+      "sections": [
+        {
+          "heading": "顧客課題と提供価値",
+          "required_kinds": [
+            "hypothesis"
+          ]
+        },
+        {
+          "heading": "技術的根拠",
+          "required_kinds": [
+            "fact"
+          ]
+        },
+        {
+          "heading": "窓と成立条件",
+          "required_kinds": [
+            "analysis"
+          ]
+        },
+        {
+          "heading": "次の検証と撤退条件",
+          "required_kinds": [
+            "action"
+          ]
+        }
+      ]
+    }
+  },
+  "note": "文字数は本文のみの編集予算。読了時間の実測値ではない。追加Profileは個別契約を定義するまでは従来のSchema/Ruleで扱う。"
+}

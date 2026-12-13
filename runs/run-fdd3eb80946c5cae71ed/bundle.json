@@ -1,0 +1,909 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026年2月〜12月13日までの登録済み一次情報に基づく編集特集。新規観測なし。全生成物draft。財務・社内実績の捏造なし。",
+  "records": [
+    {
+      "caption": "概念図。EgoScale、AIRoA-0、GR00T 2、U1の異なる研究を共通の工程に整理したもので、一つの実装や性能を示さない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "experience",
+          "label": "経験データ",
+          "relation": "information-flow",
+          "to": "train"
+        },
+        {
+          "from": "train",
+          "label": "学習済みモデル",
+          "relation": "dependency",
+          "to": "adapt"
+        },
+        {
+          "from": "adapt",
+          "label": "実機試験",
+          "relation": "sequence",
+          "to": "test"
+        },
+        {
+          "from": "test",
+          "label": "不足した経験",
+          "relation": "feedback",
+          "to": "experience"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-special-20261213-learning-loop",
+      "message": "人間の経験を学習・実機適応・評価に接続して技能を改善する。",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "experience",
+          "label": "人の作業を記録",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "train",
+          "label": "モデルで学習",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "adapt",
+          "label": "実機へ適応",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 0,
+          "id": "test",
+          "label": "作業を評価",
+          "role": "insight",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+      "refs": [
+        {
+          "id": "clm-egoscale-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-airoa-0-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-research-03",
+          "revision": 1
+        },
+        {
+          "id": "clm-xiaomi-robotics-u1-02",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "経験を技能に変える4つの工程",
+      "type": "figure"
+    },
+    {
+      "caption": "事業判断の提案図。ゲートの順序を示す。社内予算、顧客契約、安全認証の取得を意味しない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "evidence",
+          "label": "起動資本",
+          "relation": "sequence",
+          "to": "test"
+        },
+        {
+          "from": "test",
+          "label": "比較結果",
+          "relation": "sequence",
+          "to": "decision"
+        },
+        {
+          "from": "decision",
+          "label": "成立時のみ",
+          "relation": "sequence",
+          "to": "owner"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-special-20261213-decision-gates",
+      "message": "技術評価・現場価値・持続資本を別の条件で検証する。",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "evidence",
+          "label": "研究の証拠",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "test",
+          "label": "同一条件の検証",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "decision",
+          "label": "費用と品質の判断",
+          "role": "insight",
+          "row": 1
+        },
+        {
+          "column": 0,
+          "id": "owner",
+          "label": "運営責任と原資",
+          "role": "opportunity",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+      "refs": [
+        {
+          "id": "clm-airoa-0-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-groot-2-research-03",
+          "revision": 1
+        },
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-03",
+          "revision": 1
+        },
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-04",
+          "revision": 1
+        },
+        {
+          "id": "hyp-physical-ai-testing-adjacency",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "研究投資から事業化判断までのゲート",
+      "type": "figure"
+    },
+    {
+      "caption": "提案するサービスの構成。実装、導入、顧客合意、費用削減効果は未確認。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "change",
+          "label": "変更記録",
+          "relation": "information-flow",
+          "to": "trace"
+        },
+        {
+          "from": "trace",
+          "label": "試験条件",
+          "relation": "dependency",
+          "to": "retest"
+        },
+        {
+          "from": "retest",
+          "label": "評価結果",
+          "relation": "information-flow",
+          "to": "report"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-special-20261213-testing-offer",
+      "message": "変更の来歴と評価証拠を接続し、再検証負荷を測る。",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "change",
+          "label": "モデル・環境変更",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "trace",
+          "label": "来歴と評価条件",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "retest",
+          "label": "同一タスクの再評価",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 0,
+          "id": "report",
+          "label": "判断用の証拠",
+          "role": "opportunity",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+      "refs": [
+        {
+          "id": "clm-xiaomi-robotics-u1-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-03",
+          "revision": 1
+        },
+        {
+          "id": "hyp-physical-ai-testing-adjacency",
+          "revision": 1
+        },
+        {
+          "id": "hyp-202612-business-research",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "変更履歴を回帰評価につなぐ事業仮説",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-special-20261213-experience-brief",
+      "manifest_id": "run-fdd3eb80946c5cae71ed",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-13",
+        "start": "2026-02-01"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                }
+              ],
+              "text": "AIRoA-0は手持ち実演16,151時間を事前学習に利用。GR00T 2は未経験50タスクでゼロショット40%から5実演/タスクで95%を報告した（指定機体・提供元評価）。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                }
+              ],
+              "text": "人間の実演から学ぶ手法と少量の実機適応が進む一方、実環境の品質保証は別の課題。個別の研究成功率を市場全体の性能とみなさない。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202611-business-research",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202612-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "追加実演時間、変更後の回帰評価工数、実際の現場成功率を追跡する。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "60秒 Brief｜ロボットの経験は、再利用できる開発資産になるか",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-special-20261213-learning-loop",
+          "revision": 1
+        }
+      ],
+      "id": "prd-special-20261213-experience-academy",
+      "manifest_id": "run-fdd3eb80946c5cae71ed",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-13",
+        "start": "2026-02-01"
+      },
+      "profile": "academy",
+      "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "この教材は2026年2月から12月13日までに収録した公開研究を使い、身体知能の学習を理解する。ロボットの技能は、作業を記録すること、モデルが規則性を学ぶこと、対象機体に合わせること、実際の作業を評価することに分けて考える。"
+            }
+          ],
+          "heading": "何を学ぶか"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-egoscale-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-01",
+                  "revision": 1
+                }
+              ],
+              "text": "EgoScaleは20,854時間の一人称視点の人間動作映像を事前学習に利用した。これはロボットを遠隔操作した時間ではない。AIRoA-0はYUBIという手持ち装置で得た16,151時間の操作データを利用した。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-egoscale-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-paper-02",
+                  "revision": 1
+                }
+              ],
+              "text": "例えば棚から箱を取り出す場面を考える。作業する人の視点や手の動きを記録し、AIが対象物との関係を学ぶ。次に、ロボット固有の腕の長さやグリッパーに合わせて動作を調整し、別の棚でも成功するかを試す。人の経験は手順書に限らず、機体を学習させる材料になり得る。これは教材用の例であり、特定研究の実験条件ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                }
+              ],
+              "text": "GR00T 2は対象機体が未経験の50タスクで、追加実演なしの40%に対し5実演/タスクで95%の成功率を報告した。他機体や人の映像に存在する作業であり、全く未知の仕事を万能に実行できたことではない。"
+            }
+          ],
+          "heading": "仕組みと具体例"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [
+                {
+                  "id": "ent-vla",
+                  "revision": 1
+                },
+                {
+                  "id": "ent-world-action-model",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-01",
+                  "revision": 1
+                }
+              ],
+              "text": "事前学習＝広い経験を学ぶ段階。事後学習＝対象タスクや機体に適応する段階。VLA（Vision-Language-Action）＝視覚・言語から行動を生成するモデル群。WAM（World-Action Model）＝世界の変化と行動を一緒に予測する方式。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202602-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "理解確認：人間の映像が増えるだけで、すべてのロボットが同じ仕事をできるようになるか？ 答えは否。機体の制約、データの質、追加学習と実環境での評価が残る。自分の身近な作業を一つ選び、必要な記録と成功条件を考える。"
+            }
+          ],
+          "heading": "用語と理解の確認"
+        }
+      ],
+      "status": "draft",
+      "title": "Academy｜ロボットは人間の経験からどうやって仕事を覚えるのか",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202611-airoa-evaluation",
+          "revision": 1
+        },
+        {
+          "id": "fig-202611-groot2-adaptation",
+          "revision": 1
+        },
+        {
+          "id": "fig-202612-u1-ood-evaluation",
+          "revision": 1
+        }
+      ],
+      "id": "prd-special-20261213-experience-research",
+      "manifest_id": "run-fdd3eb80946c5cae71ed",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-13",
+        "start": "2026-02-01"
+      },
+      "profile": "research",
+      "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026年2月〜12月13日の登録済み一次情報から、経験取得方法、対象機体への適応、分布外評価、実行時協調を区別して比較する。再調査で得られた新しい論文一覧ではなく、既存Claimの再編集である。中心問いは、データ来歴を制御したとき、実機追加実演と回帰評価の費用をどこまで低減できるか。"
+            }
+          ],
+          "heading": "研究課題"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-egoscale-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-egoscale-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-02",
+                  "revision": 1
+                }
+              ],
+              "text": "EgoScaleは一人称映像20,854時間を使用し、1,000〜20,000時間の実験範囲で収束時検証損失に対する対数線形近似R²=0.9983を報告した。AIRoA-0の学習資源は手持ちYUBI実演16,151時間。GR00T 2は人の一人称映像402,730時間、手持ちUMI実演10,184時間、遠隔操作23,500時間を報告。各時間は観測形態が異なり、単純合算・学習効率の順位付けはしない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-1-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xiaomi-robotics-u1-01",
+                  "revision": 1
+                }
+              ],
+              "text": "Xiaomi-Robotics-1は約100,000時間、1,700超の場面のUMI操作軌跡を事前学習に利用した。U1はロボット状態と視覚条件に基づき複数カメラの画像を生成・編集する自己回帰モデル。実演取得とデータ拡張の役割を分けられる。"
+            }
+          ],
+          "heading": "方法とデータ"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                }
+              ],
+              "text": "AIRoA-0は取得環境と異なる場所の10作業で平均78%、同じ事後学習データを使った4モデルの最高値27%と報告（提供元評価）。GR00T 2の未経験50タスクは40%対95%で、5実演/タスク、平均3分未満/タスク、LoRA学習30分・RTX 5090 1台という条件付き。他機体や人間の映像には対象作業が存在する。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-u1-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-03",
+                  "revision": 1
+                }
+              ],
+              "text": "U1の編集データを使うXR-1事後学習では、5種類の双腕作業における分布外成功率の平均11.1%→82.2%を報告。背景・照明・妨害物を編集、各シナリオ・方策3試行。富士通の協調タスク完遂率は81.3%→98.3%という別の自社ベンチマークであり、同じ成功率指標として比較できない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xiaomi-robotics-u1-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-03",
+                  "revision": 1
+                }
+              ],
+              "text": "各数値は研究ごとのベースラインとの差として読む。タスク難度、対象機体、学習資源の重複、試行数、失敗定義が異なるため、異なる研究の絶対成功率を横に並べて勝者を決めない。"
+            }
+          ],
+          "heading": "評価条件と比較"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [
+                {
+                  "id": "clm-egoscale-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                }
+              ],
+              "text": "取得費用、データ権利、重複率、現場失敗の重大度、実運用での介入率は上記結果から確定できない。検証損失の近似は当該データ・モデル条件での観測であり普遍則ではない。"
+            },
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-202611-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "経験来歴を追跡することで、技能移植後の性能低下の原因特定工数を減らせる可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-202602-business-research",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202611-business-research",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202612-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "実験案：同一2機体・同一作業セットを定め、事前学習の有無と追加実演量を独立変数、取得・学習・評価工数、成功率、失敗分類を応答変数にする。ランダム化した作業順、事前登録した成功条件、試行数・分布外条件を記録し、モデル比較の信頼区間を報告する。安全性の受入条件は別に定義し、実機検証の承認を得る。"
+            }
+          ],
+          "heading": "限界と再現計画"
+        }
+      ],
+      "status": "draft",
+      "title": "Research Digest｜Cross-Embodiment Learningと評価・運用の分離",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-special-20261213-decision-gates",
+          "revision": 1
+        }
+      ],
+      "id": "prd-special-20261213-experience-executive",
+      "manifest_id": "run-fdd3eb80946c5cae71ed",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-13",
+        "start": "2026-02-01"
+      },
+      "profile": "executive",
+      "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "検討対象は公開研究を利用した検証能力の獲得であり、特定企業の株式や金融商品の推奨、社内予算の承認ではない。基盤モデルの独自開発、既存モデルを用いた検証、継続観測のいずれに経営資源を配分するかを判断するための資料。2026年12月13日までの収録知識の再編集。"
+            }
+          ],
+          "heading": "判断すべきこと"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                }
+              ],
+              "text": "AIRoA-0は事前・事後学習済み重みと関連コードを公開し、4種類の保有ロボットで動作を検証した。GR00T 2は少量追加実演による改善を研究評価で報告。富士通はPhysical OS V1.0の開発発表に続き、今後実環境で有効性を検証する方針を示した。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-physical-ai-testing-adjacency",
+                  "revision": 1
+                }
+              ],
+              "text": "選択肢A：独自モデルへの研究投資。学習データ、計算資源、人材を継続確保する必要がある。選択肢B：既存モデルを用いた比較評価・統合の探索投資。機体・データ利用条件と現場アクセスを先に確認する。選択肢C：公開情報の継続観測のみ。直近の現場検証は進まないが、投資を保留できる。現段階の優先案はBの成立条件を調べることであり、Aの長期研究価値を否定しない。"
+            }
+          ],
+          "heading": "根拠と選択肢"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-groot-2-research-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xiaomi-robotics-u1-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-physical-ai-testing-adjacency",
+                  "revision": 1
+                }
+              ],
+              "text": "初期検証の原資（起動資本）と、顧客・事業部が継続的な提供を負担する原資（持続資本）を分ける。必要資源は担当者、許諾済み機体/データ、比較ベースライン、評価環境、安全レビュー、運用責任者。費用は取得・学習・実機試験・人間介入・保守に分解する。公表値から実際の費用やROIは計算できず、顧客需要、支払意思、社内予算、運営主体は未確認。"
+            }
+          ],
+          "heading": "必要資源とリスク"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-physical-ai-testing-adjacency",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202612-business-research",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                }
+              ],
+              "text": "次回審議は、（1）比較条件を固定した検証計画と担当責任者、（2）機体・データ利用許諾、（3）見積りと費用負担者、（4）安全審査・撤退条件が揃った時点とする。検証後は回帰評価の費用、失敗時の介入・品質、顧客の有償継続意向を確認し、継続・休眠・移管を選ぶ。予算の額や削減率は実測値がないため確定しない。"
+            }
+          ],
+          "heading": "判断条件と次の審議"
+        }
+      ],
+      "status": "draft",
+      "title": "Executive Review｜身体知能への投資は、学習能力と現場検証能力を分けて判断する",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-special-20261213-testing-offer",
+          "revision": 1
+        }
+      ],
+      "id": "prd-special-20261213-experience-business",
+      "manifest_id": "run-fdd3eb80946c5cae71ed",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-13",
+        "start": "2026-02-01"
+      },
+      "profile": "business",
+      "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-physical-ai-testing-adjacency",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202612-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "想定顧客は複数機体・モデルを運用するロボット導入企業またはSI事業者。モデル更新や環境変更のたびに評価条件が散逸し、品質判断に工数がかかるという課題仮説を置く。変更来歴、同一タスクの回帰評価、判断用証拠を一体として提供できれば、検証費用を下げる事業機会になり得る。顧客需要や支払意思は未確認。"
+            }
+          ],
+          "heading": "顧客課題と提供価値"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xiaomi-robotics-u1-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xiaomi-robotics-u1-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                }
+              ],
+              "text": "U1の実演データ編集は対象物・機体を維持し環境条件を変更する評価に利用された。富士通は複数ロボットの協調制御を含むPhysical OSの開発を発表し、今後の実環境検証方針を示した。これらは評価条件と運用構成が変わる技術例であって、回帰検証サービスの需要を直接証明しない。"
+            }
+          ],
+          "heading": "技術的根拠"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "hyp-physical-ai-testing-adjacency",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202612-business-research",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                }
+              ],
+              "text": "開放条件の候補は新規ロボット導入、モデル更新、設備刷新、品質事故後の評価見直し。研究組織は評価手法と技術資産、事業部は現場課題と顧客接点、パートナーは機体・API・技術支援を持ち得る。実際の協力合意はない。現状は技術探索・機会形成候補で、窓は未確認。契約上のデータ利用、比較可能なベースライン、安全責任、継続運営主体を確定する必要がある。"
+            }
+          ],
+          "heading": "窓と成立条件"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-physical-ai-testing-adjacency",
+                  "revision": 1
+                },
+                {
+                  "id": "hyp-202612-business-research",
+                  "revision": 1
+                }
+              ],
+              "text": "最小検証案：ロボット運用者・品質責任者・機体側担当者の3役に課題ヒアリングを行い、モデルまたは環境変更を含む1つの承認済み現場で、従来の評価と来歴付き評価を比較する。試験準備・再実行工数、失敗原因の特定時間、再現性、支払意思を測る。需要が確認できない、同一条件での比較が成立しない、安全・権利条件が満たせない場合は休眠または用途の再探索。成立すれば既存SIの提供能力（Capability）として小さく開始し、独立サービス化は別途検証する。"
+            }
+          ],
+          "heading": "次の検証と撤退条件"
+        }
+      ],
+      "status": "draft",
+      "title": "Business Opportunity｜Physical AIの回帰評価・変更来歴をサービス化できるか",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-fdd3eb80946c5cae71ed",
+  "schema_version": "1.0"
+}

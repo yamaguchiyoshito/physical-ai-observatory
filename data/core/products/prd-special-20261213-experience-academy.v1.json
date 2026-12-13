@@ -1,0 +1,123 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-special-20261213-learning-loop",
+      "revision": 1
+    }
+  ],
+  "id": "prd-special-20261213-experience-academy",
+  "manifest_id": "run-fdd3eb80946c5cae71ed",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-13",
+    "start": "2026-02-01"
+  },
+  "profile": "academy",
+  "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "この教材は2026年2月から12月13日までに収録した公開研究を使い、身体知能の学習を理解する。ロボットの技能は、作業を記録すること、モデルが規則性を学ぶこと、対象機体に合わせること、実際の作業を評価することに分けて考える。"
+        }
+      ],
+      "heading": "何を学ぶか"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-egoscale-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-airoa-0-01",
+              "revision": 1
+            }
+          ],
+          "text": "EgoScaleは20,854時間の一人称視点の人間動作映像を事前学習に利用した。これはロボットを遠隔操作した時間ではない。AIRoA-0はYUBIという手持ち装置で得た16,151時間の操作データを利用した。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-egoscale-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-airoa-0-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-airoa-0-paper-02",
+              "revision": 1
+            }
+          ],
+          "text": "例えば棚から箱を取り出す場面を考える。作業する人の視点や手の動きを記録し、AIが対象物との関係を学ぶ。次に、ロボット固有の腕の長さやグリッパーに合わせて動作を調整し、別の棚でも成功するかを試す。人の経験は手順書に限らず、機体を学習させる材料になり得る。これは教材用の例であり、特定研究の実験条件ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            }
+          ],
+          "text": "GR00T 2は対象機体が未経験の50タスクで、追加実演なしの40%に対し5実演/タスクで95%の成功率を報告した。他機体や人の映像に存在する作業であり、全く未知の仕事を万能に実行できたことではない。"
+        }
+      ],
+      "heading": "仕組みと具体例"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [
+            {
+              "id": "ent-vla",
+              "revision": 1
+            },
+            {
+              "id": "ent-world-action-model",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-01",
+              "revision": 1
+            }
+          ],
+          "text": "事前学習＝広い経験を学ぶ段階。事後学習＝対象タスクや機体に適応する段階。VLA（Vision-Language-Action）＝視覚・言語から行動を生成するモデル群。WAM（World-Action Model）＝世界の変化と行動を一緒に予測する方式。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-airoa-0-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202602-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "理解確認：人間の映像が増えるだけで、すべてのロボットが同じ仕事をできるようになるか？ 答えは否。機体の制約、データの質、追加学習と実環境での評価が残る。自分の身近な作業を一つ選び、必要な記録と成功条件を考える。"
+        }
+      ],
+      "heading": "用語と理解の確認"
+    }
+  ],
+  "status": "draft",
+  "title": "Academy｜ロボットは人間の経験からどうやって仕事を覚えるのか",
+  "type": "product"
+}

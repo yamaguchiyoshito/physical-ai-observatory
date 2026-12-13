@@ -1,0 +1,82 @@
+{
+  "caption": "提案するサービスの構成。実装、導入、顧客合意、費用削減効果は未確認。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "change",
+      "label": "変更記録",
+      "relation": "information-flow",
+      "to": "trace"
+    },
+    {
+      "from": "trace",
+      "label": "試験条件",
+      "relation": "dependency",
+      "to": "retest"
+    },
+    {
+      "from": "retest",
+      "label": "評価結果",
+      "relation": "information-flow",
+      "to": "report"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-special-20261213-testing-offer",
+  "message": "変更の来歴と評価証拠を接続し、再検証負荷を測る。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "change",
+      "label": "モデル・環境変更",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "trace",
+      "label": "来歴と評価条件",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "retest",
+      "label": "同一タスクの再評価",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 0,
+      "id": "report",
+      "label": "判断用の証拠",
+      "role": "opportunity",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+  "refs": [
+    {
+      "id": "clm-xiaomi-robotics-u1-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-03",
+      "revision": 1
+    },
+    {
+      "id": "hyp-physical-ai-testing-adjacency",
+      "revision": 1
+    },
+    {
+      "id": "hyp-202612-business-research",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "変更履歴を回帰評価につなぐ事業仮説",
+  "type": "figure"
+}

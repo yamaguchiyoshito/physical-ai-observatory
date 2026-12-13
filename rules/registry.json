@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.6.0",
   "rules": [
     {
       "id": "security",
@@ -110,6 +110,16 @@
       ],
       "severity": "mandatory",
       "path": "rules/lexicon.md"
+    },
+    {
+      "id": "editions",
+      "version": "1.0.0",
+      "priority": 62,
+      "scope": [
+        "all"
+      ],
+      "severity": "mandatory",
+      "path": "rules/editions.md"
     }
   ]
 }

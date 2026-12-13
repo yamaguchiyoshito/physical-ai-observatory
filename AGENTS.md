@@ -13,3 +13,5 @@
 - GitHub上の定期処理は `docs/operations/automated-production.md` を読む。mainの`catalog/index.json`から既報・Entity・Sourceの参照を解決し、正本を確認する。
 - `intake`専用ブランチに、`contracts/schemas/intake.schema.json`準拠のJSONを1ファイルだけ追加する。draft PRを作成して `/observatory materialize` をコメントする。コード、Workflow、正本、設定を候補ブランチへ直接書かない。
 - 人による承認・公開・マージは別工程。GitHubの疎通や権限がない場合は候補を保存できなかった旨を報告し、成功扱いしない。
+
+- Product生成は `config/edition-contracts.json` と `rules/editions.md` に従う。新規Core ingestで見出し・kind・文字数・Fig数を検証する。

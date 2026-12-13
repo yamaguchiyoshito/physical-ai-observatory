@@ -106,5 +106,23 @@
     "revision": 1,
     "status": "draft",
     "title": "U1の編集データ利用前後の分布外作業成功率"
+  },
+  {
+    "id": "fig-special-20261213-decision-gates",
+    "revision": 1,
+    "status": "draft",
+    "title": "研究投資から事業化判断までのゲート"
+  },
+  {
+    "id": "fig-special-20261213-learning-loop",
+    "revision": 1,
+    "status": "draft",
+    "title": "経験を技能に変える4つの工程"
+  },
+  {
+    "id": "fig-special-20261213-testing-offer",
+    "revision": 1,
+    "status": "draft",
+    "title": "変更履歴を回帰評価につなぐ事業仮説"
   }
 ]

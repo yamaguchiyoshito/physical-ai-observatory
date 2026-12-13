@@ -1,0 +1,42 @@
+{
+  "accepted_at": "2026-12-13T13:05:42.326982+09:00",
+  "added": [
+    {
+      "id": "fig-special-20261213-learning-loop",
+      "revision": 1
+    },
+    {
+      "id": "fig-special-20261213-decision-gates",
+      "revision": 1
+    },
+    {
+      "id": "fig-special-20261213-testing-offer",
+      "revision": 1
+    },
+    {
+      "id": "prd-special-20261213-experience-brief",
+      "revision": 1
+    },
+    {
+      "id": "prd-special-20261213-experience-academy",
+      "revision": 1
+    },
+    {
+      "id": "prd-special-20261213-experience-research",
+      "revision": 1
+    },
+    {
+      "id": "prd-special-20261213-experience-executive",
+      "revision": 1
+    },
+    {
+      "id": "prd-special-20261213-experience-business",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "13265fd5d74e14b6d0eb796f3f9041f8896eb299a235100d72a051a0a6f4c909",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-fdd3eb80946c5cae71ed",
+  "warnings": []
+}

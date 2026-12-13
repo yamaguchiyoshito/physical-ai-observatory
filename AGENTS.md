@@ -25,3 +25,5 @@
 - UIを設計・変更する前に `rules/ui-design.md` と `docs/design-system/ui-design-guide.md` を読む。rule ID・目的・Before/After・検証した画面幅と操作・残課題をPRに記録する。新しい具体値はtoken/presentation contractを正本にし、知識/承認/公開範囲を独断で変更しない。
 
 - ユーザーの現在の目的に必要な情報だけをUIへ載せる（UI-31〜34）。新規/残存項目は必要性を確認し、開発・監査用情報は折り畳みを含め閲覧UIに描画しない。図版目録の根拠件数・参照レポート件数も表示しない。レビューでは除去・統合・必要時開示の結果も記録する。
+
+- UIの視覚言語はUI-35〜42、`config/presentation-contracts.json`の`ui_components`、`design/experience/components.css`を参照する。主要操作は文字を保持し、分類・Profile・状態・条件を区別する。認知負荷改善の実測値を推測で報告しない。

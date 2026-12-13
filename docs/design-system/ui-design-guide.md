@@ -1,9 +1,9 @@
-# Knowledge Experience — UI Design Guide v1.2
+# Knowledge Experience — UI Design Guide v1.3
 
 **Quiet Intelligence / One Visual Language**
 静かな操作UI、豊かな知識表現。専門誌のように読め、辞典のように調べられ、アトラスのように関係を辿れる。
 
-- 規範の正本: [UI Design Rule（UI-01〜34）](../../rules/ui-design.md)
+- 規範の正本: [UI Design Rule（UI-01〜42）](../../rules/ui-design.md)
 - 共通値: [Design System](README.md) / [Presentation Contract](../../config/presentation-contracts.json)
 - 対象: 2026-12-13時点のGlobal Shell・Reading Focus・Explorationと今後のビュー。参照commit: `dd71cc8f6d9a`。
 - 以下のFigは設計を説明する模式図。スクリーンショットや実測のUX評価ではない。数値はTokenの現在値を説明しており、変更時はTokenを優先する。
@@ -137,3 +137,22 @@ Design Systemは好みの表明だけでなく、実装判断・レビュー・�
 
 ## 8. 現行実装との距離
 Global Shell、Reader/Reading Focus、Explorationの基本構造は実装済み。Decisionの個別ビュー、Fig幾何の全面改善、全ブラウザ/色覚/読み上げ/利用者評価は残課題。既存の個別寸法・重複CSSは本規範に沿って次の改修で整理する。規範と説明Figの追加はサイトのHTML/CSSやレコードを変更・再配信するものではない。
+
+## 9. 視覚言語 — Read less UI, understand more knowledge
+文字の量ではなく、意味を読み解く手間を減らす。アイコン・分類・Profile・状態・フィルタはそれぞれ異なる役割を持つ。実装値はTokenとPresentation Contractを正本にする。
+
+![Fig.10 アイコンの文法](figures/ui-10-icon-grammar.svg)
+
+ナビはアイコンと文字、閉じる・検索解除のみ単独アイコンを初期許容とする。外部CDNは使わない。UI-35/36。
+
+![Fig.11 タグの文法](figures/ui-11-tag-grammar.svg)
+
+カテゴリはニュートラル、Profileは青系、状態は補助記号＋文字、適用中のフィルタだけ解除可能なチップ。カテゴリ上限は一覧で3（詳細は全件）。DIAGNOSTICは一切表示しない。UI-37/38/40。
+
+![Fig.12 情報の視覚階層](figures/ui-12-visual-hierarchy.svg)
+
+レポート一覧ではProfileと期間、タイトルと要約、状態と操作を固定配置する。精読は本文を主役とし、知識種別の文字ラベルを維持する。UI-39/41。
+
+![Fig.13 認知負荷の比較評価](figures/ui-13-cognitive-load.svg)
+
+同じデータ・タスク・幅のBefore/Afterを比較し、認知時間と誤認を別々に測定する。CI成功は認知負荷改善の証拠ではない。UI-42。実装対応・測定手順・未検証事項は[視覚言語レビュー](ui-visual-grammar.md)参照。

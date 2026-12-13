@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "scope": "design-target-not-runtime-schema",
   "reader_dimensions": [
     "role",
@@ -271,5 +271,15 @@
         "references"
       ]
     }
+  },
+  "ui_components": {
+    "category_tag_limit": 3,
+    "icon_source": "local-fixed-svg-paths",
+    "icon_only": [
+      "close",
+      "clear-search"
+    ],
+    "status": "icon-and-text",
+    "filter_chips": "active-optional-selects-only"
   }
 }

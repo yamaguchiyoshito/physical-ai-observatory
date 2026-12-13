@@ -12,7 +12,7 @@ from pathlib import Path
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--site', type=Path, required=True)
-    parser.add_argument('--chromium', required=True)
+    parser.add_argument('--chromium', help='Optional approved Chromium executable; default is Playwright Chromium')
     parser.add_argument('--approved-site', type=Path)
     args = parser.parse_args()
     from playwright.sync_api import sync_playwright, expect
@@ -39,6 +39,8 @@ def main():
         no_diagnostics(page)
         assert page.locator(".nav-group").count() == 4
         assert page.locator("#nav button").count() == 10
+        assert page.locator('#nav button .ui-glyph[aria-hidden="true"]').count() == 10
+        expect(page.get_by_role('button',name='検索をクリア')).to_have_attribute('aria-label','検索をクリア')
         for route, title in [('reports','レポート'), ('timeline','タイムライン'),
                              ('lexicon','用語集'), ('players','プレイヤー'),
                              ('atlas','知識アトラス'), ('radar','観測分布'),
@@ -65,7 +67,7 @@ def main():
             expect(page.locator('#detail .detail-title')).to_contain_text('第1版')
             page.get_by_role('button',name='関係図で探索').click()
             expect(page.locator('#content h1')).to_have_text('知識アトラス')
-            expect(page.get_by_label('中心語彙')).to_have_value('ent-vla')
+            expect(page.get_by_label('中心語彙',exact=True)).to_have_value('ent-vla')
             page.evaluate("location.hash='#view=lexicon&record=ent-vla.v1'")
             expect(page.locator('#detail h2')).to_have_text('Vision-Language-Action')
         if data['counts'].get('figure', 0):
@@ -78,6 +80,15 @@ def main():
             page.locator('#nav button[data-view="reports"]').click()
             expect(page.locator('#content h1')).to_have_text('レポート')
             assert page.locator('.report-actions small').count() == 0
+            expect(page.locator('.report-item .profile-label').first).to_be_visible()
+            expect(page.locator('.report-item .status-mark').first).to_be_visible()
+            first_profile = next(r['profile'] for r in data['records'] if r['type']=='product')
+            page.get_by_label('読者プロファイル').select_option(first_profile)
+            chip = page.locator('.filter-chip').first
+            expect(chip).to_be_visible()
+            chip.click()
+            expect(page.get_by_label('読者プロファイル')).to_have_value('')
+            expect(page.get_by_label('読者プロファイル')).to_be_focused()
             page.get_by_role('button', name='高密度', exact=True).click()
             expect(page.locator('.report-list')).to_have_attribute('data-density','compact')
             page.get_by_role('button', name='標準', exact=True).click()
@@ -85,6 +96,8 @@ def main():
             expect(page.locator('.reader-article h1')).to_be_visible()
             expect(page.locator('.reader-toolbar')).to_be_visible()
             no_diagnostics(page)
+            expect(page.locator('.reader-toolbar .ui-glyph').first).to_be_visible()
+            expect(page.locator('.reader-kind').first).to_be_visible()
             assert page.locator('.reader-meta').count() == 1
             assert '字' not in page.locator('.reader-meta').inner_text()
             if data['preview']:
@@ -119,11 +132,12 @@ def main():
             if page.locator('.reader-figure').count():
                 page.locator('.reader-figure summary').filter(has_text='原寸表示').first.click()
                 expect(page.locator('.figure-native').first).to_be_visible()
-            page.get_by_role('button',name='← 一覧に戻る',exact=True).click()
+            page.get_by_role('button',name='一覧に戻る',exact=True).click()
             expect(page.locator('#content h1')).to_have_text('レポート')
         if data['counts'].get('event', 0):
             page.locator('#nav button[data-view="timeline"]').click()
             expect(page.locator('.timeline-entry').first).to_be_visible()
+            expect(page.locator('.timeline-entry .event-mark').first).to_be_visible()
             page.get_by_label('時間軸', exact=True).select_option('observed')
             expect(page.locator('.timeline-date small').first).to_have_text('観測日')
             page.get_by_label('時間軸', exact=True).select_option('event')
@@ -131,6 +145,7 @@ def main():
         if any(r['id']=='ent-vla' and r['revision']==1 for r in data['records']):
             page.locator('#nav button[data-view="lexicon"]').click()
             page.get_by_label('用語・別名を検索').fill('ＶＬＡ')
+            assert all(len(entry.locator('.category-tags .category-tag').all()) <= 3 for entry in page.locator('.dictionary-entry').all())
             page.get_by_role('button',name='Vision-Language-Action',exact=True).click()
             page.get_by_role('button',name='関係図で探索').click()
             expect(page.locator('.atlas-center h2')).to_have_text('Vision-Language-Action')
@@ -147,6 +162,7 @@ def main():
             page.locator('#nav button[data-view="players"]').click()
             expect(page.locator('.player-entry').first).to_be_visible()
             assert page.locator('.player-monogram').count() == 0
+            expect(page.locator('.player-entry .entity-type-mark').first).to_be_visible()
             assert page.locator('.player-entry .explore-related button').filter(has_text='最近の出来事').count() == 0
         if any(r.get('figure_kind')=='quantitative' for r in data['records']):
             page.locator('#nav button[data-view="figures"]').click()

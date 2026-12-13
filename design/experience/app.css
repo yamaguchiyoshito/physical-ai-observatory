@@ -91,7 +91,6 @@ main { padding: 0 var(--space-l) var(--space-xl); min-width: 0; }
 .list-row:last-child { border-bottom: 0; }
 .list-row > div:first-child { flex: 1; min-width: 0; }
 .list-row p, .list-row .tags { margin-top: var(--space-xs); }
-.arrow { color: var(--ui-text-secondary); font-size: var(--type-subheading-size); }
 .pager { display: flex; align-items: center; justify-content: center; gap: var(--space-sm); }
 .action, .nav-toggle { background: var(--ui-surface); border: 1px solid var(--ui-control-border); border-radius: var(--radius-medium); padding: var(--space-s) var(--space-sm); min-height: var(--layout-touch-target); font-weight: 600; color: var(--ui-text); }
 .action:hover, .nav-toggle:hover { color: var(--ui-primary); border-color: var(--ui-primary); }

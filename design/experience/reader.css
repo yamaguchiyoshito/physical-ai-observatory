@@ -10,7 +10,6 @@
 .report-item:last-child { border: 0; }
 .report-list[data-density="compact"] .report-item { gap: var(--space-xs); padding: var(--density-compact-row-padding) var(--space-m); }
 .report-meta, .reader-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-xs) var(--space-sm); color: var(--ui-text-secondary); font-size: var(--type-caption-size); line-height: var(--type-caption-line); }
-.report-meta span:first-child { color: var(--ui-primary); font-weight: 600; }
 .report-title { font-size: var(--type-subheading-size); font-weight: var(--type-subheading-weight); line-height: var(--type-subheading-line); text-align: left; border: 0; background: none; color: var(--ui-link); padding: 0; justify-self: start; }
 .report-title:hover { text-decoration: underline; }
 .report-excerpt { max-width: var(--layout-reader-max-width); color: var(--ui-text-secondary); line-height: var(--type-ui-body-line); }
@@ -29,7 +28,6 @@
 .reader-back:hover, .toc-link:hover { text-decoration: underline; }
 .reader-title { font-size: var(--type-article-title-size); line-height: var(--type-article-title-line); font-weight: var(--type-article-title-weight); letter-spacing: 0; }
 .reader-meta { padding-bottom: var(--space-m); border-bottom: 1px solid var(--ui-border); font-variant-numeric: tabular-nums; }
-.reader-meta span + span { border-left: 1px solid var(--ui-border); padding-left: var(--space-sm); }
 .reader-toc { border-bottom: 1px solid var(--ui-border); padding-bottom: var(--space-m); margin-bottom: var(--space-l); }
 .reader-toc h2 { font-size: var(--type-ui-body-size); color: var(--ui-text-secondary); font-weight: 600; margin-bottom: var(--space-xs); }
 .reader-toc ol { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: var(--space-l); margin: 0; padding-left: var(--space-l); }
@@ -80,7 +78,6 @@
   .reader-article { padding: var(--space-m) var(--space-sm); }
   .reader-title { font-size: var(--type-section-size); line-height: var(--type-section-line); }
   .reader-toc ol { grid-template-columns: minmax(0,1fr); }
-  .reader-meta span + span { padding-left: 0; border: 0; }
   .report-item { padding-inline: var(--space-sm); }
   .reader-figure-actions { gap: var(--space-sm); }
 }

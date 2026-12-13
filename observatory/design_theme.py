@@ -139,5 +139,6 @@ def resolve_theme():
         "presentation": {"theme": theme["id"], "version": theme["version"],
                          "navigation": groups, "atlas_groups": atlas,
                          "reader_defaults": presentation["reader_defaults"],
-                         "reader": presentation["reader"]},
+                         "reader": presentation["reader"],
+                         "ui_components": presentation["ui_components"]},
     }

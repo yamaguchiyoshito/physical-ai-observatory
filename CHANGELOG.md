@@ -1,4 +1,12 @@
 # Changelog
+
+## 0.7.0 — Knowledge Experience
+
+- 静的な10ビュー、横断検索、版指定詳細、根拠・関係・関連レポートへの移動、図解保存。
+- 承認済み参照閉包だけを非preview出力に含める。HTML内のデータも分離。
+- 実データ715件のpreviewを生成。新規テスト6件を追加。
+- GitHub Actionsに非公開閲覧用artifactの生成を追加。Pages・配信・Overlayは未有効化。
+
 ## 0.6.0 — 2026-12-13
 - Role-specific edition contracts and new-ingest editorial checks.
 - Evidence-grounded multi-audience special issue (draft, not publication).

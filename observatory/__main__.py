@@ -8,6 +8,7 @@ from .store import ROOT, CORE, JST, ContractError, read_store, validate_store, i
 from .lexicon import export_lexicon, propose_mentions, LexiconIndex, ENTITY_TYPES
 from .production import prepare, ingest
 from .render import render
+from .experience import build_experience
 
 
 def main(argv=None):
@@ -26,6 +27,8 @@ def main(argv=None):
     i.add_argument('--manifest',type=Path,required=True);i.add_argument('--bundle',type=Path,required=True);i.add_argument('--runs',type=Path)
     r=sub.add_parser('render',help='build static site');store_args(r)
     r.add_argument('--out',type=Path,required=True);r.add_argument('--preview',action='store_true');r.add_argument('--png',action='store_true')
+    x=sub.add_parser('experience',help='build offline knowledge explorer');store_args(x)
+    x.add_argument('--out',type=Path,required=True);x.add_argument('--preview',action='store_true');x.add_argument('--png',action='store_true')
     a=sub.add_parser('impact',help='find reverse dependencies');store_args(a);a.add_argument('--id',required=True)
     l=sub.add_parser('lexicon',help='export complete vocabulary index, period changes and observation plan');store_args(l)
     for opt in ('start','end','as-of'):l.add_argument('--'+opt,required=True)
@@ -67,6 +70,8 @@ def main(argv=None):
                 write_json(args.out,result)
                 result={'proposals':len(result['proposed_records']),'resolutions':len(result['resolutions']),
                         'out':str(args.out),'warnings':result['warnings']}
+        elif args.command=='experience':
+            result=build_experience(args.store,args.mode,args.out,preview=args.preview,png=args.png)
         elif args.command=='render':
             result=render(args.store,args.mode,args.out,preview=args.preview,png=args.png)
         else:

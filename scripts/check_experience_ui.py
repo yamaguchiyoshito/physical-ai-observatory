@@ -97,9 +97,10 @@ def main():
             expect(page.locator('.atlas-center h2')).to_have_text('Vision-Language-Action')
             expect(page.get_by_label('中心語彙',exact=True)).to_have_value('ent-vla')
             if page.locator('.atlas-neighbor button').count():
+                before = page.locator('.atlas-trail button').count()
                 page.locator('.atlas-neighbor button').first.click()
-                expect(page.locator('.atlas-trail button')).to_have_count(2)
-                page.locator('.atlas-trail button').first.click()
+                expect(page.locator('.atlas-trail button')).to_have_count(min(before + 1, 10))
+                page.locator('.atlas-trail button').nth(min(before + 1, 10) - 2).click()
                 expect(page.locator('.atlas-center h2')).to_have_text('Vision-Language-Action')
                 page.get_by_label('記録方向',exact=True).select_option('in')
                 assert page.locator('.atlas-lane').count() == 1

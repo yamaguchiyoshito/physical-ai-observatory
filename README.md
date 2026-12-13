@@ -93,3 +93,7 @@ open build/knowledge-experience/index.html
 ## Design System / Quiet Intelligence
 
 [設計規範](docs/design-system/README.md)を参照。Knowledge Experienceは共通トークンによる白・青・紫のシェル、4グループのナビ、最新観測と読者別入口、共通Fig配色へ移行。旧standalone rendererは互換用。精読と個別ビューの全面移行は後続。
+
+## GitHub Pages（公開版）
+
+[Pages運用手順](docs/operations/github-pages.md)。`Publish Knowledge Experience` はmainの手動実行のみ。承認済み知識と分離した架空デモを生成する。private previewの実データは配信しない。Pages設定の有効化および初回実行は別途必要。

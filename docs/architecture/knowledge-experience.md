@@ -63,3 +63,6 @@ python -m scripts.check_experience_ui --site build/knowledge-experience --chromi
 - Atlas: 既存center=<entity-id>は最新版を解決し、旧版からの探索はexact ID+revisionを保持。最新可視Relationの正確な端点で近傍を取得。中心が主体/対象/自己の関係一覧、関係型・方向の絞り込み。近傍マップは各方向4語彙を名称順で表示し、一覧は8件ずつを初期表示・残りを展開可能。探索履歴は当該閲覧セッション最大10件。矢印は記録主体→対象の向きであり、因果の向きや関係強度を推定しない。
 - Figure Library: 種別/根拠/局所検索、図版のmessage、参照レポート数、原寸・テキストの数値/関係・評価条件・SVG/PNG保存・版付き根拠。縮小サムネイルを精読画面として扱わない。
 - 共通app.jsに可視exact recordの関連索引を保持し、exploration.cssで固有の表示を分離する。外部通信・知識IR・承認境界・既存リンクは不変。Readerとの回帰、5ビュー×6幅のDOMスモークを検証。図版SVGの幾何そのもの、Decision、全面アクセシビリティは後続。
+
+## Pages distribution
+ユーザーのPages反映依頼により公開版の手動デプロイ経路を追加。承認済み参照閉包と別階層の架空デモのみを出力する。実データのprivate preview、組織Overlay、候補PRは公開しない。公開設定とデプロイ実績は [Pages運用手順](../operations/github-pages.md) を参照。

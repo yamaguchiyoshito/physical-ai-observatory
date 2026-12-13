@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Mujin",
+  "categories": [
+    "robotics",
+    "logistics"
+  ],
+  "classification": "public",
+  "definition": "知能ロボットの制御・物流自動化を提供する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "導入事例",
+      "source": {
+        "id": "src-mujin-green-logistics-20261119",
+        "revision": 1
+      },
+      "support": "Mujinの名称と事業上の役割が発表に記載されている。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-mujin",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Mujin",
+  "type": "entity"
+}

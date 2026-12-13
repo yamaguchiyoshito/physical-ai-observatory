@@ -582,6 +582,16 @@
     "title": "Embodied Reasoning"
   },
   {
+    "aliases": [],
+    "canonical_name": "FamilyMart",
+    "entity_type": "organization",
+    "id": "ent-familymart",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FamilyMart"
+  },
+  {
     "aliases": [
       "ファナック"
     ],
@@ -624,17 +634,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Figure"
-  },
-  {
-    "aliases": [
-      "Figure Index"
-    ],
-    "canonical_name": "Index",
-    "entity_type": "dataset",
-    "id": "ent-figure-index",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Index"
   }
 ]

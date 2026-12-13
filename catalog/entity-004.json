@@ -1,5 +1,79 @@
 [
   {
+    "aliases": [],
+    "canonical_name": "ugo Nova",
+    "entity_type": "product",
+    "id": "ent-ugo-nova",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Nova"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo Physical AI Fabric",
+    "entity_type": "product",
+    "id": "ent-ugo-physical-ai-fabric",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabric"
+  },
+  {
+    "aliases": [
+      "UMI"
+    ],
+    "canonical_name": "Universal Manipulation Interface",
+    "entity_type": "technology",
+    "id": "ent-umi",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Universal Manipulation Interface"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Unitree",
+    "entity_type": "organization",
+    "id": "ent-unitree",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Unitree"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Unitree H2 Plus",
+    "entity_type": "product",
+    "id": "ent-unitree-h2-plus",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Unitree H2 Plus"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Vega",
+    "entity_type": "model",
+    "id": "ent-vega-spatial-model",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Vega"
+  },
+  {
+    "aliases": [
+      "視覚的サブゴール"
+    ],
+    "canonical_name": "Visual subgoal",
+    "entity_type": "concept",
+    "id": "ent-visual-subgoal",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Visual subgoal"
+  },
+  {
     "aliases": [
       "VLA",
       "VLA model"

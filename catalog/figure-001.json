@@ -90,6 +90,18 @@
     "title": "GR00T 2：対象機体が未経験の50タスク"
   },
   {
+    "id": "fig-20261119-infra-loop",
+    "revision": 1,
+    "status": "draft",
+    "title": "インフラ向けSim2Realの開発構想"
+  },
+  {
+    "id": "fig-20261119-mujin-workcell",
+    "revision": 1,
+    "status": "draft",
+    "title": "自動倉庫とケース積み付けの連携"
+  },
+  {
     "id": "fig-202612-architecture",
     "revision": 1,
     "status": "draft",

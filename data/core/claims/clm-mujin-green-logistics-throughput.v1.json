@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "1台当たりの企業報告値。システム全体の処理能力を6倍と推定しない。測定時間、品目構成、停止率は未確認。",
+  "evidence": [
+    {
+      "locator": "導入システムのポイント／高い処理能力",
+      "source": {
+        "id": "src-mujin-green-logistics-20261119",
+        "revision": 1
+      },
+      "support": "Mujinは1台当たり毎時約500ケースの処理能力を報告した。"
+    }
+  ],
+  "id": "clm-mujin-green-logistics-throughput",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Mujinは1台当たり毎時約500ケースの処理能力を報告した。",
+  "status": "verified",
+  "title": "単体ロボット処理能力",
+  "type": "claim"
+}

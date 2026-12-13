@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "採用・稼働済みの構成ではなく検討対象。",
+  "evidence": [
+    {
+      "locator": "取り組み内容および３社の役割分担",
+      "source": {
+        "id": "src-jpower-hitachi-macnica-physical-ai",
+        "revision": 1
+      },
+      "support": "三社はOmniverse、Cosmos、Isaac等とHMAX Data Fabric・HMAX AI Operationsを組み合わせ、仮想空間での学習・検証と実機適用、現場データの再学習をつなぐ構想を示した。"
+    }
+  ],
+  "id": "clm-jpower-hitachi-macnica-loop",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "三社はOmniverse、Cosmos、Isaac等とHMAX Data Fabric・HMAX AI Operationsを組み合わせ、仮想空間での学習・検証と実機適用、現場データの再学習をつなぐ構想を示した。",
+  "status": "verified",
+  "title": "シミュレーションと現場の閉ループ設計",
+  "type": "claim"
+}

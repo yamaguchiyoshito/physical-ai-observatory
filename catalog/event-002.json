@@ -2,6 +2,113 @@
   {
     "claim_refs": [
       {
+        "id": "clm-ricoh-latent-action-model-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-ricoh-latent-action-model-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ricoh",
+        "revision": 1
+      },
+      {
+        "id": "ent-latent-action-model",
+        "revision": 1
+      },
+      {
+        "id": "ent-aws-japan",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-08-31:ricoh-latent-action-model",
+    "id": "evt-ricoh-latent-action-model",
+    "occurred_on": "2026-08-31",
+    "published_on": "2026-08-31",
+    "revision": 1,
+    "status": "verified",
+    "title": "リコー：潜在行動表現による機体非依存学習"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-rldx-1-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-rldx-1-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-rlwrld",
+        "revision": 1
+      },
+      {
+        "id": "ent-rldx-1",
+        "revision": 1
+      },
+      {
+        "id": "ent-dexterous-robot-hand",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-05-07:rldx-1",
+    "id": "evt-rldx-1",
+    "occurred_on": "2026-05-07",
+    "published_on": "2026-05-07",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1：巧緻性を中心とする身体知能"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-rlwrld-gtc-taipei-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-rlwrld-gtc-taipei-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-robocasa-kitchen",
+        "revision": 1
+      },
+      {
+        "id": "ent-rlwrld",
+        "revision": 1
+      },
+      {
+        "id": "ent-rldx-1",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-groot-n1-6",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-06-01:rlwrld-gtc-taipei",
+    "id": "evt-rlwrld-gtc-taipei",
+    "occurred_on": "2026-06-01",
+    "published_on": "2026-06-19",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1のGTC Taipei展示"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-rynnbrain-10-01",
         "revision": 1
       },

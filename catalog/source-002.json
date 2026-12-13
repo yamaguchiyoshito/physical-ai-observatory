@@ -1,5 +1,32 @@
 [
   {
+    "id": "src-rldx-1",
+    "published_on": "2026-05-07",
+    "publisher": "RLWRLD",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1: A Dexterity-First Foundation Model for Robot Hands",
+    "url": "https://www.rlwrld.ai/jp/insight/blog/14"
+  },
+  {
+    "id": "src-rlwrld-gtc-taipei",
+    "published_on": "2026-06-19",
+    "publisher": "RLWRLD",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLWRLD Debuts Robotics Foundation Model RLDX-1 at NVIDIA GTC Taipei 2026",
+    "url": "https://www.rlwrld.ai/en/news/59"
+  },
+  {
+    "id": "src-rynnbrain-10",
+    "published_on": null,
+    "publisher": "Alibaba DAMO Academy",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain official repository",
+    "url": "https://github.com/alibaba-damo-academy/RynnBrain"
+  },
+  {
     "id": "src-serve-tmobile-partnership",
     "published_on": "2026-12-11",
     "publisher": "Serve Robotics",

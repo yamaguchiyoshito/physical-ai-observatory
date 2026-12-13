@@ -1,6 +1,20 @@
 [
   {
     "claim_kind": "announcement",
+    "id": "clm-gemini-robotics-2-5-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics 2.5：タスク範囲・実証・安全性：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-gemini-robotics-er-16-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Gemini Robotics-ER 1.6：物理環境の推論強化：主張1"
+  },
+  {
+    "claim_kind": "announcement",
     "id": "clm-gemini-robotics-er-16-02",
     "revision": 1,
     "status": "verified",
@@ -176,6 +190,27 @@
   },
   {
     "claim_kind": "announcement",
+    "id": "clm-jpower-hitachi-macnica-agreement",
+    "revision": 1,
+    "status": "verified",
+    "title": "インフラ開発基盤の共同検討"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-jpower-hitachi-macnica-edge",
+    "revision": 1,
+    "status": "verified",
+    "title": "現場エッジ推論と役割分担"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-jpower-hitachi-macnica-loop",
+    "revision": 1,
+    "status": "verified",
+    "title": "シミュレーションと現場の閉ループ設計"
+  },
+  {
+    "claim_kind": "announcement",
     "id": "clm-kimi-k25-release-date",
     "revision": 1,
     "status": "verified",
@@ -250,6 +285,27 @@
     "revision": 1,
     "status": "verified",
     "title": "MolmoAct 2の学習資産公開とLeRobot統合：主張2"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-mujin-green-logistics-cells",
+    "revision": 1,
+    "status": "verified",
+    "title": "自動倉庫とロボットセルの連携"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-mujin-green-logistics-control",
+    "revision": 1,
+    "status": "verified",
+    "title": "3D認識と動的積み付け"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-mujin-green-logistics-throughput",
+    "revision": 1,
+    "status": "verified",
+    "title": "単体ロボット処理能力"
   },
   {
     "claim_kind": "policy",
@@ -362,61 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-panasonic-t-rex-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "T-Rex：触覚に即応するロボット操作AI：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-panasonic-t-rex-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "T-Rex：触覚に即応するロボット操作AI：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-07-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "π0.7：多様な技能の構成的汎化：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-07-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "π0.7：多様な技能の構成的汎化：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-07-03",
-    "revision": 1,
-    "status": "verified",
-    "title": "π0.7：多様な技能の構成的汎化：主張3"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-pi-api-beta-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Pi API beta：基盤モデルの学習・推論サービス：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-pi-api-beta-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Pi API beta：基盤モデルの学習・推論サービス：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-mem-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "MEM：ロボットの長期・短期記憶：主張1"
   }
 ]

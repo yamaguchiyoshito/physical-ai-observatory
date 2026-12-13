@@ -126,6 +126,15 @@
     "url": "https://research.nvidia.com/labs/gear/egoscale/"
   },
   {
+    "id": "src-familymart-tx-ghost-20261119",
+    "published_on": "2026-11-19",
+    "publisher": "ファミリーマート",
+    "revision": 1,
+    "status": "verified",
+    "title": "飲料補充ロボットの2027年1月からの順次導入",
+    "url": "https://www.family.co.jp/company/news_releases/2026/20261119_02.html"
+  },
+  {
     "id": "src-far-1-navigation",
     "published_on": "2026-12-11",
     "publisher": "Amazon FAR",
@@ -297,6 +306,15 @@
     "url": "https://j-hrti.com/pr-20260826-df/"
   },
   {
+    "id": "src-jpower-hitachi-macnica-physical-ai",
+    "published_on": "2026-11-19",
+    "publisher": "日立製作所（Jパワー・マクニカとの共同発表）",
+    "revision": 1,
+    "status": "verified",
+    "title": "重要社会インフラ分野のフィジカルAI開発基盤に関する共同検討",
+    "url": "https://www.hitachi.com/ja-jp/press/articles/2026/11/1119/"
+  },
+  {
     "id": "src-kimi-agent-swarm-help",
     "published_on": null,
     "publisher": "Moonshot AI",
@@ -349,6 +367,15 @@
     "status": "verified",
     "title": "MolmoAct 2: An open foundation for robots that work in the real world",
     "url": "https://allenai.org/blog/molmoact2"
+  },
+  {
+    "id": "src-mujin-green-logistics-20261119",
+    "published_on": "2026-11-19",
+    "publisher": "Mujin",
+    "revision": 1,
+    "status": "verified",
+    "title": "グリーンロジスティクスの出荷ピッキング自動化の導入事例",
+    "url": "https://media.mujin.co.jp/news/11657/"
   },
   {
     "id": "src-nedo-multimodal-call",
@@ -511,32 +538,5 @@
     "status": "verified",
     "title": "リコー：潜在行動表現による機体非依存学習",
     "url": "https://jp.ricoh.com/release/2026/0831_1"
-  },
-  {
-    "id": "src-rldx-1",
-    "published_on": "2026-05-07",
-    "publisher": "RLWRLD",
-    "revision": 1,
-    "status": "verified",
-    "title": "RLDX-1: A Dexterity-First Foundation Model for Robot Hands",
-    "url": "https://www.rlwrld.ai/jp/insight/blog/14"
-  },
-  {
-    "id": "src-rlwrld-gtc-taipei",
-    "published_on": "2026-06-19",
-    "publisher": "RLWRLD",
-    "revision": 1,
-    "status": "verified",
-    "title": "RLWRLD Debuts Robotics Foundation Model RLDX-1 at NVIDIA GTC Taipei 2026",
-    "url": "https://www.rlwrld.ai/en/news/59"
-  },
-  {
-    "id": "src-rynnbrain-10",
-    "published_on": null,
-    "publisher": "Alibaba DAMO Academy",
-    "revision": 1,
-    "status": "verified",
-    "title": "RynnBrain official repository",
-    "url": "https://github.com/alibaba-damo-academy/RynnBrain"
   }
 ]

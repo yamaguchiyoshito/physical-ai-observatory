@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Macnica",
+  "categories": [
+    "sim-to-real",
+    "system-integration"
+  ],
+  "classification": "public",
+  "definition": "シミュレーション・実機検証環境の構築運用支援等を担うマクニカ。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "企業別役割",
+      "source": {
+        "id": "src-jpower-hitachi-macnica-physical-ai",
+        "revision": 1
+      },
+      "support": "Macnicaの名称と事業上の役割が発表に記載されている。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-macnica",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Macnica",
+  "type": "entity"
+}

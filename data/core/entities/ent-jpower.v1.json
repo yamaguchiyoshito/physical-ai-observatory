@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "J-POWER",
+  "categories": [
+    "energy",
+    "infrastructure"
+  ],
+  "classification": "public",
+  "definition": "電力設備の運用と実証フィールドを提供する電源開発株式会社。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "企業別役割",
+      "source": {
+        "id": "src-jpower-hitachi-macnica-physical-ai",
+        "revision": 1
+      },
+      "support": "J-POWERの名称と事業上の役割が発表に記載されている。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-jpower",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "J-POWER",
+  "type": "entity"
+}

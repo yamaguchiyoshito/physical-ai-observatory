@@ -1,0 +1,74 @@
+{
+  "caption": "Mujin導入事例を基にした概念図。実配線・通信仕様・全体処理能力は示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "warehouse",
+      "label": "ケース供給",
+      "relation": "sequence",
+      "to": "vision"
+    },
+    {
+      "from": "vision",
+      "label": "位置・形状",
+      "relation": "information-flow",
+      "to": "plan"
+    },
+    {
+      "from": "plan",
+      "label": "動作指令",
+      "relation": "command-flow",
+      "to": "robot"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261119-mujin-workcell",
+  "message": "個別のロボット能力を倉庫の工程に結合して出荷を自動化する。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "warehouse",
+      "label": "自動倉庫",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "vision",
+      "label": "3D認識",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "plan",
+      "label": "積付け計画",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "robot",
+      "label": "6台のロボットセル",
+      "role": "observation",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "refs": [
+    {
+      "id": "clm-mujin-green-logistics-cells",
+      "revision": 1
+    },
+    {
+      "id": "clm-mujin-green-logistics-control",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "自動倉庫とケース積み付けの連携",
+  "type": "figure"
+}

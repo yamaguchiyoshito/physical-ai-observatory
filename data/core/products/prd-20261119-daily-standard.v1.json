@@ -1,0 +1,186 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261119-infra-loop",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261119-mujin-workcell",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261119-daily-standard",
+  "manifest_id": "run-d808d615c706b64a4e36",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-19",
+    "start": "2026-11-19"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026年11月19日の発表を12月13日に遡及して確認した。Genie 4は既存カタログの確認済みClaimを再利用し、今回の直接取得では原文を再取得できなかった。三つの国内事象は公式発表から取得できた検索本文を照合し、追加の事象候補とした。実際の稼働開始日が示されない導入事例は、公表日で配置した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-genie-4-api-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-genie-4-api-02",
+              "revision": 1
+            }
+          ],
+          "text": "GoogleはGenie 4をGemini APIのInteractions APIとAI Studioで提供すると発表した。指示・参照画像を入力に、720p・24fpsの世界と同期した音声を生成する。これは既存正本に登録された発表仕様であり、実際のロボット制御に必要な物理法則の忠実度、接触、長時間の状態整合を保証しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-jpower-hitachi-macnica-agreement",
+              "revision": 1
+            },
+            {
+              "id": "clm-jpower-hitachi-macnica-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-jpower-hitachi-macnica-edge",
+              "revision": 1
+            }
+          ],
+          "text": "Jパワー、日立、マクニカは重要社会インフラのPhysical AI開発基盤の共同検討に合意した。NVIDIAのOmniverse、Cosmos、Isaac等と日立のHMAXを活用し、仮想環境での学習・検証、実機適用、現場データの再学習をつなぐ構想である。現場エッジ推論も検討し、Jパワーがフィールドと評価、日立がFDEを含むアーキテクチャ・基盤検討、マクニカがSim2Real環境支援を担う。送電線点検ドローンを最初の実証検討対象とする。基盤の稼働や実証の完了ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-mujin-green-logistics-cells",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujin-green-logistics-control",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujin-green-logistics-throughput",
+              "revision": 1
+            }
+          ],
+          "text": "Mujinはグリーンロジスティクスの出荷ピッキング自動化の導入事例を公開した。自動倉庫直結のロボットセル6台が、約1000種類のケースを3D認識し、その場で積み付け位置を計算する。1台当たり毎時約500ケースという値はベンダー報告である。個別処理能力から単純に6倍の全体能力を算出してはいけない。倉庫供給、セル間干渉、積み付け先の搬送などの律速があり得るためである。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-familymart-tx-ghost-rollout",
+              "revision": 1
+            },
+            {
+              "id": "clm-familymart-tx-ghost-labor",
+              "revision": 1
+            }
+          ],
+          "text": "ファミリーマートはTelexistenceと開発したTX GHOSTおよびスマートシェルフの本格導入を2027年1月から順次始めると発表した。先行導入では飲料補充の業務が1日当たり約7割削減されたと報告している。削減対象は飲料補充であって、店舗の全業務や全国一律の効果ではない。導入予定を設置台数・稼働済み台数と混同しない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261119-workflow-closure",
+              "revision": 1
+            },
+            {
+              "id": "clm-jpower-hitachi-macnica-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-genie-4-api-02",
+              "revision": 1
+            }
+          ],
+          "text": "四つの事象を「モデルの賢さ」という一本の指標では比較できない。生成世界は、学習やテストで使用する環境の候補を作る手段になり得る。インフラ点検では、現地の設備状態に忠実な仮想環境を構築し、計画した動作が制約を満たすかを検証して、接続が不安定な環境でも動作する実行機構へ移す必要がある。映像の見た目の自然さと物理的検証可能性は別であり、世界モデルの出力だけで危険な設備操作を許可する設計にはできない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261119-workflow-closure",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujin-green-logistics-cells",
+              "revision": 1
+            },
+            {
+              "id": "clm-familymart-tx-ghost-rollout",
+              "revision": 1
+            }
+          ],
+          "text": "物流と小売の違いは、自律化対象の粒度にある。Mujinは倉庫からケースを供給し、認識、計画、搬送、出荷を一つの業務システムに閉じる。飲料補充では棚の在庫管理と陳列ロボットが接続され、従業員の残る作業との切り分けが重要になる。どちらもロボット単体の成功率ではなく、機械の稼働時間、前後工程の待ち、保守、異常時の人手介入を測ることで初めて経済的な価値が評価できる。設備とAIと作業標準の結合が、能力を成果に変換する補完資産である。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-jpower-hitachi-macnica-edge",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261119-workflow-closure",
+              "revision": 1
+            }
+          ],
+          "text": "Jパワー・日立・マクニカの役割分担はこの補完資産を組織で実装しようとする例である。フィールド保有者は環境と評価条件を定義し、基盤設計者はデータやモデルの変更を統制し、実装支援者は仮想と実機の差を扱う。製品調達だけで完結しないため、実機の故障やモデル更新時の責任、試験の再現性、現場データの権利が開発の要件となる。ただし公表は共同検討であり、業務成立の評価はこれからである。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "一次発表の取得できた部分を根拠とする選択的観測であり、全文の完全性・独立検証・対象日の全ニュースの網羅性を保証しない。個々の研究・事業の数値は分母、条件、時点が異なる。直接openの再取得に失敗したため、未取得の条件は推定せず、全文再照合の対象として残す。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-jpower-hitachi-macnica-edge",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujin-green-logistics-throughput",
+              "revision": 1
+            },
+            {
+              "id": "clm-familymart-tx-ghost-labor",
+              "revision": 1
+            }
+          ],
+          "text": "インフラ点検では異常検知の見逃し・誤警報、通信断時の安全停止、Sim2Realの再現条件、再評価工数を確認する。物流では実時間当たりの総出荷数、停止と復旧、品目の分布、セル当たりと全体の処理量を分離する。小売では補充作業に限った人時、例外対応、遠隔支援と保守コストを測定する。各社の発表が示す計画値・事例値を、現場での持続的な成果へ接続する条件を観測し続ける。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-19｜仮想世界から業務の閉ループへ：設備・制御・人の結合",
+  "type": "product"
+}

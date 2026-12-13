@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "役割分担と検討計画。実際の安全性・レイテンシー・採算は未確認。",
+  "evidence": [
+    {
+      "locator": "取り組み内容／企業別役割／今後の展開",
+      "source": {
+        "id": "src-jpower-hitachi-macnica-physical-ai",
+        "revision": 1
+      },
+      "support": "三社はJetson等による現場推論の検討と、Jパワーの実フィールド・評価、日立のFDEによる基盤設計・検証、マクニカのSim2Real環境支援という役割を示した。第一弾は送電線点検ドローンの実証検討。"
+    }
+  ],
+  "id": "clm-jpower-hitachi-macnica-edge",
+  "recorded_at": "2026-12-13T17:44:40+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "三社はJetson等による現場推論の検討と、Jパワーの実フィールド・評価、日立のFDEによる基盤設計・検証、マクニカのSim2Real環境支援という役割を示した。第一弾は送電線点検ドローンの実証検討。",
+  "status": "verified",
+  "title": "現場エッジ推論と役割分担",
+  "type": "claim"
+}

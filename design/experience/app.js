@@ -265,7 +265,8 @@
     if(!wide)display.dataset.mode='native';
     const fit=display.dataset.mode==='fit';
     toggle.hidden=!wide;hint.hidden=!wide||fit;
-    labeled(toggle,fit?'expand':'image',fit?'原寸表示':'全体表示');
+    const modeLabel=fit?'原寸表示':'全体表示';
+    if(toggle.textContent!==modeLabel)labeled(toggle,fit?'expand':'image',modeLabel);
     frame.tabIndex=wide&&!fit?0:-1;
     frame.setAttribute('aria-label',fit?'図版の全体表示':wide?'図版の原寸表示（横スクロール可能）':'図版の原寸表示');
   }

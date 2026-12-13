@@ -48,7 +48,7 @@
 .reader-figure { margin: var(--space-s) 0 var(--space-m); padding: var(--space-m) 0; border-top: 1px solid var(--ui-border); display: grid; gap: var(--space-sm); min-width: 0; }
 .figure-display { display: grid; gap: var(--space-xs); min-width: 0; max-width: 100%; }
 .figure-view-tools { display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:var(--space-s); }
-.figure-view-tools:not(:has(:not([hidden]))) { display:none; }
+.figure-view-tools:not(:has(> :not([hidden]))) { display:none; }
 .figure-scale-toggle { min-height:var(--layout-touch-target); }
 .figure-scale-toggle[hidden], .figure-scroll-hint[hidden] { display:none; }
 .reader-figcaption { display: grid; gap: var(--space-xs); font-size: var(--type-ui-body-size); line-height: var(--type-ui-body-line); }

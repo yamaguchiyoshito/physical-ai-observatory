@@ -1,9 +1,9 @@
-# Knowledge Experience — UI Design Guide v1.4
+# Knowledge Experience — UI Design Guide v1.5
 
 **Quiet Intelligence / One Visual Language**
 静かな操作UI、豊かな知識表現。専門誌のように読め、辞典のように調べられ、アトラスのように関係を辿れる。
 
-- 規範の正本: [UI Design Rule（UI-01〜46）](../../rules/ui-design.md)
+- 規範の正本: [UI Design Rule（UI-01〜51）](../../rules/ui-design.md)
 - 共通値: [Design System](README.md) / [Presentation Contract](../../config/presentation-contracts.json)
 - 対象: 2026-12-13時点のGlobal Shell・Reading Focus・Explorationと今後のビュー。参照commit: `dd71cc8f6d9a`。
 - 以下のFigは設計を説明する模式図。スクリーンショットや実測のUX評価ではない。数値はTokenの現在値を説明しており、変更時はTokenを優先する。
@@ -163,3 +163,14 @@ Global Shell、Reader/Reading Focus、Explorationの基本構造は実装済み�
 ![Fig.14 視覚的な静けさ](figures/ui-14-visual-economy.svg)
 
 精読では17px/1.8を維持し、章の余白を段落間より広くする。同じ知識種別が連続する場合のみラベルを集約し、段落と参照は保存する。警告と操作は弱めない。UI-43〜46。 [実装・比較レビュー](ui-quiet-reading.md) 参照。
+
+## 11. 図版を読む順序 — Figure Reading Geometry
+図はUIと同じ視覚言語で、構成要素の名前と役割、関係の方向と型、量と単位を分ける。情報の流れ・依存・因果・順序は型付きの矢印、関連・相関・比較は方向を推定せず矢印なし。意味の区別は色だけで行わない。ルーティングはIRのgridを保持する。
+
+![Fig.15 図版の意味と幾何](figures/ui-15-figure-geometry.svg)
+
+主ラベル16px・補助ラベル14px・値18pxを基準に、共通tokenでノードの高さと余白を計算する。定量図はゼロ基準と直接の数値・単位を保持する。色・罫線・凡例は認識に必要なものだけ。
+
+![Fig.16 原寸・全体表示と定量図](figures/ui-16-figure-reading.svg)
+
+精読は図版を原寸で表示する。幅が不足した場合のみ図版内スクロールと全体表示を提供し、縮小状態から原寸へ戻せる。図版そのものは一つだけ表示する。原寸・全体表示とも数値表、関係一覧、評価条件・根拠に到達できる。UI-47〜51。[実装・検証レビュー](ui-figure-geometry.md)参照。

@@ -4,7 +4,7 @@ Observe the world. Reveal its structure. Enable action.
 
 外部技術の観測から知識の形成・認識伝播・事業成立条件の探索までを支援する、Gitベースの知識生産基盤。
 
-**現在の状態: v0.7.0 / Knowledge Experience**。2026年1月〜12月13日の初期知識資産を収録。`examples/demo/` は架空の検証データ。社内機密情報の格納・公開、GitHub Pages配信、CRM連携は未有効化。定期実行の実績は運用記録を参照。
+**現在の状態: v0.7.0 / Knowledge Experience**。2026年1月〜12月13日の初期知識資産を収録。`examples/demo/` は架空の検証データ。リポジトリは公開（public）。社内機密情報・組織Overlay・CRMデータは格納しない。GitHub Pages配信は承認済み知識と架空デモのみ。CRM連携は未有効化。定期実行の実績は運用記録を参照。
 
 ## まず動かす
 
@@ -88,7 +88,7 @@ python -m observatory experience --preview --png --out build/knowledge-experienc
 open build/knowledge-experience/index.html
 ```
 
-`--preview` は未承認の候補を含む私的閲覧専用。`--preview` なしは承認済みレポートと厳密な参照閉包のみ。出力先は新規または空のディレクトリを指定する。GitHub Actions の `knowledge-experience-private-preview` artifact は非公開リポジトリの権限内で閲覧し、Pagesへの公開は行わない。詳細: [Knowledge Experience設計](docs/architecture/knowledge-experience.md)。
+`--preview` は未承認の候補を含む私的閲覧専用。`--preview` なしは承認済みレポートと厳密な参照閉包のみ。出力先は新規または空のディレクトリを指定する。GitHub Actions の `knowledge-experience-private-preview` artifact は未承認の候補を含む検証用で、公開リポジトリではGitHubログイン利用者が取得できる。Pagesへの公開は行わない。詳細: [Knowledge Experience設計](docs/architecture/knowledge-experience.md)。
 
 ## Design System / Quiet Intelligence
 
@@ -96,4 +96,4 @@ open build/knowledge-experience/index.html
 
 ## GitHub Pages（公開版）
 
-[Pages運用手順](docs/operations/github-pages.md)。`Publish Knowledge Experience` はmainの手動実行のみ。承認済み知識と分離した架空デモを生成する。private previewの実データは配信しない。Pages設定の有効化および初回実行は別途必要。
+[Pages運用手順](docs/operations/github-pages.md)。`Publish Knowledge Experience` はmainの手動実行のみ。承認済み知識と分離した架空デモを生成する。private previewの実データは配信しない。初回のみ Settings → Pages の Source を GitHub Actions に設定してから実行する。

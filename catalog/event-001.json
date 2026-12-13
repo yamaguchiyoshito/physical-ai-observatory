@@ -1512,6 +1512,31 @@
   {
     "claim_refs": [
       {
+        "id": "clm-lerobot-v070-streaming",
+        "revision": 1
+      },
+      {
+        "id": "clm-lerobot-v070-interactive",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-lerobot",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-05:lerobot-v070",
+    "id": "evt-lerobot-v070",
+    "occurred_on": null,
+    "published_on": "2026-11-05",
+    "revision": 1,
+    "status": "verified",
+    "title": "LeRobot v0.7.0：学習データ・実行インターフェースの拡張"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-memories-replay-01",
         "revision": 1
       },
@@ -1711,6 +1736,35 @@
     "revision": 1,
     "status": "verified",
     "title": "Mujin：グリーンロジスティクスの出荷ピッキング自動化"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-mujoco-v400-speculative-contact",
+        "revision": 1
+      },
+      {
+        "id": "clm-mujoco-v400-plasticity",
+        "revision": 1
+      },
+      {
+        "id": "clm-mujoco-v400-python",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-mujoco",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-06:mujoco-v400",
+    "id": "evt-mujoco-v400",
+    "occurred_on": null,
+    "published_on": "2026-11-06",
+    "revision": 1,
+    "status": "verified",
+    "title": "MuJoCo 4.0.0：接触・変形の表現と配布構成の更新"
   },
   {
     "claim_refs": [
@@ -2268,75 +2322,5 @@
     "revision": 1,
     "status": "verified",
     "title": "MEM：ロボットの長期・短期記憶"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-pi-rlt-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-pi-rlt-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-rl-tokens",
-        "revision": 1
-      },
-      {
-        "id": "ent-physical-intelligence",
-        "revision": 1
-      },
-      {
-        "id": "ent-vla",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-03-19:pi-rlt",
-    "id": "evt-pi-rlt",
-    "occurred_on": "2026-03-19",
-    "published_on": "2026-03-19",
-    "revision": 1,
-    "status": "verified",
-    "title": "RL Tokens：精密操作の高速な追加学習"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-plamo-semground-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-plamo-semground-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-preferred-networks",
-        "revision": 1
-      },
-      {
-        "id": "ent-preferred-robotics",
-        "revision": 1
-      },
-      {
-        "id": "ent-plamo-semground",
-        "revision": 1
-      },
-      {
-        "id": "ent-daisuke-okanohara",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-09-09:plamo-semground",
-    "id": "evt-plamo-semground",
-    "occurred_on": "2026-09-09",
-    "published_on": "2026-09-09",
-    "revision": 1,
-    "status": "verified",
-    "title": "PFN・PFR：PLaMo-SemGround共同開発"
   }
 ]

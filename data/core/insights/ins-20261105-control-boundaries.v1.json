@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-lerobot-v070",
+      "revision": 1
+    },
+    {
+      "id": "evt-panasonic-t-rex",
+      "revision": 1
+    },
+    {
+      "id": "evt-renesas-rzt2n",
+      "revision": 1
+    },
+    {
+      "id": "evt-tges-macnica-inspection",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261105-control-boundaries",
+  "interpretation": "LeRobotは学習・方策実行、T-Rexは接触変化への補正、RZ/T2Nは組込み制御の実装、TGESは現場業務の段階的検証という別の領域を扱う。これらの境界の責任分担と遅延・検証条件を記録することがPhysical AIの開発基盤に必要になる。",
+  "limitations": "別々の事象を編集上分類したもの。製品間の互換性・連携実績や実現した削減効果を示さない。",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "学習・方策・制御・現場運用の境界を設計する",
+  "type": "insight"
+}

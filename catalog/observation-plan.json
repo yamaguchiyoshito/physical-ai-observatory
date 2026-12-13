@@ -16,197 +16,197 @@
     "strategy": 0
   },
   "eligible_candidates": 1,
-  "eligible_established": 203,
+  "eligible_established": 207,
   "eligible_open_queries": 12,
   "note": "検索計画のみ。社内方針なしのため戦略枠を既知/探索へ比例再配分。URL自動巡回・外部送信なし。",
   "queries": [
     {
       "entity_ref": {
-        "id": "ent-ugo-model-lab",
+        "id": "ent-pi-0-6",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"ugo Model Lab\" physical AI robotics",
+      "query": "\"π0.6\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-ugo-nova",
+        "id": "ent-pi-0-7",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"ugo Nova\" physical AI robotics",
+      "query": "\"π0.7\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-ugo-physical-ai-fabric",
+        "id": "ent-pi-api",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"ugo Physical AI Fabric\" physical AI robotics",
+      "query": "\"Pi API\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-umi",
+        "id": "ent-plamo-semground",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Universal Manipulation Interface\" physical AI robotics",
+      "query": "\"PLaMo-SemGround\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-unitree",
+        "id": "ent-preferred-networks",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Unitree\" physical AI robotics",
+      "query": "\"Preferred Networks\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-unitree-h2-plus",
+        "id": "ent-preferred-robotics",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Unitree H2 Plus\" physical AI robotics",
+      "query": "\"Preferred Robotics\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-vega-spatial-model",
+        "id": "ent-project-genie",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Vega\" physical AI robotics",
+      "query": "\"Project Genie\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-visual-subgoal",
+        "id": "ent-renesas",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Visual subgoal\" physical AI robotics",
+      "query": "\"Renesas Electronics\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-vla",
+        "id": "ent-ricoh",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Vision-Language-Action\" physical AI robotics",
+      "query": "\"リコー\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-wall-oss-10",
+        "id": "ent-rl-tokens",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"WALL-OSS-1.0\" physical AI robotics",
+      "query": "\"RL Tokens\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-whole-body-control",
+        "id": "ent-rldx-1",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Whole-body control\" physical AI robotics",
+      "query": "\"RLDX-1\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-world-action-model",
+        "id": "ent-rlwrld",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"World-Action Model\" physical AI robotics",
+      "query": "\"RLWRLD\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-world-model",
+        "id": "ent-robert-playter",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"World Model\" physical AI robotics",
+      "query": "\"Robert Playter\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-x-square-robot",
+        "id": "ent-robocasa-kitchen",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"X Square Robot\" physical AI robotics",
+      "query": "\"RoboCasa Kitchen\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-xiaomi-robotics",
+        "id": "ent-robotec-ai",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Xiaomi Robotics\" physical AI robotics",
+      "query": "\"Robotec.ai\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-xiaomi-robotics-0",
+        "id": "ent-ros",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Xiaomi-Robotics-0\" physical AI robotics",
+      "query": "\"Robot Operating System\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-xiaomi-robotics-1",
+        "id": "ent-ruijie-zheng",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Xiaomi-Robotics-1\" physical AI robotics",
+      "query": "\"Ruijie Zheng\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-xiaomi-robotics-u1",
+        "id": "ent-rxr-ce",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Xiaomi-Robotics-U1\" physical AI robotics",
+      "query": "\"RxR-CE\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-yaskawa",
+        "id": "ent-rynnbrain-1-0",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"YASKAWA\" physical AI robotics",
+      "query": "\"RynnBrain 1.0\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-yubi",
+        "id": "ent-rynnbrain-1-1",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"YUBI\" physical AI robotics",
+      "query": "\"RynnBrain 1.1\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
       "entity_ref": {
-        "id": "ent-yueh-hua-wu",
+        "id": "ent-rynnbrain-bench",
         "revision": 1
       },
       "lane": "established",
-      "query": "\"Yueh-Hua Wu\" physical AI robotics",
+      "query": "\"RynnBrain-Bench\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {

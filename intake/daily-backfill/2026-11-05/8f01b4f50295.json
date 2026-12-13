@@ -1,0 +1,853 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "8f01b4f50295c0bcd7dc69eec77738f3ec70f183",
+  "model": "GPT-6.2",
+  "notes": "2026-12-13遡及調査。既存Claimと一次情報の検索取得本文を照合。直接openの失敗、独立再現・全探索枠未完了を明示。",
+  "period": {
+    "end": "2026-11-05",
+    "start": "2026-11-05"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-lerobot-v070",
+      "notes": "プロジェクトチームによる11月5日付記事の検索取得本文。直接open失敗。機能・規模は提供元の説明。",
+      "published_on": "2026-11-05",
+      "publisher": "LeRobot",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "LeRobot v0.7.0: From Terabytes to Prompting Robots",
+      "type": "source",
+      "url": "https://huggingface.co/blog/lerobot/lerobot-release-v070"
+    },
+    {
+      "classification": "public",
+      "id": "src-tges-macnica-inspection",
+      "notes": "11月5日共同発表の検索取得本文。直接open失敗。実証方針と実績を分離。",
+      "published_on": "2026-11-05",
+      "publisher": "東京ガスエンジニアリングソリューションズ・マクニカ",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "マクニカとTGES、フィジカルAIによるプラント・ユーティリティ設備の自律点検の実現に向けた共同実証を開始",
+      "type": "source",
+      "url": "https://www.tokyo-gas.co.jp/news/press/20261105-05.html"
+    },
+    {
+      "classification": "public",
+      "id": "src-renesas-rzt2n",
+      "notes": "11月5日付英語版企業発表の検索取得本文。個別構成の評価は未確認。",
+      "published_on": "2026-11-05",
+      "publisher": "Renesas",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "New RZ/T2N MPU Integrates Motor Control, Industrial Ethernet and Application Processing for Robots and Industrial Equipment",
+      "type": "source",
+      "url": "https://www.renesas.com/en/about/newsroom/new-rzt2n-mpu-integrates-motor-control-industrial-ethernet-and-application-processing-robots-and?trk=public_post_comment-text"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "提供元による記事時点のデータ量と機能。全データを同じ権利・品質で使用できるとは限らない。",
+      "evidence": [
+        {
+          "locator": "記事冒頭",
+          "source": {
+            "id": "src-lerobot-v070",
+            "revision": 1
+          },
+          "support": "LeRobot v0.7.0はHub、Storage Bucket、LanceDBのデータを事前に全件ダウンロードせず学習できる仕組みを公表した。Hub上のLeRobot形式の公開Physical AIデータは約300 TBと説明している。"
+        }
+      ],
+      "id": "clm-lerobot-v070-streaming",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "LeRobot v0.7.0はHub、Storage Bucket、LanceDBのデータを事前に全件ダウンロードせず学習できる仕組みを公表した。Hub上のLeRobot形式の公開Physical AIデータは約300 TBと説明している。",
+      "status": "verified",
+      "title": "学習データの直接利用",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "対応方策・機体の条件、制御周期、安全性を個別確認する必要がある。",
+      "evidence": [
+        {
+          "locator": "記事冒頭のinteractive policy / remote inference",
+          "source": {
+            "id": "src-lerobot-v070",
+            "revision": 1
+          },
+          "support": "LeRobot v0.7.0は実行中の方策への指示変更・観測に関する質問・新しい目標の指定、およびGPUサーバでの遠隔推論を説明した。"
+        }
+      ],
+      "id": "clm-lerobot-v070-interactive",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "LeRobot v0.7.0は実行中の方策への指示変更・観測に関する質問・新しい目標の指定、およびGPUサーバでの遠隔推論を説明した。",
+      "status": "verified",
+      "title": "実行中の方策との対話",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "2026年度中の計画策定・基本動作検証開始を予定。商用自律点検の実現ではない。",
+      "evidence": [
+        {
+          "locator": "発表冒頭および今後の取り組み",
+          "source": {
+            "id": "src-tges-macnica-inspection",
+            "revision": 1
+          },
+          "support": "TGESとマクニカは人型ロボットを利用したプラント・ユーティリティ設備の日常点検について基本合意書を締結し、共同実証を開始すると公表した。"
+        }
+      ],
+      "id": "clm-tges-macnica-inspection-agreement",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "TGESとマクニカは人型ロボットを利用したプラント・ユーティリティ設備の日常点検について基本合意書を締結し、共同実証を開始すると公表した。",
+      "status": "verified",
+      "title": "自律点検への共同実証",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "実証構想。モデル完成、運用中の自律性、効率改善率は未確認。",
+      "evidence": [
+        {
+          "locator": "共同実証の具体的な方式",
+          "source": {
+            "id": "src-tges-macnica-inspection",
+            "revision": 1
+          },
+          "support": "両社は3DレーザースキャンとNVIDIA Omniverseによる仮想環境の構築を想定し、現場データと仮想学習・検証、実機適用を反復する方式を示した。"
+        }
+      ],
+      "id": "clm-tges-macnica-inspection-loop",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "両社は3DレーザースキャンとNVIDIA Omniverseによる仮想環境の構築を想定し、現場データと仮想学習・検証、実機適用を反復する方式を示した。",
+      "status": "verified",
+      "title": "実設備の仮想環境化と実機検証",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "計画と目標。点検人員の削減実績や安全性の保証ではない。",
+      "evidence": [
+        {
+          "locator": "取り組みの背景／今後の予定",
+          "source": {
+            "id": "src-tges-macnica-inspection",
+            "revision": 1
+          },
+          "support": "基本動作を起点に巡視、情報取得、設備操作へ検証を拡大し、人が異常判断や原因分析を担う運用を目指す。2030年頃の自律点検実現を目標とする。"
+        }
+      ],
+      "id": "clm-tges-macnica-inspection-scope",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "基本動作を起点に巡視、情報取得、設備操作へ検証を拡大し、人が異常判断や原因分析を担う運用を目指す。2030年頃の自律点検実現を目標とする。",
+      "status": "verified",
+      "title": "業務の段階的拡大",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "製品仕様。制御周期、消費電力、部品削減額は個別システムで評価する必要がある。",
+      "evidence": [
+        {
+          "locator": "発表の要点／冒頭",
+          "source": {
+            "id": "src-renesas-rzt2n",
+            "revision": 1
+          },
+          "support": "ルネサスは最大4軸のモータ制御、産業用Ethernet、Linuxアプリケーション処理を1チップに統合する64ビットMPU RZ/T2Nを発表した。"
+        }
+      ],
+      "id": "clm-renesas-rzt2n-integration",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "ルネサスは最大4軸のモータ制御、産業用Ethernet、Linuxアプリケーション処理を1チップに統合する64ビットMPU RZ/T2Nを発表した。",
+      "status": "verified",
+      "title": "モータ制御とアプリケーション処理の統合",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "提供元の説明。基板面積・原価・開発期間の定量的改善は未確認。",
+      "evidence": [
+        {
+          "locator": "発表の要点",
+          "source": {
+            "id": "src-renesas-rzt2n",
+            "revision": 1
+          },
+          "support": "RZ/T2Nはネットワークのコントローラ側・デバイス側の用途に対応し、PLC、複数軸サーボ、産業用ロボット等への適用を想定する。"
+        }
+      ],
+      "id": "clm-renesas-rzt2n-design",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "RZ/T2Nはネットワークのコントローラ側・デバイス側の用途に対応し、PLC、複数軸サーボ、産業用ロボット等への適用を想定する。",
+      "status": "verified",
+      "title": "制御装置の実装構成",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Tokyo Gas Engineering Solutions",
+      "categories": [
+        "infrastructure",
+        "energy"
+      ],
+      "classification": "public",
+      "definition": "エネルギープラント等の設計・運用管理を提供する東京ガスエンジニアリングソリューションズ。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "会社概要",
+          "source": {
+            "id": "src-tges-macnica-inspection",
+            "revision": 1
+          },
+          "support": "Tokyo Gas Engineering Solutionsの名称・技術領域を資料で確認。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-tges",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Tokyo Gas Engineering Solutions",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Renesas Electronics",
+      "categories": [
+        "semiconductor",
+        "control"
+      ],
+      "classification": "public",
+      "definition": "半導体・組込み制御製品を提供するルネサスエレクトロニクス。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表主体",
+          "source": {
+            "id": "src-renesas-rzt2n",
+            "revision": 1
+          },
+          "support": "Renesas Electronicsの名称・技術領域を資料で確認。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-renesas",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Renesas Electronics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "RZ/T2N",
+      "categories": [
+        "edge-computing",
+        "motor-control"
+      ],
+      "classification": "public",
+      "definition": "モータ制御と産業ネットワーク・アプリケーション処理を統合するMPU。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "製品説明",
+          "source": {
+            "id": "src-renesas-rzt2n",
+            "revision": 1
+          },
+          "support": "RZ/T2Nの名称・技術領域を資料で確認。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-rzt2n",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "RZ/T2N",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-lerobot-v070-streaming",
+          "revision": 1
+        },
+        {
+          "id": "clm-lerobot-v070-interactive",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-lerobot",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-05:lerobot-v070",
+      "event_kind": "release",
+      "id": "evt-lerobot-v070",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-05",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "学習データの直接利用、ロボット実行時の対話と遠隔推論を拡充した。",
+      "title": "LeRobot v0.7.0：学習データ・実行インターフェースの拡張",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-tges-macnica-inspection-agreement",
+          "revision": 1
+        },
+        {
+          "id": "clm-tges-macnica-inspection-loop",
+          "revision": 1
+        },
+        {
+          "id": "clm-tges-macnica-inspection-scope",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-tges",
+          "revision": 1
+        },
+        {
+          "id": "ent-macnica",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-05:tges-macnica-inspection",
+      "event_kind": "partnership",
+      "id": "evt-tges-macnica-inspection",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-05",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "人型ロボットと仮想環境を使う設備点検の共同実証を公表。",
+      "title": "TGES・マクニカ：設備点検の共同実証",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-renesas-rzt2n-integration",
+          "revision": 1
+        },
+        {
+          "id": "clm-renesas-rzt2n-design",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-renesas",
+          "revision": 1
+        },
+        {
+          "id": "ent-rzt2n",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-05:renesas-rzt2n",
+      "event_kind": "announcement",
+      "id": "evt-renesas-rzt2n",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-05",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "最大4軸のモータ制御と産業ネットワーク等を統合するMPUを発表。",
+      "title": "ルネサス：制御・通信・処理を統合するRZ/T2N",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-lerobot-v070",
+          "revision": 1
+        },
+        {
+          "id": "evt-panasonic-t-rex",
+          "revision": 1
+        },
+        {
+          "id": "evt-renesas-rzt2n",
+          "revision": 1
+        },
+        {
+          "id": "evt-tges-macnica-inspection",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261105-control-boundaries",
+      "interpretation": "LeRobotは学習・方策実行、T-Rexは接触変化への補正、RZ/T2Nは組込み制御の実装、TGESは現場業務の段階的検証という別の領域を扱う。これらの境界の責任分担と遅延・検証条件を記録することがPhysical AIの開発基盤に必要になる。",
+      "limitations": "別々の事象を編集上分類したもの。製品間の互換性・連携実績や実現した削減効果を示さない。",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "学習・方策・制御・現場運用の境界を設計する",
+      "type": "insight"
+    },
+    {
+      "caption": "当日の四事象から整理した概念図。連携済みの製品構成ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "learn",
+          "label": "モデル",
+          "relation": "association",
+          "to": "policy"
+        },
+        {
+          "from": "policy",
+          "label": "指令",
+          "relation": "association",
+          "to": "control"
+        },
+        {
+          "from": "control",
+          "label": "動作",
+          "relation": "association",
+          "to": "field"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "landscape",
+      "id": "fig-20261105-control-boundaries",
+      "message": "学習、方策、制御、現場検証の境界を分ける。",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "learn",
+          "label": "学習・データ",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "policy",
+          "label": "方策・触覚補正",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "control",
+          "label": "組込み制御",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 3,
+          "id": "field",
+          "label": "現場検証",
+          "role": "observation",
+          "row": 0
+        }
+      ],
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "refs": [
+        {
+          "id": "ins-20261105-control-boundaries",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "Physical AIの実装を構成する四つの責任領域",
+      "type": "figure"
+    },
+    {
+      "caption": "TGES・マクニカの構想。実装済み構成ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "scan",
+          "label": "環境データ",
+          "relation": "information-flow",
+          "to": "sim"
+        },
+        {
+          "from": "sim",
+          "label": "適用",
+          "relation": "sequence",
+          "to": "robot"
+        },
+        {
+          "from": "robot",
+          "label": "試験結果",
+          "relation": "feedback",
+          "to": "review"
+        },
+        {
+          "from": "review",
+          "label": "再検証",
+          "relation": "feedback",
+          "to": "sim"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261105-inspection-loop",
+      "message": "現場条件に基づいて基本動作を段階検証する。",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "scan",
+          "label": "設備の計測",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "sim",
+          "label": "仮想環境の検証",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "robot",
+          "label": "実機の基本動作",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "review",
+          "label": "現場要件と評価",
+          "role": "knowledge",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "refs": [
+        {
+          "id": "clm-tges-macnica-inspection-loop",
+          "revision": 1
+        },
+        {
+          "id": "clm-tges-macnica-inspection-scope",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "設備点検の仮想・実機検証ループ",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261105-control-boundaries",
+          "revision": 1
+        },
+        {
+          "id": "fig-20261105-inspection-loop",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261105-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-05",
+        "start": "2026-11-05"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11月5日の一次発表を12月13日に遡及確認した。既存のT-Rexを再利用し、新たに学習基盤、設備点検の共同実証、制御用MPUの三事象を追加する。発表日と実際の稼働・評価の完了日は区別し、企業記事の検索取得本文と既存Claimを根拠とした。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-panasonic-t-rex-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-panasonic-t-rex-02",
+                  "revision": 1
+                }
+              ],
+              "text": "パナソニックHD等が公表したT-Rexは、視覚と言語から動作を生成するVLAに指先の触覚を組み合わせ、接触状態の変化に応じて動作を補正する方式である。接触を伴う両手作業において、画像だけでは取得しにくい状態を制御に利用する。既存のT-Rex関連Claimと発表本文を再確認した。任意の物体を扱えることや一般的な安全性・制御周期の保証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-lerobot-v070-streaming",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-lerobot-v070-interactive",
+                  "revision": 1
+                }
+              ],
+              "text": "LeRobot v0.7.0は、学習データをHubや外部ストレージから直接利用する経路と、ロボットの実行中に方策へ指示を加えるインターフェースを説明した。開発チームによれば、Hub上のLeRobot形式の公開Physical AIデータは約300 TBに達している。GPUサーバ側で推論し、ロボット側の計算負荷を抑える構成も扱う。データの総容量は有効学習データ量を意味せず、権利・品質・対象機体・通信条件を確認する必要がある。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-tges-macnica-inspection-agreement",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-tges-macnica-inspection-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-tges-macnica-inspection-scope",
+                  "revision": 1
+                }
+              ],
+              "text": "TGESとマクニカは設備点検に関する共同実証を公表した。実設備のレーザースキャンから仮想環境を構築し、仮想学習と実機検証を反復する構想である。基本動作から巡視、情報取得、設備操作へ対象を広げ、異常判断や改善等の仕事は人が担う運用を目指す。2026年度中の計画策定と基本動作検証、2030年頃の自律点検が目標であり、既にプラントの自律巡視が実現したという発表ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-renesas-rzt2n-integration",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-renesas-rzt2n-design",
+                  "revision": 1
+                }
+              ],
+              "text": "ルネサスのRZ/T2Nは、最大4軸のモータ制御、産業用Ethernet、Linuxのアプリケーション処理を一つのMPUにまとめる製品として発表された。複数のチップに分かれていた機能を統合する設計だが、基板や部品の削減量、制御の遅延、運用時の消費電力は構成に依存する。モデルの推論機能そのものと、指令を機械運動へ変換する制御装置は異なる技術対象である。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261105-control-boundaries",
+                  "revision": 1
+                }
+              ],
+              "text": "四事象を同じ製品の構成要素としてではなく、Physical AIの開発に必要な責任領域として読む。学習基盤は経験データを方策へ変換し、実行方策は観測から目標に沿う指令を選択する。接触の補正やモータ制御は、その指令が物理制約を満たすように短い周期で動作させる役割を持つ。現場の検証は、装置と人の役割、停止条件、復旧手順を定義して、制御結果が業務上の要件に合うかを確かめる。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-tges-macnica-inspection-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-lerobot-v070-interactive",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-panasonic-t-rex-02",
+                  "revision": 1
+                }
+              ],
+              "text": "重要なのは、学習環境で扱う変数と実行環境でしか観測できない変数を分けることである。例えば設備点検の経路が仮想環境で成立しても、扉や段差の変化、接触による機械状態、通信断などが実機の失敗要因になる。仮想環境で再現する条件を定義し、現場の試験結果から更新する工程を設ける必要がある。遠隔推論は計算資源の配置を柔軟にするが、通信や制御の時間制約が変わる。安全停止の権限や復旧責任は学習基盤ではなく現場側で明示するべき設計項目である。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "選択的遡及調査。直接openに失敗した企業資料を含むため、検索取得本文を越える仕様や評価値は記載しない。四事象の製品同士が接続済みという事実はない。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-lerobot-v070-streaming",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-panasonic-t-rex-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-renesas-rzt2n-integration",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-tges-macnica-inspection-scope",
+                  "revision": 1
+                }
+              ],
+              "text": "データ基盤は使用可能なデータ量と学習時の転送・計算コスト、方策と制御はセンサーから駆動までの時間・停止時の挙動、設備点検は巡視成功率・異常見逃し・復旧工数・点検員の役割を追う。個別機能の更新後にどの業務シナリオを再検証するかを明確にする。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-05｜学習・触覚・組込み制御と現場検証をつなぐ",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261105-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-05",
+        "start": "2026-11-05"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T18:41:19+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-panasonic-t-rex-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-lerobot-v070-interactive",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-tges-macnica-inspection-agreement",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-renesas-rzt2n-integration",
+                  "revision": 1
+                }
+              ],
+              "text": "T-Rexは触覚による操作補正、LeRobot 0.7はデータ利用と実行時対話を拡張。TGES・マクニカは設備点検の共同実証、ルネサスは制御・通信・処理を統合するMPUを発表した。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261105-control-boundaries",
+                  "revision": 1
+                }
+              ],
+              "text": "学習、方策、制御、現場評価の責任を分けることで、開発から業務導入への条件を特定できる。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-lerobot-v070-interactive",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-renesas-rzt2n-integration",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-tges-macnica-inspection-scope",
+                  "revision": 1
+                }
+              ],
+              "text": "通信遅延、制御周期、安全停止、点検の実証条件を追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-05｜60秒 Brief：学習と現場制御の責任分界",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

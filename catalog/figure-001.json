@@ -90,6 +90,24 @@
     "title": "GR00T 2：対象機体が未経験の50タスク"
   },
   {
+    "id": "fig-20261105-control-boundaries",
+    "revision": 1,
+    "status": "draft",
+    "title": "Physical AIの実装を構成する四つの責任領域"
+  },
+  {
+    "id": "fig-20261105-inspection-loop",
+    "revision": 1,
+    "status": "draft",
+    "title": "設備点検の仮想・実機検証ループ"
+  },
+  {
+    "id": "fig-20261106-experience-physics",
+    "revision": 1,
+    "status": "draft",
+    "title": "実世界の経験と仮想物理の評価境界"
+  },
+  {
     "id": "fig-20261119-infra-loop",
     "revision": 1,
     "status": "draft",

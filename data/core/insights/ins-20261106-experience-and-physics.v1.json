@@ -1,0 +1,26 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-airoa-0",
+      "revision": 1
+    },
+    {
+      "id": "evt-mujoco-v400",
+      "revision": 1
+    },
+    {
+      "id": "evt-lerobot-v070",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261106-experience-and-physics",
+  "interpretation": "AIRoA-0は実世界の人の操作をロボット学習へ移すためのデータ・学習工程を扱い、MuJoCoの更新は仮想環境における接触・変形を扱う。前者が操作の経験分布、後者が物理条件の表現を変える。両者の変更来歴と実機再評価の必要性を分けて管理することが重要である。",
+  "limitations": "AIRoA-0がMuJoCo 4.0.0やLeRobot 0.7を使ったという主張ではない。各研究・製品の個別性能や統合を実証していない。",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "経験の獲得条件と仮想物理の忠実度を独立して評価する",
+  "type": "insight"
+}

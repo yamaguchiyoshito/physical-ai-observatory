@@ -1,5 +1,40 @@
 [
   {
+    "claim_kind": "research-result",
+    "id": "clm-niantic-vega-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-niantic-vega-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-noetra-investors-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Noetra：国内44社からの出資を発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-noetra-investors-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Noetra：国内44社からの出資を発表：主張2"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-noetra-nvidia-infrastructure-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "NoetraとNVIDIAの計算基盤構築計画：主張1"
+  },
+  {
     "claim_kind": "plan",
     "id": "clm-noetra-nvidia-infrastructure-02",
     "revision": 1,
@@ -147,6 +182,20 @@
     "title": "インタラクティブ環境の生成"
   },
   {
+    "claim_kind": "announcement",
+    "id": "clm-renesas-rzt2n-design",
+    "revision": 1,
+    "status": "verified",
+    "title": "制御装置の実装構成"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-renesas-rzt2n-integration",
+    "revision": 1,
+    "status": "verified",
+    "title": "モータ制御とアプリケーション処理の統合"
+  },
+  {
     "claim_kind": "research-result",
     "id": "clm-ricoh-latent-action-model-01",
     "revision": 1,
@@ -267,6 +316,27 @@
   },
   {
     "claim_kind": "announcement",
+    "id": "clm-tges-macnica-inspection-agreement",
+    "revision": 1,
+    "status": "verified",
+    "title": "自律点検への共同実証"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-tges-macnica-inspection-loop",
+    "revision": 1,
+    "status": "verified",
+    "title": "実設備の仮想環境化と実機検証"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-tges-macnica-inspection-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "業務の段階的拡大"
+  },
+  {
+    "claim_kind": "announcement",
     "id": "clm-ugo-physical-ai-fabric-01",
     "revision": 1,
     "status": "verified",
@@ -348,33 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張3"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-1-04",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習：主張4"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-u1-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-u1-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-xiaomi-robotics-u1-03",
-    "revision": 1,
-    "status": "verified",
-    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張3"
   }
 ]

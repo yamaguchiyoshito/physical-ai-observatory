@@ -1,5 +1,23 @@
 [
   {
+    "id": "src-pi-mem",
+    "published_on": "2026-03-03",
+    "publisher": "Physical Intelligence",
+    "revision": 1,
+    "status": "verified",
+    "title": "VLAs with Long and Short-Term Memory",
+    "url": "https://www.pi.website/research/memory"
+  },
+  {
+    "id": "src-pi-rlt",
+    "published_on": "2026-03-19",
+    "publisher": "Physical Intelligence",
+    "revision": 1,
+    "status": "verified",
+    "title": "Precise Manipulation with Efficient Online RL",
+    "url": "https://www.pi.website/research/rlt"
+  },
+  {
     "id": "src-plamo-semground",
     "published_on": "2026-09-09",
     "publisher": "Preferred Networks / Preferred Robotics",
@@ -7,6 +25,15 @@
     "status": "verified",
     "title": "PFN・PFR：PLaMo-SemGround共同開発",
     "url": "https://www.preferred.jp/ja/news/pr20260909?=2"
+  },
+  {
+    "id": "src-renesas-rzt2n",
+    "published_on": "2026-11-05",
+    "publisher": "Renesas",
+    "revision": 1,
+    "status": "verified",
+    "title": "New RZ/T2N MPU Integrates Motor Control, Industrial Ethernet and Application Processing for Robots and Industrial Equipment",
+    "url": "https://www.renesas.com/en/about/newsroom/new-rzt2n-mpu-integrates-motor-control-industrial-ethernet-and-application-processing-robots-and?trk=public_post_comment-text"
   },
   {
     "id": "src-ricoh-latent-action-model",
@@ -61,6 +88,15 @@
     "status": "verified",
     "title": "Announcing Series C",
     "url": "https://skild.ai/blogs/series-c"
+  },
+  {
+    "id": "src-tges-macnica-inspection",
+    "published_on": "2026-11-05",
+    "publisher": "東京ガスエンジニアリングソリューションズ・マクニカ",
+    "revision": 1,
+    "status": "verified",
+    "title": "マクニカとTGES、フィジカルAIによるプラント・ユーティリティ設備の自律点検の実現に向けた共同実証を開始",
+    "url": "https://www.tokyo-gas.co.jp/news/press/20261105-05.html"
   },
   {
     "id": "src-ugo-physical-ai-fabric",

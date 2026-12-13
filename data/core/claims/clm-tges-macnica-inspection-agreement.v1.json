@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "2026年度中の計画策定・基本動作検証開始を予定。商用自律点検の実現ではない。",
+  "evidence": [
+    {
+      "locator": "発表冒頭および今後の取り組み",
+      "source": {
+        "id": "src-tges-macnica-inspection",
+        "revision": 1
+      },
+      "support": "TGESとマクニカは人型ロボットを利用したプラント・ユーティリティ設備の日常点検について基本合意書を締結し、共同実証を開始すると公表した。"
+    }
+  ],
+  "id": "clm-tges-macnica-inspection-agreement",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "TGESとマクニカは人型ロボットを利用したプラント・ユーティリティ設備の日常点検について基本合意書を締結し、共同実証を開始すると公表した。",
+  "status": "verified",
+  "title": "自律点検への共同実証",
+  "type": "claim"
+}

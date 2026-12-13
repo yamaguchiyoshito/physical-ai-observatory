@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "公式変更履歴。既存プロジェクトの互換性や高速化を自動的に保証しない。",
+  "evidence": [
+    {
+      "locator": "Version 4.0.0 / Python distribution",
+      "source": {
+        "id": "src-mujoco-v400-changelog",
+        "revision": 1
+      },
+      "support": "MuJoCo 4.0.0は最小の実行系、Studio・描画系、両方を含む標準パッケージにPython配布を分けた。旧バージョンからの移行では再インストール等の注意が必要と記載した。"
+    }
+  ],
+  "id": "clm-mujoco-v400-python",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "MuJoCo 4.0.0は最小の実行系、Studio・描画系、両方を含む標準パッケージにPython配布を分けた。旧バージョンからの移行では再インストール等の注意が必要と記載した。",
+  "status": "verified",
+  "title": "Python配布構成の分割",
+  "type": "claim"
+}

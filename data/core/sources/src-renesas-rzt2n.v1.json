@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-renesas-rzt2n",
+  "notes": "11月5日付英語版企業発表の検索取得本文。個別構成の評価は未確認。",
+  "published_on": "2026-11-05",
+  "publisher": "Renesas",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "New RZ/T2N MPU Integrates Motor Control, Industrial Ethernet and Application Processing for Robots and Industrial Equipment",
+  "type": "source",
+  "url": "https://www.renesas.com/en/about/newsroom/new-rzt2n-mpu-integrates-motor-control-industrial-ethernet-and-application-processing-robots-and?trk=public_post_comment-text"
+}

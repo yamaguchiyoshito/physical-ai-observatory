@@ -1,0 +1,70 @@
+{
+  "caption": "当日の二事象を参照した概念図。既存製品の接続構成ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "human",
+      "label": "経験",
+      "relation": "association",
+      "to": "policy"
+    },
+    {
+      "from": "sim",
+      "label": "物理条件",
+      "relation": "association",
+      "to": "policy"
+    },
+    {
+      "from": "policy",
+      "label": "検証",
+      "relation": "sequence",
+      "to": "real"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261106-experience-physics",
+  "message": "人の操作データと仮想物理の条件を独立に管理し、実機評価で判断する。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "human",
+      "label": "人の操作記録",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "sim",
+      "label": "仮想物理条件",
+      "role": "knowledge",
+      "row": 2
+    },
+    {
+      "column": 1,
+      "id": "policy",
+      "label": "学習・評価条件",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 2,
+      "id": "real",
+      "label": "実機での再評価",
+      "role": "observation",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "refs": [
+    {
+      "id": "ins-20261106-experience-and-physics",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "実世界の経験と仮想物理の評価境界",
+  "type": "figure"
+}

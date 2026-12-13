@@ -267,6 +267,20 @@
   },
   {
     "claim_kind": "announcement",
+    "id": "clm-lerobot-v070-interactive",
+    "revision": 1,
+    "status": "verified",
+    "title": "実行中の方策との対話"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-lerobot-v070-streaming",
+    "revision": 1,
+    "status": "verified",
+    "title": "学習データの直接利用"
+  },
+  {
+    "claim_kind": "announcement",
     "id": "clm-memories-replay-01",
     "revision": 1,
     "status": "verified",
@@ -343,6 +357,27 @@
     "title": "単体ロボット処理能力"
   },
   {
+    "claim_kind": "announcement",
+    "id": "clm-mujoco-v400-plasticity",
+    "revision": 1,
+    "status": "verified",
+    "title": "弾塑性変形の状態表現"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-mujoco-v400-python",
+    "revision": 1,
+    "status": "verified",
+    "title": "Python配布構成の分割"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-mujoco-v400-speculative-contact",
+    "revision": 1,
+    "status": "verified",
+    "title": "高速移動物体の接触表現"
+  },
+  {
     "claim_kind": "policy",
     "id": "clm-nedo-multimodal-call-01",
     "revision": 1,
@@ -383,40 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-niantic-vega-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張2"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-niantic-vega-03",
-    "revision": 1,
-    "status": "verified",
-    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張3"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-noetra-investors-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Noetra：国内44社からの出資を発表：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-noetra-investors-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Noetra：国内44社からの出資を発表：主張2"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-noetra-nvidia-infrastructure-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "NoetraとNVIDIAの計算基盤構築計画：主張1"
   }
 ]

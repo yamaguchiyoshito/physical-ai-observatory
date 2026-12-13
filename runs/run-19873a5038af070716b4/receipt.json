@@ -1,0 +1,94 @@
+{
+  "accepted_at": "2026-12-13T18:44:11.019691+09:00",
+  "added": [
+    {
+      "id": "src-lerobot-v070",
+      "revision": 1
+    },
+    {
+      "id": "src-tges-macnica-inspection",
+      "revision": 1
+    },
+    {
+      "id": "src-renesas-rzt2n",
+      "revision": 1
+    },
+    {
+      "id": "clm-lerobot-v070-streaming",
+      "revision": 1
+    },
+    {
+      "id": "clm-lerobot-v070-interactive",
+      "revision": 1
+    },
+    {
+      "id": "clm-tges-macnica-inspection-agreement",
+      "revision": 1
+    },
+    {
+      "id": "clm-tges-macnica-inspection-loop",
+      "revision": 1
+    },
+    {
+      "id": "clm-tges-macnica-inspection-scope",
+      "revision": 1
+    },
+    {
+      "id": "clm-renesas-rzt2n-integration",
+      "revision": 1
+    },
+    {
+      "id": "clm-renesas-rzt2n-design",
+      "revision": 1
+    },
+    {
+      "id": "ent-tges",
+      "revision": 1
+    },
+    {
+      "id": "ent-renesas",
+      "revision": 1
+    },
+    {
+      "id": "ent-rzt2n",
+      "revision": 1
+    },
+    {
+      "id": "evt-lerobot-v070",
+      "revision": 1
+    },
+    {
+      "id": "evt-tges-macnica-inspection",
+      "revision": 1
+    },
+    {
+      "id": "evt-renesas-rzt2n",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261105-control-boundaries",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261105-control-boundaries",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261105-inspection-loop",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261105-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261105-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "cc34a0dbc5675eec70645ad9d06c7e6d5d2491dd484ecd1a0053a06347415453",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-19873a5038af070716b4",
+  "warnings": []
+}

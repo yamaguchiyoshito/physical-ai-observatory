@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-tges-macnica-inspection",
+  "notes": "11月5日共同発表の検索取得本文。直接open失敗。実証方針と実績を分離。",
+  "published_on": "2026-11-05",
+  "publisher": "東京ガスエンジニアリングソリューションズ・マクニカ",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "マクニカとTGES、フィジカルAIによるプラント・ユーティリティ設備の自律点検の実現に向けた共同実証を開始",
+  "type": "source",
+  "url": "https://www.tokyo-gas.co.jp/news/press/20261105-05.html"
+}

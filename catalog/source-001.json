@@ -351,6 +351,15 @@
     "url": "https://www.kimi.com/en/blog/kimi-k2-5"
   },
   {
+    "id": "src-lerobot-v070",
+    "published_on": "2026-11-05",
+    "publisher": "LeRobot",
+    "revision": 1,
+    "status": "verified",
+    "title": "LeRobot v0.7.0: From Terabytes to Prompting Robots",
+    "url": "https://huggingface.co/blog/lerobot/lerobot-release-v070"
+  },
+  {
     "id": "src-memories-replay",
     "published_on": "2026-12-08",
     "publisher": "Memories.ai",
@@ -394,6 +403,15 @@
     "status": "verified",
     "title": "グリーンロジスティクスの出荷ピッキング自動化の導入事例",
     "url": "https://media.mujin.co.jp/news/11657/"
+  },
+  {
+    "id": "src-mujoco-v400-changelog",
+    "published_on": "2026-11-06",
+    "publisher": "MuJoCo project",
+    "revision": 1,
+    "status": "verified",
+    "title": "Changelog — MuJoCo 4.0.0",
+    "url": "https://mujoco.readthedocs.io/en/4.0.0/changelog.html"
   },
   {
     "id": "src-nedo-multimodal-call",
@@ -520,23 +538,5 @@
     "status": "verified",
     "title": "Frontier Models for Every Robot: Announcing our API beta",
     "url": "https://www.pi.website/blog/api-beta?trk=article-ssr-frontend-pulse_little-text-block"
-  },
-  {
-    "id": "src-pi-mem",
-    "published_on": "2026-03-03",
-    "publisher": "Physical Intelligence",
-    "revision": 1,
-    "status": "verified",
-    "title": "VLAs with Long and Short-Term Memory",
-    "url": "https://www.pi.website/research/memory"
-  },
-  {
-    "id": "src-pi-rlt",
-    "published_on": "2026-03-19",
-    "publisher": "Physical Intelligence",
-    "revision": 1,
-    "status": "verified",
-    "title": "Precise Manipulation with Efficient Online RL",
-    "url": "https://www.pi.website/research/rlt"
   }
 ]

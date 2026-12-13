@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "MuJoCo",
+  "categories": [
+    "physics-simulation",
+    "robot-learning"
+  ],
+  "classification": "public",
+  "definition": "接触・運動・変形等を扱う物理シミュレーションエンジン。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "Version 4.0.0",
+      "source": {
+        "id": "src-mujoco-v400-changelog",
+        "revision": 1
+      },
+      "support": "MuJoCoの名称・技術領域を資料で確認。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-mujoco",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "MuJoCo",
+  "type": "entity"
+}

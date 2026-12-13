@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Renesas Electronics",
+  "categories": [
+    "semiconductor",
+    "control"
+  ],
+  "classification": "public",
+  "definition": "半導体・組込み制御製品を提供するルネサスエレクトロニクス。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表主体",
+      "source": {
+        "id": "src-renesas-rzt2n",
+        "revision": 1
+      },
+      "support": "Renesas Electronicsの名称・技術領域を資料で確認。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-renesas",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Renesas Electronics",
+  "type": "entity"
+}

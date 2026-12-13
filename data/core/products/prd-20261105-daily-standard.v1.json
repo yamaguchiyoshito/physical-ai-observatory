@@ -1,0 +1,164 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261105-control-boundaries",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261105-inspection-loop",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261105-daily-standard",
+  "manifest_id": "run-19873a5038af070716b4",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-05",
+    "start": "2026-11-05"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "11月5日の一次発表を12月13日に遡及確認した。既存のT-Rexを再利用し、新たに学習基盤、設備点検の共同実証、制御用MPUの三事象を追加する。発表日と実際の稼働・評価の完了日は区別し、企業記事の検索取得本文と既存Claimを根拠とした。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-panasonic-t-rex-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-panasonic-t-rex-02",
+              "revision": 1
+            }
+          ],
+          "text": "パナソニックHD等が公表したT-Rexは、視覚と言語から動作を生成するVLAに指先の触覚を組み合わせ、接触状態の変化に応じて動作を補正する方式である。接触を伴う両手作業において、画像だけでは取得しにくい状態を制御に利用する。既存のT-Rex関連Claimと発表本文を再確認した。任意の物体を扱えることや一般的な安全性・制御周期の保証ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-lerobot-v070-streaming",
+              "revision": 1
+            },
+            {
+              "id": "clm-lerobot-v070-interactive",
+              "revision": 1
+            }
+          ],
+          "text": "LeRobot v0.7.0は、学習データをHubや外部ストレージから直接利用する経路と、ロボットの実行中に方策へ指示を加えるインターフェースを説明した。開発チームによれば、Hub上のLeRobot形式の公開Physical AIデータは約300 TBに達している。GPUサーバ側で推論し、ロボット側の計算負荷を抑える構成も扱う。データの総容量は有効学習データ量を意味せず、権利・品質・対象機体・通信条件を確認する必要がある。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-tges-macnica-inspection-agreement",
+              "revision": 1
+            },
+            {
+              "id": "clm-tges-macnica-inspection-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-tges-macnica-inspection-scope",
+              "revision": 1
+            }
+          ],
+          "text": "TGESとマクニカは設備点検に関する共同実証を公表した。実設備のレーザースキャンから仮想環境を構築し、仮想学習と実機検証を反復する構想である。基本動作から巡視、情報取得、設備操作へ対象を広げ、異常判断や改善等の仕事は人が担う運用を目指す。2026年度中の計画策定と基本動作検証、2030年頃の自律点検が目標であり、既にプラントの自律巡視が実現したという発表ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-renesas-rzt2n-integration",
+              "revision": 1
+            },
+            {
+              "id": "clm-renesas-rzt2n-design",
+              "revision": 1
+            }
+          ],
+          "text": "ルネサスのRZ/T2Nは、最大4軸のモータ制御、産業用Ethernet、Linuxのアプリケーション処理を一つのMPUにまとめる製品として発表された。複数のチップに分かれていた機能を統合する設計だが、基板や部品の削減量、制御の遅延、運用時の消費電力は構成に依存する。モデルの推論機能そのものと、指令を機械運動へ変換する制御装置は異なる技術対象である。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261105-control-boundaries",
+              "revision": 1
+            }
+          ],
+          "text": "四事象を同じ製品の構成要素としてではなく、Physical AIの開発に必要な責任領域として読む。学習基盤は経験データを方策へ変換し、実行方策は観測から目標に沿う指令を選択する。接触の補正やモータ制御は、その指令が物理制約を満たすように短い周期で動作させる役割を持つ。現場の検証は、装置と人の役割、停止条件、復旧手順を定義して、制御結果が業務上の要件に合うかを確かめる。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-tges-macnica-inspection-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-lerobot-v070-interactive",
+              "revision": 1
+            },
+            {
+              "id": "clm-panasonic-t-rex-02",
+              "revision": 1
+            }
+          ],
+          "text": "重要なのは、学習環境で扱う変数と実行環境でしか観測できない変数を分けることである。例えば設備点検の経路が仮想環境で成立しても、扉や段差の変化、接触による機械状態、通信断などが実機の失敗要因になる。仮想環境で再現する条件を定義し、現場の試験結果から更新する工程を設ける必要がある。遠隔推論は計算資源の配置を柔軟にするが、通信や制御の時間制約が変わる。安全停止の権限や復旧責任は学習基盤ではなく現場側で明示するべき設計項目である。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "選択的遡及調査。直接openに失敗した企業資料を含むため、検索取得本文を越える仕様や評価値は記載しない。四事象の製品同士が接続済みという事実はない。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-lerobot-v070-streaming",
+              "revision": 1
+            },
+            {
+              "id": "clm-panasonic-t-rex-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-renesas-rzt2n-integration",
+              "revision": 1
+            },
+            {
+              "id": "clm-tges-macnica-inspection-scope",
+              "revision": 1
+            }
+          ],
+          "text": "データ基盤は使用可能なデータ量と学習時の転送・計算コスト、方策と制御はセンサーから駆動までの時間・停止時の挙動、設備点検は巡視成功率・異常見逃し・復旧工数・点検員の役割を追う。個別機能の更新後にどの業務シナリオを再検証するかを明確にする。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-05｜学習・触覚・組込み制御と現場検証をつなぐ",
+  "type": "product"
+}

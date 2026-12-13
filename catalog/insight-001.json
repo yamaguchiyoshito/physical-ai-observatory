@@ -66,6 +66,18 @@
     "title": "経験の転移・触覚・閉ループ行動"
   },
   {
+    "id": "ins-20261105-control-boundaries",
+    "revision": 1,
+    "status": "draft",
+    "title": "学習・方策・制御・現場運用の境界を設計する"
+  },
+  {
+    "id": "ins-20261106-experience-and-physics",
+    "revision": 1,
+    "status": "draft",
+    "title": "経験の獲得条件と仮想物理の忠実度を独立して評価する"
+  },
+  {
     "id": "ins-20261119-workflow-closure",
     "revision": 1,
     "status": "draft",

@@ -1,5 +1,48 @@
 [
   {
+    "aliases": [],
+    "canonical_name": "Telexistence",
+    "entity_type": "organization",
+    "id": "ent-telexistence",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Telexistence"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Tokyo Gas Engineering Solutions",
+    "entity_type": "organization",
+    "id": "ent-tges",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Tokyo Gas Engineering Solutions"
+  },
+  {
+    "aliases": [
+      "TUM",
+      "ミュンヘン工科大学"
+    ],
+    "canonical_name": "Technical University of Munich",
+    "entity_type": "organization",
+    "id": "ent-tum",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Technical University of Munich"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "TUM RoboGym",
+    "entity_type": "product",
+    "id": "ent-tum-robogym",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym"
+  },
+  {
     "aliases": [
       "ｕｇｏ株式会社"
     ],

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "提供元による記事時点のデータ量と機能。全データを同じ権利・品質で使用できるとは限らない。",
+  "evidence": [
+    {
+      "locator": "記事冒頭",
+      "source": {
+        "id": "src-lerobot-v070",
+        "revision": 1
+      },
+      "support": "LeRobot v0.7.0はHub、Storage Bucket、LanceDBのデータを事前に全件ダウンロードせず学習できる仕組みを公表した。Hub上のLeRobot形式の公開Physical AIデータは約300 TBと説明している。"
+    }
+  ],
+  "id": "clm-lerobot-v070-streaming",
+  "recorded_at": "2026-12-13T18:41:19+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "LeRobot v0.7.0はHub、Storage Bucket、LanceDBのデータを事前に全件ダウンロードせず学習できる仕組みを公表した。Hub上のLeRobot形式の公開Physical AIデータは約300 TBと説明している。",
+  "status": "verified",
+  "title": "学習データの直接利用",
+  "type": "claim"
+}

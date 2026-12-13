@@ -10,7 +10,7 @@ from observatory.intake import branch_name, packet_path, materialize, check_inta
 from observatory.catalog import build_catalog
 from observatory.store import ContractError, read_json
 
-BRANCH = re.compile(r'observatory/intake/(daily|weekly|monthly|daily-backfill)/(\d{4}-\d{2}-\d{2})/([a-f0-9]{12})')
+BRANCH = re.compile(r'observatory/intake/(daily|weekly|monthly|daily-backfill|daily-backfill-batch)/(\d{4}-\d{2}-\d{2})/([a-f0-9]{12})')
 SHA = re.compile(r'[a-f0-9]{40}')
 
 
@@ -76,24 +76,34 @@ def main():
         result = materialize(packet_file,expected_base=base,preview=Path('build/intake-preview'))
         # Build tree from trusted main plus explicitly allowed outputs. No PR code.
         dest=Path(path);dest.parent.mkdir(parents=True,exist_ok=True)
-        dest.write_bytes(packet_file.read_bytes())
-        run_id=result['run_id']
+        if dest.exists():
+            if dest.read_bytes() != packet_file.read_bytes():
+                raise ContractError('materialized packet bytes differ from submitted data')
+        else:
+            dest.write_bytes(packet_file.read_bytes())
+        run_ids=result.get('run_ids') or [result['run_id']]
+        allowed_packets=set(result.get('packet_paths', [path]))
+        if result.get('batch_receipt_path'):
+            allowed_packets.add(result['batch_receipt_path'])
+        run_paths=[f'runs/{run_id}' for run_id in run_ids]
+        run_label=', '.join(run_ids)
         check_intakes()
         build_catalog()
         build_catalog(check=True)
-        git('add','--',path,'data/core',f'runs/{run_id}','catalog')
+        git('add','--',*sorted(allowed_packets),'data/core',*run_paths,'catalog')
         changes = git('diff','--cached','--name-status','--no-renames').splitlines()
         for change in changes:
             state, name = change.split('\t',1)
             if name.startswith('catalog/') and state in {'A','M','D'}:continue
-            if state != 'A' or not (name == path or name.startswith('data/core/') or name.startswith(f'runs/{run_id}/')):
+            if state != 'A' or not (name in allowed_packets or name.startswith('data/core/') or
+                                    any(name.startswith(p+'/') for p in run_paths)):
                 raise ContractError('unexpected change in materialized tree')
         if git('ls-remote','origin','refs/heads/main').split()[0] != base:
             raise ContractError('main advanced during materialization; regenerate')
         tree = git('write-tree')
         git('config','user.name','physical-ai-observatory[bot]')
         git('config','user.email','41898282+github-actions[bot]@users.noreply.github.com')
-        commit = git('commit-tree',tree,'-p',head,'-m',f'knowledge: materialize {run_id}')
+        commit = git('commit-tree',tree,'-p',head,'-m',f'knowledge: materialize {run_label}')
         # Non-forced fast-forward. A concurrent change to the branch is a failure.
         git('push','origin',f'{commit}:refs/heads/{branch}')
         output={'state':'materialized-review-required','pr':n,'commit':commit,**result}
@@ -106,7 +116,7 @@ def main():
                         '-f',f'target_url=https://github.com/{repo}/actions/runs/{os.environ["GITHUB_RUN_ID"]}'],check=True)
         if os.environ.get('GITHUB_STEP_SUMMARY'):
             with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
-                f.write(f'## Materialized candidate\n\nPR #{n}, `{run_id}`, {result["added"]} new records. Human review required. No publication.\n')
+                f.write(f'## Materialized candidate\n\nPR #{n}, `{run_label}`, {result["added"]} new records. Human review required. No publication.\n')
 
 
 if __name__=='__main__':main()

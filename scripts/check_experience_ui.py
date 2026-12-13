@@ -67,7 +67,7 @@ def main():
             expect(page.locator('#detail .detail-title')).to_contain_text('第1版')
             page.get_by_role('button',name='関係図で探索').click()
             expect(page.locator('#content h1')).to_have_text('知識アトラス')
-            expect(page.get_by_label('中心語彙')).to_have_value('ent-vla')
+            expect(page.get_by_label('中心語彙',exact=True)).to_have_value('ent-vla')
             page.evaluate("location.hash='#view=lexicon&record=ent-vla.v1'")
             expect(page.locator('#detail h2')).to_have_text('Vision-Language-Action')
         if data['counts'].get('figure', 0):

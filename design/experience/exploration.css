@@ -58,6 +58,7 @@
 .figure-entry > small { margin-top: auto; }
 .detail-block .figure-native { overflow: auto; }
 .detail-block .figure-native img { width: auto; max-width: none; height: auto; }
+.detail-block .figure-display[data-mode="fit"] .figure-native img { max-width:100%; }
 @media (max-width: 860px) {
   .timeline-entry { grid-template-columns: minmax(0,1fr); gap: var(--space-s); }
   .timeline-date { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--space-s); }

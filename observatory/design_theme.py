@@ -5,6 +5,7 @@ import re
 from math import isfinite
 
 from .store import ROOT, ContractError, read_json
+from .figure_layout import ROLE_LABELS, RELATION_LABELS
 
 THEME = "design/themes/quiet-intelligence.json"
 COLOR = "design/tokens/primitives/color.json"
@@ -146,5 +147,6 @@ def resolve_theme():
                          "navigation": groups, "atlas_groups": atlas,
                          "reader_defaults": presentation["reader_defaults"],
                          "reader": presentation["reader"],
-                         "ui_components": presentation["ui_components"]},
+                         "ui_components": presentation["ui_components"],
+                         "figure_labels": {"roles": ROLE_LABELS, "relations": RELATION_LABELS}},
     }

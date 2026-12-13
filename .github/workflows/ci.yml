@@ -44,6 +44,17 @@ jobs:
       - run: python -m pip install 'playwright>=1.50,<2'
       - run: python -m playwright install --with-deps chromium
       - run: python -m scripts.check_experience_ui --site build/knowledge-experience --approved-site build/knowledge-experience-approved
+      - name: Verify actual Figure text geometry
+        if: github.event_name == 'pull_request'
+        run: |
+          python -m observatory.pages --out build/figure-review-site --include-unapproved
+          python -m scripts.check_figure_ui --site build/figure-review-site --out build/figure-review
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'pull_request' && always()
+        with:
+          name: figure-visual-review
+          path: build/figure-review/
+          retention-days: 7
       - name: Build identical-scope public UI comparison
         if: github.event_name == 'pull_request'
         env:

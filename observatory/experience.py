@@ -12,6 +12,7 @@ from html import escape
 from pathlib import Path
 
 from .render import render_figure
+from xml.etree import ElementTree
 from .design_theme import resolve_theme
 from .reader import figure_placements
 from .store import (ROOT, JST, ContractError, ancestors, key, latest, read_json,
@@ -80,7 +81,9 @@ def build_experience(store: Path, mode: str, out: Path, *, preview=False, png=Fa
         svg = render_figure(r, style=theme['figure_style'])
         name = rid(r)
         # SVG is generated from validated IR. No external SVG/script accepted.
-        figures[name] = {'svg': 'data:image/svg+xml;base64,' + base64.b64encode(svg.encode('utf-8')).decode('ascii')}
+        root = ElementTree.fromstring(svg)
+        figures[name] = {'svg': 'data:image/svg+xml;base64,' + base64.b64encode(svg.encode('utf-8')).decode('ascii'),
+                         'width': float(root.attrib['width']), 'height': float(root.attrib['height'])}
         if png:
             try:
                 import cairosvg

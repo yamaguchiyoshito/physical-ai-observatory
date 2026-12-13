@@ -1,0 +1,190 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202611-airoa-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-groot2-adaptation",
+      "revision": 1
+    },
+    {
+      "id": "fig-202612-u1-ood-evaluation",
+      "revision": 1
+    }
+  ],
+  "id": "prd-special-20261213-experience-research",
+  "manifest_id": "run-fdd3eb80946c5cae71ed",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-13",
+    "start": "2026-02-01"
+  },
+  "profile": "research",
+  "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026年2月〜12月13日の登録済み一次情報から、経験取得方法、対象機体への適応、分布外評価、実行時協調を区別して比較する。再調査で得られた新しい論文一覧ではなく、既存Claimの再編集である。中心問いは、データ来歴を制御したとき、実機追加実演と回帰評価の費用をどこまで低減できるか。"
+        }
+      ],
+      "heading": "研究課題"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-egoscale-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-egoscale-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-airoa-0-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-02",
+              "revision": 1
+            }
+          ],
+          "text": "EgoScaleは一人称映像20,854時間を使用し、1,000〜20,000時間の実験範囲で収束時検証損失に対する対数線形近似R²=0.9983を報告した。AIRoA-0の学習資源は手持ちYUBI実演16,151時間。GR00T 2は人の一人称映像402,730時間、手持ちUMI実演10,184時間、遠隔操作23,500時間を報告。各時間は観測形態が異なり、単純合算・学習効率の順位付けはしない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-1-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-xiaomi-robotics-u1-01",
+              "revision": 1
+            }
+          ],
+          "text": "Xiaomi-Robotics-1は約100,000時間、1,700超の場面のUMI操作軌跡を事前学習に利用した。U1はロボット状態と視覚条件に基づき複数カメラの画像を生成・編集する自己回帰モデル。実演取得とデータ拡張の役割を分けられる。"
+        }
+      ],
+      "heading": "方法とデータ"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-airoa-0-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            }
+          ],
+          "text": "AIRoA-0は取得環境と異なる場所の10作業で平均78%、同じ事後学習データを使った4モデルの最高値27%と報告（提供元評価）。GR00T 2の未経験50タスクは40%対95%で、5実演/タスク、平均3分未満/タスク、LoRA学習30分・RTX 5090 1台という条件付き。他機体や人間の映像には対象作業が存在する。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-u1-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-03",
+              "revision": 1
+            }
+          ],
+          "text": "U1の編集データを使うXR-1事後学習では、5種類の双腕作業における分布外成功率の平均11.1%→82.2%を報告。背景・照明・妨害物を編集、各シナリオ・方策3試行。富士通の協調タスク完遂率は81.3%→98.3%という別の自社ベンチマークであり、同じ成功率指標として比較できない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-airoa-0-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-xiaomi-robotics-u1-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-03",
+              "revision": 1
+            }
+          ],
+          "text": "各数値は研究ごとのベースラインとの差として読む。タスク難度、対象機体、学習資源の重複、試行数、失敗定義が異なるため、異なる研究の絶対成功率を横に並べて勝者を決めない。"
+        }
+      ],
+      "heading": "評価条件と比較"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [
+            {
+              "id": "clm-egoscale-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            }
+          ],
+          "text": "取得費用、データ権利、重複率、現場失敗の重大度、実運用での介入率は上記結果から確定できない。検証損失の近似は当該データ・モデル条件での観測であり普遍則ではない。"
+        },
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-202611-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "経験来歴を追跡することで、技能移植後の性能低下の原因特定工数を減らせる可能性がある。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202602-business-research",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-business-research",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202612-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "実験案：同一2機体・同一作業セットを定め、事前学習の有無と追加実演量を独立変数、取得・学習・評価工数、成功率、失敗分類を応答変数にする。ランダム化した作業順、事前登録した成功条件、試行数・分布外条件を記録し、モデル比較の信頼区間を報告する。安全性の受入条件は別に定義し、実機検証の承認を得る。"
+        }
+      ],
+      "heading": "限界と再現計画"
+    }
+  ],
+  "status": "draft",
+  "title": "Research Digest｜Cross-Embodiment Learningと評価・運用の分離",
+  "type": "product"
+}

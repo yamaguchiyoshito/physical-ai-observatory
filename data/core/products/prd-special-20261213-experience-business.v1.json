@@ -1,0 +1,113 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-special-20261213-testing-offer",
+      "revision": 1
+    }
+  ],
+  "id": "prd-special-20261213-experience-business",
+  "manifest_id": "run-fdd3eb80946c5cae71ed",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-13",
+    "start": "2026-02-01"
+  },
+  "profile": "business",
+  "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-physical-ai-testing-adjacency",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202612-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "想定顧客は複数機体・モデルを運用するロボット導入企業またはSI事業者。モデル更新や環境変更のたびに評価条件が散逸し、品質判断に工数がかかるという課題仮説を置く。変更来歴、同一タスクの回帰評価、判断用証拠を一体として提供できれば、検証費用を下げる事業機会になり得る。顧客需要や支払意思は未確認。"
+        }
+      ],
+      "heading": "顧客課題と提供価値"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-xiaomi-robotics-u1-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-xiaomi-robotics-u1-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            }
+          ],
+          "text": "U1の実演データ編集は対象物・機体を維持し環境条件を変更する評価に利用された。富士通は複数ロボットの協調制御を含むPhysical OSの開発を発表し、今後の実環境検証方針を示した。これらは評価条件と運用構成が変わる技術例であって、回帰検証サービスの需要を直接証明しない。"
+        }
+      ],
+      "heading": "技術的根拠"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "hyp-physical-ai-testing-adjacency",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202612-business-research",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            }
+          ],
+          "text": "開放条件の候補は新規ロボット導入、モデル更新、設備刷新、品質事故後の評価見直し。研究組織は評価手法と技術資産、事業部は現場課題と顧客接点、パートナーは機体・API・技術支援を持ち得る。実際の協力合意はない。現状は技術探索・機会形成候補で、窓は未確認。契約上のデータ利用、比較可能なベースライン、安全責任、継続運営主体を確定する必要がある。"
+        }
+      ],
+      "heading": "窓と成立条件"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-physical-ai-testing-adjacency",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202612-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "最小検証案：ロボット運用者・品質責任者・機体側担当者の3役に課題ヒアリングを行い、モデルまたは環境変更を含む1つの承認済み現場で、従来の評価と来歴付き評価を比較する。試験準備・再実行工数、失敗原因の特定時間、再現性、支払意思を測る。需要が確認できない、同一条件での比較が成立しない、安全・権利条件が満たせない場合は休眠または用途の再探索。成立すれば既存SIの提供能力（Capability）として小さく開始し、独立サービス化は別途検証する。"
+        }
+      ],
+      "heading": "次の検証と撤退条件"
+    }
+  ],
+  "status": "draft",
+  "title": "Business Opportunity｜Physical AIの回帰評価・変更来歴をサービス化できるか",
+  "type": "product"
+}

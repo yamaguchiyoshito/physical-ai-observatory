@@ -1,0 +1,86 @@
+{
+  "caption": "事業判断の提案図。ゲートの順序を示す。社内予算、顧客契約、安全認証の取得を意味しない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "evidence",
+      "label": "起動資本",
+      "relation": "sequence",
+      "to": "test"
+    },
+    {
+      "from": "test",
+      "label": "比較結果",
+      "relation": "sequence",
+      "to": "decision"
+    },
+    {
+      "from": "decision",
+      "label": "成立時のみ",
+      "relation": "sequence",
+      "to": "owner"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-special-20261213-decision-gates",
+  "message": "技術評価・現場価値・持続資本を別の条件で検証する。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "evidence",
+      "label": "研究の証拠",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "test",
+      "label": "同一条件の検証",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "decision",
+      "label": "費用と品質の判断",
+      "role": "insight",
+      "row": 1
+    },
+    {
+      "column": 0,
+      "id": "owner",
+      "label": "運営責任と原資",
+      "role": "opportunity",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+  "refs": [
+    {
+      "id": "clm-airoa-0-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-04",
+      "revision": 1
+    },
+    {
+      "id": "hyp-physical-ai-testing-adjacency",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "研究投資から事業化判断までのゲート",
+  "type": "figure"
+}

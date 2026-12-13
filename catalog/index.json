@@ -1,9 +1,9 @@
 {
   "as_of": "2026-12-13",
   "note": "派生索引。根拠・定義・版の正本はdata/core。観測計画はas_of時点の参考であり検索実績ではない。",
-  "records": 707,
+  "records": 715,
   "schema_version": "1.0",
-  "snapshot_digest": "68e33e55b37400e3c4f84d009143b1d0d163f57980d60a5e33680abd79b09e1b",
+  "snapshot_digest": "0c6aee12c1946c49c7ff1a91d4bfae1d88393f7d5df1478f6b3a288aa1b7a9c0",
   "types": {
     "candidate": {
       "count": 1,
@@ -36,7 +36,7 @@
       ]
     },
     "figure": {
-      "count": 18,
+      "count": 21,
       "pages": [
         "figure-001.json"
       ]
@@ -54,7 +54,7 @@
       ]
     },
     "product": {
-      "count": 24,
+      "count": 29,
       "pages": [
         "product-001.json"
       ]

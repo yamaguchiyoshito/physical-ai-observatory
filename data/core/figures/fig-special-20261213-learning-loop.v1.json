@@ -1,0 +1,88 @@
+{
+  "caption": "概念図。EgoScale、AIRoA-0、GR00T 2、U1の異なる研究を共通の工程に整理したもので、一つの実装や性能を示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "experience",
+      "label": "経験データ",
+      "relation": "information-flow",
+      "to": "train"
+    },
+    {
+      "from": "train",
+      "label": "学習済みモデル",
+      "relation": "dependency",
+      "to": "adapt"
+    },
+    {
+      "from": "adapt",
+      "label": "実機試験",
+      "relation": "sequence",
+      "to": "test"
+    },
+    {
+      "from": "test",
+      "label": "不足した経験",
+      "relation": "feedback",
+      "to": "experience"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-special-20261213-learning-loop",
+  "message": "人間の経験を学習・実機適応・評価に接続して技能を改善する。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "experience",
+      "label": "人の作業を記録",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "train",
+      "label": "モデルで学習",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "adapt",
+      "label": "実機へ適応",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 0,
+      "id": "test",
+      "label": "作業を評価",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+  "refs": [
+    {
+      "id": "clm-egoscale-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-airoa-0-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-xiaomi-robotics-u1-02",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "経験を技能に変える4つの工程",
+  "type": "figure"
+}

@@ -1,0 +1,138 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-special-20261213-decision-gates",
+      "revision": 1
+    }
+  ],
+  "id": "prd-special-20261213-experience-executive",
+  "manifest_id": "run-fdd3eb80946c5cae71ed",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-13",
+    "start": "2026-02-01"
+  },
+  "profile": "executive",
+  "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "検討対象は公開研究を利用した検証能力の獲得であり、特定企業の株式や金融商品の推奨、社内予算の承認ではない。基盤モデルの独自開発、既存モデルを用いた検証、継続観測のいずれに経営資源を配分するかを判断するための資料。2026年12月13日までの収録知識の再編集。"
+        }
+      ],
+      "heading": "判断すべきこと"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-airoa-0-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            }
+          ],
+          "text": "AIRoA-0は事前・事後学習済み重みと関連コードを公開し、4種類の保有ロボットで動作を検証した。GR00T 2は少量追加実演による改善を研究評価で報告。富士通はPhysical OS V1.0の開発発表に続き、今後実環境で有効性を検証する方針を示した。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-airoa-0-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            },
+            {
+              "id": "hyp-physical-ai-testing-adjacency",
+              "revision": 1
+            }
+          ],
+          "text": "選択肢A：独自モデルへの研究投資。学習データ、計算資源、人材を継続確保する必要がある。選択肢B：既存モデルを用いた比較評価・統合の探索投資。機体・データ利用条件と現場アクセスを先に確認する。選択肢C：公開情報の継続観測のみ。直近の現場検証は進まないが、投資を保留できる。現段階の優先案はBの成立条件を調べることであり、Aの長期研究価値を否定しない。"
+        }
+      ],
+      "heading": "根拠と選択肢"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-airoa-0-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-xiaomi-robotics-u1-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            },
+            {
+              "id": "hyp-physical-ai-testing-adjacency",
+              "revision": 1
+            }
+          ],
+          "text": "初期検証の原資（起動資本）と、顧客・事業部が継続的な提供を負担する原資（持続資本）を分ける。必要資源は担当者、許諾済み機体/データ、比較ベースライン、評価環境、安全レビュー、運用責任者。費用は取得・学習・実機試験・人間介入・保守に分解する。公表値から実際の費用やROIは計算できず、顧客需要、支払意思、社内予算、運営主体は未確認。"
+        }
+      ],
+      "heading": "必要資源とリスク"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-physical-ai-testing-adjacency",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202612-business-research",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            }
+          ],
+          "text": "次回審議は、（1）比較条件を固定した検証計画と担当責任者、（2）機体・データ利用許諾、（3）見積りと費用負担者、（4）安全審査・撤退条件が揃った時点とする。検証後は回帰評価の費用、失敗時の介入・品質、顧客の有償継続意向を確認し、継続・休眠・移管を選ぶ。予算の額や削減率は実測値がないため確定しない。"
+        }
+      ],
+      "heading": "判断条件と次の審議"
+    }
+  ],
+  "status": "draft",
+  "title": "Executive Review｜身体知能への投資は、学習能力と現場検証能力を分けて判断する",
+  "type": "product"
+}

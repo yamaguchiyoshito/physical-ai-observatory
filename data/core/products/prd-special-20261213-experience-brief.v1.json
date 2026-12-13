@@ -1,0 +1,81 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-special-20261213-experience-brief",
+  "manifest_id": "run-fdd3eb80946c5cae71ed",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-13",
+    "start": "2026-02-01"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T13:05:40.719432+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-airoa-0-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            }
+          ],
+          "text": "AIRoA-0は手持ち実演16,151時間を事前学習に利用。GR00T 2は未経験50タスクでゼロショット40%から5実演/タスクで95%を報告した（指定機体・提供元評価）。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-airoa-0-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-groot-2-research-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            }
+          ],
+          "text": "人間の実演から学ぶ手法と少量の実機適応が進む一方、実環境の品質保証は別の課題。個別の研究成功率を市場全体の性能とみなさない。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202611-business-research",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202612-business-research",
+              "revision": 1
+            }
+          ],
+          "text": "追加実演時間、変更後の回帰評価工数、実際の現場成功率を追跡する。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "60秒 Brief｜ロボットの経験は、再利用できる開発資産になるか",
+  "type": "product"
+}

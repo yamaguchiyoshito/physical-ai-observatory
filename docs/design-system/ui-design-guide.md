@@ -1,9 +1,9 @@
-# Knowledge Experience — UI Design Guide v1.3
+# Knowledge Experience — UI Design Guide v1.4
 
 **Quiet Intelligence / One Visual Language**
 静かな操作UI、豊かな知識表現。専門誌のように読め、辞典のように調べられ、アトラスのように関係を辿れる。
 
-- 規範の正本: [UI Design Rule（UI-01〜42）](../../rules/ui-design.md)
+- 規範の正本: [UI Design Rule（UI-01〜46）](../../rules/ui-design.md)
 - 共通値: [Design System](README.md) / [Presentation Contract](../../config/presentation-contracts.json)
 - 対象: 2026-12-13時点のGlobal Shell・Reading Focus・Explorationと今後のビュー。参照commit: `dd71cc8f6d9a`。
 - 以下のFigは設計を説明する模式図。スクリーンショットや実測のUX評価ではない。数値はTokenの現在値を説明しており、変更時はTokenを優先する。
@@ -156,3 +156,10 @@ Global Shell、Reader/Reading Focus、Explorationの基本構造は実装済み�
 ![Fig.13 認知負荷の比較評価](figures/ui-13-cognitive-load.svg)
 
 同じデータ・タスク・幅のBefore/Afterを比較し、認知時間と誤認を別々に測定する。CI成功は認知負荷改善の証拠ではない。UI-42。実装対応・測定手順・未検証事項は[視覚言語レビュー](ui-visual-grammar.md)参照。
+
+## 10. 視覚的な静けさ — Visual economy
+概要は最新の標準レポートを最初に読み、読解目的別の入口は平面的な目次として配置する。背景は白、境界は操作・警告・意味の分離に必要なものだけ。探索の一覧は外枠で囲まず、行間と行区切りで認識させる。重複する現在地や一般的な機能説明を除去する。
+
+![Fig.14 視覚的な静けさ](figures/ui-14-visual-economy.svg)
+
+精読では17px/1.8を維持し、章の余白を段落間より広くする。同じ知識種別が連続する場合のみラベルを集約し、段落と参照は保存する。警告と操作は弱めない。UI-43〜46。 [実装・比較レビュー](ui-quiet-reading.md) 参照。

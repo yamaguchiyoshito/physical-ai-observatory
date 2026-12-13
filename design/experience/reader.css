@@ -34,8 +34,8 @@
 .reader-toc li { color: var(--ui-text-secondary); font-size: var(--type-ui-body-size); padding-right: var(--space-xs); }
 .reader-section { display: grid; gap: var(--space-l); margin-top: var(--space-xxl); }
 .reader-section > h2 { font-size: var(--type-section-size); line-height: var(--type-section-line); font-weight: var(--type-section-weight); scroll-margin-top: var(--space-m); padding-bottom: 0; }
-.reader-kind-group { display: grid; gap: var(--space-m); min-width: 0; }
-.reader-kind-group > .reader-kind { margin-bottom: calc(0px - var(--space-s)); }
+.reader-kind-group { display: grid; gap: var(--space-s); min-width: 0; }
+.reader-kind-group > .reader-block + .reader-block { margin-top: var(--space-s); }
 .reader-block { display: grid; gap: var(--space-xs); min-width: 0; }
 .reader-kind { font-size: var(--type-caption-size); line-height: var(--type-caption-line); font-weight: 600; color: var(--ui-text-secondary); }
 .reader-kind-group[data-kind="fact"] .reader-kind { color: var(--knowledge-knowledge-text); }

@@ -1,0 +1,1371 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "8f01b4f50295c0bcd7dc69eec77738f3ec70f183",
+  "period_type": "daily-backfill-batch",
+  "period": {
+    "start": "2026-11-05",
+    "end": "2026-11-06"
+  },
+  "as_of": "2026-12-13",
+  "packets": [
+    {
+      "schema_version": "1.0",
+      "base_commit": "8f01b4f50295c0bcd7dc69eec77738f3ec70f183",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-05",
+        "end": "2026-11-05"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-lerobot-v070",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "LeRobot v0.7.0: From Terabytes to Prompting Robots",
+          "type": "source",
+          "status": "verified",
+          "url": "https://huggingface.co/blog/lerobot/lerobot-release-v070",
+          "source_kind": "primary",
+          "published_on": "2026-11-05",
+          "retrieved_on": "2026-12-13",
+          "publisher": "LeRobot",
+          "notes": "プロジェクトチームによる11月5日付記事の検索取得本文。直接open失敗。機能・規模は提供元の説明。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-tges-macnica-inspection",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "マクニカとTGES、フィジカルAIによるプラント・ユーティリティ設備の自律点検の実現に向けた共同実証を開始",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.tokyo-gas.co.jp/news/press/20261105-05.html",
+          "source_kind": "primary",
+          "published_on": "2026-11-05",
+          "retrieved_on": "2026-12-13",
+          "publisher": "東京ガスエンジニアリングソリューションズ・マクニカ",
+          "notes": "11月5日共同発表の検索取得本文。直接open失敗。実証方針と実績を分離。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-renesas-rzt2n",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "New RZ/T2N MPU Integrates Motor Control, Industrial Ethernet and Application Processing for Robots and Industrial Equipment",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.renesas.com/en/about/newsroom/new-rzt2n-mpu-integrates-motor-control-industrial-ethernet-and-application-processing-robots-and?trk=public_post_comment-text",
+          "source_kind": "primary",
+          "published_on": "2026-11-05",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Renesas",
+          "notes": "11月5日付英語版企業発表の検索取得本文。個別構成の評価は未確認。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-lerobot-v070-streaming",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "学習データの直接利用",
+          "type": "claim",
+          "status": "verified",
+          "statement": "LeRobot v0.7.0はHub、Storage Bucket、LanceDBのデータを事前に全件ダウンロードせず学習できる仕組みを公表した。Hub上のLeRobot形式の公開Physical AIデータは約300 TBと説明している。",
+          "conditions": "提供元による記事時点のデータ量と機能。全データを同じ権利・品質で使用できるとは限らない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-lerobot-v070",
+                "revision": 1
+              },
+              "locator": "記事冒頭",
+              "support": "LeRobot v0.7.0はHub、Storage Bucket、LanceDBのデータを事前に全件ダウンロードせず学習できる仕組みを公表した。Hub上のLeRobot形式の公開Physical AIデータは約300 TBと説明している。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-lerobot-v070-interactive",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "実行中の方策との対話",
+          "type": "claim",
+          "status": "verified",
+          "statement": "LeRobot v0.7.0は実行中の方策への指示変更・観測に関する質問・新しい目標の指定、およびGPUサーバでの遠隔推論を説明した。",
+          "conditions": "対応方策・機体の条件、制御周期、安全性を個別確認する必要がある。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-lerobot-v070",
+                "revision": 1
+              },
+              "locator": "記事冒頭のinteractive policy / remote inference",
+              "support": "LeRobot v0.7.0は実行中の方策への指示変更・観測に関する質問・新しい目標の指定、およびGPUサーバでの遠隔推論を説明した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-tges-macnica-inspection-agreement",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "自律点検への共同実証",
+          "type": "claim",
+          "status": "verified",
+          "statement": "TGESとマクニカは人型ロボットを利用したプラント・ユーティリティ設備の日常点検について基本合意書を締結し、共同実証を開始すると公表した。",
+          "conditions": "2026年度中の計画策定・基本動作検証開始を予定。商用自律点検の実現ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-tges-macnica-inspection",
+                "revision": 1
+              },
+              "locator": "発表冒頭および今後の取り組み",
+              "support": "TGESとマクニカは人型ロボットを利用したプラント・ユーティリティ設備の日常点検について基本合意書を締結し、共同実証を開始すると公表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-tges-macnica-inspection-loop",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "実設備の仮想環境化と実機検証",
+          "type": "claim",
+          "status": "verified",
+          "statement": "両社は3DレーザースキャンとNVIDIA Omniverseによる仮想環境の構築を想定し、現場データと仮想学習・検証、実機適用を反復する方式を示した。",
+          "conditions": "実証構想。モデル完成、運用中の自律性、効率改善率は未確認。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-tges-macnica-inspection",
+                "revision": 1
+              },
+              "locator": "共同実証の具体的な方式",
+              "support": "両社は3DレーザースキャンとNVIDIA Omniverseによる仮想環境の構築を想定し、現場データと仮想学習・検証、実機適用を反復する方式を示した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-tges-macnica-inspection-scope",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "業務の段階的拡大",
+          "type": "claim",
+          "status": "verified",
+          "statement": "基本動作を起点に巡視、情報取得、設備操作へ検証を拡大し、人が異常判断や原因分析を担う運用を目指す。2030年頃の自律点検実現を目標とする。",
+          "conditions": "計画と目標。点検人員の削減実績や安全性の保証ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-tges-macnica-inspection",
+                "revision": 1
+              },
+              "locator": "取り組みの背景／今後の予定",
+              "support": "基本動作を起点に巡視、情報取得、設備操作へ検証を拡大し、人が異常判断や原因分析を担う運用を目指す。2030年頃の自律点検実現を目標とする。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-renesas-rzt2n-integration",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "モータ制御とアプリケーション処理の統合",
+          "type": "claim",
+          "status": "verified",
+          "statement": "ルネサスは最大4軸のモータ制御、産業用Ethernet、Linuxアプリケーション処理を1チップに統合する64ビットMPU RZ/T2Nを発表した。",
+          "conditions": "製品仕様。制御周期、消費電力、部品削減額は個別システムで評価する必要がある。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-renesas-rzt2n",
+                "revision": 1
+              },
+              "locator": "発表の要点／冒頭",
+              "support": "ルネサスは最大4軸のモータ制御、産業用Ethernet、Linuxアプリケーション処理を1チップに統合する64ビットMPU RZ/T2Nを発表した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-renesas-rzt2n-design",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "制御装置の実装構成",
+          "type": "claim",
+          "status": "verified",
+          "statement": "RZ/T2Nはネットワークのコントローラ側・デバイス側の用途に対応し、PLC、複数軸サーボ、産業用ロボット等への適用を想定する。",
+          "conditions": "提供元の説明。基板面積・原価・開発期間の定量的改善は未確認。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-renesas-rzt2n",
+                "revision": 1
+              },
+              "locator": "発表の要点",
+              "support": "RZ/T2Nはネットワークのコントローラ側・デバイス側の用途に対応し、PLC、複数軸サーボ、産業用ロボット等への適用を想定する。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-tges",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "Tokyo Gas Engineering Solutions",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Tokyo Gas Engineering Solutions",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "エネルギープラント等の設計・運用管理を提供する東京ガスエンジニアリングソリューションズ。",
+          "identity_uris": [],
+          "categories": [
+            "infrastructure",
+            "energy"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-tges-macnica-inspection",
+                "revision": 1
+              },
+              "locator": "会社概要",
+              "support": "Tokyo Gas Engineering Solutionsの名称・技術領域を資料で確認。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-renesas",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "Renesas Electronics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Renesas Electronics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "半導体・組込み制御製品を提供するルネサスエレクトロニクス。",
+          "identity_uris": [],
+          "categories": [
+            "semiconductor",
+            "control"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-renesas-rzt2n",
+                "revision": 1
+              },
+              "locator": "発表主体",
+              "support": "Renesas Electronicsの名称・技術領域を資料で確認。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-rzt2n",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "RZ/T2N",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "RZ/T2N",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "モータ制御と産業ネットワーク・アプリケーション処理を統合するMPU。",
+          "identity_uris": [],
+          "categories": [
+            "edge-computing",
+            "motor-control"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-renesas-rzt2n",
+                "revision": 1
+              },
+              "locator": "製品説明",
+              "support": "RZ/T2Nの名称・技術領域を資料で確認。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-lerobot-v070",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "LeRobot v0.7.0：学習データ・実行インターフェースの拡張",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-05:lerobot-v070",
+          "event_kind": "release",
+          "occurred_on": null,
+          "published_on": "2026-11-05",
+          "observed_on": "2026-12-13",
+          "summary": "学習データの直接利用、ロボット実行時の対話と遠隔推論を拡充した。",
+          "claim_refs": [
+            {
+              "id": "clm-lerobot-v070-streaming",
+              "revision": 1
+            },
+            {
+              "id": "clm-lerobot-v070-interactive",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-lerobot",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-tges-macnica-inspection",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "TGES・マクニカ：設備点検の共同実証",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-05:tges-macnica-inspection",
+          "event_kind": "partnership",
+          "occurred_on": null,
+          "published_on": "2026-11-05",
+          "observed_on": "2026-12-13",
+          "summary": "人型ロボットと仮想環境を使う設備点検の共同実証を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-tges-macnica-inspection-agreement",
+              "revision": 1
+            },
+            {
+              "id": "clm-tges-macnica-inspection-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-tges-macnica-inspection-scope",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-tges",
+              "revision": 1
+            },
+            {
+              "id": "ent-macnica",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-renesas-rzt2n",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "ルネサス：制御・通信・処理を統合するRZ/T2N",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-05:renesas-rzt2n",
+          "event_kind": "announcement",
+          "occurred_on": null,
+          "published_on": "2026-11-05",
+          "observed_on": "2026-12-13",
+          "summary": "最大4軸のモータ制御と産業ネットワーク等を統合するMPUを発表。",
+          "claim_refs": [
+            {
+              "id": "clm-renesas-rzt2n-integration",
+              "revision": 1
+            },
+            {
+              "id": "clm-renesas-rzt2n-design",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-renesas",
+              "revision": 1
+            },
+            {
+              "id": "ent-rzt2n",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261105-control-boundaries",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "学習・方策・制御・現場運用の境界を設計する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "LeRobotは学習・方策実行、T-Rexは接触変化への補正、RZ/T2Nは組込み制御の実装、TGESは現場業務の段階的検証という別の領域を扱う。これらの境界の責任分担と遅延・検証条件を記録することがPhysical AIの開発基盤に必要になる。",
+          "evidence_refs": [
+            {
+              "id": "evt-lerobot-v070",
+              "revision": 1
+            },
+            {
+              "id": "evt-panasonic-t-rex",
+              "revision": 1
+            },
+            {
+              "id": "evt-renesas-rzt2n",
+              "revision": 1
+            },
+            {
+              "id": "evt-tges-macnica-inspection",
+              "revision": 1
+            }
+          ],
+          "limitations": "別々の事象を編集上分類したもの。製品間の互換性・連携実績や実現した削減効果を示さない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261105-control-boundaries",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "Physical AIの実装を構成する四つの責任領域",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "landscape",
+          "evidence_type": "conceptual",
+          "message": "学習、方策、制御、現場検証の境界を分ける。",
+          "caption": "当日の四事象から整理した概念図。連携済みの製品構成ではない。",
+          "refs": [
+            {
+              "id": "ins-20261105-control-boundaries",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "learn",
+              "label": "学習・データ",
+              "column": 0,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "policy",
+              "label": "方策・触覚補正",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "control",
+              "label": "組込み制御",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "field",
+              "label": "現場検証",
+              "column": 3,
+              "row": 0,
+              "role": "observation"
+            }
+          ],
+          "edges": [
+            {
+              "from": "learn",
+              "to": "policy",
+              "relation": "association",
+              "label": "モデル"
+            },
+            {
+              "from": "policy",
+              "to": "control",
+              "relation": "association",
+              "label": "指令"
+            },
+            {
+              "from": "control",
+              "to": "field",
+              "relation": "association",
+              "label": "動作"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261105-inspection-loop",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "設備点検の仮想・実機検証ループ",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "現場条件に基づいて基本動作を段階検証する。",
+          "caption": "TGES・マクニカの構想。実装済み構成ではない。",
+          "refs": [
+            {
+              "id": "clm-tges-macnica-inspection-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-tges-macnica-inspection-scope",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "scan",
+              "label": "設備の計測",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "sim",
+              "label": "仮想環境の検証",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "robot",
+              "label": "実機の基本動作",
+              "column": 2,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "review",
+              "label": "現場要件と評価",
+              "column": 2,
+              "row": 1,
+              "role": "knowledge"
+            }
+          ],
+          "edges": [
+            {
+              "from": "scan",
+              "to": "sim",
+              "relation": "information-flow",
+              "label": "環境データ"
+            },
+            {
+              "from": "sim",
+              "to": "robot",
+              "relation": "sequence",
+              "label": "適用"
+            },
+            {
+              "from": "robot",
+              "to": "review",
+              "relation": "feedback",
+              "label": "試験結果"
+            },
+            {
+              "from": "review",
+              "to": "sim",
+              "relation": "feedback",
+              "label": "再検証"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261105-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "2026-11-05｜学習・触覚・組込み制御と現場検証をつなぐ",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-05",
+            "end": "2026-11-05"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11月5日の一次発表を12月13日に遡及確認した。既存のT-Rexを再利用し、新たに学習基盤、設備点検の共同実証、制御用MPUの三事象を追加する。発表日と実際の稼働・評価の完了日は区別し、企業記事の検索取得本文と既存Claimを根拠とした。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "パナソニックHD等が公表したT-Rexは、視覚と言語から動作を生成するVLAに指先の触覚を組み合わせ、接触状態の変化に応じて動作を補正する方式である。接触を伴う両手作業において、画像だけでは取得しにくい状態を制御に利用する。既存のT-Rex関連Claimと発表本文を再確認した。任意の物体を扱えることや一般的な安全性・制御周期の保証ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-panasonic-t-rex-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-panasonic-t-rex-02",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "LeRobot v0.7.0は、学習データをHubや外部ストレージから直接利用する経路と、ロボットの実行中に方策へ指示を加えるインターフェースを説明した。開発チームによれば、Hub上のLeRobot形式の公開Physical AIデータは約300 TBに達している。GPUサーバ側で推論し、ロボット側の計算負荷を抑える構成も扱う。データの総容量は有効学習データ量を意味せず、権利・品質・対象機体・通信条件を確認する必要がある。",
+                  "refs": [
+                    {
+                      "id": "clm-lerobot-v070-streaming",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-lerobot-v070-interactive",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "TGESとマクニカは設備点検に関する共同実証を公表した。実設備のレーザースキャンから仮想環境を構築し、仮想学習と実機検証を反復する構想である。基本動作から巡視、情報取得、設備操作へ対象を広げ、異常判断や改善等の仕事は人が担う運用を目指す。2026年度中の計画策定と基本動作検証、2030年頃の自律点検が目標であり、既にプラントの自律巡視が実現したという発表ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-tges-macnica-inspection-agreement",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-tges-macnica-inspection-loop",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-tges-macnica-inspection-scope",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "ルネサスのRZ/T2Nは、最大4軸のモータ制御、産業用Ethernet、Linuxのアプリケーション処理を一つのMPUにまとめる製品として発表された。複数のチップに分かれていた機能を統合する設計だが、基板や部品の削減量、制御の遅延、運用時の消費電力は構成に依存する。モデルの推論機能そのものと、指令を機械運動へ変換する制御装置は異なる技術対象である。",
+                  "refs": [
+                    {
+                      "id": "clm-renesas-rzt2n-integration",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-renesas-rzt2n-design",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "四事象を同じ製品の構成要素としてではなく、Physical AIの開発に必要な責任領域として読む。学習基盤は経験データを方策へ変換し、実行方策は観測から目標に沿う指令を選択する。接触の補正やモータ制御は、その指令が物理制約を満たすように短い周期で動作させる役割を持つ。現場の検証は、装置と人の役割、停止条件、復旧手順を定義して、制御結果が業務上の要件に合うかを確かめる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261105-control-boundaries",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "重要なのは、学習環境で扱う変数と実行環境でしか観測できない変数を分けることである。例えば設備点検の経路が仮想環境で成立しても、扉や段差の変化、接触による機械状態、通信断などが実機の失敗要因になる。仮想環境で再現する条件を定義し、現場の試験結果から更新する工程を設ける必要がある。遠隔推論は計算資源の配置を柔軟にするが、通信や制御の時間制約が変わる。安全停止の権限や復旧責任は学習基盤ではなく現場側で明示するべき設計項目である。",
+                  "refs": [
+                    {
+                      "id": "clm-tges-macnica-inspection-loop",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-lerobot-v070-interactive",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-panasonic-t-rex-02",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "選択的遡及調査。直接openに失敗した企業資料を含むため、検索取得本文を越える仕様や評価値は記載しない。四事象の製品同士が接続済みという事実はない。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "データ基盤は使用可能なデータ量と学習時の転送・計算コスト、方策と制御はセンサーから駆動までの時間・停止時の挙動、設備点検は巡視成功率・異常見逃し・復旧工数・点検員の役割を追う。個別機能の更新後にどの業務シナリオを再検証するかを明確にする。",
+                  "refs": [
+                    {
+                      "id": "clm-lerobot-v070-streaming",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-panasonic-t-rex-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-renesas-rzt2n-integration",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-tges-macnica-inspection-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261105-control-boundaries",
+              "revision": 1
+            },
+            {
+              "id": "fig-20261105-inspection-loop",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261105-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "2026-11-05｜60秒 Brief：学習と現場制御の責任分界",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-05",
+            "end": "2026-11-05"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "T-Rexは触覚による操作補正、LeRobot 0.7はデータ利用と実行時対話を拡張。TGES・マクニカは設備点検の共同実証、ルネサスは制御・通信・処理を統合するMPUを発表した。",
+                  "refs": [
+                    {
+                      "id": "clm-panasonic-t-rex-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-lerobot-v070-interactive",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-tges-macnica-inspection-agreement",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-renesas-rzt2n-integration",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "学習、方策、制御、現場評価の責任を分けることで、開発から業務導入への条件を特定できる。",
+                  "refs": [
+                    {
+                      "id": "ins-20261105-control-boundaries",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "通信遅延、制御周期、安全停止、点検の実証条件を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-lerobot-v070-interactive",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-renesas-rzt2n-integration",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-tges-macnica-inspection-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13遡及調査。既存Claimと一次情報の検索取得本文を照合。直接openの失敗、独立再現・全探索枠未完了を明示。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "8f01b4f50295c0bcd7dc69eec77738f3ec70f183",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-11-06",
+        "end": "2026-11-06"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-mujoco-v400-changelog",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "Changelog — MuJoCo 4.0.0",
+          "type": "source",
+          "status": "verified",
+          "url": "https://mujoco.readthedocs.io/en/4.0.0/changelog.html",
+          "source_kind": "primary",
+          "published_on": "2026-11-06",
+          "retrieved_on": "2026-12-13",
+          "publisher": "MuJoCo project",
+          "notes": "公式バージョン別変更履歴の検索取得本文。11月6日リリースは公式GitHubリリース一覧とも一致。直接open失敗。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-mujoco-v400-speculative-contact",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "高速移動物体の接触表現",
+          "type": "claim",
+          "status": "verified",
+          "statement": "MuJoCo 4.0.0は高速移動する凸形状が1ステップで薄い障害物を通過する問題への対策として、予測接触を選択可能にした。",
+          "conditions": "公式変更履歴の機能説明。すべての衝突の回避や実機安全性を保証しない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-mujoco-v400-changelog",
+                "revision": 1
+              },
+              "locator": "Version 4.0.0 / Significant new features / speculative contacts",
+              "support": "MuJoCo 4.0.0は高速移動する凸形状が1ステップで薄い障害物を通過する問題への対策として、予測接触を選択可能にした。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-mujoco-v400-plasticity",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "弾塑性変形の状態表現",
+          "type": "claim",
+          "status": "verified",
+          "statement": "MuJoCo 4.0.0は関節・腱のばねや2D・3Dの変形要素に弾塑性を追加し、塑性変形状態を保持する。",
+          "conditions": "物理モデルの機能追加。実材料との一致や較正精度は個別に検証する。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-mujoco-v400-changelog",
+                "revision": 1
+              },
+              "locator": "Version 4.0.0 / elasto-plasticity",
+              "support": "MuJoCo 4.0.0は関節・腱のばねや2D・3Dの変形要素に弾塑性を追加し、塑性変形状態を保持する。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-mujoco-v400-python",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "Python配布構成の分割",
+          "type": "claim",
+          "status": "verified",
+          "statement": "MuJoCo 4.0.0は最小の実行系、Studio・描画系、両方を含む標準パッケージにPython配布を分けた。旧バージョンからの移行では再インストール等の注意が必要と記載した。",
+          "conditions": "公式変更履歴。既存プロジェクトの互換性や高速化を自動的に保証しない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-mujoco-v400-changelog",
+                "revision": 1
+              },
+              "locator": "Version 4.0.0 / Python distribution",
+              "support": "MuJoCo 4.0.0は最小の実行系、Studio・描画系、両方を含む標準パッケージにPython配布を分けた。旧バージョンからの移行では再インストール等の注意が必要と記載した。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-mujoco",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "MuJoCo",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "MuJoCo",
+          "entity_type": "technology",
+          "aliases": [],
+          "definition": "接触・運動・変形等を扱う物理シミュレーションエンジン。",
+          "identity_uris": [],
+          "categories": [
+            "physics-simulation",
+            "robot-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-mujoco-v400-changelog",
+                "revision": 1
+              },
+              "locator": "Version 4.0.0",
+              "support": "MuJoCoの名称・技術領域を資料で確認。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-mujoco-v400",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "MuJoCo 4.0.0：接触・変形の表現と配布構成の更新",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-11-06:mujoco-v400",
+          "event_kind": "release",
+          "occurred_on": null,
+          "published_on": "2026-11-06",
+          "observed_on": "2026-12-13",
+          "summary": "予測接触、弾塑性変形、Python配布構成の変更を含むリリース。",
+          "claim_refs": [
+            {
+              "id": "clm-mujoco-v400-speculative-contact",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujoco-v400-plasticity",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujoco-v400-python",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-mujoco",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261106-experience-and-physics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "経験の獲得条件と仮想物理の忠実度を独立して評価する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "AIRoA-0は実世界の人の操作をロボット学習へ移すためのデータ・学習工程を扱い、MuJoCoの更新は仮想環境における接触・変形を扱う。前者が操作の経験分布、後者が物理条件の表現を変える。両者の変更来歴と実機再評価の必要性を分けて管理することが重要である。",
+          "evidence_refs": [
+            {
+              "id": "evt-airoa-0",
+              "revision": 1
+            },
+            {
+              "id": "evt-mujoco-v400",
+              "revision": 1
+            },
+            {
+              "id": "evt-lerobot-v070",
+              "revision": 1
+            }
+          ],
+          "limitations": "AIRoA-0がMuJoCo 4.0.0やLeRobot 0.7を使ったという主張ではない。各研究・製品の個別性能や統合を実証していない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261106-experience-physics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "実世界の経験と仮想物理の評価境界",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "人の操作データと仮想物理の条件を独立に管理し、実機評価で判断する。",
+          "caption": "当日の二事象を参照した概念図。既存製品の接続構成ではない。",
+          "refs": [
+            {
+              "id": "ins-20261106-experience-and-physics",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "human",
+              "label": "人の操作記録",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "sim",
+              "label": "仮想物理条件",
+              "column": 0,
+              "row": 2,
+              "role": "knowledge"
+            },
+            {
+              "id": "policy",
+              "label": "学習・評価条件",
+              "column": 1,
+              "row": 1,
+              "role": "knowledge"
+            },
+            {
+              "id": "real",
+              "label": "実機での再評価",
+              "column": 2,
+              "row": 1,
+              "role": "observation"
+            }
+          ],
+          "edges": [
+            {
+              "from": "human",
+              "to": "policy",
+              "relation": "association",
+              "label": "経験"
+            },
+            {
+              "from": "sim",
+              "to": "policy",
+              "relation": "association",
+              "label": "物理条件"
+            },
+            {
+              "from": "policy",
+              "to": "real",
+              "relation": "sequence",
+              "label": "検証"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261106-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "2026-11-06｜人の操作経験と仮想物理を実機評価へつなぐ",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-11-06",
+            "end": "2026-11-06"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "11月6日分の再調査では、既存のAIRoA-0の公開発表を再確認し、MuJoCo 4.0.0の公式変更履歴を追加した。論文発表の11月2日とモデル公開の11月6日は別の出来事である。11月5日のLeRobot更新は前日の新規事象として扱い、ここでは関連する技術構造を分析するためにのみ参照する。",
+                  "refs": []
+                },
+                {
+                  "kind": "fact",
+                  "text": "AIRoAは人が手持ち操作デバイスYUBIで記録した16,151時間のデータを事前学習に使うAIRoA-0を公開した。収集環境と異なる場所で実施した10種類の作業で平均78%の成功率、同じ事後学習データを使った4モデルの最高値は27%と報告した。部品の仕分け、タオル畳みなどの双腕作業や、保有する4種類のロボットでの動作を検証したという。これは提供元の評価であり、同一の条件を越えて成功率を一般化しない。また学習に使った時間はロボットの稼働時間ではなく、人による操作の記録である。",
+                  "refs": [
+                    {
+                      "id": "clm-airoa-0-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-airoa-0-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-airoa-0-03",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "MuJoCo 4.0.0は、速く動く凸形状の物体が1ステップで薄い障害物を通り抜ける問題に対する予測接触機能、ばねや変形要素の弾塑性モデルを追加した。塑性変形を状態として保持するため、荷重を除去しても元の形状に戻らない条件を表すことができる。さらにPython配布を最小実行系、Studio・描画系、標準パッケージに分けた。公式変更履歴には旧配布からの移行時の注意も記されている。接触機能を追加したことは、すべての衝突が仮想環境で正確に再現できることや、現場で安全に動けることを保証しない。",
+                  "refs": [
+                    {
+                      "id": "clm-mujoco-v400-speculative-contact",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v400-plasticity",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v400-python",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "ロボットを使わず人の操作を記録できることは、学習経験の生産能力をロボットの保有台数から切り離す方向を示す。ただし操作を記録した身体と実行する機体は異なる。センサーの取り付け位置、把持可能な形状、関節の可動域、接触による物体の変形などが変わると、学習した行動をそのまま移すことが難しくなる。人の経験の時間数だけでなく、実行先の機体に移せる行動の割合、変換・追加学習に必要な工数、未知環境での失敗条件を独立に評価する必要がある。AIRoAの実験は、そのうち特定条件での実機評価を提供している。",
+                  "refs": [
+                    {
+                      "id": "clm-airoa-0-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-airoa-0-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261106-experience-and-physics",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "一方で仮想環境の役割は、学習経験を生産することだけではない。例えば高速で接近する物体への制御指令を試す際に、仮想の接触判定が薄い部品を通過させると、実機では衝突する条件を成功として扱う可能性がある。変形のモデルが異なれば、掴んだ物体が元の形へ戻るか否かという評価条件も変わる。物理エンジンの更新は学習した方策の改善とは別に、評価環境自体の変更である。バージョンを固定し、モデルや計算条件、物理定数、試験ケースを記録して変更の影響を再現する必要がある。",
+                  "refs": [
+                    {
+                      "id": "clm-mujoco-v400-speculative-contact",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v400-plasticity",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v400-python",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "前日のLeRobot更新は大規模データの利用を容易にする開発基盤の観測例となる。しかしデータの入手経路が変わることと、実機での転移性能が改善することは別の因果である。データ来歴、学習済み方策、仮想環境、実機試験を関連付けながらも独立に変更・検証できるようにすることで、失敗時にどの変数を調整すべきかを特定しやすくなる。これら三事象が実際に同じ開発環境で連携しているという主張ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-lerobot-v070-streaming",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261106-experience-and-physics",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "AIRoAの自己報告とMuJoCoの公式変更履歴を根拠とする選択的調査。提供元の数値を独立再現していない。両者を使った共通の性能比較は行わない。直接openでの再取得が失敗したため、検索取得範囲を越える数値や条件は保留する。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "AIRoAでは機体別・作業別の成功試行数と失敗の種類、事後学習の条件、データから動作への変換仕様を確認する。MuJoCoでは旧版・新版の同一モデルで接触イベント、軌道、計算時間を比較し、機能の移行手順と再現条件を記録する。実機で同じ試験を行い、仮想評価と実機評価の差がどの物理条件・観測条件に由来するかを分離する。",
+                  "refs": [
+                    {
+                      "id": "clm-airoa-0-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-airoa-0-03",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v400-speculative-contact",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v400-python",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-202611-airoa-evaluation",
+              "revision": 1
+            },
+            {
+              "id": "fig-20261106-experience-physics",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261106-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T18:41:19+09:00",
+          "classification": "public",
+          "title": "2026-11-06｜60秒 Brief：経験データと物理シミュレーション",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-11-06",
+            "end": "2026-11-06"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "AIRoA-0は人の操作記録16,151時間から学習し、未学習環境10作業で平均78%を報告。MuJoCo 4.0.0は予測接触と弾塑性変形を追加した。",
+                  "refs": [
+                    {
+                      "id": "clm-airoa-0-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-airoa-0-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v400-speculative-contact",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v400-plasticity",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "経験の収集条件と仮想物理の条件は別々に管理し、実機への転移で評価する。",
+                  "refs": [
+                    {
+                      "id": "ins-20261106-experience-and-physics",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "機体別の成功率と物理エンジン更新時の回帰評価を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-airoa-0-03",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mujoco-v400-python",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "2026-12-13遡及調査。既存Claimと一次情報の検索取得本文を照合。直接openの失敗、独立再現・全探索枠未完了を明示。"
+    }
+  ],
+  "notes": "初回2日バッチ。11/5のLeRobot・TGES・Renesas、11/6のMuJoCoを追加し既存T-Rex・AIRoAと接続。11/6から先行11/5のClaimを参照。候補であり未承認・未公開。"
+}

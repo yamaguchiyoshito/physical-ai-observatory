@@ -1,0 +1,40 @@
+{
+  "classification": "public",
+  "counterevidence_refs": [],
+  "id": "hyp-202611-monthly-data-contract",
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "refutation_condition": "形式変換が実際の律速ではない、身体差・計測品質が支配的で再利用可能量が増えない、利用権や検証先が確保できない、既存のデータ基盤で問題が解決済みの場合は独立サービス化を停止する。",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "人間実演・シミュレーション・実機データを収集する組織に、時刻・座標・身体構成・作業条件・変換履歴・利用条件を管理するデータ契約と品質検査を提供すると、同じ経験を別の方策・機体・試験へ再利用する際の再計測・手修正・条件確認を減らせる可能性がある。国家標準の採用や顧客契約は未確認。",
+  "status": "proposed",
+  "support_refs": [
+    {
+      "id": "clm-airoa-0-paper-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-robocap-10k-limitations",
+      "revision": 1
+    },
+    {
+      "id": "clm-ropedia-xperience2-reuse",
+      "revision": 1
+    },
+    {
+      "id": "clm-kats-robot-dataset-lifecycle",
+      "revision": 1
+    },
+    {
+      "id": "clm-kats-robot-dataset-synchronization",
+      "revision": 1
+    },
+    {
+      "id": "clm-forcesteed-leivor-adapters",
+      "revision": 1
+    }
+  ],
+  "test_plan": "利用権が明確な公開または許可済みのデータで、2つの記録形式・2構成への変換を試す。同期誤差、必須属性の欠損、変換工数、実機での検証可能な軌跡割合、再利用に必要な追加実演を比較する。標準案は変更可能な変換層として扱い、最終規格と顧客固有要求を追う。",
+  "title": "機体間の学習データ変換・品質評価に関する需要仮説",
+  "type": "hypothesis"
+}

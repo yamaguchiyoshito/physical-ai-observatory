@@ -66,6 +66,42 @@
     "title": "経験の転移・触覚・閉ループ行動"
   },
   {
+    "id": "ins-202611-monthly-development-system",
+    "revision": 1,
+    "status": "draft",
+    "title": "Physical AIの開発対象は方策から反復可能な開発・運用システムへ広がる"
+  },
+  {
+    "id": "ins-202611-monthly-evaluation-development",
+    "revision": 1,
+    "status": "draft",
+    "title": "仮想環境・開発・評価：11月の観測構造"
+  },
+  {
+    "id": "ins-202611-monthly-experience-learning",
+    "revision": 1,
+    "status": "draft",
+    "title": "経験データ・学習：11月の観測構造"
+  },
+  {
+    "id": "ins-202611-monthly-industrial-operation",
+    "revision": 1,
+    "status": "draft",
+    "title": "産業実装・現場運用：11月の観測構造"
+  },
+  {
+    "id": "ins-202611-monthly-institutions-economics",
+    "revision": 1,
+    "status": "draft",
+    "title": "標準・人材・資本：11月の観測構造"
+  },
+  {
+    "id": "ins-202611-monthly-skill-control",
+    "revision": 1,
+    "status": "draft",
+    "title": "技能・機体・制御：11月の観測構造"
+  },
+  {
     "id": "ins-20261101-lab-to-warehouse",
     "revision": 1,
     "status": "draft",

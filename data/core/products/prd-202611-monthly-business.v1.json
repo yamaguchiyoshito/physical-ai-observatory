@@ -1,0 +1,282 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202611-monthly-three-contracts",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-monthly-adoption-gates",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202611-monthly-business",
+  "manifest_id": "run-d9d56d82f5c2930c0006",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-30",
+    "start": "2026-11-01"
+  },
+  "profile": "business",
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "対象は物理AIの導入を担うSIer、設備・物流の運用者、ロボット・学習基盤の提供者である。以下は観測に基づく事業仮説であり、顧客の実需要、支払意思、予算、営業案件、事業運営者の確定を意味しない。"
+        },
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            }
+          ],
+          "text": "機会A：機体・センサー・方策・仮想環境の変更で既存の試験結果が使えなくなり、現場適合のための再試験・障害特定が反復的な負担となっている場合、変更来歴付きの仮想・実機回帰評価支援を提供できる可能性がある。利用者はロボット開発・検証担当、費用を負担する主体は導入・運用の責任部門という仮の整理を置く。実際の購入者・決裁者はヒアリングで確定する。"
+        },
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            }
+          ],
+          "text": "機会B：人の実演、仮想環境、実機データを別の方策・機体に再利用するとき、データの時刻・座標・行動・品質・利用条件が揃わず前処理と再収集が負担になる場合、データ契約、変換・検査、来歴管理を提供できる可能性がある。単なるファイル形式の変換ではなく、再利用可能な経験の量と検証工数を成果指標にする。"
+        },
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-physical-handoff",
+              "revision": 1
+            }
+          ],
+          "text": "機会C：異種機体と施設設備を連携する業務で、前工程の完了通知だけでは次工程が動作できず例外処理が増える場合、物理状態の引き渡し条件、再計画、復旧を業務仕様と試験へ変換する支援が成立する可能性がある。人と設備の安全責任・実行権限は顧客の運用体制と分離できないため、先に責任境界を定める。"
+        }
+      ],
+      "heading": "顧客課題と提供価値"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-tutor-trace-reconstruction",
+              "revision": 1
+            },
+            {
+              "id": "clm-tutor-trace-closed-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujoco-v401-regression",
+              "revision": 1
+            },
+            {
+              "id": "clm-regharness-governance",
+              "revision": 1
+            },
+            {
+              "id": "clm-robodojo-agent-track-separate-mixed",
+              "revision": 1
+            }
+          ],
+          "text": "TRACEは実機テレメトリを使った仮想環境の較正と再学習・評価の反復、MuJoCo 4.0.1は前版の物理計算の不具合修正を扱う。RegHarnessは実行時の採否と技能の改訂を分離する。RoboDojoは評価規則の変更に伴い旧条件の結果を区分して掲載する。これらは、評価環境・方策・試験条件の版を結び付けて管理することが必要となる事例である。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-airoa-0-paper-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-ropedia-xperience2-dataset",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-metric",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-consultation",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-lifecycle",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-synchronization",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            }
+          ],
+          "text": "AIRoA-0は手持ち実演、Ropediaは3D環境と人間動作の共同取得、RoboCap-10kは職業作業の計測と注釈を扱う。KATSは11/27にデータセットの生成工程・時系列対応・保存・メタデータを対象とするKS案を公表した。LEIVORは機体固有の接続をAdapterで分ける製品版を提供開始したが、対応425機種には実機未検証等も含む。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-iris-ntt-west-heterogeneous",
+              "revision": 1
+            },
+            {
+              "id": "clm-jpower-hitachi-macnica-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujin-green-logistics-cells",
+              "revision": 1
+            },
+            {
+              "id": "clm-deconav-act-handoff-metrics",
+              "revision": 1
+            }
+          ],
+          "text": "アイリス・NTT西日本は異種機体の情報共有と作業分担、Jパワー等は仮想環境・実機適用・現場データによる再学習の共同検討を発表した。Mujinは倉庫設備との接続事例を公表し、DeCoNav-Actは共同物理環境での引き渡し条件を評価する。いずれも当該事例の範囲であり、これらの企業が新サービスの顧客であるという根拠ではない。"
+        }
+      ],
+      "heading": "技術的根拠"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-physical-handoff",
+              "revision": 1
+            },
+            {
+              "id": "ins-202611-monthly-industrial-operation",
+              "revision": 1
+            },
+            {
+              "id": "ins-202611-monthly-institutions-economics",
+              "revision": 1
+            }
+          ],
+          "text": "市場の窓をカレンダー上の時期で確定することはできない。観測できるのは、共同実証・製品提供・研究基盤・標準案・機体供給が並行して進んでいることである。案件側で検証の反復負担が顕在化し、顧客が変更管理・品質評価の責任主体とデータへのアクセスを確保し、既存のツールだけでは負担を解消できないと確認されたとき、機会AまたはBを試す条件が揃う。機会Cは特定の連携業務で引き渡し失敗の頻度・負担が測れることを追加条件とする。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-physical-handoff",
+              "revision": 1
+            }
+          ],
+          "text": "優先順位はAを入口、Bを再利用資産、Cを業務検証の具体的な適用先とする。ただしこれは未検証のポートフォリオ仮説である。Aは既存の開発・検証手順と比較することで人時と失敗の変化を測りやすい。Bはデータ権利・形式差・機体差の実測が必要で、標準案の最終化を前提にしない。Cは現場設備と安全に関わるため、実運用の責任と試験許可を得られるまで仮想環境と仕様の検証に限定する。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-physical-handoff",
+              "revision": 1
+            }
+          ],
+          "text": "提供方法は、最初から大規模共通基盤を販売するのではなく、①対象業務・実験・変更条件の整理、②再現可能な試験資産・データ変換の作成、③運用時の継続評価・更新支援、の順に価値を検証する。初期の技術検証費と継続支援の原価は別々に見積もる。潜在顧客の支払意思、導入に要する設備費、保守・安全対応、利用量、競合サービスの価格・実績は未確認であり、売上予測・ROIは算出しない。"
+        }
+      ],
+      "heading": "窓と成立条件"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-physical-handoff",
+              "revision": 1
+            }
+          ],
+          "text": "第1段階：複数の導入主体に、直近の機体・データ・モデル変更、試験準備と再実行、障害特定、顧客への報告に要した人時を確認する。誰が利用し、誰が費用を負担し、誰が継続を決めるかを分けて記録する。公開事象の企業名は調査候補の例に留め、既存の顧客関係を推定しない。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-physical-handoff",
+              "revision": 1
+            }
+          ],
+          "text": "第2段階：2構成×12課題で手動の現行手順と来歴付き回帰支援を比較する。提案する判定値は検証関連人時30%減、重大な見逃し増加なし、再現条件と実機試験の境界が明記されること。データ契約は二つの記録形式で変換工数、欠損、同期誤差、利用可能な経験量を確認する。引き渡し条件は仮想環境で全体成功・再試行・介入時間・待ちを測り、追加の条件検査が総負担を増やさないか確認する。いずれも試案であり実証済み数値ではない。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-physical-handoff",
+              "revision": 1
+            }
+          ],
+          "text": "第3段階：現場の負担が反復的であり、再利用可能な資産が形成され、継続利用の意向と負担主体、許可された実機環境・データ・安全責任が確保された場合に限り次フェーズを提案する。既存の製品で解決済み、手作業より負担が増える、重大な失敗を見逃す、権利・安全・運営主体を確保できない場合は対象を縮小または撤退する。標準の最終化や特定機体の供給を待てば成立する場合は休眠条件と再観測日を人が設定する。"
+        }
+      ],
+      "heading": "次の検証と撤退条件"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11｜Physical AIの検証・データ・機体連携における事業仮説",
+  "type": "product"
+}

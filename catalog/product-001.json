@@ -226,9 +226,9 @@
       "start": "2026-11-01"
     },
     "profile": "research",
-    "revision": 1,
+    "revision": 2,
     "status": "draft",
-    "title": "2026-11｜経験の転移・触覚・閉ループ行動（研究版）"
+    "title": "2026-11｜Physical AIの開発システム：経験・身体・評価・運用（研究版 v2）"
   },
   {
     "id": "prd-202611-backfill-standard",
@@ -240,6 +240,39 @@
     "revision": 1,
     "status": "draft",
     "title": "2026-11｜経験の転移・触覚・閉ループ行動"
+  },
+  {
+    "id": "prd-202611-monthly-academy",
+    "period": {
+      "end": "2026-11-30",
+      "start": "2026-11-01"
+    },
+    "profile": "academy",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11｜ロボットはどのように経験から仕事を覚え、現場で使えるようになるか"
+  },
+  {
+    "id": "prd-202611-monthly-business",
+    "period": {
+      "end": "2026-11-30",
+      "start": "2026-11-01"
+    },
+    "profile": "business",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11｜Physical AIの検証・データ・機体連携における事業仮説"
+  },
+  {
+    "id": "prd-202611-monthly-executive",
+    "period": {
+      "end": "2026-11-30",
+      "start": "2026-11-01"
+    },
+    "profile": "executive",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11｜モデル投資と実装・検証能力への資源配分"
   },
   {
     "id": "prd-20261101-brief",
@@ -625,38 +658,5 @@
     "revision": 1,
     "status": "draft",
     "title": "2026-11-18｜60秒 Brief：世界状態・目的・接触情報の表現を分ける"
-  },
-  {
-    "id": "prd-20261118-daily-standard",
-    "period": {
-      "end": "2026-11-18",
-      "start": "2026-11-18"
-    },
-    "profile": "daily-standard",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-18｜世界状態・目的・接触情報の表現を分ける"
-  },
-  {
-    "id": "prd-20261119-brief",
-    "period": {
-      "end": "2026-11-19",
-      "start": "2026-11-19"
-    },
-    "profile": "brief",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-19｜60秒 Brief：Physical AIを業務へ接続する"
-  },
-  {
-    "id": "prd-20261119-daily-standard",
-    "period": {
-      "end": "2026-11-19",
-      "start": "2026-11-19"
-    },
-    "profile": "daily-standard",
-    "revision": 1,
-    "status": "draft",
-    "title": "2026-11-19｜仮想世界から業務の閉ループへ：設備・制御・人の結合"
   }
 ]

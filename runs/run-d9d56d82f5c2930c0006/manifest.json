@@ -1,0 +1,1028 @@
+{
+  "as_of": "2026-12-13",
+  "config_files": [
+    {
+      "path": "pipelines/monthly.json",
+      "sha256": "c172944ad20290cc7cea4259e372a4dd2aaf88a29ecea90619b6835f0a528f02"
+    },
+    {
+      "path": "rules/registry.json",
+      "sha256": "1965db9df8f324f526a0e2fe64144a6f43cf38f3a512a2fae6c1506926af1e46"
+    },
+    {
+      "path": "config/observation.json",
+      "sha256": "6b975a5f48834cb82ccb01525b6a9316a52f22049382adb1393b3b602334f17f"
+    },
+    {
+      "path": "sources/registry.json",
+      "sha256": "56dbb5a21ce7854bbd55663dcf330d5cd222986c11b5199841a320bbeb1f475c"
+    },
+    {
+      "path": "design/tokens.json",
+      "sha256": "00772b71d21958d3f74374284866d99bda0f66abc5efb4500848437b69c705b9"
+    },
+    {
+      "path": "contracts/schemas/record.schema.json",
+      "sha256": "9ecda9d38afe54f9b9ff84567c6a07004f0a81f039826fcd86d8cbd1c85b9850"
+    },
+    {
+      "path": "contracts/schemas/bundle.schema.json",
+      "sha256": "fde449a2ba574f2066f1b3d1be296738e2aecbe343d6d08f734e89740e9b1cb7"
+    },
+    {
+      "path": "contracts/schemas/manifest.schema.json",
+      "sha256": "52ef12f645ef782c7bd5e3e310b9236b3da5f038b5ba24d1016e5f76540e16da"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "7f24407f9a15910de2ec86604ecf8aaeaa4d09c5b5d0d0ae203e37c6e7064067"
+    },
+    {
+      "path": "config/lexicon.json",
+      "sha256": "b801514e23d77d9849114b00e377c1be5a11eee2f520057e1096876934ba337e"
+    },
+    {
+      "path": "contracts/schemas/lexicon-mentions.schema.json",
+      "sha256": "fa186ff544d8c1ca8e05711ef3a9abf7413e3001370d9437e5e876d673dd0add"
+    },
+    {
+      "path": "observatory/lexicon.py",
+      "sha256": "d01a3f449c447137ab14a42a3d9efb9006508c3f69249a801dbaef0412074a70"
+    },
+    {
+      "path": "observatory/production.py",
+      "sha256": "c5cff8bb8cd383783ea9d7382db7fe59b922002e725c65fff8d2cfe0747d7f00"
+    },
+    {
+      "path": "config/edition-contracts.json",
+      "sha256": "333e1fa9edddaefc9ade6f8d5d5551afafc403916840d7017d75c1eae0077bbf"
+    },
+    {
+      "path": "observatory/editions.py",
+      "sha256": "4d6e392d53b6aebf51c8477b688d93e17dd506886bbce01fbe982c0e4a1f6f34"
+    },
+    {
+      "path": "design/themes/quiet-intelligence.json",
+      "sha256": "60d09094234db58d8b3b047350b0436ee44b814340f83da4aeb9f33d7ceb191f"
+    },
+    {
+      "path": "design/tokens/primitives/color.json",
+      "sha256": "8a2b2030505f02fbf68bfa0873c233a87435e38c81032533d2ef940eca12856e"
+    },
+    {
+      "path": "design/tokens/primitives/typography.json",
+      "sha256": "001bae6602d25b9dc18ee6369332037934cd2fb88cda221496b6cce446d48932"
+    },
+    {
+      "path": "design/tokens/primitives/geometry.json",
+      "sha256": "a289bbb5331da0479e0dfd4b3b045b80b8dc84849bd602d7d448014907112a9f"
+    },
+    {
+      "path": "design/tokens/semantic/colors.json",
+      "sha256": "b5a8b616815fc6dd5957d9b6237023ccb05e91bbc42c299c858812fc3566b5ad"
+    },
+    {
+      "path": "design/tokens/visualization/palettes.json",
+      "sha256": "1d41be63d4321c4eeaf27049e0c43b9a8611d3283760a5f4a140ad6d96aa3bf5"
+    },
+    {
+      "path": "config/presentation-contracts.json",
+      "sha256": "9cf9f321171680b6f7a7f1cfc02c1613ac4ba08cc5b9bc9af26206301041fa03"
+    },
+    {
+      "path": "rules/security.md",
+      "sha256": "1a539b23520921816e0e50e9f373edc521fa2b79f3681c3164caa8714b0d13d8"
+    },
+    {
+      "path": "rules/research.md",
+      "sha256": "c5033fffa3217ecb4a50309b7612cd40f05ffdf4e31fdf907a59504a72605fdb"
+    },
+    {
+      "path": "constitution/constitution.md",
+      "sha256": "b086d2ce27b48f46420402452afc0eb1b206f02b4b5fec432a1ba360dee8901b"
+    },
+    {
+      "path": "rules/knowledge.md",
+      "sha256": "1321f95ade6f11d96c9da0de7555c6d2e6c543e83a448d772a026a0bf70588c2"
+    },
+    {
+      "path": "rules/lexicon.md",
+      "sha256": "30b5361409ce84a0555d3d542f633f7785b12eb186ecea57a265a7297145edb2"
+    },
+    {
+      "path": "rules/accessibility.md",
+      "sha256": "3ede6b37cf2601106fd65a0e495d20e95d96a94ddf573ccc9bb3d76de5f90602"
+    },
+    {
+      "path": "rules/editions.md",
+      "sha256": "08a40483570d07f7bda02c5169b89e42c1a1b91512b43cc2f030fbe2cf4ca7a7"
+    },
+    {
+      "path": "rules/editorial.md",
+      "sha256": "1fb4e6fc246b2b7100b4c1313e5abf9ca5b70b32054b6b717f6315579c3ae1a0"
+    },
+    {
+      "path": "rules/figure.md",
+      "sha256": "ab68e76667825881f3b656b22d114ae737e613600ff9a6236de870d132231ab8"
+    },
+    {
+      "path": "rules/visualization.md",
+      "sha256": "13e24462e4115778c0152db2e7bdf251378c541d74e7927999311f4826b890b6"
+    },
+    {
+      "path": "rules/writing.md",
+      "sha256": "9bd5616c59a6ef48ae56e7881bb017a31d98fe85fb90a9820c7e322d3d5633d6"
+    },
+    {
+      "path": "rules/ui-design.md",
+      "sha256": "16684669dc3e79d0c24c9f9e67f27f396637f614950eb58607b4fd3b73852cf7"
+    },
+    {
+      "path": "rules/brand.md",
+      "sha256": "053a6354d511fe28e806451c1b6c7b0fa89f8ef3a426adaf62500a8ac3c64225"
+    },
+    {
+      "path": "rules/color.md",
+      "sha256": "53b5c5d30be065baf73638686ba861c4a2b1424d5e5b22ae6d6d0839320760c1"
+    },
+    {
+      "path": "rules/design.md",
+      "sha256": "61cbf30aeb6ca473046d9d7014057b95143d05df37ddf4ab0f19a009550e6224"
+    },
+    {
+      "path": "rules/layout.md",
+      "sha256": "e3a89ab932bf65bd98de57a134d413e44e704a3dbd0b3575a681d091a956ae35"
+    },
+    {
+      "path": "rules/typography.md",
+      "sha256": "1c3ebe1fae51e1422366550eb69335ba910cc19e1d3fce80c15bec4abd31e6de"
+    },
+    {
+      "path": "rules/ux.md",
+      "sha256": "80658156a69c9f450f8e2bdc9e4c93975b9e60980709a5e3a9ef82de9b3bc9bb"
+    },
+    {
+      "path": "rules/distribution.md",
+      "sha256": "b8230c808f00abb5604253f196154a41047574683c202b8d1ead896a98afcaa5"
+    },
+    {
+      "path": "profiles/academy.json",
+      "sha256": "3ac993d6db432247d6469bb38a6577d9b0ebc0666ac912759706f5857b40bdfc"
+    },
+    {
+      "path": "profiles/research.json",
+      "sha256": "564d593d14e277651124efedeba5743c00747bf15d0a593b4de7001e5672e45e"
+    },
+    {
+      "path": "profiles/executive.json",
+      "sha256": "42f9a5857bc72c55ca51f9c01530fbf44c823890e6298071139ecf07b4cd3adc"
+    },
+    {
+      "path": "profiles/business.json",
+      "sha256": "10fd8a9e021976e68d130dea0b1f98006c88af8c6af5f4738009a7071b9dbb75"
+    },
+    {
+      "path": "skills/lexicon-evolve/SKILL.md",
+      "sha256": "41022dc5fee7d82d494b0647083787409262db6c9929ff62670fae80a48cc8e0"
+    },
+    {
+      "path": "skills/synthesize/SKILL.md",
+      "sha256": "93b489cd6771c8d366ef3fc7e5e801ded79ec7febf18895a094dde23147f24c2"
+    },
+    {
+      "path": "skills/bizdev-portfolio/SKILL.md",
+      "sha256": "4bb8137ef566c2b0ff98c9361a8dcf69a7e78b75efc10c157d2b9b4543c90e94"
+    },
+    {
+      "path": "skills/figure/SKILL.md",
+      "sha256": "26b7a3e4ec22aa3adf1b1d3dac4ef62b834fb93bf54a69ec031d2d8e5e462064"
+    },
+    {
+      "path": "skills/edit/SKILL.md",
+      "sha256": "2cfa494b5f7400ddef8b68f2231347a40e111942297d6b317f1ecb7ca1f6b2e7"
+    },
+    {
+      "path": "skills/review/SKILL.md",
+      "sha256": "c62f94ad771d58e207d4aa74b7ecc7d65f777069a5be6a91bc6e1407a7c3a4ed"
+    }
+  ],
+  "context_refs": [
+    {
+      "id": "can-omni-bodied-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "clm-3dtouch-real-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "clm-3dtouch-shared-geometry",
+      "revision": 1
+    },
+    {
+      "id": "clm-agile-robots-series-f",
+      "revision": 1
+    },
+    {
+      "id": "clm-agile-robots-series-f-supply",
+      "revision": 1
+    },
+    {
+      "id": "clm-airoa-0-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-airoa-0-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-airoa-0-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-airoa-0-paper-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-airoa-0-paper-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-arcadian-fabrication",
+      "revision": 1
+    },
+    {
+      "id": "clm-arcadian-open-resources",
+      "revision": 1
+    },
+    {
+      "id": "clm-bd-gf-atlas-pilot",
+      "revision": 1
+    },
+    {
+      "id": "clm-bd-gf-singapore-missions",
+      "revision": 1
+    },
+    {
+      "id": "clm-bd-gf-spot-expansion",
+      "revision": 1
+    },
+    {
+      "id": "clm-deconav-act-evaluation-gap",
+      "revision": 1
+    },
+    {
+      "id": "clm-deconav-act-handoff-metrics",
+      "revision": 1
+    },
+    {
+      "id": "clm-deconav-act-task-scope",
+      "revision": 1
+    },
+    {
+      "id": "clm-dexlink-template-transfer",
+      "revision": 1
+    },
+    {
+      "id": "clm-familymart-tx-ghost-labor",
+      "revision": 1
+    },
+    {
+      "id": "clm-familymart-tx-ghost-rollout",
+      "revision": 1
+    },
+    {
+      "id": "clm-ff-omnimind-hybrid-plan",
+      "revision": 1
+    },
+    {
+      "id": "clm-ff-omnimind-robocoliseum-result",
+      "revision": 1
+    },
+    {
+      "id": "clm-fluent-early-exit",
+      "revision": 1
+    },
+    {
+      "id": "clm-fluent-robot-time",
+      "revision": 1
+    },
+    {
+      "id": "clm-forcesteed-leivor-adapters",
+      "revision": 1
+    },
+    {
+      "id": "clm-forcesteed-leivor-unified-dev",
+      "revision": 1
+    },
+    {
+      "id": "clm-foveawam-latency",
+      "revision": 1
+    },
+    {
+      "id": "clm-foveawam-ontimebench",
+      "revision": 1
+    },
+    {
+      "id": "clm-foveawam-representation",
+      "revision": 1
+    },
+    {
+      "id": "clm-franka-fr3-duo-native",
+      "revision": 1
+    },
+    {
+      "id": "clm-franka-mobile-fr3-duo-plan",
+      "revision": 1
+    },
+    {
+      "id": "clm-gemini-robotics-2-5-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-gemini-robotics-2-5-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-gemini-robotics-2-5-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-genie-4-api-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-genie-4-api-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-genie-4-project-genie-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-genie-4-project-genie-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-gigaworld-policy-06-action-representation",
+      "revision": 1
+    },
+    {
+      "id": "clm-gigaworld-policy-06-temporal-compression",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-corl-announcement",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-one-shot-adaptation",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-groot-2-research-04",
+      "revision": 1
+    },
+    {
+      "id": "clm-gxo-apptronik-loi",
+      "revision": 1
+    },
+    {
+      "id": "clm-gxo-apptronik-rollout",
+      "revision": 1
+    },
+    {
+      "id": "clm-hololab-simulation-kit-process",
+      "revision": 1
+    },
+    {
+      "id": "clm-hololab-simulation-scan",
+      "revision": 1
+    },
+    {
+      "id": "clm-ictu-physical-ai-hub-launch",
+      "revision": 1
+    },
+    {
+      "id": "clm-ictu-physical-ai-workshop-20261115",
+      "revision": 1
+    },
+    {
+      "id": "clm-id-logistics-terra-effective",
+      "revision": 1
+    },
+    {
+      "id": "clm-id-logistics-terra-pilot",
+      "revision": 1
+    },
+    {
+      "id": "clm-id-logistics-terra-sorting-trials",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-jilby-unidy-delivery",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-ntt-west-camera-robot",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-ntt-west-heterogeneous",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-ntt-west-platform",
+      "revision": 1
+    },
+    {
+      "id": "clm-jepa-dots-dual-latent",
+      "revision": 1
+    },
+    {
+      "id": "clm-jepa-dots-libero",
+      "revision": 1
+    },
+    {
+      "id": "clm-jpower-hitachi-macnica-agreement",
+      "revision": 1
+    },
+    {
+      "id": "clm-jpower-hitachi-macnica-edge",
+      "revision": 1
+    },
+    {
+      "id": "clm-jpower-hitachi-macnica-loop",
+      "revision": 1
+    },
+    {
+      "id": "ent-3dtouch",
+      "revision": 1
+    },
+    {
+      "id": "ent-agile-robots",
+      "revision": 1
+    },
+    {
+      "id": "ent-airoa",
+      "revision": 1
+    },
+    {
+      "id": "ent-airoa-0",
+      "revision": 1
+    },
+    {
+      "id": "ent-apollo-2",
+      "revision": 1
+    },
+    {
+      "id": "ent-apptronik",
+      "revision": 1
+    },
+    {
+      "id": "ent-arcadian",
+      "revision": 1
+    },
+    {
+      "id": "ent-atlas",
+      "revision": 1
+    },
+    {
+      "id": "ent-boston-dynamics",
+      "revision": 1
+    },
+    {
+      "id": "ent-boston-dynamics-spot",
+      "revision": 1
+    },
+    {
+      "id": "ent-carolina-parada",
+      "revision": 1
+    },
+    {
+      "id": "ent-deconav-act",
+      "revision": 1
+    },
+    {
+      "id": "ent-dexlink",
+      "revision": 1
+    },
+    {
+      "id": "ent-familymart",
+      "revision": 1
+    },
+    {
+      "id": "ent-ff-eai-robotics-ecosystem",
+      "revision": 1
+    },
+    {
+      "id": "ent-ff-omnimind",
+      "revision": 1
+    },
+    {
+      "id": "ent-fluent-looped-models",
+      "revision": 1
+    },
+    {
+      "id": "ent-forcesteed-leivor",
+      "revision": 1
+    },
+    {
+      "id": "ent-forcesteed-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-foveawam",
+      "revision": 1
+    },
+    {
+      "id": "ent-fr3-duo",
+      "revision": 1
+    },
+    {
+      "id": "ent-franka-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-gemini-api",
+      "revision": 1
+    },
+    {
+      "id": "ent-gemini-robotics-2",
+      "revision": 1
+    },
+    {
+      "id": "ent-gemini-robotics-2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-genie-4",
+      "revision": 1
+    },
+    {
+      "id": "ent-gigaworld-policy-0-6",
+      "revision": 1
+    },
+    {
+      "id": "ent-globalfoundries",
+      "revision": 1
+    },
+    {
+      "id": "ent-google-deepmind",
+      "revision": 1
+    },
+    {
+      "id": "ent-groot-2",
+      "revision": 1
+    },
+    {
+      "id": "ent-groot-2-turbo",
+      "revision": 1
+    },
+    {
+      "id": "ent-groot-n1-7",
+      "revision": 1
+    },
+    {
+      "id": "ent-gxo-logistics",
+      "revision": 1
+    },
+    {
+      "id": "ent-hitachi",
+      "revision": 1
+    },
+    {
+      "id": "ent-hololab",
+      "revision": 1
+    },
+    {
+      "id": "ent-human-1m",
+      "revision": 1
+    },
+    {
+      "id": "ent-ictu-thai-nguyen",
+      "revision": 1
+    },
+    {
+      "id": "ent-id-logistics",
+      "revision": 1
+    },
+    {
+      "id": "ent-iris-ohyama",
+      "revision": 1
+    },
+    {
+      "id": "ent-jepa-dots",
+      "revision": 1
+    },
+    {
+      "id": "ent-jetson-thor",
+      "revision": 1
+    },
+    {
+      "id": "ent-jilby",
+      "revision": 1
+    },
+    {
+      "id": "ent-jpower",
+      "revision": 1
+    },
+    {
+      "id": "ent-kei-ota",
+      "revision": 1
+    },
+    {
+      "id": "ent-macnica",
+      "revision": 1
+    },
+    {
+      "id": "ent-mercedes-benz",
+      "revision": 1
+    },
+    {
+      "id": "ent-multi-robot-coordination",
+      "revision": 1
+    },
+    {
+      "id": "ent-ntt-west",
+      "revision": 1
+    },
+    {
+      "id": "ent-ntt-west-multi-robot-platform",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "ent-ontimebench",
+      "revision": 1
+    },
+    {
+      "id": "ent-physical-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "ent-pi-0-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "ent-quanrobotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-robocoliseum",
+      "revision": 1
+    },
+    {
+      "id": "ent-telexistence",
+      "revision": 1
+    },
+    {
+      "id": "ent-terra-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo-nova",
+      "revision": 1
+    },
+    {
+      "id": "ent-umi",
+      "revision": 1
+    },
+    {
+      "id": "ent-unitree",
+      "revision": 1
+    },
+    {
+      "id": "ent-world-action-model",
+      "revision": 1
+    },
+    {
+      "id": "ent-world-model",
+      "revision": 1
+    },
+    {
+      "id": "ent-yubi",
+      "revision": 1
+    },
+    {
+      "id": "ent-yueh-hua-wu",
+      "revision": 1
+    },
+    {
+      "id": "evt-3dtouch-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-agile-robots-series-f",
+      "revision": 1
+    },
+    {
+      "id": "evt-airoa-0",
+      "revision": 1
+    },
+    {
+      "id": "evt-airoa-0-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-arcadian-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-boston-dynamics-globalfoundries",
+      "revision": 1
+    },
+    {
+      "id": "evt-deconav-act-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-dexlink-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-familymart-tx-ghost-20261119",
+      "revision": 1
+    },
+    {
+      "id": "evt-ff-omnimind-robocoliseum",
+      "revision": 1
+    },
+    {
+      "id": "evt-fluent-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-forcesteed-leivor-release",
+      "revision": 1
+    },
+    {
+      "id": "evt-foveawam-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-franka-fr3-duo-gemini",
+      "revision": 1
+    },
+    {
+      "id": "evt-gemini-robotics-2-5",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-api",
+      "revision": 1
+    },
+    {
+      "id": "evt-genie-4-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "evt-gigaworld-policy-06-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-groot-2-research",
+      "revision": 2
+    },
+    {
+      "id": "evt-gxo-apptronik-loi",
+      "revision": 1
+    },
+    {
+      "id": "evt-hololab-robot-simulation-kit",
+      "revision": 1
+    },
+    {
+      "id": "evt-ictu-physical-ai-hub-launch",
+      "revision": 1
+    },
+    {
+      "id": "evt-ictu-physical-ai-workshop-20261115",
+      "revision": 1
+    },
+    {
+      "id": "evt-id-logistics-terra-partnership",
+      "revision": 1
+    },
+    {
+      "id": "evt-iris-jilby-unidy",
+      "revision": 1
+    },
+    {
+      "id": "evt-iris-ntt-west-multi-robot",
+      "revision": 1
+    },
+    {
+      "id": "evt-jepa-dots-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-jpower-hitachi-macnica-physical-ai",
+      "revision": 1
+    },
+    {
+      "id": "src-3dtouch-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-agile-robots-series-f",
+      "revision": 1
+    },
+    {
+      "id": "src-airoa-0",
+      "revision": 1
+    },
+    {
+      "id": "src-airoa-0-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-arcadian-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-boston-dynamics-atlas-20260105",
+      "revision": 1
+    },
+    {
+      "id": "src-boston-dynamics-globalfoundries",
+      "revision": 1
+    },
+    {
+      "id": "src-cosmos-3-launch",
+      "revision": 1
+    },
+    {
+      "id": "src-deconav-act-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-dexlink-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-familymart-tx-ghost-20261119",
+      "revision": 1
+    },
+    {
+      "id": "src-ff-omnimind-robocoliseum",
+      "revision": 1
+    },
+    {
+      "id": "src-fluent-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-forcesteed-leivor-release",
+      "revision": 1
+    },
+    {
+      "id": "src-foveawam-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-franka-fr3-duo-gemini",
+      "revision": 1
+    },
+    {
+      "id": "src-fujitsu-kozuchi-physical-os",
+      "revision": 1
+    },
+    {
+      "id": "src-gemini-robotics-2",
+      "revision": 1
+    },
+    {
+      "id": "src-gemini-robotics-2-5",
+      "revision": 1
+    },
+    {
+      "id": "src-genie-4-api",
+      "revision": 1
+    },
+    {
+      "id": "src-genie-4-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "src-genie-4-research",
+      "revision": 1
+    },
+    {
+      "id": "src-gigaworld-policy-06-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-google-project-genie-20260129",
+      "revision": 1
+    },
+    {
+      "id": "src-groot-2-research",
+      "revision": 1
+    },
+    {
+      "id": "src-gxo-apptronik-loi",
+      "revision": 1
+    },
+    {
+      "id": "src-hololab-robot-simulation-kit",
+      "revision": 1
+    },
+    {
+      "id": "src-ictu-physical-ai-convention-2026",
+      "revision": 1
+    },
+    {
+      "id": "src-id-logistics-terra-robotics-202611",
+      "revision": 1
+    },
+    {
+      "id": "src-iris-jilby-unidy",
+      "revision": 1
+    },
+    {
+      "id": "src-iris-ntt-west-multi-robot",
+      "revision": 1
+    },
+    {
+      "id": "src-isaac-reference-humanoid",
+      "revision": 1
+    },
+    {
+      "id": "src-jepa-dots-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-jpower-hitachi-macnica-physical-ai",
+      "revision": 1
+    },
+    {
+      "id": "src-ntt-west-kyoto-physical-ai-training",
+      "revision": 1
+    },
+    {
+      "id": "src-nvidia-ces-2026",
+      "revision": 1
+    },
+    {
+      "id": "src-nvidia-corl-20261109",
+      "revision": 1
+    },
+    {
+      "id": "src-nvidia-gtc-models",
+      "revision": 1
+    },
+    {
+      "id": "src-pi-mem",
+      "revision": 1
+    },
+    {
+      "id": "src-skild-series-c-20260114",
+      "revision": 1
+    },
+    {
+      "id": "src-ugo-physical-ai-fabric",
+      "revision": 1
+    },
+    {
+      "id": "src-xiaomi-robotics-1",
+      "revision": 1
+    }
+  ],
+  "context_truncated": true,
+  "git_commit": "f8e0fd8b1998e43210dc0796a2c705bdc49e4d7d",
+  "mode": "core",
+  "period": {
+    "end": "2026-11-30",
+    "start": "2026-11-01"
+  },
+  "period_type": "monthly",
+  "profiles": [
+    "academy",
+    "research",
+    "executive",
+    "business"
+  ],
+  "run_id": "run-d9d56d82f5c2930c0006",
+  "schema_version": "1.0",
+  "snapshot_digest": "35192bc489882b3cb11e0029003f97be1d2c4509e1584bdc985f5c31334e4157"
+}

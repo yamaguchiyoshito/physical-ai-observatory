@@ -1,0 +1,42 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-agile-robots-series-f",
+      "revision": 1
+    },
+    {
+      "id": "evt-ictu-physical-ai-hub-launch",
+      "revision": 1
+    },
+    {
+      "id": "evt-ictu-physical-ai-workshop-20261115",
+      "revision": 1
+    },
+    {
+      "id": "evt-kats-robot-manipulation-dataset-ks-proposal",
+      "revision": 1
+    },
+    {
+      "id": "evt-ntt-west-kyoto-physical-ai-training",
+      "revision": 1
+    },
+    {
+      "id": "evt-path-robotics-series-e",
+      "revision": 1
+    },
+    {
+      "id": "evt-weride-q3-2026",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202611-monthly-institutions-economics",
+  "interpretation": "67件を主論点で排他的に整理したうち7件。学習データの規約、実機を使える研究・教育環境、供給と開発への資本、運用・データ事業の収益は、モデルと機体の外にある補完能力である。標準案は成立済み規格ではなく、教育開催は技能獲得の実測ではなく、調達額・売上は導入の利益や顧客の投資回収ではない。",
+  "limitations": "今回の編集上の主分類であり、事象の複数の意味や既存Entity taxonomyを変更しない。選択的遡及観測の件数であり、技術市場のシェア・研究の優劣・発表の全数ではない。",
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "標準・人材・資本：11月の観測構造",
+  "type": "insight"
+}

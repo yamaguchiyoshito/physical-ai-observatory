@@ -60,6 +60,24 @@
     "title": "データの取得方法と実機の適応条件を追跡する経験来歴管理が、技能移植の評価・再利用に役立つ可能性がある。"
   },
   {
+    "id": "hyp-202611-monthly-data-contract",
+    "revision": 1,
+    "status": "proposed",
+    "title": "機体間の学習データ変換・品質評価に関する需要仮説"
+  },
+  {
+    "id": "hyp-202611-monthly-physical-handoff",
+    "revision": 1,
+    "status": "proposed",
+    "title": "物理状態の引き渡し契約による異種機体連携の改善仮説"
+  },
+  {
+    "id": "hyp-202611-monthly-regression-service",
+    "revision": 1,
+    "status": "proposed",
+    "title": "実機と仮想の回帰評価・変更来歴を共有するサービスの需要仮説"
+  },
+  {
     "id": "hyp-202612-business-research",
     "revision": 1,
     "status": "proposed",

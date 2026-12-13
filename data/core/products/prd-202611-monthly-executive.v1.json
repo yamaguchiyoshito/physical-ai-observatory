@@ -1,0 +1,277 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202611-monthly-development-loop",
+      "revision": 1
+    },
+    {
+      "id": "fig-202611-monthly-adoption-gates",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202611-monthly-executive",
+  "manifest_id": "run-d9d56d82f5c2930c0006",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-30",
+    "start": "2026-11-01"
+  },
+  "profile": "executive",
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "Physical AIに対する技術開発・事業開発の資源配分を検討する。モデル自体の開発競争へ参加するか、実世界の経験を学習資産へ変換する能力を持つか、機体・設備・現場を接続して反復検証する能力を持つかを分ける。ここでは公開情報だけを根拠とし、特定企業の社内予算、人員、既存能力、顧客需要、投資合意は未確認である。"
+        },
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026年12月13日に遡及整理した11月1〜30日の観測。日別の事象日または公表日で重複を除いた67件、参照する版付きClaimは144件、観測事象が配置された日は28日である。11/7・21は一次根拠不足の限定形式。月全体を探索したが毎日の全探索枠を消化したものではなく、研究者・企業による報告、一部の原論文要旨・公式資料取得本文に依拠する。後日入手した資料と当時の発表を区別し、製品・投資・計画を実績へ置き換えない。"
+        }
+      ],
+      "heading": "判断すべきこと"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-tutor-trace-closed-loop",
+              "revision": 1
+            },
+            {
+              "id": "clm-lerobot-v070-streaming",
+              "revision": 1
+            },
+            {
+              "id": "clm-lerobot-v070-interactive",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-unified-dev",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-consultation",
+              "revision": 1
+            }
+          ],
+          "text": "11月の観測では研究モデルの進展と並行して開発基盤が拡張した。TRACEは仮想・実機の反復較正、LeRobot 0.7はデータの直接利用と実行時の対話、LEIVORは共通の開発環境と機種別Adapterを提示した。KATSは学習データの標準案を公表した。これらは学習・評価・接続の作業自体を共通化する事象であるが、相互運用性や生産性の実測を一括して証明しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-bd-gf-singapore-missions",
+              "revision": 1
+            },
+            {
+              "id": "clm-mujin-green-logistics-cells",
+              "revision": 1
+            },
+            {
+              "id": "clm-jpower-hitachi-macnica-agreement",
+              "revision": 1
+            },
+            {
+              "id": "clm-tges-macnica-inspection-agreement",
+              "revision": 1
+            },
+            {
+              "id": "clm-sompo-ntt-care-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-gxo-apptronik-rollout",
+              "revision": 1
+            }
+          ],
+          "text": "産業側ではGlobalFoundriesのSpot点検で9万件超・ミッション成功率99%の企業報告があり、Mujinは自動倉庫とロボット6セルの接続事例を公表した。Jパワー等の重要インフラ基盤、TGES等の設備点検、SOMPO・NTTの介護間接業務、GXO・Apptronikの物流は共同検討や運用試験・条件付き計画を含む。GXOの最大1,000台は条件付き意向であって発注実績ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202611-monthly-development-system",
+              "revision": 1
+            },
+            {
+              "id": "ins-202611-monthly-experience-learning",
+              "revision": 1
+            },
+            {
+              "id": "ins-202611-monthly-evaluation-development",
+              "revision": 1
+            },
+            {
+              "id": "ins-202611-monthly-industrial-operation",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            }
+          ],
+          "text": "選択肢Aは基盤モデル・機体の独自研究である。高い技術差別化を目指せる一方、学習データ、計算資源、実機、評価研究の持続的な投入が必要になり、顧客業務との接続が遅れる可能性がある。選択肢Bは既存の方策・機体を活用し、データ契約、機体Adapter、変更来歴、仮想・実機の回帰評価を再利用可能な開発資産として整えること。選択肢Cは特定の業務に絞った統合・運用支援である。顧客の作業標準・施設設備・安全責任と近い一方、個別設定が大きければ横展開が難しい。選択肢Dは観測と実験環境の維持に限定し、事業の開始条件が揃うまで待つことである。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-physical-handoff",
+              "revision": 1
+            },
+            {
+              "id": "ins-202611-monthly-industrial-operation",
+              "revision": 1
+            }
+          ],
+          "text": "現段階ではBを軸にCの具体的業務で検証する構成を優先候補とする。業務で発生する検証・接続・復旧の知識を抽出して再利用できれば、特定モデルや機体の改良を待つだけでなく、複数の開発・運用主体へ提供できる可能性がある。ただし汎用基盤を先に全面開発すると、実際の需要と運用条件を外すリスクがある。技術基盤の範囲は公開可能または許可済みの実験条件と、顧客の反復的な負担の検証結果によって決める。"
+        }
+      ],
+      "heading": "根拠と選択肢"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-physical-handoff",
+              "revision": 1
+            },
+            {
+              "id": "ins-202611-monthly-institutions-economics",
+              "revision": 1
+            }
+          ],
+          "text": "起動時に必要なのは、対象業務を定義できる現場側の責任者、ロボット・制御・データを接続する技術者、評価条件と結果を管理する担当、利用権を確認したデータ、仮想・実機の検証環境である。初期の技術検証と導入後の運用主体は同一とは限らない。起動資本に対し、持続資本として検証環境の保守、機体の故障・交換、モデル・データ更新、顧客サポート、現場での安全確認に必要な費用・人員・責任を別に見積もる。特定の予算や契約額は公開情報から推定しない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-202611-monthly-development-system",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            },
+            {
+              "id": "clm-gxo-apptronik-rollout",
+              "revision": 1
+            },
+            {
+              "id": "clm-path-robotics-series-e",
+              "revision": 1
+            },
+            {
+              "id": "clm-agile-robots-series-f",
+              "revision": 1
+            }
+          ],
+          "text": "最大のリスクは、技術デモを採算の見通しに読み替えること、共通基盤を作った結果として回帰評価の範囲が過大になること、利用権や現場の安全責任を後から確定しようとすることである。研究の成功率、機体対応数、試験配置台数、条件付き発注意向、事業売上は異なる指標である。資本調達の規模から自組織の事業機会や優位性を確定しない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-physical-handoff",
+              "revision": 1
+            }
+          ],
+          "text": "着手判断は可逆性を重視する。最初に顧客業務の状態・試験・変更来歴の記録を作り、共通化すべき範囲を二つ以上の構成で検証する。特定ベンダーに閉じるアダプタ投資、再配布できないデータ取得、実機運用の安全責任を伴う契約は検証後の段階で判断する。"
+        }
+      ],
+      "heading": "必要資源とリスク"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-physical-handoff",
+              "revision": 1
+            }
+          ],
+          "text": "提案する第一ゲートは4週間程度の限定調査・技術試験である。複数の導入主体から、検証準備、環境差、変更影響、復旧が反復的な負担かを確認する。第二ゲートでは公開・許可済みの2構成×12課題を同一条件で比較し、試験関連の人時30%削減（提案値）、重大な見逃し増加なし、利用できるデータ・検証環境・運営主体の存在を判定条件とする。工数削減と安全関連の合否を交換条件にしない。第三ゲートで継続利用意向、導入・保守の原価、事業運営主体と資金負担を確認し、継続・対象縮小・休眠・撤退を審議する。現時点で実行予算・人員・顧客合意は承認していない。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "ins-202611-monthly-industrial-operation",
+              "revision": 1
+            },
+            {
+              "id": "ins-202611-monthly-institutions-economics",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-regression-service",
+              "revision": 1
+            },
+            {
+              "id": "hyp-202611-monthly-data-contract",
+              "revision": 1
+            }
+          ],
+          "text": "次の月次ではKATSの最終規格と企業の採用、GXO等の条件付き計画の実績化、実運用の停止・介入・保守の測定、研究基盤の利用実績を追う。新たな情報が投資仮説を支持しない場合は優先順位を再評価する。"
+        }
+      ],
+      "heading": "判断条件と次の審議"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11｜モデル投資と実装・検証能力への資源配分",
+  "type": "product"
+}

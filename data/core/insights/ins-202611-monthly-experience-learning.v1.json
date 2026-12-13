@@ -1,0 +1,54 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-airoa-0",
+      "revision": 1
+    },
+    {
+      "id": "evt-airoa-0-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-pyrua-datafarm-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-groot-2-research",
+      "revision": 2
+    },
+    {
+      "id": "evt-pear-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-ropedia-xperience-2",
+      "revision": 1
+    },
+    {
+      "id": "evt-robocap-10k-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-gigaworld-policy-06-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-rhoda-mobile-dva",
+      "revision": 1
+    },
+    {
+      "id": "evt-wall-oss-10-announcement",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202611-monthly-experience-learning",
+  "interpretation": "67件を主論点で排他的に整理したうち10件。人間実演、動画、3D環境、仮想強化学習、合成データを、ロボット本体の保有台数から独立して調達・生成する方向が見える。ただしデータ量、行動表現への変換、計算資源、未知環境での妥当性は異なる変数であり、収集規模だけで実機の転移性能を予測できない。",
+  "limitations": "今回の編集上の主分類であり、事象の複数の意味や既存Entity taxonomyを変更しない。選択的遡及観測の件数であり、技術市場のシェア・研究の優劣・発表の全数ではない。",
+  "recorded_at": "2026-12-13T19:42:50+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "経験データ・学習：11月の観測構造",
+  "type": "insight"
+}

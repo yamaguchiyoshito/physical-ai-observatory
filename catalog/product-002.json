@@ -1,5 +1,38 @@
 [
   {
+    "id": "prd-20261118-daily-standard",
+    "period": {
+      "end": "2026-11-18",
+      "start": "2026-11-18"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-18｜世界状態・目的・接触情報の表現を分ける"
+  },
+  {
+    "id": "prd-20261119-brief",
+    "period": {
+      "end": "2026-11-19",
+      "start": "2026-11-19"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-19｜60秒 Brief：Physical AIを業務へ接続する"
+  },
+  {
+    "id": "prd-20261119-daily-standard",
+    "period": {
+      "end": "2026-11-19",
+      "start": "2026-11-19"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-19｜仮想世界から業務の閉ループへ：設備・制御・人の結合"
+  },
+  {
     "id": "prd-20261120-brief",
     "period": {
       "end": "2026-11-20",

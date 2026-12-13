@@ -1,5 +1,23 @@
 [
   {
+    "id": "src-jepa-dots-paper",
+    "published_on": "2026-11-18",
+    "publisher": "Xianhao Pan et al.",
+    "revision": 1,
+    "status": "verified",
+    "title": "JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control",
+    "url": "https://arxiv.org/abs/2611.24062"
+  },
+  {
+    "id": "src-jhrti-kanto-factory",
+    "published_on": "2026-08-26",
+    "publisher": "J-HRTI",
+    "revision": 1,
+    "status": "verified",
+    "title": "J-HRTI関東データファクトリーの稼働開始",
+    "url": "https://j-hrti.com/pr-20260826-df/"
+  },
+  {
     "id": "src-jpower-hitachi-macnica-physical-ai",
     "published_on": "2026-11-19",
     "publisher": "日立製作所（Jパワー・マクニカとの共同発表）",
@@ -63,6 +81,15 @@
     "url": "https://huggingface.co/blog/lerobot/lerobot-release-v070"
   },
   {
+    "id": "src-mecka-series-c",
+    "published_on": "2026-12-08",
+    "publisher": "Mecka",
+    "revision": 1,
+    "status": "verified",
+    "title": "Mecka — Series C announcement",
+    "url": "https://www.mecka.ai/news"
+  },
+  {
     "id": "src-memories-replay",
     "published_on": "2026-12-08",
     "publisher": "Memories.ai",
@@ -88,6 +115,15 @@
     "status": "verified",
     "title": "日本政府のAIロボティクス戦略の決定",
     "url": "https://www.meti.go.jp/policy/mono_info_service/mono/robot/index.html"
+  },
+  {
+    "id": "src-micron-automotive-lpddr6",
+    "published_on": "2026-12-10",
+    "publisher": "Micron Technology",
+    "revision": 1,
+    "status": "verified",
+    "title": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge",
+    "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-first-ship-automotive-grade-lpddr6-accelerating-ai"
   },
   {
     "id": "src-molmoact-2",
@@ -288,6 +324,33 @@
     "url": "https://openai.com/index/introducing-prism/"
   },
   {
+    "id": "src-opensauce-paper",
+    "published_on": "2026-12-10",
+    "publisher": "Peiyan Li et al.",
+    "revision": 1,
+    "status": "verified",
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "url": "https://arxiv.org/abs/2612.17072"
+  },
+  {
+    "id": "src-oxa-nexsys",
+    "published_on": "2026-12-08",
+    "publisher": "Oxa",
+    "revision": 1,
+    "status": "verified",
+    "title": "Oxa Launches Oxa NexSys",
+    "url": "https://oxa.tech/news-and-insights/oxa-launches-oxa-nexsys/"
+  },
+  {
+    "id": "src-panasonic-noble-machines-investment",
+    "published_on": "2026-12-09",
+    "publisher": "パナソニック",
+    "revision": 1,
+    "status": "verified",
+    "title": "米国のヒューマノイドロボット開発企業Noble Machinesへ出資",
+    "url": "https://news.panasonic.com/jp/press/jn261209-1"
+  },
+  {
     "id": "src-panasonic-t-rex",
     "published_on": "2026-11-05",
     "publisher": "パナソニック ホールディングス",
@@ -475,68 +538,5 @@
     "status": "verified",
     "title": "RoboDojo Leaderboard — Robot Manipulation Policy Rankings",
     "url": "https://robodojo-benchmark.com/leaderboard?bench=sim"
-  },
-  {
-    "id": "src-robotera-china-post-test",
-    "published_on": "2026-11-26",
-    "publisher": "ROBOTERA",
-    "revision": 1,
-    "status": "verified",
-    "title": "ROBOTERA Puts 45 Humanoid Robots into Large-Scale Fleet Operations at China Post",
-    "url": "https://www.newswire.ca/news-releases/robotera-puts-45-humanoid-robots-into-large-scale-fleet-operations-at-china-post-880551690.html"
-  },
-  {
-    "id": "src-robouniverse-10k-release",
-    "published_on": "2026-11-25",
-    "publisher": "Einsia AI",
-    "revision": 1,
-    "status": "verified",
-    "title": "Einsia AI Open-Source RoboUniverse-10K, the First 10K-Scale RL Environment Suite for Agential Robotics",
-    "url": "https://www.prnewswire.com/news-releases/einsia-ai-open-source-robouniverse-10k-the-first-10k-scale-rl-environment-suite-for-agential-robotics-302950545.html"
-  },
-  {
-    "id": "src-ropedia-xperience-2",
-    "published_on": "2026-11-12",
-    "publisher": "Hao Li et al.",
-    "revision": 1,
-    "status": "verified",
-    "title": "Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors",
-    "url": "https://arxiv.org/abs/2611.17060"
-  },
-  {
-    "id": "src-rynnbrain-10",
-    "published_on": null,
-    "publisher": "Alibaba DAMO Academy",
-    "revision": 1,
-    "status": "verified",
-    "title": "RynnBrain official repository",
-    "url": "https://github.com/alibaba-damo-academy/RynnBrain"
-  },
-  {
-    "id": "src-sensenova-roborsi-full-release",
-    "published_on": "2026-11-25",
-    "publisher": "SenseTime",
-    "revision": 1,
-    "status": "verified",
-    "title": "SenseNova-RoboRSI-27B Full Release Outscores GPT-6-Astra, Pushing the Limits of a 27B Model with Recursive Self-Improvement",
-    "url": "https://www.sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138"
-  },
-  {
-    "id": "src-serve-shared-space-model",
-    "published_on": "2026-12-02",
-    "publisher": "Serve Robotics",
-    "revision": 1,
-    "status": "verified",
-    "title": "Serve Shared-Space Foundation Model announcement",
-    "url": "https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/index.html"
-  },
-  {
-    "id": "src-serve-tmobile-partnership",
-    "published_on": "2026-12-11",
-    "publisher": "Serve Robotics",
-    "revision": 1,
-    "status": "verified",
-    "title": "Serve Robotics and T-Mobile Announce Strategic Partnership to Advance Physical AI with 5G-Advanced Connectivity",
-    "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-and-t-mobile-announce-strategic-partnership"
   }
 ]

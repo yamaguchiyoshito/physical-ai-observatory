@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Oxa NexSys",
+  "categories": [
+    "industrial-autonomy",
+    "safety"
+  ],
+  "classification": "public",
+  "definition": "産業用移動機械向けの統合自律化プラットフォーム。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "Introducing Oxa NexSys",
+      "source": {
+        "id": "src-oxa-nexsys",
+        "revision": 1
+      },
+      "support": "製品名と対象。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-oxa-nexsys",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Oxa NexSys",
+  "type": "entity"
+}

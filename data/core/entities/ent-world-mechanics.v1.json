@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "World Mechanics",
+  "categories": [
+    "interpretability",
+    "physical-ai"
+  ],
+  "classification": "public",
+  "definition": "物理世界で使われるモデルの解釈可能性を研究する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "CEO letter",
+      "source": {
+        "id": "src-world-mechanics-preseed",
+        "revision": 1
+      },
+      "support": "社名と研究方針。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-world-mechanics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "World Mechanics",
+  "type": "entity"
+}

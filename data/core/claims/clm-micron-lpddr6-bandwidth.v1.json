@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "ベンダーの構成比較。実際のロボットの推論・制御速度や消費電力の測定ではない。",
+  "evidence": [
+    {
+      "locator": "Automotive LPDDR6 bandwidth paragraph",
+      "source": {
+        "id": "src-micron-automotive-lpddr6",
+        "revision": 1
+      },
+      "support": "約80%増と2TB/s超。"
+    }
+  ],
+  "id": "clm-micron-lpddr6-bandwidth",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Micronは比較可能なLPDDR5X構成比で約80%多い帯域、2TB/s超のシステムメモリ帯域を説明した。",
+  "status": "verified",
+  "title": "メモリ帯域の説明",
+  "type": "claim"
+}

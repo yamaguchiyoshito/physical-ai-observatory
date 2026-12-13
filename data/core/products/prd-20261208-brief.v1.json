@@ -1,0 +1,85 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261208-brief",
+  "manifest_id": "run-d8e9fb651673729cc6d9",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-08",
+    "start": "2026-12-08"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-niantic-vega-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-memories-replay-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-mecka-series-c-amount",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-certificate",
+              "revision": 1
+            }
+          ],
+          "text": "Vegaは実寸3D再構築、Memories Replayは一人称映像の索引化を扱う。Meckaは1億2600万ドル調達を掲載。Oxaは特定のターミナルトラクター型式の安全関連型式審査証明を公表。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261208-data-and-assurance",
+              "revision": 1
+            }
+          ],
+          "text": "データ供給と機械の安全保証は異なる責任である。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-memories-replay-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-certificate",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-architecture",
+              "revision": 1
+            }
+          ],
+          "text": "取得・利用権、適用範囲、変更後の再検証を確認する。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-08｜60秒 Brief：データ資産と完成機械の安全",
+  "type": "product"
+}

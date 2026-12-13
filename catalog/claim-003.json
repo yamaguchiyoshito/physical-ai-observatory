@@ -1,5 +1,40 @@
 [
   {
+    "claim_kind": "announcement",
+    "id": "clm-groot-2-corl-announcement",
+    "revision": 1,
+    "status": "verified",
+    "title": "CoRL公表日"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-groot-2-one-shot-adaptation",
+    "revision": 1,
+    "status": "verified",
+    "title": "少数実演による適応"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-groot-2-research-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T 2：世界と行動の同時予測：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-groot-2-research-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T 2：世界と行動の同時予測：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-groot-2-research-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T 2：世界と行動の同時予測：主張3"
+  },
+  {
     "claim_kind": "research-result",
     "id": "clm-groot-2-research-04",
     "revision": 1,
@@ -295,6 +330,20 @@
   },
   {
     "claim_kind": "announcement",
+    "id": "clm-mecka-series-c-amount",
+    "revision": 1,
+    "status": "verified",
+    "title": "MeckaのシリーズC"
+  },
+  {
+    "claim_kind": "other",
+    "id": "clm-mecka-series-c-data-business",
+    "revision": 1,
+    "status": "verified",
+    "title": "物理AIデータ供給への位置付け"
+  },
+  {
+    "claim_kind": "announcement",
     "id": "clm-memories-replay-01",
     "revision": 1,
     "status": "verified",
@@ -330,6 +379,20 @@
   },
   {
     "claim_kind": "announcement",
+    "id": "clm-micron-lpddr6-bandwidth",
+    "revision": 1,
+    "status": "verified",
+    "title": "メモリ帯域の説明"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-micron-lpddr6-sampling",
+    "revision": 1,
+    "status": "verified",
+    "title": "車載LPDDR6のサンプル提供"
+  },
+  {
+    "claim_kind": "announcement",
     "id": "clm-molmoact-2-01",
     "revision": 1,
     "status": "verified",
@@ -355,68 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "自動倉庫とロボットセルの連携"
-  },
-  {
-    "claim_kind": "deployment",
-    "id": "clm-mujin-green-logistics-control",
-    "revision": 1,
-    "status": "verified",
-    "title": "3D認識と動的積み付け"
-  },
-  {
-    "claim_kind": "commercial-result",
-    "id": "clm-mujin-green-logistics-throughput",
-    "revision": 1,
-    "status": "verified",
-    "title": "単体ロボット処理能力"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-mujoco-v400-plasticity",
-    "revision": 1,
-    "status": "verified",
-    "title": "弾塑性変形の状態表現"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-mujoco-v400-python",
-    "revision": 1,
-    "status": "verified",
-    "title": "Python配布構成の分割"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-mujoco-v400-speculative-contact",
-    "revision": 1,
-    "status": "verified",
-    "title": "高速移動物体の接触表現"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-mujoco-v401-regression",
-    "revision": 1,
-    "status": "verified",
-    "title": "物理エンジンの回帰修正"
-  },
-  {
-    "claim_kind": "policy",
-    "id": "clm-nedo-multimodal-call-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "国産マルチモーダル基盤モデル開発事業の公募：主張1"
-  },
-  {
-    "claim_kind": "policy",
-    "id": "clm-nedo-multimodal-selection-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "国産マルチモーダル基盤モデル事業の採択：主張1"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-nedo-multimodal-selection-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "国産マルチモーダル基盤モデル事業の採択：主張2"
   }
 ]

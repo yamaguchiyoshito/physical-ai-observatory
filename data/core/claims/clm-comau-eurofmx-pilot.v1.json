@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "研究開発・検証計画。溶接品質や工数の削減効果は未確認。",
+  "evidence": [
+    {
+      "locator": "euroFMX paragraph",
+      "source": {
+        "id": "src-comau-eurofmx-grail-20261210",
+        "revision": 1
+      },
+      "support": "溶接の産業パイロット。"
+    }
+  ],
+  "id": "clm-comau-eurofmx-pilot",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "ComauはEU資金によるeuroFMXで電池セルのバスバー溶接の分析・最適化に向け産業パイロットを開発すると公表した。",
+  "status": "verified",
+  "title": "電池製造のレーザー溶接研究",
+  "type": "claim"
+}

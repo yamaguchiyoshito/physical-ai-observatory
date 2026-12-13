@@ -1,0 +1,78 @@
+{
+  "caption": "配送・研究事例に基づく一般化した概念図。Serveの実装構成を示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "工程",
+      "relation": "sequence",
+      "to": "n1"
+    },
+    {
+      "from": "n1",
+      "label": "工程",
+      "relation": "sequence",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "工程",
+      "relation": "sequence",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261211-edge-network-boundary",
+  "message": "通信・計算の補完と機体内の安全動作を異なる責任として検証する。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "機体の観測",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "通信・計算支援",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "n2",
+      "label": "機体の動作",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "n3",
+      "label": "停止・復旧の評価",
+      "role": "insight",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "refs": [
+    {
+      "id": "clm-serve-tmobile-partnership-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-serve-tmobile-partnership-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-far-1-navigation-01",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "機体内制御と通信側支援の検証境界",
+  "type": "figure"
+}

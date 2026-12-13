@@ -1,0 +1,35 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261212-brief",
+  "manifest_id": "run-cd73360731bd6e645ff3",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-12",
+    "start": "2026-12-12"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [
+            {
+              "id": "src-robopad-neurips-2026-program",
+              "revision": 1
+            }
+          ],
+          "text": "RoboPADの12月12日開催予定と研究テーマを確認したが、実施後の結果・新規研究成果は確認できなかった。11日以前の発表の二次報道は再登録しない。実施記録・論文・評価データの公開を追う。"
+        }
+      ],
+      "heading": "観測範囲と根拠の不足"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-12｜60秒 Brief：開催予定と新規研究結果を区別",
+  "type": "product"
+}

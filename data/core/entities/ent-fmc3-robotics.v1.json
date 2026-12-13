@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "FMC³ Robotics",
+  "categories": [
+    "industrial-robotics",
+    "robot-learning"
+  ],
+  "classification": "public",
+  "definition": "産業向けの身体知能・ロボット学習技術を開発する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "企業発表本文",
+      "source": {
+        "id": "src-fmc3-robosyn-challenge",
+        "revision": 1
+      },
+      "support": "名称と領域。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-fmc3-robotics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "FMC³ Robotics",
+  "type": "entity"
+}

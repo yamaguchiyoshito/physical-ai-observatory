@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "競技条件内の企業報告。実機の成功率とは別。",
+  "evidence": [
+    {
+      "locator": "results",
+      "source": {
+        "id": "src-fmc3-robosyn-challenge",
+        "revision": 1
+      },
+      "support": "808/1000。"
+    }
+  ],
+  "id": "clm-fmc3-robosyn-simulation",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FMC³ Roboticsは10双腕操作タスクのシミュレーション評価で1000試行中808試行成功と報告した。",
+  "status": "verified",
+  "title": "シミュレーション試行数",
+  "type": "claim"
+}

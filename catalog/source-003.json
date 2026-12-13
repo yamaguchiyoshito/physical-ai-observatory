@@ -1,5 +1,86 @@
 [
   {
+    "id": "src-robopad-neurips-2026-program",
+    "published_on": null,
+    "publisher": "RoboPAD organizers",
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboPAD: Post-Training Adaptation of Robot Foundation Models",
+    "url": "https://robotpad2026.github.io/"
+  },
+  {
+    "id": "src-robosynchallenge-official",
+    "published_on": null,
+    "publisher": "RoboSynChallenge organizers",
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboSynChallenge official benchmark",
+    "url": "https://robosyn-bench.net/"
+  },
+  {
+    "id": "src-robotera-china-post-test",
+    "published_on": "2026-11-26",
+    "publisher": "ROBOTERA",
+    "revision": 1,
+    "status": "verified",
+    "title": "ROBOTERA Puts 45 Humanoid Robots into Large-Scale Fleet Operations at China Post",
+    "url": "https://www.newswire.ca/news-releases/robotera-puts-45-humanoid-robots-into-large-scale-fleet-operations-at-china-post-880551690.html"
+  },
+  {
+    "id": "src-robouniverse-10k-release",
+    "published_on": "2026-11-25",
+    "publisher": "Einsia AI",
+    "revision": 1,
+    "status": "verified",
+    "title": "Einsia AI Open-Source RoboUniverse-10K, the First 10K-Scale RL Environment Suite for Agential Robotics",
+    "url": "https://www.prnewswire.com/news-releases/einsia-ai-open-source-robouniverse-10k-the-first-10k-scale-rl-environment-suite-for-agential-robotics-302950545.html"
+  },
+  {
+    "id": "src-ropedia-xperience-2",
+    "published_on": "2026-11-12",
+    "publisher": "Hao Li et al.",
+    "revision": 1,
+    "status": "verified",
+    "title": "Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors",
+    "url": "https://arxiv.org/abs/2611.17060"
+  },
+  {
+    "id": "src-rynnbrain-10",
+    "published_on": null,
+    "publisher": "Alibaba DAMO Academy",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain official repository",
+    "url": "https://github.com/alibaba-damo-academy/RynnBrain"
+  },
+  {
+    "id": "src-sensenova-roborsi-full-release",
+    "published_on": "2026-11-25",
+    "publisher": "SenseTime",
+    "revision": 1,
+    "status": "verified",
+    "title": "SenseNova-RoboRSI-27B Full Release Outscores GPT-6-Astra, Pushing the Limits of a 27B Model with Recursive Self-Improvement",
+    "url": "https://www.sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138"
+  },
+  {
+    "id": "src-serve-shared-space-model",
+    "published_on": "2026-12-02",
+    "publisher": "Serve Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Serve Shared-Space Foundation Model announcement",
+    "url": "https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/index.html"
+  },
+  {
+    "id": "src-serve-tmobile-partnership",
+    "published_on": "2026-12-11",
+    "publisher": "Serve Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Serve Robotics and T-Mobile Announce Strategic Partnership to Advance Physical AI with 5G-Advanced Connectivity",
+    "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-and-t-mobile-announce-strategic-partnership"
+  },
+  {
     "id": "src-skild-series-c-20260114",
     "published_on": "2026-01-14",
     "publisher": "Skild AI",
@@ -7,6 +88,15 @@
     "status": "verified",
     "title": "Announcing Series C",
     "url": "https://skild.ai/blogs/series-c"
+  },
+  {
+    "id": "src-slip-robotics-series-c",
+    "published_on": "2026-12-10",
+    "publisher": "Slip Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Slip Robotics Raises $60 Million to Make Moving the Heaviest Loads Simple",
+    "url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million"
   },
   {
     "id": "src-sompo-ntt-care-20261112",
@@ -133,6 +223,15 @@
     "status": "verified",
     "title": "WRD 3.0 Secures Ninth Championship Title, Making WeRide the China Urban Intelligent Driving Competition's Only Nine-Time Champion",
     "url": "https://ir.weride.ai/news-releases/news-release-details/wrd-30-secures-ninth-championship-title-making-weride-china"
+  },
+  {
+    "id": "src-world-mechanics-preseed",
+    "published_on": "2026-12-09",
+    "publisher": "World Mechanics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Letter from our CEO",
+    "url": "https://worldmechanics.ai/blog/letter-from-our-ceo/"
   },
   {
     "id": "src-xiaomi-robotics-0",

@@ -1,0 +1,62 @@
+{
+  "accepted_at": "2026-12-13T22:42:59.319306+09:00",
+  "added": [
+    {
+      "id": "src-world-mechanics-preseed",
+      "revision": 1
+    },
+    {
+      "id": "src-panasonic-noble-machines-investment",
+      "revision": 1
+    },
+    {
+      "id": "clm-world-mechanics-preseed",
+      "revision": 1
+    },
+    {
+      "id": "clm-world-mechanics-interpretability",
+      "revision": 1
+    },
+    {
+      "id": "clm-panasonic-noble-machines-investment",
+      "revision": 1
+    },
+    {
+      "id": "clm-noble-machines-moby-design",
+      "revision": 1
+    },
+    {
+      "id": "ent-world-mechanics",
+      "revision": 1
+    },
+    {
+      "id": "ent-noble-machines",
+      "revision": 1
+    },
+    {
+      "id": "evt-world-mechanics-preseed",
+      "revision": 1
+    },
+    {
+      "id": "evt-panasonic-noble-machines-investment",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261209-orchestration-observability",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261209-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261209-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "f135028b0bc8e5ecf529758f47abc801576b4ee1d145d8d82d69635e0f1e9f39",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-de64f06f74b7c8cf427a",
+  "warnings": []
+}

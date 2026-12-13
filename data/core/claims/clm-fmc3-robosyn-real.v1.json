@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "競技の10タスク・標準化した実機での企業報告。工場での稼働率ではない。",
+  "evidence": [
+    {
+      "locator": "results",
+      "source": {
+        "id": "src-fmc3-robosyn-challenge",
+        "revision": 1
+      },
+      "support": "156/200。"
+    }
+  ],
+  "id": "clm-fmc3-robosyn-real",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FMC³ Roboticsは主催者の標準化実機での最終評価で200試行中156試行成功と報告した。",
+  "status": "verified",
+  "title": "実機試行数",
+  "type": "claim"
+}

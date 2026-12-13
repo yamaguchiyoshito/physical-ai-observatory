@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-opensauce-paper",
+  "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 原典arXivの検索結果に表示された著者要旨。初回投稿12月10日16:48:52 UTC、JSTでは11日。",
+  "published_on": "2026-12-10",
+  "publisher": "Peiyan Li et al.",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2612.17072"
+}

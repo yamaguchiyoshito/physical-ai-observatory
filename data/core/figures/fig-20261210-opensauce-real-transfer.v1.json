@@ -1,0 +1,32 @@
+{
+  "caption": "著者のreal-to-real比較。ほかの設定や製造現場の成功率ではない。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "ゼロから開発",
+      "value": 30
+    },
+    {
+      "label": "技能を再利用",
+      "value": 94.4
+    }
+  ],
+  "evaluation_conditions": "論文要旨のreal-to-real平均テスト成功率。ゼロから開発した比較と技能利用。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-20261210-opensauce-real-transfer",
+  "message": "実機から実機への転移設定で明示的技能を利用した場合の比較。",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "refs": [
+    {
+      "id": "clm-opensauce-transfer-success",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "実機間の技能転移成功率",
+  "type": "figure",
+  "unit": "%"
+}

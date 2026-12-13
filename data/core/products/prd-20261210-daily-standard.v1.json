@@ -1,0 +1,211 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261210-opensauce-real-transfer",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261210-daily-standard",
+  "manifest_id": "run-5115c51fbbb28de27fa1",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-10",
+    "start": "2026-12-10"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-opensauce-skill-mcp",
+              "revision": 1
+            },
+            {
+              "id": "clm-opensauce-transfer-success",
+              "revision": 1
+            },
+            {
+              "id": "clm-opensauce-adaptation-resources",
+              "revision": 1
+            }
+          ],
+          "text": "OpenSauceはロボット開発を担当したコーディングエージェントの経験を明示的なタスク技能として抽出し、新しい環境のMCPインターフェースと組み合わせる研究である。8仮想環境と2実機構成でゼロからの開発と比較し、sim-to-sim 41.1→93.3%、sim-to-real 30.0→89.4%、real-to-real 30.0→94.4%の平均テスト成功率を報告した。適応時間33.5〜46.5%、トークン使用量29.8〜47.7%の削減も著者評価に限定される。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-bfl-mimic-acquisition-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-bfl-mimic-acquisition-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-micron-lpddr6-sampling",
+              "revision": 1
+            },
+            {
+              "id": "clm-micron-lpddr6-bandwidth",
+              "revision": 1
+            }
+          ],
+          "text": "Black Forest Labsはmimic roboticsの買収を発表し、統合ロボットシステムとFLUX世界・行動モデルの提供を構想する。Micronは車載LPDDR6の選定顧客向けサンプル提供を発表し、比較可能なLPDDR5X構成比で約80%の帯域増と2TB/s超のシステム帯域を説明した。サンプルは量産や実機性能を示さない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-slip-robotics-series-c",
+              "revision": 1
+            },
+            {
+              "id": "clm-slip-robotics-deployment",
+              "revision": 1
+            },
+            {
+              "id": "clm-slip-robotics-expansion-plan",
+              "revision": 1
+            },
+            {
+              "id": "clm-comau-eurofmx-pilot",
+              "revision": 1
+            },
+            {
+              "id": "clm-comau-grail-pilot",
+              "revision": 1
+            }
+          ],
+          "text": "Slip Roboticsは6000万ドルのSeries C、累計1億500万ドル調達を公表し、2023年以降の貨物搬送量17億ポンド超を自社報告した。ComauはEUのeuroFMXで電池のレーザー溶接、GRAILで構内物流と未知物体の操作を検証する産業パイロットを説明した。研究計画や累積値から導入効果を推計しない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-opensauce-skill-mcp",
+              "revision": 1
+            },
+            {
+              "id": "clm-opensauce-transfer-success",
+              "revision": 1
+            },
+            {
+              "id": "clm-opensauce-adaptation-resources",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261210-skill-resource-boundaries",
+              "revision": 1
+            }
+          ],
+          "text": "技能を環境非依存の記述へ抽出し、対象機体に依存する操作をインターフェースに分ける考えは、従来のモデル再学習を補完する可能性がある。再利用するのはコードそのものだけでなく、タスクの成立条件、失敗時の調整、検証手順を含む開発経験である。ただし技能の記述が正しくても、対象機体のセンサー、座標、力、制御周期が異なれば実行プログラムの検証が必要となる。MCPの存在は安全な制御周期を保証しない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-micron-lpddr6-sampling",
+              "revision": 1
+            },
+            {
+              "id": "clm-micron-lpddr6-bandwidth",
+              "revision": 1
+            },
+            {
+              "id": "clm-opensauce-adaptation-resources",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261210-skill-resource-boundaries",
+              "revision": 1
+            }
+          ],
+          "text": "実機の反応速度はモデルの推論だけでは決まらず、データ転送、メモリ、センサーの周期、エッジ側の電力・熱条件などに依存する。帯域の向上は必要条件の一つになり得るが、実際の遅延や連続動作時間を別途測る必要がある。適応のコストを減らす技術と、実行に使う資源の増減を同じ指標で比較しない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-slip-robotics-deployment",
+              "revision": 1
+            },
+            {
+              "id": "clm-slip-robotics-expansion-plan",
+              "revision": 1
+            },
+            {
+              "id": "clm-comau-eurofmx-pilot",
+              "revision": 1
+            },
+            {
+              "id": "clm-comau-grail-pilot",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261210-skill-resource-boundaries",
+              "revision": 1
+            }
+          ],
+          "text": "現場の実証では、溶接の品質や構内物流の例外処理といった業務固有の評価が不可欠である。物流の累積重量は使われた量を表す一方、導入準備や保守の負担が不明では採算を判断できない。モデル・技能・機体・業務の変更を別々に管理し、どこまで資産化すれば次の環境で再利用できるかを測る。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "OpenSauceは原典検索結果の著者要旨で確認した。論文初回投稿はUTC 12月10日、Micronは米東部12月10日であり、ともにJSTでは11日。Comauは公式発表日を採用。独立再現、工場での実運用費・安全結果は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-opensauce-transfer-success",
+              "revision": 1
+            },
+            {
+              "id": "clm-opensauce-adaptation-resources",
+              "revision": 1
+            },
+            {
+              "id": "clm-micron-lpddr6-bandwidth",
+              "revision": 1
+            },
+            {
+              "id": "clm-comau-eurofmx-pilot",
+              "revision": 1
+            },
+            {
+              "id": "clm-comau-grail-pilot",
+              "revision": 1
+            },
+            {
+              "id": "clm-slip-robotics-expansion-plan",
+              "revision": 1
+            }
+          ],
+          "text": "技能の再利用工数、対象環境アダプタ作成、制御遅延・メモリ消費・熱、安全停止、現場品質と保守負担を別々に記録する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-10｜技能の再利用、実行時の資源、現場での検証を分ける",
+  "type": "product"
+}

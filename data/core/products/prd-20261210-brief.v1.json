@@ -1,0 +1,89 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261210-brief",
+  "manifest_id": "run-5115c51fbbb28de27fa1",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-10",
+    "start": "2026-12-10"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-opensauce-transfer-success",
+              "revision": 1
+            },
+            {
+              "id": "clm-micron-lpddr6-sampling",
+              "revision": 1
+            },
+            {
+              "id": "clm-slip-robotics-series-c",
+              "revision": 1
+            },
+            {
+              "id": "clm-comau-eurofmx-pilot",
+              "revision": 1
+            },
+            {
+              "id": "clm-comau-grail-pilot",
+              "revision": 1
+            }
+          ],
+          "text": "OpenSauceは実機間転移の成功率30.0→94.4%を著者実験で報告。Micronは車載LPDDR6のサンプル提供。Slip Roboticsは6000万ドル調達、Comauは製造・構内物流の研究実証を説明した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261210-skill-resource-boundaries",
+              "revision": 1
+            }
+          ],
+          "text": "技能再利用の開発費、実行資源、現場品質を別に評価する。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-opensauce-adaptation-resources",
+              "revision": 1
+            },
+            {
+              "id": "clm-micron-lpddr6-bandwidth",
+              "revision": 1
+            },
+            {
+              "id": "clm-comau-grail-pilot",
+              "revision": 1
+            }
+          ],
+          "text": "適応人時、遅延・熱、安全と業務品質を測る。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-10｜60秒 Brief：ロボット技能と環境の分離",
+  "type": "product"
+}

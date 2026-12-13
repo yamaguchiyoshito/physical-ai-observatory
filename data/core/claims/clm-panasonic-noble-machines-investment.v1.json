@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "出資額は発表に記載なし。購入契約、共同製品、実稼働成果は未確認。",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-panasonic-noble-machines-investment",
+        "revision": 1
+      },
+      "support": "CVC経由の出資。"
+    }
+  ],
+  "id": "clm-panasonic-noble-machines-investment",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "パナソニックはSBIインベストメントと共同運営するCVCファンドを通じNoble Machinesへ出資したと発表した。",
+  "status": "verified",
+  "title": "産業用ヒューマノイド企業への出資",
+  "type": "claim"
+}

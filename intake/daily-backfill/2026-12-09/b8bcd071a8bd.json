@@ -1,0 +1,538 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "b8bcd071a8bd6eeb4b1fa87beafa57ef111921ab",
+  "model": "GPT-6.2",
+  "notes": "PR #24編集原稿を入力として再調査。選択的遡及観測であり30探索枠全消化・独立再現は未実施。DEC-01正本化中の編集候補。正式提出直前にmainを再固定し重複・版を再確認する。 PR #39統合後のmainへ再固定。",
+  "period": {
+    "end": "2026-12-09",
+    "start": "2026-12-09"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-world-mechanics-preseed",
+      "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 ",
+      "published_on": "2026-12-09",
+      "publisher": "World Mechanics",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Letter from our CEO",
+      "type": "source",
+      "url": "https://worldmechanics.ai/blog/letter-from-our-ceo/"
+    },
+    {
+      "classification": "public",
+      "id": "src-panasonic-noble-machines-investment",
+      "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 ",
+      "published_on": "2026-12-09",
+      "publisher": "パナソニック",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "米国のヒューマノイドロボット開発企業Noble Machinesへ出資",
+      "type": "source",
+      "url": "https://news.panasonic.com/jp/press/jn261209-1"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "企業代表者の発表。具体的な技術効果・売上の裏付けではない。",
+      "evidence": [
+        {
+          "locator": "The Case for Interpretability in the Physical World",
+          "source": {
+            "id": "src-world-mechanics-preseed",
+            "revision": 1
+          },
+          "support": "調達額と主導投資家。"
+        }
+      ],
+      "id": "clm-world-mechanics-preseed",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "World MechanicsはAndreessen Horowitz主導の3000万米ドルのプレシード調達を公表した。",
+      "status": "verified",
+      "title": "解釈可能性領域のプレシード調達",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "創業者の研究方針。安全認証や実証済み精度を意味しない。",
+      "evidence": [
+        {
+          "locator": "Interpretability as a New Engineering Discipline",
+          "source": {
+            "id": "src-world-mechanics-preseed",
+            "revision": 1
+          },
+          "support": "モデル内部と失敗の理解を重視。"
+        }
+      ],
+      "id": "clm-world-mechanics-interpretability",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "World Mechanicsは物理世界で動くモデルの内部計算・失敗要因を調べる解釈可能性の工学的研究を事業の方向として説明した。",
+      "status": "verified",
+      "title": "物理環境での解釈可能性研究",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "出資額は発表に記載なし。購入契約、共同製品、実稼働成果は未確認。",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-panasonic-noble-machines-investment",
+            "revision": 1
+          },
+          "support": "CVC経由の出資。"
+        }
+      ],
+      "id": "clm-panasonic-noble-machines-investment",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "パナソニックはSBIインベストメントと共同運営するCVCファンドを通じNoble Machinesへ出資したと発表した。",
+      "status": "verified",
+      "title": "産業用ヒューマノイド企業への出資",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "企業による特徴説明。全環境への適合や性能の第三者測定ではない。",
+      "evidence": [
+        {
+          "locator": "Noble Machines紹介とCEOコメント",
+          "source": {
+            "id": "src-panasonic-noble-machines-investment",
+            "revision": 1
+          },
+          "support": "開発する製品と重点領域。"
+        }
+      ],
+      "id": "clm-noble-machines-moby-design",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Noble MachinesはMobyシリーズを開発し、全身協調制御、不整地・階段への対応、重量物の取扱いを重視すると発表された。",
+      "status": "verified",
+      "title": "Mobyの開発方針",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "World Mechanics",
+      "categories": [
+        "interpretability",
+        "physical-ai"
+      ],
+      "classification": "public",
+      "definition": "物理世界で使われるモデルの解釈可能性を研究する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "CEO letter",
+          "source": {
+            "id": "src-world-mechanics-preseed",
+            "revision": 1
+          },
+          "support": "社名と研究方針。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-world-mechanics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "World Mechanics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Noble Machines",
+      "categories": [
+        "humanoid",
+        "industrial-robotics"
+      ],
+      "classification": "public",
+      "definition": "産業用ヒューマノイドMobyを開発する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "企業概要",
+          "source": {
+            "id": "src-panasonic-noble-machines-investment",
+            "revision": 1
+          },
+          "support": "社名と事業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-noble-machines",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Noble Machines",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-world-mechanics-preseed",
+          "revision": 1
+        },
+        {
+          "id": "clm-world-mechanics-interpretability",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-world-mechanics",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-09:world-mechanics-preseed",
+      "event_kind": "funding",
+      "id": "evt-world-mechanics-preseed",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-12-09",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "プレシード調達と物理AIの解釈可能性に関する研究方針を公表。",
+      "title": "World Mechanics：解釈可能性研究への資本",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-panasonic-noble-machines-investment",
+          "revision": 1
+        },
+        {
+          "id": "clm-noble-machines-moby-design",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-noble-machines",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-09:panasonic-noble-machines-investment",
+      "event_kind": "funding",
+      "id": "evt-panasonic-noble-machines-investment",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-12-09",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "CVC経由の出資を公表。",
+      "title": "パナソニック：Noble Machinesへの出資",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-03",
+          "revision": 1
+        },
+        {
+          "id": "clm-fujitsu-kozuchi-physical-os-04",
+          "revision": 1
+        },
+        {
+          "id": "clm-world-mechanics-interpretability",
+          "revision": 1
+        },
+        {
+          "id": "clm-noble-machines-moby-design",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261209-orchestration-observability",
+      "interpretation": "上位の作業割当・順序生成、機体の制御、モデル内部の失敗理解、現場での復旧は別の検証対象である。共通OSによる接続と、原因を説明できる仕組みの両方が必要になる可能性がある。",
+      "limitations": "富士通の個別評価と他社投資を同じ性能指標で比較しない。",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "協調制御とモデルの可観測性を別の開発責任にする",
+      "type": "insight"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202612-fujitsu-coordination-evaluation",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261209-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-09",
+        "start": "2026-12-09"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                }
+              ],
+              "text": "富士通は行動・空間知能、複数機体の協調制御、セキュリティを組み合わせたKozuchi Physical OS V1.0の開発を発表した。π0.5による物体把持・移動の自社比較では動作時間を基に平均2.4倍の高速化、別の協調タスク評価では従来技術81.3%から98.3%の完遂率を報告した。いずれも特定評価であり工場稼働の実績ではない。実環境での検証は今後の方針である。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-world-mechanics-preseed",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-world-mechanics-interpretability",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-panasonic-noble-machines-investment",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-noble-machines-moby-design",
+                  "revision": 1
+                }
+              ],
+              "text": "World Mechanicsは3000万ドルのプレシード調達を公表し、物理環境で用いられるモデルが何を表現し、なぜ失敗するかを理解する研究方針を示した。パナソニックはCVCを通じて産業用ヒューマノイドのNoble Machinesへ出資したと発表した。出資額・導入契約は資料に記載されていない。Mobyの開発は全身協調や重量物の扱いを重視する。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-03",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261209-orchestration-observability",
+                  "revision": 1
+                }
+              ],
+              "text": "複数のロボットで作業を分担すると、単体の成功率だけでは業務の完遂率を説明できない。限られた移動経路や設備の競合、タスクの前後関係、作業物の状態、障害を検知して再割当する工程がある。上位のオーケストレーションは各機体がいつ何をするかを調整するが、低位の機体制御や独立した安全停止の責任まで置き換えるとは限らない。上位制御の変更と機体追加を分け、再試験の範囲を測る必要がある。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-world-mechanics-interpretability",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-panasonic-noble-machines-investment",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-noble-machines-moby-design",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261209-orchestration-observability",
+                  "revision": 1
+                }
+              ],
+              "text": "失敗が起きたとき、入力の観測、計画、機体の制御、環境状態、モデルの内部表現のどの層に原因があるかを切り分けられれば、再学習や修正の対象を限定できる可能性がある。解釈可能性への投資はこの問題を独立した研究課題として捉える動きだが、資金調達から検証工数や事故の削減を推定できない。製造現場の投資についても、機体性能・業務適合・保守の三つを別々に評価すべきである。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "既存富士通Claim・Figと企業の出資発表を利用した。共通条件の評価プロトコル、実機の安全性、投資契約詳細は未確認。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-world-mechanics-interpretability",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-noble-machines-moby-design",
+                  "revision": 1
+                }
+              ],
+              "text": "異機種混在時のタスク割当・停止・復帰、機体追加時の試験範囲、失敗原因の追跡時間、物理的な運用制約を記録する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12-09｜Physical OSとモデルの失敗理解、実装への資本配分",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261209-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-09",
+        "start": "2026-12-09"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-world-mechanics-preseed",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-panasonic-noble-machines-investment",
+                  "revision": 1
+                }
+              ],
+              "text": "富士通はPhysical OS V1.0を発表し、協調タスクの自社評価で81.3%→98.3%を報告。World Mechanicsは3000万ドルを調達。パナソニックはNoble Machinesに出資。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261209-orchestration-observability",
+                  "revision": 1
+                }
+              ],
+              "text": "作業割当、機体の制御、安全、モデル失敗の理解は別々の責任である。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-03",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-fujitsu-kozuchi-physical-os-04",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-world-mechanics-interpretability",
+                  "revision": 1
+                }
+              ],
+              "text": "異機種での完遂率、停止・復旧、変更時の検証を追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12-09｜60秒 Brief：複数機体と失敗理解",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

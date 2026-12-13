@@ -1,5 +1,19 @@
 [
   {
+    "claim_kind": "other",
+    "id": "clm-counterpoint-humanoid-q3-shares",
+    "revision": 1,
+    "status": "verified",
+    "title": "Q3出荷の推計シェア"
+  },
+  {
+    "claim_kind": "other",
+    "id": "clm-counterpoint-humanoid-q3-shipments",
+    "revision": 1,
+    "status": "verified",
+    "title": "ヒューマノイド出荷の推計"
+  },
+  {
     "claim_kind": "research-result",
     "id": "clm-deconav-act-evaluation-gap",
     "revision": 1,
@@ -145,6 +159,27 @@
     "revision": 1,
     "status": "verified",
     "title": "実機での成功率と所要時間"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-fmc3-robosyn-rank",
+    "revision": 1,
+    "status": "verified",
+    "title": "両部門の首位報告"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-fmc3-robosyn-real",
+    "revision": 1,
+    "status": "verified",
+    "title": "実機試行数"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-fmc3-robosyn-simulation",
+    "revision": 1,
+    "status": "verified",
+    "title": "シミュレーション試行数"
   },
   {
     "claim_kind": "announcement",
@@ -383,40 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "GPT-5.5の発表：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-groot-2-corl-announcement",
-    "revision": 1,
-    "status": "verified",
-    "title": "CoRL公表日"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-groot-2-one-shot-adaptation",
-    "revision": 1,
-    "status": "verified",
-    "title": "少数実演による適応"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-groot-2-research-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "GR00T 2：世界と行動の同時予測：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-groot-2-research-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "GR00T 2：世界と行動の同時予測：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-groot-2-research-03",
-    "revision": 1,
-    "status": "verified",
-    "title": "GR00T 2：世界と行動の同時予測：主張3"
   }
 ]

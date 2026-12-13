@@ -1,0 +1,159 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261211-edge-network-boundary",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261211-daily-standard",
+  "manifest_id": "run-b4c9e76ad2af34e780f6",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-11",
+    "start": "2026-12-11"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-far-1-navigation-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-far-1-navigation-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-tmobile-partnership-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-tmobile-partnership-02",
+              "revision": 1
+            }
+          ],
+          "text": "FAR-1 Navigationは座標・画像・物体・人物追跡・言語指示の5種類の移動タスクを対象に10ベンチマークで評価し、RxR-CE英語条件で82.6%の成功率を報告した。これは研究評価であり実都市の配送達成率や事故率ではない。Serve RoboticsとT-Mobileは5G Advancedと分散AI計算の複数年提携を発表した。初期対象の1700台は契約上の接続予定であり、接続・稼働済みの台数ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-fmc3-robosyn-rank",
+              "revision": 1
+            },
+            {
+              "id": "clm-fmc3-robosyn-simulation",
+              "revision": 1
+            },
+            {
+              "id": "clm-fmc3-robosyn-real",
+              "revision": 1
+            },
+            {
+              "id": "clm-robosynchallenge-task-scope",
+              "revision": 1
+            }
+          ],
+          "text": "FMC³ Roboticsは12月11日、RoboSynChallengeのシミュレーションと実機最終評価の両部門で首位と発表した。10種類の双腕操作について808/1000試行、主催者の標準化実機では156/200試行の成功を報告した。主催者資料から競技のタスク・評価指標を確認したが順位表は独立照合できていない。競技成績は量産現場での稼働率を示さない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-far-1-navigation-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-far-1-navigation-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-tmobile-partnership-01",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261211-autonomy-and-validation",
+              "revision": 1
+            }
+          ],
+          "text": "ナビゲーションでは行動の失敗は到達できないことだけでなく、人や障害物と安全な距離を保てないこと、停止後に進路を再設定できないことにも現れる。複数の入力形式で目標を指定できるモデルは用途の幅を広げるが、環境の変化や観測できない状態への対処を別途評価する必要がある。配送の通信支援が利用できないときに、機体が安全な状態へ遷移できる設計を確かめることも重要である。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-fmc3-robosyn-simulation",
+              "revision": 1
+            },
+            {
+              "id": "clm-fmc3-robosyn-real",
+              "revision": 1
+            },
+            {
+              "id": "clm-robosynchallenge-task-scope",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261211-autonomy-and-validation",
+              "revision": 1
+            }
+          ],
+          "text": "双腕操作は視覚と行動の対応に加えて、物体を支えながら他方の腕で操作するなど接触・把持の協調が必要になる。標準化された実機で比較することは、異なる方法の評価条件を揃える一つの手段になるが、実生産では物体の形状・重量、公差、設備条件、工程の速度と品質を変えた検証が必要になる。成功率の数値は移動、シミュレーション、実機操作ごとに分母を保持する。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "既存ナビゲーション・通信提携の正本を再利用し、FMC³の企業発表と主催者ベンチマーク仕様を確認した。競技順位の独立確認、配送現場の切断・事故・人時指標は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-far-1-navigation-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-tmobile-partnership-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-tmobile-partnership-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-fmc3-robosyn-real",
+              "revision": 1
+            },
+            {
+              "id": "clm-robosynchallenge-task-scope",
+              "revision": 1
+            }
+          ],
+          "text": "移動のタスク分割、通信切断時の安全状態、遠隔介入の時間、双腕操作の公差・復旧・サイクル時間をそれぞれ追跡する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-11｜移動、通信、双腕操作の評価境界を分ける",
+  "type": "product"
+}

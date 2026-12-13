@@ -1,0 +1,38 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-03",
+      "revision": 1
+    },
+    {
+      "id": "clm-fujitsu-kozuchi-physical-os-04",
+      "revision": 1
+    },
+    {
+      "id": "clm-world-mechanics-interpretability",
+      "revision": 1
+    },
+    {
+      "id": "clm-noble-machines-moby-design",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261209-orchestration-observability",
+  "interpretation": "上位の作業割当・順序生成、機体の制御、モデル内部の失敗理解、現場での復旧は別の検証対象である。共通OSによる接続と、原因を説明できる仕組みの両方が必要になる可能性がある。",
+  "limitations": "富士通の個別評価と他社投資を同じ性能指標で比較しない。",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "協調制御とモデルの可観測性を別の開発責任にする",
+  "type": "insight"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者の研究方法。環境MCPは機体や環境の能力を記述する接続層であり、リアルタイム制御や安全認証の保証ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-opensauce-paper",
+        "revision": 1
+      },
+      "support": "task skillsとenvironment MCPの分離。"
+    }
+  ],
+  "id": "clm-opensauce-skill-mcp",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "OpenSauceは開発エージェントの経験をプラットフォーム非依存の技能へ抽出し、対象環境のMCPインターフェースと組み合わせて適応する方式を提案した。",
+  "status": "verified",
+  "title": "技能と環境インターフェースの分離",
+  "type": "claim"
+}

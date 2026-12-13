@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Mecka",
+  "categories": [
+    "robot-data"
+  ],
+  "classification": "public",
+  "definition": "Physical AI向けデータ・展開事業を扱う企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "ニュース索引",
+      "source": {
+        "id": "src-mecka-series-c",
+        "revision": 1
+      },
+      "support": "発表主体と事業領域。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-mecka",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Mecka",
+  "type": "entity"
+}

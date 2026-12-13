@@ -1,0 +1,42 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "clm-far-1-navigation-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-far-1-navigation-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-serve-tmobile-partnership-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-serve-tmobile-partnership-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-fmc3-robosyn-simulation",
+      "revision": 1
+    },
+    {
+      "id": "clm-fmc3-robosyn-real",
+      "revision": 1
+    },
+    {
+      "id": "clm-robosynchallenge-task-scope",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261211-autonomy-and-validation",
+  "interpretation": "移動モデル、実環境の通信支援、接触を含む操作評価は異なる性能・責任境界を持つ。タスク成功だけでなく安全な停止・復旧、ネットワーク依存、接触条件を測る必要がある。",
+  "limitations": "競技成績と配送の運用指標を同じ尺度で評価しない。",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "移動・操作・通信で別々の失敗境界を持つ",
+  "type": "insight"
+}

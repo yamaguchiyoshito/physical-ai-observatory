@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "研究開発計画。既存の12月2日発表に関連する。実稼働の効果ではない。",
+  "evidence": [
+    {
+      "locator": "GRAIL paragraph",
+      "source": {
+        "id": "src-comau-eurofmx-grail-20261210",
+        "revision": 1
+      },
+      "support": "柔軟な構内物流と安全な移動の試験。"
+    }
+  ],
+  "id": "clm-comau-grail-pilot",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "ComauはGRAILの産業パイロットで柔軟な構内物流、キッティング、未知物体の把持と動的環境の移動を検証すると説明した。",
+  "status": "verified",
+  "title": "構内物流と未知物体操作の研究",
+  "type": "claim"
+}

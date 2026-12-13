@@ -1,0 +1,151 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202612-fujitsu-coordination-evaluation",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261209-daily-standard",
+  "manifest_id": "run-de64f06f74b7c8cf427a",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-09",
+    "start": "2026-12-09"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            }
+          ],
+          "text": "富士通は行動・空間知能、複数機体の協調制御、セキュリティを組み合わせたKozuchi Physical OS V1.0の開発を発表した。π0.5による物体把持・移動の自社比較では動作時間を基に平均2.4倍の高速化、別の協調タスク評価では従来技術81.3%から98.3%の完遂率を報告した。いずれも特定評価であり工場稼働の実績ではない。実環境での検証は今後の方針である。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-world-mechanics-preseed",
+              "revision": 1
+            },
+            {
+              "id": "clm-world-mechanics-interpretability",
+              "revision": 1
+            },
+            {
+              "id": "clm-panasonic-noble-machines-investment",
+              "revision": 1
+            },
+            {
+              "id": "clm-noble-machines-moby-design",
+              "revision": 1
+            }
+          ],
+          "text": "World Mechanicsは3000万ドルのプレシード調達を公表し、物理環境で用いられるモデルが何を表現し、なぜ失敗するかを理解する研究方針を示した。パナソニックはCVCを通じて産業用ヒューマノイドのNoble Machinesへ出資したと発表した。出資額・導入契約は資料に記載されていない。Mobyの開発は全身協調や重量物の扱いを重視する。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-03",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261209-orchestration-observability",
+              "revision": 1
+            }
+          ],
+          "text": "複数のロボットで作業を分担すると、単体の成功率だけでは業務の完遂率を説明できない。限られた移動経路や設備の競合、タスクの前後関係、作業物の状態、障害を検知して再割当する工程がある。上位のオーケストレーションは各機体がいつ何をするかを調整するが、低位の機体制御や独立した安全停止の責任まで置き換えるとは限らない。上位制御の変更と機体追加を分け、再試験の範囲を測る必要がある。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-world-mechanics-interpretability",
+              "revision": 1
+            },
+            {
+              "id": "clm-panasonic-noble-machines-investment",
+              "revision": 1
+            },
+            {
+              "id": "clm-noble-machines-moby-design",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261209-orchestration-observability",
+              "revision": 1
+            }
+          ],
+          "text": "失敗が起きたとき、入力の観測、計画、機体の制御、環境状態、モデルの内部表現のどの層に原因があるかを切り分けられれば、再学習や修正の対象を限定できる可能性がある。解釈可能性への投資はこの問題を独立した研究課題として捉える動きだが、資金調達から検証工数や事故の削減を推定できない。製造現場の投資についても、機体性能・業務適合・保守の三つを別々に評価すべきである。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "既存富士通Claim・Figと企業の出資発表を利用した。共通条件の評価プロトコル、実機の安全性、投資契約詳細は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            },
+            {
+              "id": "clm-world-mechanics-interpretability",
+              "revision": 1
+            },
+            {
+              "id": "clm-noble-machines-moby-design",
+              "revision": 1
+            }
+          ],
+          "text": "異機種混在時のタスク割当・停止・復帰、機体追加時の試験範囲、失敗原因の追跡時間、物理的な運用制約を記録する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-09｜Physical OSとモデルの失敗理解、実装への資本配分",
+  "type": "product"
+}

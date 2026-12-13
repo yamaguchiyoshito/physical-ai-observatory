@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業発表。資本調達と売上・利益は異なる。",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-slip-robotics-series-c",
+        "revision": 1
+      },
+      "support": "今回および累計の調達額。"
+    }
+  ],
+  "id": "clm-slip-robotics-series-c",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Slip Roboticsは6000万米ドルのSeries Cと累計1億500万米ドルの資金調達を公表した。",
+  "status": "verified",
+  "title": "物流ロボット企業のSeries C",
+  "type": "claim"
+}

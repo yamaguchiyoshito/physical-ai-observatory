@@ -1,6 +1,18 @@
 [
   {
     "aliases": [
+      "デジタルツイン"
+    ],
+    "canonical_name": "Digital twin",
+    "entity_type": "technology",
+    "id": "ent-digital-twin",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Digital twin"
+  },
+  {
+    "aliases": [
       "分散AI計算"
     ],
     "canonical_name": "Distributed AI compute",
@@ -206,6 +218,16 @@
     "revision": 1,
     "status": "verified",
     "title": "FLUX-mimic-x"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "FMC³ Robotics",
+    "entity_type": "organization",
+    "id": "ent-fmc3-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FMC³ Robotics"
   },
   {
     "aliases": [],
@@ -612,25 +634,5 @@
     "revision": 1,
     "status": "verified",
     "title": "本田技研工業"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "HorizonGS",
-    "entity_type": "benchmark",
-    "id": "ent-horizongs-benchmark",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "HorizonGS"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Hugging Face",
-    "entity_type": "organization",
-    "id": "ent-hugging-face",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Hugging Face"
   }
 ]

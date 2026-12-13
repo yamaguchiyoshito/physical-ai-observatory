@@ -1,5 +1,152 @@
 [
   {
+    "claim_kind": "plan",
+    "id": "clm-sompo-ntt-care-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "間接業務を起点とする検討"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-stretch-50m-boxes-total",
+    "revision": 1,
+    "status": "verified",
+    "title": "商用現場の累計荷下ろし実績"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-stretch-50m-boxes-weekly",
+    "revision": 1,
+    "status": "verified",
+    "title": "商用現場の週間処理量"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-stretch-gen2-uptime",
+    "revision": 1,
+    "status": "verified",
+    "title": "運用データを利用した機体改良"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-sunday-memo-beta-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "家庭内ベータの範囲"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-terrafirma-fleet",
+    "revision": 1,
+    "status": "verified",
+    "title": "導入実績の投資家報告"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-terrafirma-mixed-autonomy",
+    "revision": 1,
+    "status": "verified",
+    "title": "建設現場の混合自律運用"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-terrafirma-series-b",
+    "revision": 1,
+    "status": "verified",
+    "title": "Series B資金調達"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-tges-macnica-inspection-agreement",
+    "revision": 1,
+    "status": "verified",
+    "title": "自律点検への共同実証"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-tges-macnica-inspection-loop",
+    "revision": 1,
+    "status": "verified",
+    "title": "実設備の仮想環境化と実機検証"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-tges-macnica-inspection-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "業務の段階的拡大"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-tutor-trace-closed-loop",
+    "revision": 1,
+    "status": "verified",
+    "title": "学習・実機検証の反復"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-tutor-trace-reconstruction",
+    "revision": 1,
+    "status": "verified",
+    "title": "テレメトリによる環境較正"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-ugo-mini-g1-shipments",
+    "revision": 1,
+    "status": "verified",
+    "title": "従来機の累計出荷"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ugo-mini-g2-canon-ems",
+    "revision": 1,
+    "status": "verified",
+    "title": "生産委託と提供計画"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-ugo-nova-ntt-west-introduction",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Novaの導入と展示予定"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ugo-physical-ai-fabric-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabricの発表：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ugo-physical-ai-fabric-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabricの発表：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-vstone-airzero-sale",
+    "revision": 1,
+    "status": "verified",
+    "title": "移動型双腕ロボットの販売開始"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-wall-oss-10-interface",
+    "revision": 1,
+    "status": "verified",
+    "title": "計画・実行と開発者接続"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-wall-oss-10-pretraining",
+    "revision": 1,
+    "status": "verified",
+    "title": "視覚・言語・行動の統一事前学習"
+  },
+  {
     "claim_kind": "research-result",
     "id": "clm-wall-oss-10-zero-shot",
     "revision": 1,
@@ -54,6 +201,20 @@
     "revision": 1,
     "status": "verified",
     "title": "競技結果の公表"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-world-mechanics-interpretability",
+    "revision": 1,
+    "status": "verified",
+    "title": "物理環境での解釈可能性研究"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-world-mechanics-preseed",
+    "revision": 1,
+    "status": "verified",
+    "title": "解釈可能性領域のプレシード調達"
   },
   {
     "claim_kind": "research-result",

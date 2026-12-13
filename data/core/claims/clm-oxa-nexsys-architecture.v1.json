@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "製品構成の説明。各機能の全条件での効果の独立測定なし。",
+  "evidence": [
+    {
+      "locator": "Introducing Oxa NexSys",
+      "source": {
+        "id": "src-oxa-nexsys",
+        "revision": 1
+      },
+      "support": "Ware、Driver、Hub、Foundryの4構成。"
+    }
+  ],
+  "id": "clm-oxa-nexsys-architecture",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "OxaはNexSysをセンサー・エッジ機器、運転ソフトウェア、フリート管理、開発・継続検証用ツールチェーンの四つの構成として説明した。",
+  "status": "verified",
+  "title": "運用基盤と継続検証",
+  "type": "claim"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "サンプルによる評価段階。一般量産・ロボット実装実績ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭とサンプル提供の説明",
+      "source": {
+        "id": "src-micron-automotive-lpddr6",
+        "revision": 1
+      },
+      "support": "車載グレードLPDDR6サンプル。"
+    }
+  ],
+  "id": "clm-micron-lpddr6-sampling",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Micronは車載グレードLPDDR6の選定顧客向けサンプル提供を開始したと12月10日米東部時間に発表した。",
+  "status": "verified",
+  "title": "車載LPDDR6のサンプル提供",
+  "type": "claim"
+}

@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-robopad-neurips-2026-program",
+  "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 パリ現地12月12日の開催予定・暫定プログラム。初回公開日と実施結果は未確認。",
+  "published_on": null,
+  "publisher": "RoboPAD organizers",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "RoboPAD: Post-Training Adaptation of Robot Foundation Models",
+  "type": "source",
+  "url": "https://robotpad2026.github.io/"
+}

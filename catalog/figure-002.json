@@ -30,6 +30,24 @@
     "title": "世界表現・試験・現場検証"
   },
   {
+    "id": "fig-20261208-data-assurance",
+    "revision": 1,
+    "status": "draft",
+    "title": "学習資産と機械の適合検証"
+  },
+  {
+    "id": "fig-20261210-opensauce-real-transfer",
+    "revision": 1,
+    "status": "draft",
+    "title": "実機間の技能転移成功率"
+  },
+  {
+    "id": "fig-20261211-edge-network-boundary",
+    "revision": 1,
+    "status": "draft",
+    "title": "機体内制御と通信側支援の検証境界"
+  },
+  {
     "id": "fig-special-20261213-decision-gates",
     "revision": 1,
     "status": "draft",

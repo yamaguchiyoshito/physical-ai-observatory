@@ -717,6 +717,31 @@
   {
     "claim_refs": [
       {
+        "id": "clm-comau-eurofmx-pilot",
+        "revision": 1
+      },
+      {
+        "id": "clm-comau-grail-pilot",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-comau",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-10:comau-eurofmx-grail-20261210",
+    "id": "evt-comau-eurofmx-grail-20261210",
+    "occurred_on": null,
+    "published_on": "2026-12-10",
+    "revision": 1,
+    "status": "verified",
+    "title": "Comau：製造・構内物流のEU研究パイロット"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-cosmos-3-launch-01",
         "revision": 1
       },
@@ -1084,6 +1109,43 @@
     "revision": 1,
     "status": "verified",
     "title": "FLUENT：反復推論の早期出力学習"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-fmc3-robosyn-rank",
+        "revision": 1
+      },
+      {
+        "id": "clm-fmc3-robosyn-simulation",
+        "revision": 1
+      },
+      {
+        "id": "clm-fmc3-robosyn-real",
+        "revision": 1
+      },
+      {
+        "id": "clm-robosynchallenge-task-scope",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-fmc3-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-robosynchallenge",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-11:fmc3-robosyn-challenge",
+    "id": "evt-fmc3-robosyn-challenge",
+    "occurred_on": null,
+    "published_on": "2026-12-11",
+    "revision": 1,
+    "status": "verified",
+    "title": "FMC³ Robotics：RoboSynChallengeの両部門首位報告"
   },
   {
     "claim_refs": [
@@ -2096,79 +2158,5 @@
     "revision": 1,
     "status": "verified",
     "title": "J-HRTI関東データファクトリーの稼働開始"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-jpower-hitachi-macnica-agreement",
-        "revision": 1
-      },
-      {
-        "id": "clm-jpower-hitachi-macnica-loop",
-        "revision": 1
-      },
-      {
-        "id": "clm-jpower-hitachi-macnica-edge",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-jpower",
-        "revision": 1
-      },
-      {
-        "id": "ent-hitachi",
-        "revision": 1
-      },
-      {
-        "id": "ent-macnica",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-11-19:jpower-hitachi-macnica-physical-ai",
-    "id": "evt-jpower-hitachi-macnica-physical-ai",
-    "occurred_on": null,
-    "published_on": "2026-11-19",
-    "revision": 1,
-    "status": "verified",
-    "title": "Jパワー・日立・マクニカ：重要インフラ向け開発基盤の共同検討"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-kats-robot-dataset-consultation",
-        "revision": 1
-      },
-      {
-        "id": "clm-kats-robot-dataset-lifecycle",
-        "revision": 1
-      },
-      {
-        "id": "clm-kats-robot-dataset-synchronization",
-        "revision": 1
-      },
-      {
-        "id": "clm-kats-robot-dataset-standard-roadmap",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-kats",
-        "revision": 1
-      },
-      {
-        "id": "ent-ks-robot-manipulation-learning-dataset-proposal",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-11-27:kats-robot-manipulation-dataset-ks-proposal",
-    "id": "evt-kats-robot-manipulation-dataset-ks-proposal",
-    "occurred_on": "2026-11-27",
-    "published_on": "2026-11-27",
-    "revision": 1,
-    "status": "verified",
-    "title": "韓国KATS：ロボット操作学習データの国家標準案を公表"
   }
 ]

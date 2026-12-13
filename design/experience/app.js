@@ -551,6 +551,43 @@
     }
     return wrap;
   }
+  // The article already provides inline evidence and a detail action for each
+  // rendered figure. Keep one closed index for intentional cross-checking.
+  function readerEvidence(r,numbers,shownFigures){
+    const extra=(direct.get(id(r))||[]).filter(k=>!numbers.has(k)&&!shownFigures.has(k)&&by.get(k)?.type!=='source');
+    const sources=ancestry(id(r)).filter(k=>by.get(k)?.type==='source'&&!numbers.has(k));
+    const groups=[
+      {label:'番号付き参照',cls:'reader-refs',items:[...numbers],ordered:true},
+      {label:'その他の参照',cls:'reader-extra-refs',items:extra.map(k=>[k,null])},
+      {label:'出典',cls:'reader-sources',items:sources.map(k=>[k,null])}
+    ].filter(g=>g.items.length);
+    if(!groups.length)return null;
+    const details=e('details','reader-disclosure reader-evidence');details.id='reader-evidence';
+    const summary=e('summary','','参照・出典');summary.id='reader-evidence-summary';
+    details.append(summary);
+    const body=e('div','reader-evidence-body');
+    for(const group of groups){
+      const list=e(group.ordered?'ol':'ul',group.cls);
+      for(const [key,number] of group.items){
+        const ref=by.get(key);if(!ref)continue;
+        const li=e('li','evidence-entry');li.dataset.record=key;
+        if(number!==null)li.value=number;
+        li.append(button(title(ref),()=>select(ref),'reference-title'),
+                  add(e('span','ref-meta'),e('span','muted','第'+ref.revision+'版'),statusMark(ref)));
+        // A directly cited Source belongs to the numbered list only; the same
+        // entry also exposes its publisher, kind and external original.
+        if(ref.type==='source'){
+          const kind=ref.source_kind==='primary'?'一次情報':'二次情報';
+          li.append(add(e('div','reader-source-meta'),e('small','',[kind,ref.publisher,ref.published_on||'日付未確認'].filter(Boolean).join(' · ')),
+                        external(ref.url,'情報源を開く')));
+        }
+        list.append(li);
+      }
+      if(groups.length>1)body.append(e('h3','evidence-group-title',group.label));
+      body.append(list);
+    }
+    details.append(body);return details;
+  }
   function readerView(r){
     const article=e('article','reader-article');
     article.setAttribute('aria-labelledby','reader-title');
@@ -570,14 +607,14 @@
     if(d.stale.includes(id(r)))header.append(e('p','warn','参照先に新しい版があります。内容の再評価が必要です。'));
     if(current.get(r.id)?.revision!==r.revision)header.append(e('p','warn','このレポートは旧版です。参照時点を保持しています。'));
     article.append(header);
-    const numbers=new Map();
+    const numbers=new Map(),shownFigures=new Set();
     function reference(x){
       const k=id(x);
       if(!by.has(k))return null;
       if(!numbers.has(k))numbers.set(k,numbers.size+1);
       const b=button('['+numbers.get(k)+']',()=>select(by.get(k)),'citation-marker');
       b.setAttribute('aria-label','参照 '+numbers.get(k)+'：'+title(by.get(k))+'（第'+by.get(k).revision+'版）');
-      b.title=title(by.get(k));return b;
+      b.title=title(by.get(k));b.dataset.record=k;return b;
     }
     function citations(xs){
       const a=[...new Map(xs.map(x=>[id(x),x])).values()].map(reference).filter(Boolean);
@@ -589,6 +626,7 @@
     function articleFigure(x){
       const f=by.get(id(x)),asset=d.figures[id(x)];
       if(!f||!asset)return null;
+      shownFigures.add(id(f));
       const fig=e('figure','reader-figure');
       fig.dataset.figure=id(f);
       const cap=e('figcaption','reader-figcaption');
@@ -647,31 +685,10 @@
       for(const x of fallback){const f=articleFigure(x);if(f)appendix.append(f);}
       sections.push(appendix);
     }
-    // Number any remaining direct references without changing the evidence set.
-    for(const k of direct.get(id(r))||[])if(!numbers.has(k))numbers.set(k,numbers.size+1);
-    const evidenceHeading=e('h2','','参照と根拠資料');evidenceHeading.id='reader-evidence';
-    ol.append(add(e('li'),targetButton('参照と根拠資料',evidenceHeading.id)));
+    // Do not create reference numbers that never appear in the article.
     tocNav.append(ol);toc.append(tocNav);article.append(toc,...sections);
-    const evidence=add(e('section','reader-section reader-evidence'),evidenceHeading);
-    const numbered=e('ol','reader-refs');
-    for(const [k,num] of numbers){
-      const ref=by.get(k);if(!ref)continue;
-      const li=e('li','');li.value=num;
-      li.append(button(title(ref),()=>select(ref),'reference-title'),add(e('span','ref-meta'),e('span','muted','第'+ref.revision+'版'),statusMark(ref)));numbered.append(li);
-    }
-    evidence.append(numbers.size?numbered:e('p','muted','直接参照なし'));
-    const sourceIds=ancestry(id(r)).filter(k=>by.get(k)?.type==='source');
-    if(sourceIds.length){
-      const sl=e('ul','reader-sources');
-      for(const k of sourceIds){
-        const s=by.get(k);
-        const li=add(e('li'),external(s.url,s.title),e('small','',s.publisher+' · '+(s.published_on||'日付未確認')+' · '+status(s)),
-                     button('出典レコードを確認',()=>select(s),'subtle-action'));
-        sl.append(li);
-      }
-      evidence.append(e('h3','','一次・二次情報源'),sl);
-    }
-    article.append(evidence);
+    const evidence=readerEvidence(r,numbers,shownFigures);
+    if(evidence)article.append(evidence);
     const revisions=d.records.filter(x=>x.id===r.id&&x.revision!==r.revision);
     const backlinks=reverse.get(id(r))||[];
     if(revisions.length||backlinks.length){
@@ -691,7 +708,7 @@
     const toggle=$('reader-nav-toggle');
     if(toggle){labeled(toggle,readerNavigation?'book':'menu',readerNavigation?'精読モード':'探索メニュー');toggle.setAttribute('aria-expanded',String(readerNavigation));}
   }
-  function readerToolbar(r){
+  function readerToolbar(r,hasEvidence){
     const bar=e('div','reader-toolbar');bar.setAttribute('role','region');bar.setAttribute('aria-label','精読ツール');
     const back=labeled(button('',closeReader,'reader-back'),'back','一覧に戻る');
     const nav=button('探索メニュー',()=>{readerNavigation=!readerNavigation;syncReaderNavigation();if(readerNavigation&&window.innerWidth<=860)setMenu(true);else if(!readerNavigation)setMenu(false);},'reader-tool');
@@ -699,16 +716,17 @@
     const chapters=e('select','reader-chapter-select');chapters.setAttribute('aria-label','章へ移動');
     const choices=[['','目次・章へ移動'],['reader-title','冒頭'],...r.sections.map((s,i)=>['reader-section-'+i,s.heading])];
     if(r.figure_refs.some(x=>(d.presentation.figure_placements[id(r)]||{})[id(x)]===undefined))choices.push(['reader-appendix','図版']);
-    choices.push(['reader-evidence','参照と根拠資料']);
     for(const [key,label] of choices){const o=e('option','',label);o.value=key;chapters.append(o);}
     chapters.addEventListener('change',()=>{if(chapters.value)readerJump(chapters.value);chapters.value='';});
-    const refs=labeled(button('',()=>readerJump('reader-evidence'),'reader-tool'),'link','根拠資料');
+    const refs=hasEvidence?labeled(button('',()=>{const details=$('reader-evidence');if(details){details.open=true;readerJump('reader-evidence-summary');}},'reader-tool reader-evidence-jump'),'link','参照・出典'):null;
+    if(refs)refs.setAttribute('aria-controls','reader-evidence');
     bar.append(add(e('div','reader-toolbar-start'),back,nav),add(e('div','reader-toolbar-tools'),chapters,refs));return bar;
   }
   function renderContent(){
     const root=$('content'),product=readerProduct();
     root.classList.toggle('reader-content',!!product);
-    root.replaceChildren(...(product?[readerToolbar(product),readerView(product)]:renderers[state.view]().filter(Boolean)));
+    if(product){const article=readerView(product);root.replaceChildren(readerToolbar(product,!!article.querySelector('#reader-evidence')),article);}
+    else root.replaceChildren(...renderers[state.view]().filter(Boolean));
     pruneFigureFrames();syncReaderNavigation();
   }
   function refLink(r){return add(button('',()=>select(r),'ref-link'),e('span','',title(r)),add(e('span','ref-meta'),e('span','muted','第'+r.revision+'版'),statusMark(r)));}

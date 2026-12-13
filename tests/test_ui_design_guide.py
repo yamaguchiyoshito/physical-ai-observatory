@@ -15,10 +15,10 @@ def test_ui_rule_registry_and_manifest():
     rule = [r for r in registry["rules"] if r["id"] == "ui-design"]
     assert len(rule) == 1 and rule[0]["path"] == RULE
     assert rule[0]["severity"] == "mandatory"
-    assert rule[0]["version"] == "1.5.0"
+    assert rule[0]["version"] == "1.6.0"
     text = (ROOT / RULE).read_text(encoding="utf-8")
     assert re.findall(r"^- (UI-\d{2}) (?:MUST|SHOULD|MAY):", text, re.M) == [
-        f"UI-{i:02d}" for i in range(1, 52)]
+        f"UI-{i:02d}" for i in range(1, 55)]
     for period in ("daily", "weekly", "monthly", "backfill", "policy-change", "regenerate"):
         assert RULE in _config_paths(period)[2]
 

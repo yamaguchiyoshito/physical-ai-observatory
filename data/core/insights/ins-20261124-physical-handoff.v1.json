@@ -1,0 +1,22 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-deconav-act-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-iris-ntt-west-multi-robot",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261124-physical-handoff",
+  "interpretation": "ロボットが順番どおりの操作を終えたことと、後続のロボットが利用できる物理状態を生成したことは異なる。施設統合では状態の確認、引き渡し、例外処理を明示した評価が必要。",
+  "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "協調制御をタスク順序から物理状態の契約へ拡張する",
+  "type": "insight"
+}

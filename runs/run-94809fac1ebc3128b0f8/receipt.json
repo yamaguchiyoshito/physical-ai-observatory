@@ -1,0 +1,54 @@
+{
+  "accepted_at": "2026-12-13T19:27:29.652763+09:00",
+  "added": [
+    {
+      "id": "src-ff-omnimind-robocoliseum",
+      "revision": 1
+    },
+    {
+      "id": "clm-ff-omnimind-robocoliseum-result",
+      "revision": 1
+    },
+    {
+      "id": "clm-ff-omnimind-hybrid-plan",
+      "revision": 1
+    },
+    {
+      "id": "ent-ff-eai-robotics-ecosystem",
+      "revision": 1
+    },
+    {
+      "id": "ent-ff-omnimind",
+      "revision": 1
+    },
+    {
+      "id": "ent-robocoliseum",
+      "revision": 1
+    },
+    {
+      "id": "evt-ff-omnimind-robocoliseum",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261129-benchmark-commercial-boundary",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261129-validation-boundaries",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261129-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261129-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "84376a8bd1612aa5a72d77fa3f2de955ad43d1689b756961fb4d35323ef24555",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-94809fac1ebc3128b0f8",
+  "warnings": []
+}

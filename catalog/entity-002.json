@@ -1,5 +1,49 @@
 [
   {
+    "aliases": [
+      "一人称視点映像"
+    ],
+    "canonical_name": "Egocentric human video",
+    "entity_type": "concept",
+    "id": "ent-egocentric-human-video",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Egocentric human video"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "EgoScale",
+    "entity_type": "technology",
+    "id": "ent-egoscale",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "EgoScale"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Elvis Nava",
+    "entity_type": "person",
+    "id": "ent-elvis-nava",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Elvis Nava"
+  },
+  {
+    "aliases": [
+      "身体性推論"
+    ],
+    "canonical_name": "Embodied Reasoning",
+    "entity_type": "concept",
+    "id": "ent-embodied-reasoning",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Embodied Reasoning"
+  },
+  {
     "aliases": [],
     "canonical_name": "FamilyMart",
     "entity_type": "organization",
@@ -42,6 +86,26 @@
     "title": "FAR-1 Navigation"
   },
   {
+    "aliases": [],
+    "canonical_name": "FF EAI Robotics Ecosystem",
+    "entity_type": "organization",
+    "id": "ent-ff-eai-robotics-ecosystem",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FF EAI Robotics Ecosystem"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "FF OmniMind",
+    "entity_type": "model",
+    "id": "ent-ff-omnimind",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FF OmniMind"
+  },
+  {
     "aliases": [
       "Figure AI"
     ],
@@ -79,6 +143,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "FLUENT",
+    "entity_type": "technology",
+    "id": "ent-fluent-looped-models",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FLUENT"
+  },
+  {
+    "aliases": [],
     "canonical_name": "FLUX-mimic-x",
     "entity_type": "model",
     "id": "ent-flux-mimic-x",
@@ -86,6 +160,26 @@
     "revision": 1,
     "status": "verified",
     "title": "FLUX-mimic-x"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Forcesteed-LEIVOR",
+    "entity_type": "product",
+    "id": "ent-forcesteed-leivor",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Forcesteed-LEIVOR"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Forcesteed Robotics",
+    "entity_type": "organization",
+    "id": "ent-forcesteed-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Forcesteed Robotics"
   },
   {
     "aliases": [],
@@ -265,6 +359,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "GigaWorld-Policy-0.6",
+    "entity_type": "model",
+    "id": "ent-gigaworld-policy-0-6",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "GigaWorld-Policy-0.6"
+  },
+  {
+    "aliases": [],
     "canonical_name": "GlobalFoundries",
     "entity_type": "organization",
     "id": "ent-globalfoundries",
@@ -432,6 +536,16 @@
     "title": "Hitachi"
   },
   {
+    "aliases": [],
+    "canonical_name": "HoloLab",
+    "entity_type": "organization",
+    "id": "ent-hololab",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "HoloLab"
+  },
+  {
     "aliases": [
       "Honda"
     ],
@@ -512,116 +626,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Isaac Lab 3.0"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Isaac Lab-Arena",
-    "entity_type": "product",
-    "id": "ent-isaac-lab-arena",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Isaac Lab-Arena"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Isaac OS",
-    "entity_type": "product",
-    "id": "ent-isaac-os",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Isaac OS"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Isaac ROS 5.0",
-    "entity_type": "product",
-    "id": "ent-isaac-ros-5-0",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Isaac ROS 5.0"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "J-HRTI",
-    "entity_type": "organization",
-    "id": "ent-j-hrti",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "J-HRTI"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "AIロボティクス戦略",
-    "entity_type": "product",
-    "id": "ent-japan-ai-robotics-strategy",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "AIロボティクス戦略"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Jensen Huang",
-    "entity_type": "person",
-    "id": "ent-jensen-huang",
-    "identity_uris": [],
-    "name_ja": "ジェンスン・フアン",
-    "revision": 1,
-    "status": "verified",
-    "title": "Jensen Huang"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "JEPA Dots",
-    "entity_type": "model",
-    "id": "ent-jepa-dots",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "JEPA Dots"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "NVIDIA Jetson Thor",
-    "entity_type": "product",
-    "id": "ent-jetson-thor",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "NVIDIA Jetson Thor"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "J-HRTI 関東データファクトリー",
-    "entity_type": "product",
-    "id": "ent-jhrti-kanto-data-factory",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "J-HRTI 関東データファクトリー"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "JILBY",
-    "entity_type": "product",
-    "id": "ent-jilby",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "JILBY"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "J-POWER",
-    "entity_type": "organization",
-    "id": "ent-jpower",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "J-POWER"
   }
 ]

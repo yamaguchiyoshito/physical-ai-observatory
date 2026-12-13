@@ -1,0 +1,170 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261130-portable-skill-architecture",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261130-daily-standard",
+  "manifest_id": "run-5141ea2e3d5a4b9d6ddb",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-30",
+    "start": "2026-11-30"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "11/30の論文と二つの国内製品発表を観測。原論文要旨、企業の公式リリース・発売一覧の取得範囲に限定する。相互接続を確認していない製品を一つの導入構成として扱わない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gigaworld-policy-06-action-representation",
+              "revision": 1
+            },
+            {
+              "id": "clm-gigaworld-policy-06-temporal-compression",
+              "revision": 1
+            }
+          ],
+          "text": "GigaWorld-Policy-0.6は人間の腕と手の動きをロボット互換の行動空間へ移し、一人称動画とロボットの実演で動作と視覚変化を共同学習する世界行動モデルを提案した。模倣学習が遅い見本の動作時間を引き継ぐ問題に対して、対応する映像と行動を時間方向に圧縮した教師信号を使い、より速い協調動作を学習する。要旨は実機とシミュレーションでの評価を説明するが、今回の確認では試行分母や速度・成功率の詳細を確定しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-forcesteed-leivor-unified-dev",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            },
+            {
+              "id": "clm-vstone-airzero-sale",
+              "revision": 1
+            }
+          ],
+          "text": "Forcesteed RoboticsはLEIVORの製品版を11月30日に提供開始した。動作教示、AI学習・推論、仮想環境、実行制御を共通の開発環境で扱い、作業プログラムと機種固有の接続をAdapterによって分離すると説明する。33メーカー等425機種に対応するという発表には、試験提供中や実機で動作検証していない機種が含まれる。425機種で実際の業務が稼働していることを示す値ではない。ヴイストンは同日、台車移動型双腕ロボットAirZeroの販売開始を公式一覧で告知した。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261130-portable-development",
+              "revision": 1
+            },
+            {
+              "id": "clm-gigaworld-policy-06-action-representation",
+              "revision": 1
+            },
+            {
+              "id": "clm-gigaworld-policy-06-temporal-compression",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            }
+          ],
+          "text": "人間の経験を複数のロボットで活用するには、記録された人の動作をそのまま機体の関節指令へ変換するだけでは足りない。手と物体の相対位置、接触条件、作業の達成状態、時間の対応を保存し、機体の可動域と制御仕様に適合する行動を生成する必要がある。GigaWorldの研究は共通の行動空間と時間圧縮を対象にする。LEIVORの製品は開発時の作業仕様と実行先の接続を分ける方向を示す。研究で共通の表現を得ることと、開発環境で機体へ接続できることは互いに関係するが、同一の達成状態ではない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-forcesteed-leivor-unified-dev",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261130-portable-development",
+              "revision": 1
+            }
+          ],
+          "text": "Adapterの評価では、接続可能な機種数、機体の基本動作を検証した機種数、対象業務を実機で検証した機種数、継続稼働中の機種数を分ける。通信やAPIが成立しても、腕の届く範囲、把持器の形状、駆動能力、停止動作が異なれば技能の前提条件が変わる。既存の作業プログラムを変更せずに再利用できた割合、機体固有の設定にかかった工数、安全試験に必要な時間を測ることで、共通化の実際の開発効果を把握できる。対応数の拡大によって共通部品の更新時に再試験すべき範囲も拡大するため、利用実績を含めた評価の優先順位が必要になる。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-gigaworld-policy-06-temporal-compression",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            },
+            {
+              "id": "clm-vstone-airzero-sale",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261130-portable-development",
+              "revision": 1
+            }
+          ],
+          "text": "時間圧縮による動作高速化を評価する場合も、単体の行動生成の速度と業務の処理時間は異なる。速く動くことで接触や精度の失敗が増え、復旧や人の介入が増えれば全体の処理時間は短くならない可能性がある。速度、作業成功、接触時の品質、失敗時の時間を同じ試験条件で記録する必要がある。実機の販売開始は検証可能な身体が供給される事象だが、研究用方策や他製品のAdapterが対応することを証明しない。経験データ、学習済み技能、接続仕様、実機評価を独立して版管理することが、物理AI開発の再利用性と信頼性の両方に関わる。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "著者要旨、公式製品発表、発売一覧の範囲。論文の全評価値、Adapterの実機検証範囲、個別機体の仕様・出荷・稼働実績は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-gigaworld-policy-06-action-representation",
+              "revision": 1
+            },
+            {
+              "id": "clm-gigaworld-policy-06-temporal-compression",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-unified-dev",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            },
+            {
+              "id": "clm-vstone-airzero-sale",
+              "revision": 1
+            }
+          ],
+          "text": "人間から機体への行動変換誤差、時間圧縮と接触品質の関係、Adapter対応と実機検証の内訳、技能の再利用率、機種変更時の回帰評価を追う。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-30｜人の経験・共通技能・機体Adapterによる開発資産の再利用",
+  "type": "product"
+}

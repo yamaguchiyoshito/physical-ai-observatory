@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-hololab-robot-simulation-kit",
+  "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。",
+  "published_on": "2026-11-26",
+  "publisher": "ホロラボ",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "ホロラボ、「ロボットシミュレーション スターターキット」を提供開始",
+  "type": "source",
+  "url": "https://prtimes.jp/main/html/rd/p/000000161.000023638.html"
+}

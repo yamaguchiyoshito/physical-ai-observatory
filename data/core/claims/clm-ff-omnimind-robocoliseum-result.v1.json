@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業発表。主催者スコア・集計条件・実機と仮想の範囲を独立照合していない。一般的な全モデルの優位を意味しない。",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-ff-omnimind-robocoliseum",
+        "revision": 1
+      },
+      "support": "FFはOmniMindがRoboColiseum Season IIの4トラック50課題950シナリオで総合首位になったと公表した。"
+    }
+  ],
+  "id": "clm-ff-omnimind-robocoliseum-result",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FFはOmniMindがRoboColiseum Season IIの4トラック50課題950シナリオで総合首位になったと公表した。",
+  "status": "verified",
+  "title": "評価結果の企業報告",
+  "type": "claim"
+}

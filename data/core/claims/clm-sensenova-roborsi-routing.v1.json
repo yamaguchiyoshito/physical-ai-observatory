@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "開発元の説明。コード実行の安全性や自律改善の一般保証ではない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-sensenova-roborsi-full-release",
+        "revision": 1
+      },
+      "support": "SenseTimeはRoboRSI-27BのFull ReleaseがVLAの利用とコードによる制御を選び、実行結果を用いて戦略を調整する方式を採ると説明した。"
+    }
+  ],
+  "id": "clm-sensenova-roborsi-routing",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "SenseTimeはRoboRSI-27BのFull ReleaseがVLAの利用とコードによる制御を選び、実行結果を用いて戦略を調整する方式を採ると説明した。",
+  "status": "verified",
+  "title": "VLAとコード制御の選択",
+  "type": "claim"
+}

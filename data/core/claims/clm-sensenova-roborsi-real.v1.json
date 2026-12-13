@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "異なる機体と作業の各10試行。合算して一般成功率にしない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-sensenova-roborsi-full-release",
+        "revision": 1
+      },
+      "support": "同社はシミュレーションで学習した同じ重みによりPiper Xの積み木9/10、Piperの物体移動6/10を達成したと報告した。"
+    }
+  ],
+  "id": "clm-sensenova-roborsi-real",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "同社はシミュレーションで学習した同じ重みによりPiper Xの積み木9/10、Piperの物体移動6/10を達成したと報告した。",
+  "status": "verified",
+  "title": "シミュレーション学習から実機への転移",
+  "type": "claim"
+}

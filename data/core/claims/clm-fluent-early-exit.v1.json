@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者の方法。全モデルで遅延削減や性能改善が成立するとは限らない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-fluent-paper",
+        "revision": 1
+      },
+      "support": "FLUENTは初期モデルの最終反復予測を早期反復へ蒸留し、最終予測を固定教師へ近づけつつ計算費用と誤差の均衡で終了を選ぶ方式を提案した。"
+    }
+  ],
+  "id": "clm-fluent-early-exit",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FLUENTは初期モデルの最終反復予測を早期反復へ蒸留し、最終予測を固定教師へ近づけつつ計算費用と誤差の均衡で終了を選ぶ方式を提案した。",
+  "status": "verified",
+  "title": "反復モデルの早期出力の学習",
+  "type": "claim"
+}

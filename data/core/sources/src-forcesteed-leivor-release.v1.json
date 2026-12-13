@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-forcesteed-leivor-release",
+  "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。",
+  "published_on": "2026-11-30",
+  "publisher": "Forcesteed Robotics",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "多様なロボットを、ひとつの開発環境へ。Forcesteed-LEIVORの製品版提供を開始",
+  "type": "source",
+  "url": "https://www.forcesteed.com/news/leivor-release/"
+}

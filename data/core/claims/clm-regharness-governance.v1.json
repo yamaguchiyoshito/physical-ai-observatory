@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者のシミュレーション手法。現実の物理動作が常に巻き戻せるという主張ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-regharness-paper",
+        "revision": 1
+      },
+      "support": "RegHarnessは実行ステップをリセットと既採用ステップの再実行により評価し、検証器と長期監査器で採否を決定する。別のコーディングエージェントが失敗ログから技能改訂を作り、明示的な有効化まで適用しない。"
+    }
+  ],
+  "id": "clm-regharness-governance",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RegHarnessは実行ステップをリセットと既採用ステップの再実行により評価し、検証器と長期監査器で採否を決定する。別のコーディングエージェントが失敗ログから技能改訂を作り、明示的な有効化まで適用しない。",
+  "status": "verified",
+  "title": "実行中の採否と技能更新を分離する",
+  "type": "claim"
+}

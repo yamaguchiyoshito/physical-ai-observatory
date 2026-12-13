@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-robocap-10k-paper",
+  "notes": "arXivの初回UTCメタデータ・要旨を検索取得。",
+  "published_on": "2026-11-20",
+  "publisher": "Kheri Hughes et al.",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.26916"
+}

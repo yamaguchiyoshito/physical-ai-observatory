@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "DeCoNav-Act",
+  "categories": [
+    "multi-robot-coordination"
+  ],
+  "classification": "public",
+  "definition": "共有物理世界での複数ロボットの物理的依存と引き渡しを評価するベンチマーク。",
+  "entity_type": "benchmark",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-deconav-act-paper",
+        "revision": 1
+      },
+      "support": "共有物理世界での複数ロボットの物理的依存と引き渡しを評価するベンチマーク。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-deconav-act",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "DeCoNav-Act",
+  "type": "entity"
+}

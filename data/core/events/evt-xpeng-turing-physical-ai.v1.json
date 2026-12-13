@@ -1,0 +1,40 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-xpeng-turing-architecture",
+      "revision": 1
+    },
+    {
+      "id": "clm-xpeng-iron-rollout",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-xpeng",
+      "revision": 1
+    },
+    {
+      "id": "ent-xpeng-turing-architecture",
+      "revision": 1
+    },
+    {
+      "id": "ent-xpeng-iron",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-25:xpeng-turing-physical-ai",
+  "event_kind": "announcement",
+  "id": "evt-xpeng-turing-physical-ai",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-25",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "Turingアーキテクチャ・IRON・Robotaxi計画を発表。",
+  "title": "XPENG：車両と人型機体の共通Physical AI構想",
+  "type": "event"
+}

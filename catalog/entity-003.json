@@ -1,6 +1,127 @@
 [
   {
     "aliases": [],
+    "canonical_name": "Isaac Lab-Arena",
+    "entity_type": "product",
+    "id": "ent-isaac-lab-arena",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac Lab-Arena"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Isaac OS",
+    "entity_type": "product",
+    "id": "ent-isaac-os",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac OS"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Isaac ROS 5.0",
+    "entity_type": "product",
+    "id": "ent-isaac-ros-5-0",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac ROS 5.0"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "J-HRTI",
+    "entity_type": "organization",
+    "id": "ent-j-hrti",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "J-HRTI"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "AIロボティクス戦略",
+    "entity_type": "product",
+    "id": "ent-japan-ai-robotics-strategy",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "AIロボティクス戦略"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Jensen Huang",
+    "entity_type": "person",
+    "id": "ent-jensen-huang",
+    "identity_uris": [],
+    "name_ja": "ジェンスン・フアン",
+    "revision": 1,
+    "status": "verified",
+    "title": "Jensen Huang"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "JEPA Dots",
+    "entity_type": "model",
+    "id": "ent-jepa-dots",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "JEPA Dots"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "NVIDIA Jetson Thor",
+    "entity_type": "product",
+    "id": "ent-jetson-thor",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA Jetson Thor"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "J-HRTI 関東データファクトリー",
+    "entity_type": "product",
+    "id": "ent-jhrti-kanto-data-factory",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "J-HRTI 関東データファクトリー"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "JILBY",
+    "entity_type": "product",
+    "id": "ent-jilby",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "JILBY"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "J-POWER",
+    "entity_type": "organization",
+    "id": "ent-jpower",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "J-POWER"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Kawasaki Heavy Industries",
+    "entity_type": "organization",
+    "id": "ent-kawasaki-heavy-industries",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Kawasaki Heavy Industries"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Kei Ota",
     "entity_type": "person",
     "id": "ent-kei-ota",
@@ -503,137 +624,5 @@
     "revision": 1,
     "status": "verified",
     "title": "π0.5"
-  },
-  {
-    "aliases": [
-      "pi0.6"
-    ],
-    "canonical_name": "π0.6",
-    "entity_type": "model",
-    "id": "ent-pi-0-6",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "π0.6"
-  },
-  {
-    "aliases": [
-      "pi0.7"
-    ],
-    "canonical_name": "π0.7",
-    "entity_type": "model",
-    "id": "ent-pi-0-7",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "π0.7"
-  },
-  {
-    "aliases": [
-      "Pi API beta"
-    ],
-    "canonical_name": "Pi API",
-    "entity_type": "product",
-    "id": "ent-pi-api",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Pi API"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "PLaMo-SemGround",
-    "entity_type": "model",
-    "id": "ent-plamo-semground",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "PLaMo-SemGround"
-  },
-  {
-    "aliases": [
-      "PFN"
-    ],
-    "canonical_name": "Preferred Networks",
-    "entity_type": "organization",
-    "id": "ent-preferred-networks",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Preferred Networks"
-  },
-  {
-    "aliases": [
-      "PFR"
-    ],
-    "canonical_name": "Preferred Robotics",
-    "entity_type": "organization",
-    "id": "ent-preferred-robotics",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Preferred Robotics"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Project Genie",
-    "entity_type": "product",
-    "id": "ent-project-genie",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Project Genie"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Pudu Robotics",
-    "entity_type": "organization",
-    "id": "ent-pudu-robotics",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Pudu Robotics"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "PyRUA-DataFarm",
-    "entity_type": "technology",
-    "id": "ent-pyrua-datafarm",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "PyRUA-DataFarm"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Renesas Electronics",
-    "entity_type": "organization",
-    "id": "ent-renesas",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Renesas Electronics"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Rhoda AI",
-    "entity_type": "organization",
-    "id": "ent-rhoda-ai",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Rhoda AI"
-  },
-  {
-    "aliases": [
-      "Ricoh"
-    ],
-    "canonical_name": "リコー",
-    "entity_type": "organization",
-    "id": "ent-ricoh",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "リコー"
   }
 ]

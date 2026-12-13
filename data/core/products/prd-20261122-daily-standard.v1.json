@@ -1,0 +1,124 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261122-assessment-scopes",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261122-daily-standard",
+  "manifest_id": "run-2745ef4926a887ce35c2",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-22",
+    "start": "2026-11-22"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "週末の11/22に企業発表で確認した独立事象を収録する。11/20の決算は先行日の知識として参照し、再計上しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-weride-wrd3-competition-win",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-wrd3-adas",
+              "revision": 1
+            }
+          ],
+          "text": "WeRideは中国都市智能運転競技の南昌ラウンドで、WRD 3.0を搭載したAION i60が優勝し、参加車両の中で唯一の介入なしの結果を得たと報告した。同じ運転支援技術を用いたGAC Trumpchi YUE7が2位となったことも説明する。WRD 3.0は発表で一段階のend-to-end ADASと位置付けられる。これは特定競技の会社報告であり、運転者の監督が不要になったことや、一般道路の安全性が証明されたことを意味しない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261122-evaluation-boundaries",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-wrd3-competition-win",
+              "revision": 1
+            }
+          ],
+          "text": "競技評価の意味は、何を事前に定義した課題とし、何を成功として判定したかに依存する。例えば参加車がすべて同じコースを走る場合、環境をそろえて比較できる利点がある。一方、実際の道路利用では天候、交通密度、センサーの劣化、工事、予期しない交通参加者が異なる条件を作る。競技における一度の介入なしという観測を、実運用の介入率ゼロや事故率ゼロへ変換することはできない。評価条件の記録と、対象外となる利用条件の明示が必要になる。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261122-evaluation-boundaries",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-wrd3-adas",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-q3-2026-robotaxi",
+              "revision": 1
+            }
+          ],
+          "text": "運転支援システムでは運転者の監督や介入の責任が重要であり、無人運行サービスでは別のシステム・規制・運用体制が必要になる。11月20日のWeRide決算にあるRobotaxi売上は商用サービスの事業規模を観測する情報であり、22日の競技は量産車向け運転支援の能力を観測する情報である。企業に共通するデータや開発能力が存在し得ても、競技成績がRobotaxi売上を生んだという因果を示す資料ではない。評価時の介入の定義、実運用の稼働条件、保守・遠隔支援の費用を区別することで、両種のニュースを同じ事業観測へ接続できる。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261122-evaluation-boundaries",
+              "revision": 1
+            }
+          ],
+          "text": "Physical AI一般にも同じ考え方を適用できる。標準環境のベンチマークは、方策の更新前後の差を調べるために有用であるが、運用対象の環境分布を表現しているかという別の評価が残る。成功率を高めるための学習と、未知の状況で安全に中止・復旧するための制御を別の開発対象として扱う。業務の中で失敗の影響が大きい場合は、平均的な成功率だけではなく、低頻度で発生する失敗や人の監督に必要な負担も評価する必要がある。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "競技結果は発表主体の公表。主催者の最終スコア、審査プロトコル、介入の定義、一般道路の安全・運行統計は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-weride-wrd3-competition-win",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-wrd3-adas",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-q3-2026-robotaxi",
+              "revision": 1
+            }
+          ],
+          "text": "競技のコース・採点・介入の定義を確認し、量産車での監督要件、実環境の走行距離別介入、停止・復旧、顧客への運行サービス指標を独立に追跡する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-22｜競技結果と実運用の安全・経済性を切り分ける",
+  "type": "product"
+}

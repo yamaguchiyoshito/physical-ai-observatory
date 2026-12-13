@@ -2,6 +2,274 @@
   {
     "claim_refs": [
       {
+        "id": "clm-molmoact-2-training-assets-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-molmoact-2-training-assets-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ai2",
+        "revision": 1
+      },
+      {
+        "id": "ent-molmoact-2",
+        "revision": 1
+      },
+      {
+        "id": "ent-lerobot",
+        "revision": 1
+      },
+      {
+        "id": "ent-hugging-face",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-05-28:molmoact-2-training-assets",
+    "id": "evt-molmoact-2-training-assets",
+    "occurred_on": "2026-05-28",
+    "published_on": "2026-05-28",
+    "revision": 1,
+    "status": "verified",
+    "title": "MolmoAct 2の学習資産公開とLeRobot統合"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-mujin-green-logistics-cells",
+        "revision": 1
+      },
+      {
+        "id": "clm-mujin-green-logistics-control",
+        "revision": 1
+      },
+      {
+        "id": "clm-mujin-green-logistics-throughput",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-mujin",
+        "revision": 1
+      },
+      {
+        "id": "ent-green-logistics",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-19:mujin-green-logistics-20261119",
+    "id": "evt-mujin-green-logistics-20261119",
+    "occurred_on": null,
+    "published_on": "2026-11-19",
+    "revision": 1,
+    "status": "verified",
+    "title": "Mujin：グリーンロジスティクスの出荷ピッキング自動化"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-mujoco-v400-speculative-contact",
+        "revision": 1
+      },
+      {
+        "id": "clm-mujoco-v400-plasticity",
+        "revision": 1
+      },
+      {
+        "id": "clm-mujoco-v400-python",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-mujoco",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-06:mujoco-v400",
+    "id": "evt-mujoco-v400",
+    "occurred_on": null,
+    "published_on": "2026-11-06",
+    "revision": 1,
+    "status": "verified",
+    "title": "MuJoCo 4.0.0：接触・変形の表現と配布構成の更新"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-mujoco-v401-regression",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-mujoco",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-11:mujoco-v401",
+    "id": "evt-mujoco-v401",
+    "occurred_on": null,
+    "published_on": "2026-11-11",
+    "revision": 1,
+    "status": "verified",
+    "title": "MuJoCo 4.0.1：物理エンジンの不具合修正"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-nedo-multimodal-call-01",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-nedo",
+        "revision": 1
+      },
+      {
+        "id": "ent-domestic-multimodal-program",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-03-24:nedo-multimodal-call",
+    "id": "evt-nedo-multimodal-call",
+    "occurred_on": "2026-03-24",
+    "published_on": "2026-03-24",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル開発事業の公募"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-nedo-multimodal-selection-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-nedo-multimodal-selection-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      {
+        "id": "ent-aist",
+        "revision": 1
+      },
+      {
+        "id": "ent-meti",
+        "revision": 1
+      },
+      {
+        "id": "ent-nedo",
+        "revision": 1
+      },
+      {
+        "id": "ent-domestic-multimodal-program",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-06-30:nedo-multimodal-selection",
+    "id": "evt-nedo-multimodal-selection",
+    "occurred_on": "2026-06-30",
+    "published_on": "2026-06-30",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル事業の採択"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-neura-tum-robogym-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-neura-tum-robogym-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-neura-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-tum",
+        "revision": 1
+      },
+      {
+        "id": "ent-tum-robogym",
+        "revision": 1
+      },
+      {
+        "id": "ent-4ne1-gen-4",
+        "revision": 1
+      },
+      {
+        "id": "ent-david-reger",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-10-22:neura-tum-robogym",
+    "id": "evt-neura-tum-robogym",
+    "occurred_on": "2026-10-22",
+    "published_on": "2026-10-22",
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym開設と4NE1 Gen 4発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-niantic-vega-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-niantic-vega-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-niantic-vega-03",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-niantic-spatial",
+        "revision": 1
+      },
+      {
+        "id": "ent-vega-spatial-model",
+        "revision": 1
+      },
+      {
+        "id": "ent-horizongs-benchmark",
+        "revision": 1
+      },
+      {
+        "id": "ent-gaussian-splatting",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-08:niantic-vega",
+    "id": "evt-niantic-vega",
+    "occurred_on": "2026-12-08",
+    "published_on": "2026-12-08",
+    "revision": 1,
+    "status": "verified",
+    "title": "Niantic Spatial Vega：空間の再構築と自己位置推定"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-noetra-investors-01",
         "revision": 1
       },
@@ -730,6 +998,31 @@
   {
     "claim_refs": [
       {
+        "id": "clm-regharness-governance",
+        "revision": 1
+      },
+      {
+        "id": "clm-regharness-libero-pro",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-regharness",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-25:regharness-paper",
+    "id": "evt-regharness-paper",
+    "occurred_on": null,
+    "published_on": "2026-11-25",
+    "revision": 1,
+    "status": "verified",
+    "title": "RegHarness：実行・技能改訂の統制"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-renesas-rzt2n-integration",
         "revision": 1
       },
@@ -920,6 +1213,89 @@
   {
     "claim_refs": [
       {
+        "id": "clm-robocap-10k-scale",
+        "revision": 1
+      },
+      {
+        "id": "clm-robocap-10k-metric",
+        "revision": 1
+      },
+      {
+        "id": "clm-robocap-10k-distribution",
+        "revision": 1
+      },
+      {
+        "id": "clm-robocap-10k-limitations",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-robocap-10k",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-20:robocap-10k-paper",
+    "id": "evt-robocap-10k-paper",
+    "occurred_on": null,
+    "published_on": "2026-11-20",
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboCap-10k：職業作業を計測可能な学習資産へ変換する"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-robotera-china-post-fleet",
+        "revision": 1
+      },
+      {
+        "id": "clm-robotera-china-post-throughput",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-robotera",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-26:robotera-china-post-test",
+    "id": "evt-robotera-china-post-test",
+    "occurred_on": null,
+    "published_on": "2026-11-26",
+    "revision": 1,
+    "status": "verified",
+    "title": "ROBOTERA：中国郵政の複数人型ロボット試験"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-robouniverse-10k-scope",
+        "revision": 1
+      },
+      {
+        "id": "clm-robouniverse-10k-sft",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-robouniverse-10k",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-25:robouniverse-10k-release",
+    "id": "evt-robouniverse-10k-release",
+    "occurred_on": null,
+    "published_on": "2026-11-25",
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboUniverse-10K：仮想環境と検証器の生産"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-ropedia-xperience2-dataset",
         "revision": 1
       },
@@ -1015,6 +1391,31 @@
     "revision": 1,
     "status": "verified",
     "title": "RynnBrain 1.1：身体性認識モデルの拡張"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-sensenova-roborsi-routing",
+        "revision": 1
+      },
+      {
+        "id": "clm-sensenova-roborsi-real",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-sensenova-roborsi-27b",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-25:sensenova-roborsi-full-release",
+    "id": "evt-sensenova-roborsi-full-release",
+    "occurred_on": null,
+    "published_on": "2026-11-25",
+    "revision": 1,
+    "status": "verified",
+    "title": "SenseNova-RoboRSI-27B：VLAとコード制御の選択"
   },
   {
     "claim_refs": [
@@ -1328,6 +1729,31 @@
   {
     "claim_refs": [
       {
+        "id": "clm-vstone-airzero-sale",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-vstone",
+        "revision": 1
+      },
+      {
+        "id": "ent-airzero",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-30:vstone-airzero-release",
+    "id": "evt-vstone-airzero-release",
+    "occurred_on": null,
+    "published_on": "2026-11-30",
+    "revision": 1,
+    "status": "verified",
+    "title": "ヴイストン：移動型双腕ロボットAirZero販売開始"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-wall-oss-10-pretraining",
         "revision": 1
       },
@@ -1357,6 +1783,60 @@
     "revision": 1,
     "status": "verified",
     "title": "WALL-OSS-1.0：実機のゼロショット方策と実行インターフェース"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-weride-q3-2026-revenue",
+        "revision": 1
+      },
+      {
+        "id": "clm-weride-q3-2026-robotaxi",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-weride",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-20:weride-q3-2026",
+    "id": "evt-weride-q3-2026",
+    "occurred_on": null,
+    "published_on": "2026-11-20",
+    "revision": 1,
+    "status": "verified",
+    "title": "WeRide：2026年Q3の運用・データ事業収益"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-weride-wrd3-competition-win",
+        "revision": 1
+      },
+      {
+        "id": "clm-weride-wrd3-adas",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-weride",
+        "revision": 1
+      },
+      {
+        "id": "ent-weride-wrd-3-0",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-22:weride-wrd3-competition",
+    "id": "evt-weride-wrd3-competition",
+    "occurred_on": null,
+    "published_on": "2026-11-22",
+    "revision": 1,
+    "status": "verified",
+    "title": "WeRide：運転支援の競技評価"
   },
   {
     "claim_refs": [
@@ -1542,34 +2022,5 @@
     "revision": 1,
     "status": "verified",
     "title": "XNOVA：建設現場向け自律巡回の展示・提供計画"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-groundingpi-perception",
-        "revision": 1
-      },
-      {
-        "id": "clm-groundingpi-sim",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-xpeng",
-        "revision": 1
-      },
-      {
-        "id": "ent-groundingpi",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-11-04:xpeng-groundingpi",
-    "id": "evt-xpeng-groundingpi",
-    "occurred_on": null,
-    "published_on": "2026-11-04",
-    "revision": 1,
-    "status": "verified",
-    "title": "XPENG等：物理世界の視覚認識モデルGroundingPI"
   }
 ]

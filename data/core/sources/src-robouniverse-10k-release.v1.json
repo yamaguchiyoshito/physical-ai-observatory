@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-robouniverse-10k-release",
+  "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。",
+  "published_on": "2026-11-25",
+  "publisher": "Einsia AI",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Einsia AI Open-Source RoboUniverse-10K, the First 10K-Scale RL Environment Suite for Agential Robotics",
+  "type": "source",
+  "url": "https://www.prnewswire.com/news-releases/einsia-ai-open-source-robouniverse-10k-the-first-10k-scale-rl-environment-suite-for-agential-robotics-302950545.html"
+}

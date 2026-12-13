@@ -1,0 +1,81 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261120-brief",
+  "manifest_id": "run-694ee9dbf59a8b0046ef",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-20",
+    "start": "2026-11-20"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-weride-q3-2026-revenue",
+              "revision": 1
+            },
+            {
+              "id": "clm-weride-q3-2026-robotaxi",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-scale",
+              "revision": 1
+            }
+          ],
+          "text": "WeRideはQ3売上3億2150万元、Robotaxi売上1億元超を報告。RoboCap-10kは約1万時間の職業作業を3D計測付きデータとして報告した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261120-experience-assets",
+              "revision": 1
+            }
+          ],
+          "text": "運用で生じる経験と再利用可能な学習資産を分ける。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-weride-q3-2026-robotaxi",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-distribution",
+              "revision": 1
+            },
+            {
+              "id": "clm-robocap-10k-limitations",
+              "revision": 1
+            }
+          ],
+          "text": "事業別採算、データ品質、実機転移を確認。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-20｜60秒 Brief：実世界の経験を事業・学習・検証の資産に変える",
+  "type": "product"
+}

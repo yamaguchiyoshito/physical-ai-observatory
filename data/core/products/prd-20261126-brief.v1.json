@@ -1,0 +1,81 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261126-brief",
+  "manifest_id": "run-4eafb25de35e6e870191",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-26",
+    "start": "2026-11-26"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-hololab-simulation-scan",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-beckhoff-open-control",
+              "revision": 1
+            },
+            {
+              "id": "clm-robotera-china-post-fleet",
+              "revision": 1
+            }
+          ],
+          "text": "ホロラボは現場スキャンによる仮想検証支援、川崎重工・Beckhoffは制御連携MOU、ROBOTERAは中国郵政45台の試験配置を公表。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261126-sim-to-operation",
+              "revision": 1
+            }
+          ],
+          "text": "導入前評価、実機接続、持続的な群運用を分ける。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-hololab-simulation-kit-process",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-beckhoff-open-control",
+              "revision": 1
+            },
+            {
+              "id": "clm-robotera-china-post-throughput",
+              "revision": 1
+            }
+          ],
+          "text": "評価差、接続、処理量と介入を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-26｜60秒 Brief：現場の仮想化・オープン制御・群運用の評価境界",
+  "type": "product"
+}

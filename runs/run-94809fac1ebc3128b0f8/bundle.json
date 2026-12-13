@@ -1,0 +1,481 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-12-13選択的遡及調査。企業・法定発表の取得本文、原論文要旨または著者要旨転載と既存Claimに基づく。直接取得の失敗と取得時点を記録。全文精査・独立再現・全探索枠の消化は未実施。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-ff-omnimind-robocoliseum",
+      "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。",
+      "published_on": "2026-11-29",
+      "publisher": "FF EAI Robotics Ecosystem",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "FF EAI Robotics Ecosystem (FFR) Announces FF OmniMind Ranks No. 1 Overall in RoboColiseum Season II",
+      "type": "source",
+      "url": "https://investors.ff.com/news-releases/news-release-details/ff-eai-robotics-ecosystem-announces-ff-omnimind-ranks-no-1-overall-robocoliseum/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "企業発表。主催者スコア・集計条件・実機と仮想の範囲を独立照合していない。一般的な全モデルの優位を意味しない。",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-ff-omnimind-robocoliseum",
+            "revision": 1
+          },
+          "support": "FFはOmniMindがRoboColiseum Season IIの4トラック50課題950シナリオで総合首位になったと公表した。"
+        }
+      ],
+      "id": "clm-ff-omnimind-robocoliseum-result",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "FFはOmniMindがRoboColiseum Season IIの4トラック50課題950シナリオで総合首位になったと公表した。",
+      "status": "verified",
+      "title": "評価結果の企業報告",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "構想と予定。実際の納入、教育成果、契約・稼働実績は未確認。",
+      "evidence": [
+        {
+          "locator": "発表の要点",
+          "source": {
+            "id": "src-ff-omnimind-robocoliseum",
+            "revision": 1
+          },
+          "support": "FFは専門モデルと汎用大規模モデルを組み合わせる構想を示し、12月2日に公立学区向けロボット納入・連携行事を予定すると説明した。"
+        }
+      ],
+      "id": "clm-ff-omnimind-hybrid-plan",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "FFは専門モデルと汎用大規模モデルを組み合わせる構想を示し、12月2日に公立学区向けロボット納入・連携行事を予定すると説明した。",
+      "status": "verified",
+      "title": "専門モデルと汎用モデルの組合せ",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "FF EAI Robotics Ecosystem",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "Physical AI・ロボット関連事業を公表する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-ff-omnimind-robocoliseum",
+            "revision": 1
+          },
+          "support": "Physical AI・ロボット関連事業を公表する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ff-eai-robotics-ecosystem",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "FF EAI Robotics Ecosystem",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "FF OmniMind",
+      "categories": [
+        "physical-ai"
+      ],
+      "classification": "public",
+      "definition": "FFがPhysical AI Brainと呼ぶロボット向け知能システム。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-ff-omnimind-robocoliseum",
+            "revision": 1
+          },
+          "support": "FFがPhysical AI Brainと呼ぶロボット向け知能システム。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ff-omnimind",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "FF OmniMind",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "RoboColiseum",
+      "categories": [
+        "evaluation"
+      ],
+      "classification": "public",
+      "definition": "複数トラックのロボット課題を扱う評価。",
+      "entity_type": "benchmark",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-ff-omnimind-robocoliseum",
+            "revision": 1
+          },
+          "support": "複数トラックのロボット課題を扱う評価。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-robocoliseum",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "RoboColiseum",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-ff-omnimind-robocoliseum-result",
+          "revision": 1
+        },
+        {
+          "id": "clm-ff-omnimind-hybrid-plan",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-ff-eai-robotics-ecosystem",
+          "revision": 1
+        },
+        {
+          "id": "ent-ff-omnimind",
+          "revision": 1
+        },
+        {
+          "id": "ent-robocoliseum",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-29:ff-omnimind-robocoliseum",
+      "event_kind": "announcement",
+      "id": "evt-ff-omnimind-robocoliseum",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-29",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "企業が評価結果と学区向け納入行事予定を公表。",
+      "title": "FF OmniMind：ベンチマーク評価結果と提供計画",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-ff-omnimind-robocoliseum",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261129-benchmark-commercial-boundary",
+      "interpretation": "評価の集計結果は指定された課題集合での能力を観測する情報。顧客環境の用途、責任分界、教育・業務効果とは異なる。企業による納入予定を独立した実績として扱わない。",
+      "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "ベンチマークの順位と顧客業務の成立を区別する",
+      "type": "insight"
+    },
+    {
+      "caption": "編集上の検証段階。FFの実際の導入完了や事業成果を示さない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "bench",
+          "label": "適用範囲",
+          "relation": "association",
+          "to": "task"
+        },
+        {
+          "from": "task",
+          "label": "条件設定",
+          "relation": "dependency",
+          "to": "trial"
+        },
+        {
+          "from": "trial",
+          "label": "運用確認",
+          "relation": "dependency",
+          "to": "value"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261129-validation-boundaries",
+      "message": "評価結果から顧客利用を検証する段階",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "bench",
+          "label": "評価課題・採点",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "task",
+          "label": "顧客の利用条件",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "trial",
+          "label": "現地の試験",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 3,
+          "id": "value",
+          "label": "継続利用・成果",
+          "role": "insight",
+          "row": 0
+        }
+      ],
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "refs": [
+        {
+          "id": "ins-20261129-benchmark-commercial-boundary",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "評価結果から顧客利用を検証する段階",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261129-validation-boundaries",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261129-daily-standard",
+      "manifest_id": "run-94809fac1ebc3128b0f8",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-29",
+        "start": "2026-11-29"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11/29のFFの投資家向け発表を確認。競技主催者の独立した結果は未取得。12月2日の予定は11月の実績としない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ff-omnimind-robocoliseum-result",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ff-omnimind-hybrid-plan",
+                  "revision": 1
+                }
+              ],
+              "text": "FF EAI Robotics EcosystemはOmniMindがRoboColiseum Season IIにおいて総合首位を獲得したと発表した。発表は4トラック、50課題、950シナリオの評価を説明する。また専門モデルと汎用大規模モデルを組み合わせる構想を示し、12月2日に公立学区向けロボット納入と連携に関する行事を予定すると説明した。企業側の順位報告と導入予定であり、主催者による結果の確認や教育現場の成果の評価を実施したものではない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261129-benchmark-commercial-boundary",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ff-omnimind-robocoliseum-result",
+                  "revision": 1
+                }
+              ],
+              "text": "ロボットの評価で総合得点を作ると、個々の能力を一定の重みで集約した結果が得られる。しかし、ある顧客の業務にとって重要な能力の組合せとベンチマークの重みが一致するとは限らない。例えば巧緻操作、移動、指示理解、エラー復旧が異なる条件で評価される場合、総合順位から特定用途の動作の成功率を直接読み取ることはできない。試験の制約、集計の方法、評価対象モデルのインターフェースや計算資源を確認し、顧客が必要とする課題を評価集合へ対応付ける必要がある。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-ff-omnimind-hybrid-plan",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261129-benchmark-commercial-boundary",
+                  "revision": 1
+                }
+              ],
+              "text": "専門モデルと汎用モデルの組合せは、用途ごとに得意な認識・推論・制御を選ぶ構成の可能性を持つ。一方、システム全体としてはモデルを切り替える条件、結果が競合したときの判断、許容遅延、障害時の停止と復旧を検証する必要がある。各モデルが個別の評価で優れていても、連携時の誤差や待ち時間が大きければ業務の成功条件を満たさないことがあり得る。システム評価と個別モデル評価を分けることが重要である。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261129-benchmark-commercial-boundary",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ff-omnimind-hybrid-plan",
+                  "revision": 1
+                }
+              ],
+              "text": "納入や提携の告知は顧客との接点が生じたことを示す材料であるが、実際にどのような用途で利用されるか、必要な運用者や教育の条件、継続利用の有無は別の事象として追うべきである。特に教育用途では利用者の年齢・環境に応じた監督、利用可能な機能の範囲、個人情報・安全の取扱い、故障時の対応が必要な検証項目となる。評価結果が示す技術的能力と、利用環境で要求される安全・責任・成果を同じ数値にまとめない。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "企業発表の範囲。主催者の評価表、分母・得点の算出、モデル構成、納入完了、教育現場での継続利用は未確認。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-ff-omnimind-robocoliseum-result",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ff-omnimind-hybrid-plan",
+                  "revision": 1
+                }
+              ],
+              "text": "主催者の評価プロトコル、課題別成績、モデル・システムの評価条件、納入後の利用範囲・監督・保守・教育上の成果を確認する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-29｜ベンチマークの集計結果を顧客業務の成果と混同しない",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261129-brief",
+      "manifest_id": "run-94809fac1ebc3128b0f8",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-29",
+        "start": "2026-11-29"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ff-omnimind-robocoliseum-result",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ff-omnimind-hybrid-plan",
+                  "revision": 1
+                }
+              ],
+              "text": "FFはOmniMindのRoboColiseum総合首位と12月2日の納入行事予定を公表。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261129-benchmark-commercial-boundary",
+                  "revision": 1
+                }
+              ],
+              "text": "評価順位は顧客環境での業務成立を証明しない。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-ff-omnimind-robocoliseum-result",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ff-omnimind-hybrid-plan",
+                  "revision": 1
+                }
+              ],
+              "text": "主催者評価と納入・利用実績を別々に確認。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-29｜60秒 Brief：ベンチマークの集計結果を顧客業務の成果と混同しない",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-94809fac1ebc3128b0f8",
+  "schema_version": "1.0"
+}

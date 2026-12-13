@@ -1,0 +1,706 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "c790e44e8ec35796b5c10bfa71c9f8b0cd17c827",
+  "model": "GPT-6.2",
+  "notes": "2026-12-13選択的遡及調査。企業・法定発表の取得本文、原論文要旨または著者要旨転載と既存Claimに基づく。直接取得の失敗と取得時点を記録。全文精査・独立再現・全探索枠の消化は未実施。",
+  "period": {
+    "end": "2026-11-20",
+    "start": "2026-11-20"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-weride-q3-2026",
+      "notes": "SEC掲載の発行体資料。11月20日付。9月30日終了の3か月間の未監査連結結果。",
+      "published_on": "2026-11-20",
+      "publisher": "WeRide Inc.",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "WeRide Inc. Announces Unaudited Financial Results for the Third Quarter of 2026",
+      "type": "source",
+      "url": "https://www.sec.gov/Archives/edgar/data/1867729/000110465926130438/tm2630019d1_ex99-1.htm"
+    },
+    {
+      "classification": "public",
+      "id": "src-robocap-10k-paper",
+      "notes": "arXivの初回UTCメタデータ・要旨を検索取得。",
+      "published_on": "2026-11-20",
+      "publisher": "Kheri Hughes et al.",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning",
+      "type": "source",
+      "url": "https://arxiv.org/abs/2611.26916"
+    },
+    {
+      "classification": "public",
+      "id": "src-robocap-10k-dataset",
+      "notes": "2026-12-13時点のデータカード。配布開始日は確定しない。ファイル未取得、アクセス申請が必要。",
+      "published_on": null,
+      "publisher": "Grounded Superintelligence",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "RoboCap-10k dataset card",
+      "type": "source",
+      "url": "https://huggingface.co/datasets/groundedsi/RoboCap-10k"
+    },
+    {
+      "claim_kind": "commercial-result",
+      "classification": "public",
+      "conditions": "9月30日終了四半期の未監査連結値。売上は現金収入・営業利益ではなく、43%は全社粗利率。",
+      "evidence": [
+        {
+          "locator": "Operational and Financial Highlights",
+          "source": {
+            "id": "src-weride-q3-2026",
+            "revision": 1
+          },
+          "support": "WeRideは2026年Q3の売上3億2150万元、前年同期比88.0%増、粗利率43.0%を報告した。海外売上は1億4690万元で全体の45.7%だった。"
+        }
+      ],
+      "id": "clm-weride-q3-2026-revenue",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "WeRideは2026年Q3の売上3億2150万元、前年同期比88.0%増、粗利率43.0%を報告した。海外売上は1億4690万元で全体の45.7%だった。",
+      "status": "verified",
+      "title": "未監査四半期売上と粗利率",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "commercial-result",
+      "classification": "public",
+      "conditions": "発行体の未監査四半期報告。部門単体の利益・稼働率・検証サービスの品質とは区別。",
+      "evidence": [
+        {
+          "locator": "Operational and Financial Highlights",
+          "source": {
+            "id": "src-weride-q3-2026",
+            "revision": 1
+          },
+          "support": "WeRideはRobotaxi売上1億元超と、AI Infrastructure事業の売上が前年同期の約2倍になったことを報告した。AI Infrastructureは運用で得たデータ処理能力を事前学習データ、事後学習環境、検証サービスに展開すると説明した。"
+        }
+      ],
+      "id": "clm-weride-q3-2026-robotaxi",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "WeRideはRobotaxi売上1億元超と、AI Infrastructure事業の売上が前年同期の約2倍になったことを報告した。AI Infrastructureは運用で得たデータ処理能力を事前学習データ、事後学習環境、検証サービスに展開すると説明した。",
+      "status": "verified",
+      "title": "RobotaxiとAI Infrastructureの収益",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "論文要旨の著者報告。労働現場全体を代表するとは限らない。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-robocap-10k-paper",
+            "revision": 1
+          },
+          "support": "RoboCap-10kの著者は11か国における職業作業約1万時間、18作業群・200作業タイプ・2000作業を収録したと報告した。"
+        }
+      ],
+      "id": "clm-robocap-10k-scale",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "RoboCap-10kの著者は11か国における職業作業約1万時間、18作業群・200作業タイプ・2000作業を収録したと報告した。",
+      "status": "verified",
+      "title": "職業作業の一人称データ規模",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "3D姿勢は推定値。遮蔽・接触の誤差を含み、触覚・力は記録されない。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-robocap-10k-paper",
+            "revision": 1
+          },
+          "support": "著者は6台の同期カメラと2つのIMUを搭載した頭部装置を用い、頭部軌跡・手の3D姿勢、作業と下位作業の言語ラベルを生成する。"
+        }
+      ],
+      "id": "clm-robocap-10k-metric",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "著者は6台の同期カメラと2つのIMUを搭載した頭部装置を用い、頭部軌跡・手の3D姿勢、作業と下位作業の言語ラベルを生成する。",
+      "status": "verified",
+      "title": "カメラ・IMUと3Dラベル",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "調査時点のカード。全ファイル未取得。公開開始時点の数値、ラベル品質、権利処理の独立監査ではない。",
+      "evidence": [
+        {
+          "locator": "Overview / Data access / License",
+          "source": {
+            "id": "src-robocap-10k-dataset",
+            "revision": 1
+          },
+          "support": "データカードは10,008時間・1,378,462エピソード、約127TB、412シャードと記載する。CC BY 4.0の表示があり、ファイル取得にはアクセス承認を要する。"
+        }
+      ],
+      "id": "clm-robocap-10k-distribution",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "データカードは10,008時間・1,378,462エピソード、約127TB、412シャードと記載する。CC BY 4.0の表示があり、ファイル取得にはアクセス承認を要する。",
+      "status": "verified",
+      "title": "配布形式と取得条件",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "提供者の記述。収集同意・匿名化の独立監査は行っていない。",
+      "evidence": [
+        {
+          "locator": "Limitations",
+          "source": {
+            "id": "src-robocap-10k-dataset",
+            "revision": 1
+          },
+          "support": "データカードは両手作業・計測品質を選別条件とし、一部国への偏り、遮蔽時の手姿勢誤差、力・触覚の欠如、人体とロボットの形状差を限界として明示する。"
+        }
+      ],
+      "id": "clm-robocap-10k-limitations",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "データカードは両手作業・計測品質を選別条件とし、一部国への偏り、遮蔽時の手姿勢誤差、力・触覚の欠如、人体とロボットの形状差を限界として明示する。",
+      "status": "verified",
+      "title": "データの選別と制約",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "WeRide",
+      "categories": [
+        "autonomous-driving"
+      ],
+      "classification": "public",
+      "definition": "自動運転サービスとPhysical AIデータ基盤事業を提供する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-weride-q3-2026",
+            "revision": 1
+          },
+          "support": "自動運転サービスとPhysical AIデータ基盤事業を提供する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-weride",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "WeRide",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "RoboCap-10k",
+      "categories": [
+        "robot-learning"
+      ],
+      "classification": "public",
+      "definition": "同期した一人称映像、3D姿勢推定、言語注釈を含む職業作業データセット。",
+      "entity_type": "dataset",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-robocap-10k-paper",
+            "revision": 1
+          },
+          "support": "同期した一人称映像、3D姿勢推定、言語注釈を含む職業作業データセット。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-robocap-10k",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "RoboCap-10k",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-weride-q3-2026-revenue",
+          "revision": 1
+        },
+        {
+          "id": "clm-weride-q3-2026-robotaxi",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-weride",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-20:weride-q3-2026",
+      "event_kind": "announcement",
+      "id": "evt-weride-q3-2026",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-20",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "11/20に未監査四半期決算を公表。Robotaxiとデータ基盤事業の成長を説明。",
+      "title": "WeRide：2026年Q3の運用・データ事業収益",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-robocap-10k-scale",
+          "revision": 1
+        },
+        {
+          "id": "clm-robocap-10k-metric",
+          "revision": 1
+        },
+        {
+          "id": "clm-robocap-10k-distribution",
+          "revision": 1
+        },
+        {
+          "id": "clm-robocap-10k-limitations",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-robocap-10k",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-20:robocap-10k-paper",
+      "event_kind": "research",
+      "id": "evt-robocap-10k-paper",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-20",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "約1万時間の一人称作業データと3D計測を報告。",
+      "title": "RoboCap-10k：職業作業を計測可能な学習資産へ変換する",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-weride-q3-2026",
+          "revision": 1
+        },
+        {
+          "id": "evt-robocap-10k-paper",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261120-experience-assets",
+      "interpretation": "WeRideの運用とデータサービス事業、RoboCapの職業作業データは、実世界の観測を評価・学習に再利用する資産へ変換する異なる方法を示す。データ収集、計測品質、利用条件、収益は別の観測対象。",
+      "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "物理世界の運用データを再利用可能な学習資産へ変える",
+      "type": "insight"
+    },
+    {
+      "caption": "独立した事象を関連付けた概念図。二社の連携や特定データ利用を意味しない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "work",
+          "label": "観測",
+          "relation": "information-flow",
+          "to": "capture"
+        },
+        {
+          "from": "capture",
+          "label": "整形",
+          "relation": "sequence",
+          "to": "data"
+        },
+        {
+          "from": "data",
+          "label": "経験",
+          "relation": "information-flow",
+          "to": "learn"
+        },
+        {
+          "from": "data",
+          "label": "試験条件",
+          "relation": "information-flow",
+          "to": "test"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261120-experience-asset-pipeline",
+      "message": "物理経験の観測から学習・検証資産へ",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "work",
+          "label": "実世界の作業",
+          "role": "observation",
+          "row": 1
+        },
+        {
+          "column": 1,
+          "id": "capture",
+          "label": "同期計測・較正",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 2,
+          "id": "data",
+          "label": "データ・環境資産",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 3,
+          "id": "learn",
+          "label": "学習・事後学習",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 3,
+          "id": "test",
+          "label": "検証・再評価",
+          "role": "insight",
+          "row": 2
+        }
+      ],
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "refs": [
+        {
+          "id": "ins-20261120-experience-assets",
+          "revision": 1
+        },
+        {
+          "id": "clm-weride-q3-2026-robotaxi",
+          "revision": 1
+        },
+        {
+          "id": "clm-robocap-10k-metric",
+          "revision": 1
+        },
+        {
+          "id": "clm-robocap-10k-distribution",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "物理経験の観測から学習・検証資産へ",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261120-experience-asset-pipeline",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261120-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-20",
+        "start": "2026-11-20"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11/20の企業決算と原論文初出を12/13に再調査。決算の対象期間は9月末までのQ3、RoboCapの詳細は調査時点のデータカードに基づく。配布開始日や全ファイルの確認は未完了。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-weride-q3-2026-revenue",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-weride-q3-2026-robotaxi",
+                  "revision": 1
+                }
+              ],
+              "text": "WeRideは11月20日、9月末終了四半期の未監査連結決算を発表した。売上は3億2150万元、前年同期比88.0%増、粗利率は43.0%。海外売上は1億4690万元で総売上の45.7%に当たる。Robotaxi売上は1億元を超えた。また、長年の自動運転運用で構築したデータ処理能力をPhysical AI向けの事前学習、事後学習環境、検証へ展開するAI Infrastructure事業の売上が前年同期の約2倍になったと報告している。連結の粗利率をRobotaxi単体の利益率とみなさず、個別サービスの採算や運行件数は別途確認する。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-robocap-10k-scale",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-metric",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-distribution",
+                  "revision": 1
+                }
+              ],
+              "text": "RoboCap-10kの論文は、11か国の職業作業約1万時間を収録した一人称データセットを報告した。6台の同期カメラと2つのIMUを持つ頭部装置で画像と動きを収集し、3Dの頭部軌跡・手の姿勢、作業レベルと細分化された言語注釈を得る。調査時点のカードには10,008時間、約138万エピソード、412シャード・約127TBと記載される。CC BY 4.0と表示されているが、実データ取得はアクセス承認を要する。配布開始日、実ファイルの全件、権利処理の独立監査は未確認である。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-robocap-10k-limitations",
+                  "revision": 1
+                }
+              ],
+              "text": "同データカードは両手作業かつ計測品質を満たす記録を採用するため、片手作業、強い遮蔽、低照度などが過少になり得ると説明する。手の姿勢は推定値で、接触力・触覚を直接計測していない。職業作業の記録が多いことは、そのままロボットが遂行可能な作業の数を表すわけではない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261120-experience-assets",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-weride-q3-2026-robotaxi",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-metric",
+                  "revision": 1
+                }
+              ],
+              "text": "物理世界で活動する企業には、サービスを提供する工程と、その活動から次の開発へ使える経験を得る工程がある。前者は稼働・顧客への提供・費用負担、後者は観測、ラベル、試験環境、学習資産の品質によって制約される。WeRideの報告は運用から得たデータ処理能力を別の顧客価値へ展開する動きを示す。RoboCapは人間の作業自体を計測可能な経験として整備する。両者は同じ会社や同じ用途の事例ではないが、経験を再利用するために必要な変換工程を独立して観測する材料になる。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-robocap-10k-scale",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-metric",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-limitations",
+                  "revision": 1
+                }
+              ],
+              "text": "大量の職業映像から学習用の資産を形成するには、画像の取得だけでは足りない。記録時刻の同期、姿勢の較正、行動区間の抽出、対象物との相対位置、ラベルの品質、利用可能な範囲を管理する必要がある。次に人間の身体から機体へ行動を変換するため、関節制約や把持器、観測視点の違いを扱う必要がある。作業の構成比が実際の顧客業務の分布と異なれば、データ量の増加が評価結果に直結しない場合がある。有効データ量を時間・作業・難易度・機体への変換可能性で分け、失敗しやすい条件を別に観測することが重要である。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261120-experience-assets",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-weride-q3-2026-revenue",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-weride-q3-2026-robotaxi",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-distribution",
+                  "revision": 1
+                }
+              ],
+              "text": "データ事業の経済価値を理解するには、収集費用、整形・保存・転送費用、アクセス権の管理、モデル学習、実機検証にかかる費用を分解する。約127TBの資産を保有することと、ある開発者が必要な作業を抽出して再現可能な試験を行えることは異なる。データの購入者または利用者が実機の追加試行をどの程度減らせるか、その効果を確認するための評価が重要になる。一方、運用サービスの売上成長だけからデータ資産の利益率や独立した競争優位は確定できない。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "未監査決算、著者論文、データカードの選択的観測。データの全量、独立評価、利用権・経済性の詳細、実機への転移性能は未検証。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-weride-q3-2026-revenue",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-weride-q3-2026-robotaxi",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-metric",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-distribution",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-limitations",
+                  "revision": 1
+                }
+              ],
+              "text": "WeRideは事業別の収益・原価と運行量を、RoboCapは作業分布、計測誤差、利用可能なシャード、機体への変換工数、学習後の実機評価を追う。データ量と収益を直接の因果として扱わない。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-20｜実世界の経験を事業・学習・検証の資産に変える",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261120-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-20",
+        "start": "2026-11-20"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T19:21:44+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-weride-q3-2026-revenue",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-weride-q3-2026-robotaxi",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-scale",
+                  "revision": 1
+                }
+              ],
+              "text": "WeRideはQ3売上3億2150万元、Robotaxi売上1億元超を報告。RoboCap-10kは約1万時間の職業作業を3D計測付きデータとして報告した。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261120-experience-assets",
+                  "revision": 1
+                }
+              ],
+              "text": "運用で生じる経験と再利用可能な学習資産を分ける。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-weride-q3-2026-robotaxi",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-distribution",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robocap-10k-limitations",
+                  "revision": 1
+                }
+              ],
+              "text": "事業別採算、データ品質、実機転移を確認。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-20｜60秒 Brief：実世界の経験を事業・学習・検証の資産に変える",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

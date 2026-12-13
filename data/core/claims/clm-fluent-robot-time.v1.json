@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "成功試行だけの時間平均。全試行平均、失敗復旧を含む期待時間、制御周期とは異なる。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-fluent-paper",
+        "revision": 1
+      },
+      "support": "著者は実機の特定評価で成功率62.3%から74.6%、成功した試行の平均所要時間69秒から31秒と報告した。"
+    }
+  ],
+  "id": "clm-fluent-robot-time",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者は実機の特定評価で成功率62.3%から74.6%、成功した試行の平均所要時間69秒から31秒と報告した。",
+  "status": "verified",
+  "title": "実機での成功率と所要時間",
+  "type": "claim"
+}

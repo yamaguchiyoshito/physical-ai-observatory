@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "HoloLab",
+  "categories": [
+    "system-integration"
+  ],
+  "classification": "public",
+  "definition": "3Dデータを利用した実環境の仮想化・ロボット導入支援企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-hololab-robot-simulation-kit",
+        "revision": 1
+      },
+      "support": "3Dデータを利用した実環境の仮想化・ロボット導入支援企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-hololab",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "HoloLab",
+  "type": "entity"
+}

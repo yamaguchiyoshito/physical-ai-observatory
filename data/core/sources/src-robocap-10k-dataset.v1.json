@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-robocap-10k-dataset",
+  "notes": "2026-12-13時点のデータカード。配布開始日は確定しない。ファイル未取得、アクセス申請が必要。",
+  "published_on": null,
+  "publisher": "Grounded Superintelligence",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "RoboCap-10k dataset card",
+  "type": "source",
+  "url": "https://huggingface.co/datasets/groundedsi/RoboCap-10k"
+}

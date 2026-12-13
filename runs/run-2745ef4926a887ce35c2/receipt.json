@@ -1,0 +1,46 @@
+{
+  "accepted_at": "2026-12-13T19:27:21.687248+09:00",
+  "added": [
+    {
+      "id": "src-weride-wrd3-competition",
+      "revision": 1
+    },
+    {
+      "id": "clm-weride-wrd3-competition-win",
+      "revision": 1
+    },
+    {
+      "id": "clm-weride-wrd3-adas",
+      "revision": 1
+    },
+    {
+      "id": "ent-weride-wrd-3-0",
+      "revision": 1
+    },
+    {
+      "id": "evt-weride-wrd3-competition",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261122-evaluation-boundaries",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261122-assessment-scopes",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261122-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261122-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "d04d860a6b5e0ddb927066a117d621b323f0792aedcd97e95a5ea88fd8114a68",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-2745ef4926a887ce35c2",
+  "warnings": []
+}

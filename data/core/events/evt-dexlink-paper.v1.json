@@ -1,0 +1,28 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-dexlink-template-transfer",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-dexlink",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-25:dexlink-paper",
+  "event_kind": "research",
+  "id": "evt-dexlink-paper",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-25",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "テンプレート移植・残差強化学習による閉ループ方策。",
+  "title": "DexLink：接触テンプレートから巧緻操作を生成",
+  "type": "event"
+}

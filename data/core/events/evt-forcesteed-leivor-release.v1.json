@@ -1,0 +1,36 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-forcesteed-leivor-unified-dev",
+      "revision": 1
+    },
+    {
+      "id": "clm-forcesteed-leivor-adapters",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-forcesteed-leivor",
+      "revision": 1
+    },
+    {
+      "id": "ent-forcesteed-robotics",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-30:forcesteed-leivor-release",
+  "event_kind": "release",
+  "id": "evt-forcesteed-leivor-release",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-30",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "LEIVOR製品版を提供開始、425機種対応（検証未実施等を含む）を公表。",
+  "title": "Forcesteed：機体Adapterを用いる統合開発環境の製品版",
+  "type": "event"
+}

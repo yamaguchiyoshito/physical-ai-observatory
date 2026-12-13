@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-kawasaki-beckhoff-open-control",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-kawasaki-heavy-industries",
+      "revision": 1
+    },
+    {
+      "id": "ent-beckhoff-automation",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-26:kawasaki-beckhoff-mou",
+  "event_kind": "partnership",
+  "id": "evt-kawasaki-beckhoff-mou",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-26",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "産業ロボット制御・SIer支援を対象とするMOUを公表。",
+  "title": "川崎重工・Beckhoff：オープン制御の共同検討",
+  "type": "event"
+}

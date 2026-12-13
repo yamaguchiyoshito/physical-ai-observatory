@@ -1,0 +1,120 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261129-validation-boundaries",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261129-daily-standard",
+  "manifest_id": "run-94809fac1ebc3128b0f8",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-29",
+    "start": "2026-11-29"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "11/29のFFの投資家向け発表を確認。競技主催者の独立した結果は未取得。12月2日の予定は11月の実績としない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-ff-omnimind-robocoliseum-result",
+              "revision": 1
+            },
+            {
+              "id": "clm-ff-omnimind-hybrid-plan",
+              "revision": 1
+            }
+          ],
+          "text": "FF EAI Robotics EcosystemはOmniMindがRoboColiseum Season IIにおいて総合首位を獲得したと発表した。発表は4トラック、50課題、950シナリオの評価を説明する。また専門モデルと汎用大規模モデルを組み合わせる構想を示し、12月2日に公立学区向けロボット納入と連携に関する行事を予定すると説明した。企業側の順位報告と導入予定であり、主催者による結果の確認や教育現場の成果の評価を実施したものではない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261129-benchmark-commercial-boundary",
+              "revision": 1
+            },
+            {
+              "id": "clm-ff-omnimind-robocoliseum-result",
+              "revision": 1
+            }
+          ],
+          "text": "ロボットの評価で総合得点を作ると、個々の能力を一定の重みで集約した結果が得られる。しかし、ある顧客の業務にとって重要な能力の組合せとベンチマークの重みが一致するとは限らない。例えば巧緻操作、移動、指示理解、エラー復旧が異なる条件で評価される場合、総合順位から特定用途の動作の成功率を直接読み取ることはできない。試験の制約、集計の方法、評価対象モデルのインターフェースや計算資源を確認し、顧客が必要とする課題を評価集合へ対応付ける必要がある。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-ff-omnimind-hybrid-plan",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261129-benchmark-commercial-boundary",
+              "revision": 1
+            }
+          ],
+          "text": "専門モデルと汎用モデルの組合せは、用途ごとに得意な認識・推論・制御を選ぶ構成の可能性を持つ。一方、システム全体としてはモデルを切り替える条件、結果が競合したときの判断、許容遅延、障害時の停止と復旧を検証する必要がある。各モデルが個別の評価で優れていても、連携時の誤差や待ち時間が大きければ業務の成功条件を満たさないことがあり得る。システム評価と個別モデル評価を分けることが重要である。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261129-benchmark-commercial-boundary",
+              "revision": 1
+            },
+            {
+              "id": "clm-ff-omnimind-hybrid-plan",
+              "revision": 1
+            }
+          ],
+          "text": "納入や提携の告知は顧客との接点が生じたことを示す材料であるが、実際にどのような用途で利用されるか、必要な運用者や教育の条件、継続利用の有無は別の事象として追うべきである。特に教育用途では利用者の年齢・環境に応じた監督、利用可能な機能の範囲、個人情報・安全の取扱い、故障時の対応が必要な検証項目となる。評価結果が示す技術的能力と、利用環境で要求される安全・責任・成果を同じ数値にまとめない。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "企業発表の範囲。主催者の評価表、分母・得点の算出、モデル構成、納入完了、教育現場での継続利用は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-ff-omnimind-robocoliseum-result",
+              "revision": 1
+            },
+            {
+              "id": "clm-ff-omnimind-hybrid-plan",
+              "revision": 1
+            }
+          ],
+          "text": "主催者の評価プロトコル、課題別成績、モデル・システムの評価条件、納入後の利用範囲・監督・保守・教育上の成果を確認する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-29｜ベンチマークの集計結果を顧客業務の成果と混同しない",
+  "type": "product"
+}

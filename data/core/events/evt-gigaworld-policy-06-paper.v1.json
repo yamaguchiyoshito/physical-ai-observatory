@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-gigaworld-policy-06-action-representation",
+      "revision": 1
+    },
+    {
+      "id": "clm-gigaworld-policy-06-temporal-compression",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-gigaworld-policy-0-6",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-30:gigaworld-policy-06-paper",
+  "event_kind": "research",
+  "id": "evt-gigaworld-policy-06-paper",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-30",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "行動表現と時間圧縮学習を提案。",
+  "title": "GigaWorld-Policy-0.6：人間動画と時間圧縮による巧緻操作学習",
+  "type": "event"
+}

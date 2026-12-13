@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "訓練・提供の計画。稼働・量産・安全性の実績ではない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-xpeng-turing-physical-ai",
+        "revision": 1
+      },
+      "support": "XPENGはIRONを公表し、店舗支援の訓練を2027年Q1、一般公開をQ2目標とした。専用Robotaxi YOYO-01は2027年の公開を予定した。"
+    }
+  ],
+  "id": "clm-xpeng-iron-rollout",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "XPENGはIRONを公表し、店舗支援の訓練を2027年Q1、一般公開をQ2目標とした。専用Robotaxi YOYO-01は2027年の公開を予定した。",
+  "status": "verified",
+  "title": "IRONとRobotaxiの計画",
+  "type": "claim"
+}

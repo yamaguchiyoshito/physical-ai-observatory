@@ -1,0 +1,64 @@
+[
+  {
+    "claim_refs": [
+      {
+        "id": "clm-groundingpi-perception",
+        "revision": 1
+      },
+      {
+        "id": "clm-groundingpi-sim",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-xpeng",
+        "revision": 1
+      },
+      {
+        "id": "ent-groundingpi",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-04:xpeng-groundingpi",
+    "id": "evt-xpeng-groundingpi",
+    "occurred_on": null,
+    "published_on": "2026-11-04",
+    "revision": 1,
+    "status": "verified",
+    "title": "XPENG等：物理世界の視覚認識モデルGroundingPI"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-xpeng-turing-architecture",
+        "revision": 1
+      },
+      {
+        "id": "clm-xpeng-iron-rollout",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-xpeng",
+        "revision": 1
+      },
+      {
+        "id": "ent-xpeng-turing-architecture",
+        "revision": 1
+      },
+      {
+        "id": "ent-xpeng-iron",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-25:xpeng-turing-physical-ai",
+    "id": "evt-xpeng-turing-physical-ai",
+    "occurred_on": null,
+    "published_on": "2026-11-25",
+    "revision": 1,
+    "status": "verified",
+    "title": "XPENG：車両と人型機体の共通Physical AI構想"
+  }
+]

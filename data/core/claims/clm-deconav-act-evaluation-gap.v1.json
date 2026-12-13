@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者の特定モデル・評価条件での数値。後二者の集計分母・成功定義は全文精査対象。一般的な全モデルの能力や実機性能ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract / evaluation",
+      "source": {
+        "id": "src-deconav-act-paper",
+        "revision": 1
+      },
+      "support": "著者要旨によればGPT-5.6-lunaを使った検証では評価対象方式がタスクを完了せず、物理依存への到達は最大8.8%。GPT-6.1-solを使うCoMoMaでは条件成立26.5%、成功4.1%と報告した。"
+    }
+  ],
+  "id": "clm-deconav-act-evaluation-gap",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者要旨によればGPT-5.6-lunaを使った検証では評価対象方式がタスクを完了せず、物理依存への到達は最大8.8%。GPT-6.1-solを使うCoMoMaでは条件成立26.5%、成功4.1%と報告した。",
+  "status": "verified",
+  "title": "条件成立と引き渡し成功の隔たり",
+  "type": "claim"
+}

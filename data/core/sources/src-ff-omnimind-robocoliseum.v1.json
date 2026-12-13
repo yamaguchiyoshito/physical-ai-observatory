@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-ff-omnimind-robocoliseum",
+  "notes": "2026-12-13に発表主体の資料の取得本文を照合。独立再現・全条件の検証ではない。",
+  "published_on": "2026-11-29",
+  "publisher": "FF EAI Robotics Ecosystem",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "FF EAI Robotics Ecosystem (FFR) Announces FF OmniMind Ranks No. 1 Overall in RoboColiseum Season II",
+  "type": "source",
+  "url": "https://investors.ff.com/news-releases/news-release-details/ff-eai-robotics-ecosystem-announces-ff-omnimind-ranks-no-1-overall-robocoliseum/"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Turing Physical AI Architecture",
+  "categories": [
+    "physical-ai"
+  ],
+  "classification": "public",
+  "definition": "XPENGが車両とロボット向けに提示した認識・判断・実行の統合構想。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-xpeng-turing-physical-ai",
+        "revision": 1
+      },
+      "support": "XPENGが車両とロボット向けに提示した認識・判断・実行の統合構想。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-xpeng-turing-architecture",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Turing Physical AI Architecture",
+  "type": "entity"
+}

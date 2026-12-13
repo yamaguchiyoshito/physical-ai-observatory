@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "条件・集計対象・試験時間が限定される。単体処理量、全日平均、収益性、介入負担は不明。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-robotera-china-post-test",
+        "revision": 1
+      },
+      "support": "企業は荷物投入処理が初期毎時500〜600件から特定試験時の約1200件へ改善し、作業精度90%超になったと報告した。"
+    }
+  ],
+  "id": "clm-robotera-china-post-throughput",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "企業は荷物投入処理が初期毎時500〜600件から特定試験時の約1200件へ改善し、作業精度90%超になったと報告した。",
+  "status": "verified",
+  "title": "特定試験時間の処理能力",
+  "type": "claim"
+}

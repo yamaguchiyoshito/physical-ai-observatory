@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者要旨。実機試験ではない。タスク・参照実行のファイル未検証。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-deconav-act-paper",
+        "revision": 1
+      },
+      "support": "DeCoNav-Actは共有物理シミュレーション上の複数ロボット移動操作を対象とし、同種350、異種150の計500タスクを用意し、共同参照実行で確認したと著者は報告した。"
+    }
+  ],
+  "id": "clm-deconav-act-task-scope",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "DeCoNav-Actは共有物理シミュレーション上の複数ロボット移動操作を対象とし、同種350、異種150の計500タスクを用意し、共同参照実行で確認したと著者は報告した。",
+  "status": "verified",
+  "title": "共同物理状態の評価",
+  "type": "claim"
+}

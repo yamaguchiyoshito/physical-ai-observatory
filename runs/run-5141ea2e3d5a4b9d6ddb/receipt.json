@@ -1,0 +1,90 @@
+{
+  "accepted_at": "2026-12-13T19:27:31.892178+09:00",
+  "added": [
+    {
+      "id": "src-gigaworld-policy-06-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-forcesteed-leivor-release",
+      "revision": 1
+    },
+    {
+      "id": "src-vstone-airzero-release",
+      "revision": 1
+    },
+    {
+      "id": "clm-gigaworld-policy-06-action-representation",
+      "revision": 1
+    },
+    {
+      "id": "clm-gigaworld-policy-06-temporal-compression",
+      "revision": 1
+    },
+    {
+      "id": "clm-forcesteed-leivor-unified-dev",
+      "revision": 1
+    },
+    {
+      "id": "clm-forcesteed-leivor-adapters",
+      "revision": 1
+    },
+    {
+      "id": "clm-vstone-airzero-sale",
+      "revision": 1
+    },
+    {
+      "id": "ent-gigaworld-policy-0-6",
+      "revision": 1
+    },
+    {
+      "id": "ent-forcesteed-leivor",
+      "revision": 1
+    },
+    {
+      "id": "ent-forcesteed-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-airzero",
+      "revision": 1
+    },
+    {
+      "id": "ent-vstone",
+      "revision": 1
+    },
+    {
+      "id": "evt-gigaworld-policy-06-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-forcesteed-leivor-release",
+      "revision": 1
+    },
+    {
+      "id": "evt-vstone-airzero-release",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261130-portable-development",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261130-portable-skill-architecture",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261130-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261130-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "17ca947757deac5801fbdce7aeaf1043f987394772b886c6b145ea756cf5504f",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-5141ea2e3d5a4b9d6ddb",
+  "warnings": []
+}

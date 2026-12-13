@@ -1,0 +1,108 @@
+{
+  "caption": "独立した研究・製品発表から構成した概念図。LEIVORがGigaWorldやAirZeroに対応済みという意味ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "data",
+      "label": "学習",
+      "relation": "information-flow",
+      "to": "skill"
+    },
+    {
+      "from": "skill",
+      "label": "変換",
+      "relation": "association",
+      "to": "adapter1"
+    },
+    {
+      "from": "skill",
+      "label": "変換",
+      "relation": "association",
+      "to": "adapter2"
+    },
+    {
+      "from": "adapter1",
+      "label": "実機試験",
+      "relation": "dependency",
+      "to": "eval1"
+    },
+    {
+      "from": "adapter2",
+      "label": "実機試験",
+      "relation": "dependency",
+      "to": "eval2"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261130-portable-skill-architecture",
+  "message": "行動資産と機体Adapterを分ける開発構成",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "data",
+      "label": "人・実機の経験",
+      "role": "observation",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "skill",
+      "label": "共通行動・技能",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 2,
+      "id": "adapter1",
+      "label": "機体AのAdapter",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "adapter2",
+      "label": "機体BのAdapter",
+      "role": "knowledge",
+      "row": 2
+    },
+    {
+      "column": 3,
+      "id": "eval1",
+      "label": "機体Aの評価",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "eval2",
+      "label": "機体Bの評価",
+      "role": "observation",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "refs": [
+    {
+      "id": "clm-gigaworld-policy-06-action-representation",
+      "revision": 1
+    },
+    {
+      "id": "clm-forcesteed-leivor-unified-dev",
+      "revision": 1
+    },
+    {
+      "id": "clm-forcesteed-leivor-adapters",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261130-portable-development",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "行動資産と機体Adapterを分ける開発構成",
+  "type": "figure"
+}

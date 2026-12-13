@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "研究手法。速度向上の量、成功率、接触安全性、評価分母は本文の追加精査対象。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-gigaworld-policy-06-paper",
+        "revision": 1
+      },
+      "support": "著者は動作と映像の時刻対応を保ちながら時間方向に間引いた教師信号で学習し、腕・手の協調動作を高速化する方法を報告した。"
+    }
+  ],
+  "id": "clm-gigaworld-policy-06-temporal-compression",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者は動作と映像の時刻対応を保ちながら時間方向に間引いた教師信号で学習し、腕・手の協調動作を高速化する方法を報告した。",
+  "status": "verified",
+  "title": "時間圧縮による方策学習",
+  "type": "claim"
+}

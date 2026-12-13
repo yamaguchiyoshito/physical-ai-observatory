@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-fluent-paper",
+  "notes": "直接open失敗。著者要旨・初回投稿日を https://borowiecki.dev/abs/2611.33722 で確認。",
+  "published_on": "2026-11-25",
+  "publisher": "Minseok Seo et al.",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.33722"
+}

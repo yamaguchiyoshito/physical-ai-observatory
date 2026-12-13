@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "RoboColiseum",
+  "categories": [
+    "evaluation"
+  ],
+  "classification": "public",
+  "definition": "複数トラックのロボット課題を扱う評価。",
+  "entity_type": "benchmark",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-ff-omnimind-robocoliseum",
+        "revision": 1
+      },
+      "support": "複数トラックのロボット課題を扱う評価。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-robocoliseum",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "RoboColiseum",
+  "type": "entity"
+}

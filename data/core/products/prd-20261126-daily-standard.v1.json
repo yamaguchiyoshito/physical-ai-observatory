@@ -1,0 +1,164 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261126-integration-gates",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261126-daily-standard",
+  "manifest_id": "run-4eafb25de35e6e870191",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-26",
+    "start": "2026-11-26"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "11/26の企業発表3件を観測。MOUの正確な署名日は未確認、ROBOTERAの試験開始は4月であり11/26は進捗の公表日である。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-hololab-simulation-scan",
+              "revision": 1
+            },
+            {
+              "id": "clm-hololab-simulation-kit-process",
+              "revision": 1
+            }
+          ],
+          "text": "ホロラボは実機購入前に自社現場でロボットの動きを試せるシミュレーション支援を提供開始した。現場のスキャンデータから見た目を表す3DGSと物理衝突判定のメッシュを別々に作り、Isaac Simに取り込む。1日のハンズオンと1か月の確認会、開始から約3か月を目安とする実機検証計画を説明する。これは支援の標準日程であり、実測された導入期間や実機の動作保証ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-kawasaki-beckhoff-open-control",
+              "revision": 1
+            }
+          ],
+          "text": "川崎重工とBeckhoffは産業用ロボットのオープン制御に関するMOUを発表した。EtherCAT、PCベース制御・TwinCATの適用可能性、SIerを含む教育・支援の検討を行う。通信や制御環境の統合は検討対象であり、対応製品の提供完了や認証取得ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-robotera-china-post-fleet",
+              "revision": 1
+            },
+            {
+              "id": "clm-robotera-china-post-throughput",
+              "revision": 1
+            }
+          ],
+          "text": "ROBOTERAは中国郵政の杭州拠点で4月から荷物投入作業を試験し、11月26日時点で45台を配置したと発表した。初期の毎時500〜600件から特定試験時間の約1200件へ処理量が増え、作業精度90%超と報告する。対象工程全体なのか個別機体なのかを資料範囲を越えて推定せず、全日平均、45台すべての同時稼働、無人化、収益性とは区別する。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-hololab-simulation-scan",
+              "revision": 1
+            },
+            {
+              "id": "clm-hololab-simulation-kit-process",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261126-sim-to-operation",
+              "revision": 1
+            }
+          ],
+          "text": "現場を仮想化する工程では、見た目の再現とロボットが移動・接触できる形状の再現を分ける必要がある。3DGSが写真のような外観を生成しても、衝突判定や階段の寸法、床の摩擦、障害物の位置が正確であるとは限らない。見た目の資産と物理評価の資産をそれぞれ版管理し、どの条件で実機評価と結果が一致するかを確認する。導入前に仮想試験を行うことの価値は、実機を使う前に失敗条件を発見できる場合に成立する。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-kawasaki-beckhoff-open-control",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261126-sim-to-operation",
+              "revision": 1
+            }
+          ],
+          "text": "オープン制御の共同検討は、上位のAI開発環境と実際の機械制御を接続する補完資産を整える動きとして捉えられる。インターフェースを共通化しても機体固有の制御周期、動作制約、安全停止、復旧の責任はなくならない。SIerは、接続仕様が変わったときの検証項目、現場設備との接続、担当者が障害を特定する方法を含めて設計する必要がある。特定通信規約を採用したことだけから性能や安全性を推定しない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-robotera-china-post-fleet",
+              "revision": 1
+            },
+            {
+              "id": "clm-robotera-china-post-throughput",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261126-sim-to-operation",
+              "revision": 1
+            }
+          ],
+          "text": "物流の複数ロボット運用では、作業を行える機体数が増えれば処理量が比例して増えるとは限らない。荷物の供給と排出、共有作業領域の競合、例外品の処理、設備停止、保守、オペレーターによる介入が律速する可能性がある。ROBOTERAの特定試験時間の処理量は改善を観測する材料だが、業務全体の持続的な成果を判断するには観測対象・時間・品目構成を一定にした比較が必要である。仮想試験、制御接続、実運用で得た指標を関連付け、導入時に発見された失敗条件を次の検証環境へ還元する工程が重要になる。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "提供者・企業配信に基づく。スキャン精度、MOU後の製品化、試験時の集計条件、費用・安全性・全稼働実績は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-hololab-simulation-scan",
+              "revision": 1
+            },
+            {
+              "id": "clm-hololab-simulation-kit-process",
+              "revision": 1
+            },
+            {
+              "id": "clm-kawasaki-beckhoff-open-control",
+              "revision": 1
+            },
+            {
+              "id": "clm-robotera-china-post-fleet",
+              "revision": 1
+            },
+            {
+              "id": "clm-robotera-china-post-throughput",
+              "revision": 1
+            }
+          ],
+          "text": "仮想・実機の通過条件の一致、制御接続の再利用率、試験配置と稼働台数、同一時間・品目条件での処理量、例外処理人時、保守費用を確認する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-26｜現場の仮想化・オープン制御・群運用の評価境界",
+  "type": "product"
+}

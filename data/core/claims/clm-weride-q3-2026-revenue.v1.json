@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "9月30日終了四半期の未監査連結値。売上は現金収入・営業利益ではなく、43%は全社粗利率。",
+  "evidence": [
+    {
+      "locator": "Operational and Financial Highlights",
+      "source": {
+        "id": "src-weride-q3-2026",
+        "revision": 1
+      },
+      "support": "WeRideは2026年Q3の売上3億2150万元、前年同期比88.0%増、粗利率43.0%を報告した。海外売上は1億4690万元で全体の45.7%だった。"
+    }
+  ],
+  "id": "clm-weride-q3-2026-revenue",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "WeRideは2026年Q3の売上3億2150万元、前年同期比88.0%増、粗利率43.0%を報告した。海外売上は1億4690万元で全体の45.7%だった。",
+  "status": "verified",
+  "title": "未監査四半期売上と粗利率",
+  "type": "claim"
+}

@@ -351,6 +351,34 @@
   },
   {
     "claim_kind": "research-result",
+    "id": "clm-deconav-act-evaluation-gap",
+    "revision": 1,
+    "status": "verified",
+    "title": "条件成立と引き渡し成功の隔たり"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-deconav-act-handoff-metrics",
+    "revision": 1,
+    "status": "verified",
+    "title": "物理的な引き渡しの指標"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-deconav-act-task-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "共同物理状態の評価"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-dexlink-template-transfer",
+    "revision": 1,
+    "status": "verified",
+    "title": "接触テンプレートの移植"
+  },
+  {
+    "claim_kind": "research-result",
     "id": "clm-egoscale-01",
     "revision": 1,
     "status": "verified",
@@ -390,33 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-far-1-navigation-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "FAR-1 Navigation：汎用ナビゲーションの研究発表：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-figure-helix-2-5-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Figure Helix 2.5：未学習の家庭環境での評価：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-figure-helix-2-5-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Figure Helix 2.5：未学習の家庭環境での評価：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-foveawam-latency",
-    "revision": 1,
-    "status": "verified",
-    "title": "世界行動モデルの計算時間"
   }
 ]

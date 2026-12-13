@@ -1,0 +1,22 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-weride-q3-2026",
+      "revision": 1
+    },
+    {
+      "id": "evt-robocap-10k-paper",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261120-experience-assets",
+  "interpretation": "WeRideの運用とデータサービス事業、RoboCapの職業作業データは、実世界の観測を評価・学習に再利用する資産へ変換する異なる方法を示す。データ収集、計測品質、利用条件、収益は別の観測対象。",
+  "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "物理世界の運用データを再利用可能な学習資産へ変える",
+  "type": "insight"
+}

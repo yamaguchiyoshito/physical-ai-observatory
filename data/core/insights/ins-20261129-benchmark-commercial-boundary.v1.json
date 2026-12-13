@@ -1,0 +1,18 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-ff-omnimind-robocoliseum",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261129-benchmark-commercial-boundary",
+  "interpretation": "評価の集計結果は指定された課題集合での能力を観測する情報。顧客環境の用途、責任分界、教育・業務効果とは異なる。企業による納入予定を独立した実績として扱わない。",
+  "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "ベンチマークの順位と顧客業務の成立を区別する",
+  "type": "insight"
+}

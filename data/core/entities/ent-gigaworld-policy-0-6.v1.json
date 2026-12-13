@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "GigaWorld-Policy-0.6",
+  "categories": [
+    "world-action-model"
+  ],
+  "classification": "public",
+  "definition": "人間動画とロボット実演の共通行動表現・時間圧縮を用いる世界行動モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-gigaworld-policy-06-paper",
+        "revision": 1
+      },
+      "support": "人間動画とロボット実演の共通行動表現・時間圧縮を用いる世界行動モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-gigaworld-policy-0-6",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "GigaWorld-Policy-0.6",
+  "type": "entity"
+}

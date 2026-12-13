@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者要旨。個別実機評価の全条件と転移範囲は未精査。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-dexlink-paper",
+        "revision": 1
+      },
+      "support": "DexLinkは手と物体の相対関係を保つ疎な接触テンプレートを目標物へ変換し、参照軌跡を生成して残差強化学習で閉ループ方策へ改善する方式を提案した。"
+    }
+  ],
+  "id": "clm-dexlink-template-transfer",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "DexLinkは手と物体の相対関係を保つ疎な接触テンプレートを目標物へ変換し、参照軌跡を生成して残差強化学習で閉ループ方策へ改善する方式を提案した。",
+  "status": "verified",
+  "title": "接触テンプレートの移植",
+  "type": "claim"
+}

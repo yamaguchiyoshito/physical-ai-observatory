@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-weride-q3-2026",
+  "notes": "SEC掲載の発行体資料。11月20日付。9月30日終了の3か月間の未監査連結結果。",
+  "published_on": "2026-11-20",
+  "publisher": "WeRide Inc.",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "WeRide Inc. Announces Unaudited Financial Results for the Third Quarter of 2026",
+  "type": "source",
+  "url": "https://www.sec.gov/Archives/edgar/data/1867729/000110465926130438/tm2630019d1_ex99-1.htm"
+}

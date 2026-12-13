@@ -1,0 +1,95 @@
+{
+  "caption": "独立した事象を関連付けた概念図。二社の連携や特定データ利用を意味しない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "work",
+      "label": "観測",
+      "relation": "information-flow",
+      "to": "capture"
+    },
+    {
+      "from": "capture",
+      "label": "整形",
+      "relation": "sequence",
+      "to": "data"
+    },
+    {
+      "from": "data",
+      "label": "経験",
+      "relation": "information-flow",
+      "to": "learn"
+    },
+    {
+      "from": "data",
+      "label": "試験条件",
+      "relation": "information-flow",
+      "to": "test"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261120-experience-asset-pipeline",
+  "message": "物理経験の観測から学習・検証資産へ",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "work",
+      "label": "実世界の作業",
+      "role": "observation",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "capture",
+      "label": "同期計測・較正",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 2,
+      "id": "data",
+      "label": "データ・環境資産",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 3,
+      "id": "learn",
+      "label": "学習・事後学習",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "test",
+      "label": "検証・再評価",
+      "role": "insight",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "refs": [
+    {
+      "id": "ins-20261120-experience-assets",
+      "revision": 1
+    },
+    {
+      "id": "clm-weride-q3-2026-robotaxi",
+      "revision": 1
+    },
+    {
+      "id": "clm-robocap-10k-metric",
+      "revision": 1
+    },
+    {
+      "id": "clm-robocap-10k-distribution",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "物理経験の観測から学習・検証資産へ",
+  "type": "figure"
+}

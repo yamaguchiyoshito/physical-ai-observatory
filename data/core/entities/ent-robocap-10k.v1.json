@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "RoboCap-10k",
+  "categories": [
+    "robot-learning"
+  ],
+  "classification": "public",
+  "definition": "同期した一人称映像、3D姿勢推定、言語注釈を含む職業作業データセット。",
+  "entity_type": "dataset",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-robocap-10k-paper",
+        "revision": 1
+      },
+      "support": "同期した一人称映像、3D姿勢推定、言語注釈を含む職業作業データセット。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-robocap-10k",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "RoboCap-10k",
+  "type": "entity"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "RoboUniverse-10K",
+  "categories": [
+    "simulation"
+  ],
+  "classification": "public",
+  "definition": "物理シミュレーション課題と検証器を含む学習環境資産。",
+  "entity_type": "dataset",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-robouniverse-10k-release",
+        "revision": 1
+      },
+      "support": "物理シミュレーション課題と検証器を含む学習環境資産。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-robouniverse-10k",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "RoboUniverse-10K",
+  "type": "entity"
+}

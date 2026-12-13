@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者要旨。使用データ量・機体別の変換誤差、公開物を全文で精査していない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-gigaworld-policy-06-paper",
+        "revision": 1
+      },
+      "support": "GigaWorld-Policy-0.6は人の腕と手の動きをロボット互換の行動空間へ表現し、人間の一人称動画と実機実演で動画変化と行動を共同学習する方式を提案した。"
+    }
+  ],
+  "id": "clm-gigaworld-policy-06-action-representation",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "GigaWorld-Policy-0.6は人の腕と手の動きをロボット互換の行動空間へ表現し、人間の一人称動画と実機実演で動画変化と行動を共同学習する方式を提案した。",
+  "status": "verified",
+  "title": "人とロボットの行動表現の共通化",
+  "type": "claim"
+}

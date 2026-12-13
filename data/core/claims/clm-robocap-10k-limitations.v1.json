@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "提供者の記述。収集同意・匿名化の独立監査は行っていない。",
+  "evidence": [
+    {
+      "locator": "Limitations",
+      "source": {
+        "id": "src-robocap-10k-dataset",
+        "revision": 1
+      },
+      "support": "データカードは両手作業・計測品質を選別条件とし、一部国への偏り、遮蔽時の手姿勢誤差、力・触覚の欠如、人体とロボットの形状差を限界として明示する。"
+    }
+  ],
+  "id": "clm-robocap-10k-limitations",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "データカードは両手作業・計測品質を選別条件とし、一部国への偏り、遮蔽時の手姿勢誤差、力・触覚の欠如、人体とロボットの形状差を限界として明示する。",
+  "status": "verified",
+  "title": "データの選別と制約",
+  "type": "claim"
+}

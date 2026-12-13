@@ -1,0 +1,93 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261125-brief",
+  "manifest_id": "run-5a6fc7a23a65b793835f",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-25",
+    "start": "2026-11-25"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-regharness-libero-pro",
+              "revision": 1
+            },
+            {
+              "id": "clm-robouniverse-10k-scope",
+              "revision": 1
+            },
+            {
+              "id": "clm-sensenova-roborsi-routing",
+              "revision": 1
+            },
+            {
+              "id": "clm-fluent-robot-time",
+              "revision": 1
+            },
+            {
+              "id": "clm-dexlink-template-transfer",
+              "revision": 1
+            },
+            {
+              "id": "clm-xpeng-turing-architecture",
+              "revision": 1
+            }
+          ],
+          "text": "RegHarnessは180試行で158成功、RoboUniverseは10,807環境を報告。RoboRSI・FLUENT・DexLinkは実行方式や計算時間・接触を扱い、XPENGは共通Physical AI構想を発表。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261125-execution-development-architecture",
+              "revision": 1
+            }
+          ],
+          "text": "技能更新、実行時選択、評価環境、時間制約を別々に管理する。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-regharness-governance",
+              "revision": 1
+            },
+            {
+              "id": "clm-fluent-robot-time",
+              "revision": 1
+            },
+            {
+              "id": "clm-dexlink-template-transfer",
+              "revision": 1
+            }
+          ],
+          "text": "回帰評価、復旧、実機時間と移植工数を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-25｜60秒 Brief：技能・検証環境・推論時間を再利用可能な開発資産にする",
+  "type": "product"
+}

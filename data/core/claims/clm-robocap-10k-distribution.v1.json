@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "調査時点のカード。全ファイル未取得。公開開始時点の数値、ラベル品質、権利処理の独立監査ではない。",
+  "evidence": [
+    {
+      "locator": "Overview / Data access / License",
+      "source": {
+        "id": "src-robocap-10k-dataset",
+        "revision": 1
+      },
+      "support": "データカードは10,008時間・1,378,462エピソード、約127TB、412シャードと記載する。CC BY 4.0の表示があり、ファイル取得にはアクセス承認を要する。"
+    }
+  ],
+  "id": "clm-robocap-10k-distribution",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "データカードは10,008時間・1,378,462エピソード、約127TB、412シャードと記載する。CC BY 4.0の表示があり、ファイル取得にはアクセス承認を要する。",
+  "status": "verified",
+  "title": "配布形式と取得条件",
+  "type": "claim"
+}

@@ -1,0 +1,85 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261130-brief",
+  "manifest_id": "run-5141ea2e3d5a4b9d6ddb",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-30",
+    "start": "2026-11-30"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-gigaworld-policy-06-action-representation",
+              "revision": 1
+            },
+            {
+              "id": "clm-gigaworld-policy-06-temporal-compression",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            },
+            {
+              "id": "clm-vstone-airzero-sale",
+              "revision": 1
+            }
+          ],
+          "text": "GigaWorldは人間動画と時間圧縮で巧緻操作を学習。LEIVOR製品版は425機種対応（未検証等を含む）、AirZeroは販売開始。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261130-portable-development",
+              "revision": 1
+            }
+          ],
+          "text": "学習資産、機体接続、実機評価を独立に管理する。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-gigaworld-policy-06-temporal-compression",
+              "revision": 1
+            },
+            {
+              "id": "clm-forcesteed-leivor-adapters",
+              "revision": 1
+            },
+            {
+              "id": "clm-vstone-airzero-sale",
+              "revision": 1
+            }
+          ],
+          "text": "機体別の移植工数、評価範囲、速度と品質を確認。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-30｜60秒 Brief：人の経験・共通技能・機体Adapterによる開発資産の再利用",
+  "type": "product"
+}

@@ -1,0 +1,22 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-weride-wrd3-competition",
+      "revision": 1
+    },
+    {
+      "id": "evt-weride-q3-2026",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261122-evaluation-boundaries",
+  "interpretation": "競技での介入なしは所定条件での結果。11/20のRobotaxi売上は別の事業指標であり、ADAS競技結果とL4サービスの安全性や利益率を直接結び付けない。",
+  "limitations": "発表・研究を関連付ける編集上の解釈。異なる評価条件の横断順位、事業成果、相互接続、因果関係を証明しない。",
+  "recorded_at": "2026-12-13T19:21:44+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "競技成績・安全性・商用運行を別々に評価する",
+  "type": "insight"
+}

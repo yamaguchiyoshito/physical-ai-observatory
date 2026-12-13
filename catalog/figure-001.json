@@ -216,6 +216,18 @@
     "title": "自動倉庫とケース積み付けの連携"
   },
   {
+    "id": "fig-20261120-experience-asset-pipeline",
+    "revision": 1,
+    "status": "draft",
+    "title": "物理経験の観測から学習・検証資産へ"
+  },
+  {
+    "id": "fig-20261122-assessment-scopes",
+    "revision": 1,
+    "status": "draft",
+    "title": "運転支援の競技評価と運用評価の境界"
+  },
+  {
     "id": "fig-20261123-execution-constraints",
     "revision": 1,
     "status": "draft",
@@ -226,6 +238,48 @@
     "revision": 1,
     "status": "draft",
     "title": "動的操作に必要な情報の分担"
+  },
+  {
+    "id": "fig-20261124-handoff-contract",
+    "revision": 1,
+    "status": "draft",
+    "title": "引き渡し条件を実行結果として検証する"
+  },
+  {
+    "id": "fig-20261125-fluent-success",
+    "revision": 1,
+    "status": "draft",
+    "title": "FLUENT：実機成功率の比較"
+  },
+  {
+    "id": "fig-20261125-regharness-trials",
+    "revision": 1,
+    "status": "draft",
+    "title": "RegHarness：LIBERO-PROの統制・技能改訂別の成功数"
+  },
+  {
+    "id": "fig-20261125-verified-skill-lifecycle",
+    "revision": 1,
+    "status": "draft",
+    "title": "実行時検証と技能改訂の責任分界"
+  },
+  {
+    "id": "fig-20261126-integration-gates",
+    "revision": 1,
+    "status": "draft",
+    "title": "現場の仮想化から業務実績の検証へ"
+  },
+  {
+    "id": "fig-20261129-validation-boundaries",
+    "revision": 1,
+    "status": "draft",
+    "title": "評価結果から顧客利用を検証する段階"
+  },
+  {
+    "id": "fig-20261130-portable-skill-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "行動資産と機体Adapterを分ける開発構成"
   },
   {
     "id": "fig-202612-architecture",

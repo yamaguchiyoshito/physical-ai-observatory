@@ -1,0 +1,36 @@
+# Knowledge Experience Design System v1.0
+**Quiet Intelligence — One Visual Language.** UIは静かに、知識は豊かに表現する。
+
+状態: 設計規範採用済み / runtime移行前。2026-12-13。既存のv0.7 UI/rendererはこの規格の全面準拠をまだ保証しない。
+
+## 正本と責務
+| 領域 | Rule | 値・契約 |
+|---|---|---|
+| Concept / Brand | [brand](../../rules/brand.md), [design](../../rules/design.md) | [theme](../../design/themes/quiet-intelligence.json) |
+| Reader / Editorial | [editorial](../../rules/editorial.md), [writing](../../rules/writing.md), [editions](../../rules/editions.md) | [presentation](../../config/presentation-contracts.json), profiles, edition-contracts |
+| Color / Visual Grammar | [color](../../rules/color.md), [visualization](../../rules/visualization.md) | [primitive](../../design/tokens/primitives/color.json), [semantic](../../design/tokens/semantic/colors.json), [visualization](../../design/tokens/visualization/palettes.json) |
+| Typography / Layout | [typography](../../rules/typography.md), [layout](../../rules/layout.md) | [typography](../../design/tokens/primitives/typography.json), [geometry](../../design/tokens/primitives/geometry.json) |
+| Figure | [figure](../../rules/figure.md) | Figure IR（意味）と共通token（描画） |
+| Interaction | [ux](../../rules/ux.md) | [presentation](../../config/presentation-contracts.json) |
+| Quality | [accessibility](../../rules/accessibility.md) | CI規格検証、後続のブラウザ/人レビュー |
+
+Ruleはprinciple、Tokenは値、Profileは変数、Edition Contractは必須文章構造、Presentation Contractは表示設計、Component/Pattern/Viewは実装。値の二重管理をしない。色の数を揃えることと視覚文法を揃えることを混同しない。
+
+## 色
+白/青/紫のブランドを主体に、Fig・データ可視化ではTeal/Sage/Ochre/Rose/Slate/Clayを追加可能。semantic・status・categorical・sequential・divergingの役割を分離。文字は原則ink。アクセシビリティ検証済みのforeground/backgroundペアだけを無検証で再利用できる。色覚特性に対する系列識別は実図で別途確認する。
+
+## 読者とページ
+既存5種類の主要Editionを認知目的に対応させ、日次標準と業務別Profileは保持する。Explorer/Reader/Comparison/Canvasの4パターンを採用。ナビはObserve/Read/Explore/Act。10ビューの用途はpresentation contract。正本の参照・レビュー状態・認可は変更しない。Figは明示的な本文対応がある場合のみ近傍配置。
+
+## AI・再現性
+registryのルールとthemeが指すファイルはprepareでManifestのconfig_filesへ固定され、agent-requestに同梱される。定期実行はpinned mainのregistryおよびAGENTSから規範を読む。既存のrun/Bundle/Receiptは変更しない。表示規格は新しい機械必須のProduct/Figure schemaではない。
+
+## 移行順序と受入
+1. Foundation: 規範・token・presentation契約・参照/contrastテスト（今回）。
+2. Global Shell: 共通token解決、白いshell、検索、ナビ、レスポンシブ。旧rendererの対応も計画する。
+3. Reading: 独立Reader、Typography、出典、明示的Fig配置。
+4. Exploration: 辞典・名鑑・時系列・Atlas、図版目録。
+5. Decision: Radar・Business・Evidence。
+6. Refinement: 10ビューの回帰・配色識別・キーボード・拡大・実表示、人レビュー。
+
+各移行PRは色・余白・文字・意味・状態を確認する。既存のgreen runtime tokenは互換目的のみで、新規格との混在を解消するまでは未移行と表示する。実績のないWCAG適合、ユーザー理解、読み時間を宣言しない。公開・定期実行設定・社内Overlayの変更は対象外。

@@ -1,2 +1,12 @@
-# Design
-`design/tokens.json` を正本とする。背景は明るく、深緑と低彩度の補助色を使用。読みやすい本文、明確な見出し階層、余白、出典表示。Observation/Knowledge/Insight/Hypothesis/Opportunity/Riskの意味を色と文字で識別。モバイルで横スクロールを抑制。図解はSVG、必要に応じPNG。外部フォント依存なし。ブランド色と知識の意味は別管理。アクセシビリティの最終検証は別途実施。
+# Design / v2.0.0
+## 共通原則
+- Quiet Intelligence。知識が主役。文字・図・数値・関係・根拠の優先順位を明確にする。
+- Ruleは原則と禁止事項、Tokenは値、Profileは読者と目的、Edition Contractは文章構造、Presentation Contractは表現、Componentは実装、Patternは組み合わせ、Viewは認知体験を管理する。
+- UIとFigはprimitive・semantic・typography・geometryを共有し、Fig/可視化領域だけcategorical/sequential/divergingを拡張する。詳細はcolor/visualization/typography/layout/ux/accessibility rules。
+- 同じ種類の情報には同じ表示文法を使う。ただし辞典、記事、地図、台帳を同じカードグリッドに均質化しない。
+- ブランド色・知識の意味・レビュー状態・比較カテゴリを独立させる。色以外の識別手段を必ず確保する。
+- UIおよびFigの値は `design/themes/quiet-intelligence.json` が指す規格から解決する。各rendererへの重複定義を禁止する（既存rendererの移行は別PR）。SVGを描画交換形式とし必要に応じてPNG化する。意味の正本はFigure IR。
+- 外部フォント/CDN依存なし。モバイルで不要な横スクロールを抑制し、実際の視認性を確認する。
+
+## 移行境界
+現行の `design/tokens.json` は旧renderer用の互換資産として変更しない。新規設計では新規格を参照する。現行UIが準拠済みであるとは扱わない。新規格の反映は段階的なUI/Fig改修・回帰試験で行う。正本record、版・公開承認、既存リンクは保持する。

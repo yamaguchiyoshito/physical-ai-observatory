@@ -1,0 +1,32 @@
+{
+  "id": "quiet-intelligence",
+  "version": "1.0.0",
+  "status": "approved-design-foundation",
+  "runtime_status": "pending-migration",
+  "legacy_runtime_tokens": "design/tokens.json",
+  "token_files": [
+    "design/tokens/primitives/color.json",
+    "design/tokens/primitives/typography.json",
+    "design/tokens/primitives/geometry.json",
+    "design/tokens/semantic/colors.json",
+    "design/tokens/visualization/palettes.json",
+    "config/presentation-contracts.json"
+  ],
+  "brand": {
+    "primary": "blue",
+    "secondary": "violet",
+    "paper": "white",
+    "canvas": "mist",
+    "ink": "ink"
+  },
+  "surface_ratio_guideline": {
+    "neutral": 85,
+    "blue": 10,
+    "violet": 5
+  },
+  "invariants": [
+    "UIは静かに、知識は豊かに表現する",
+    "UIとFigは同一のprimitiveと視覚文法を共有する",
+    "公開境界・知識IR・版を変えない"
+  ]
+}

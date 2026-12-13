@@ -1,0 +1,104 @@
+{
+  "version": "1.0.0",
+  "font_families": {
+    "ui": [
+      "system-ui",
+      "-apple-system",
+      "BlinkMacSystemFont",
+      "Hiragino Sans",
+      "Yu Gothic",
+      "Noto Sans CJK JP",
+      "sans-serif"
+    ],
+    "reading": [
+      "Hiragino Sans",
+      "Yu Gothic",
+      "Noto Sans CJK JP",
+      "system-ui",
+      "sans-serif"
+    ],
+    "mono": [
+      "SFMono-Regular",
+      "Menlo",
+      "Consolas",
+      "monospace"
+    ],
+    "figure": [
+      "Noto Sans CJK JP",
+      "Hiragino Sans",
+      "Yu Gothic",
+      "sans-serif"
+    ]
+  },
+  "roles": {
+    "display": {
+      "size_px": 40,
+      "line_height": 1.2,
+      "weight": 600
+    },
+    "page_title": {
+      "size_px": 32,
+      "line_height": 1.35,
+      "weight": 600
+    },
+    "article_title": {
+      "size_px": 28,
+      "line_height": 1.45,
+      "weight": 600
+    },
+    "section": {
+      "size_px": 22,
+      "line_height": 1.45,
+      "weight": 600
+    },
+    "subheading": {
+      "size_px": 18,
+      "line_height": 1.5,
+      "weight": 600
+    },
+    "reading_body": {
+      "size_px": 17,
+      "line_height": 1.8,
+      "weight": 400
+    },
+    "ui_body": {
+      "size_px": 14,
+      "line_height": 1.6,
+      "weight": 400
+    },
+    "caption": {
+      "size_px": 12,
+      "line_height": 1.6,
+      "weight": 400
+    },
+    "figure_label": {
+      "size_px": 14,
+      "line_height": 1.4,
+      "weight": 400
+    }
+  },
+  "reading": {
+    "max_width_px": 704,
+    "target_fullwidth_characters": [
+      35,
+      42
+    ],
+    "letter_spacing_em": 0,
+    "paragraph_gap_px": 16,
+    "align": "start",
+    "first_line_indent_em": 0,
+    "word_break": "normal",
+    "line_break": "strict",
+    "overflow_wrap": "break-word"
+  },
+  "identifiers": {
+    "overflow_wrap": "anywhere"
+  },
+  "numeric": {
+    "variant": "tabular-nums",
+    "comparison_align": "end"
+  },
+  "min_routine_text_px": 12,
+  "figure_min_rendered_label_px": 14,
+  "network_fonts": false
+}

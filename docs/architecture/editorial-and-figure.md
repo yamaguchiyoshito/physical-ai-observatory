@@ -21,5 +21,5 @@
 ## Figure IR
 Figure recordはmessage、kind、evidence_type、nodes/edgesまたはdata、caption、refsを持つ。関係の意味をデータとして記述し、色はdesign tokensで供給する。MVP rendererはarchitecture/causal/timeline/comparison/landscapeのグラフ形式（最大12ノード）とquantitativeの非負バー（最大12項目）。任意の図解や完全な自動レイアウトではない。PNGは任意CairoSVG。SVGの外部参照、script、HTML注入を許さない。図の配置は説明用、実測は単位と出典が必要。重要な図は人が視認性・内容をレビューする。
 
-## Brand
-観測所、研究ジャーナル、知識地図。静かで分析的、信頼性と好奇心。名称はPhysical AI Observatory。タグライン: Observe the world. Reveal its structure. Enable action. 初期色は深緑 #193f3b、補助緑 #56786e、黄土 #c7834e。`design/tokens.json` に定義。意味の区別は文字ラベルにも表現し、色だけに依存しない。本文の見出し、出典、状態ラベルを共通化。ブランド変更は再描画で済ませ、知識や意味構造を変更しない。
+## Brand / design foundation
+Quiet Intelligence（白・青・紫、Figは拡張palette）。正式な規範は [Design System](../design-system/README.md)。旧v0.7 rendererは `design/tokens.json` を互換利用する。移行後は共通primitiveからUI・Figの用途別tokenを解決する。ブランド変更は知識IRや主張を書き換えない。

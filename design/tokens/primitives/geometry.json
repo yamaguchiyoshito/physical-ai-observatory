@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0",
+  "spacing_px": {
+    "xs": 4,
+    "s": 8,
+    "sm": 12,
+    "m": 16,
+    "l": 24,
+    "xl": 32,
+    "xxl": 48,
+    "xxxl": 64
+  },
+  "radius_px": {
+    "small": 4,
+    "medium": 6,
+    "large": 8
+  },
+  "layout": {
+    "reader_max_width_px": 704,
+    "shell_gap_px": 24,
+    "nav_width_px": 224,
+    "inspector_width_px": [
+      320,
+      420
+    ],
+    "header_height_target_px": 56,
+    "viewports_test_px": [
+      320,
+      390,
+      768,
+      1024,
+      1440,
+      1920
+    ],
+    "touch_target_px": 44
+  },
+  "figure": {
+    "nominal_canvas_width_px": 960,
+    "outer_padding_px": 32,
+    "node_padding_px": 16,
+    "node_gap_min_px": 24,
+    "node_radius_px": 6,
+    "stroke_px": 1.5,
+    "emphasis_stroke_px": 2,
+    "min_rendered_label_px": 14
+  },
+  "density": {
+    "reading": {
+      "row_padding_px": 16,
+      "gap_px": 16
+    },
+    "standard": {
+      "row_padding_px": 12,
+      "gap_px": 12
+    },
+    "compact": {
+      "row_padding_px": 8,
+      "gap_px": 8
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "version": "1.0.0",
+  "scope": "design-target-not-runtime-schema",
+  "reader_dimensions": [
+    "role",
+    "literacy",
+    "intent",
+    "time_budget",
+    "reading_mode"
+  ],
+  "reader_defaults": {
+    "brief": {
+      "intent": "把握",
+      "reading_mode": "scan",
+      "density": "standard",
+      "target_chars": [
+        200,
+        400
+      ],
+      "time_minutes": 1
+    },
+    "academy": {
+      "intent": "理解",
+      "reading_mode": "read",
+      "density": "reading",
+      "target_chars": [
+        800,
+        2000
+      ],
+      "time_minutes": [
+        5,
+        8
+      ]
+    },
+    "research": {
+      "intent": "検証",
+      "reading_mode": "compare",
+      "density": "standard",
+      "target_chars": [
+        2000,
+        8000
+      ],
+      "time_minutes_min": 15
+    },
+    "executive": {
+      "intent": "判断",
+      "reading_mode": "read",
+      "density": "reading",
+      "target_chars": [
+        800,
+        2500
+      ],
+      "time_minutes": [
+        5,
+        10
+      ]
+    },
+    "business": {
+      "intent": "行動",
+      "reading_mode": "read",
+      "density": "standard",
+      "target_chars": [
+        1000,
+        3000
+      ],
+      "time_minutes": [
+        5,
+        10
+      ]
+    }
+  },
+  "other_profiles": {
+    "daily-standard": "標準版",
+    "champion": "業務別",
+    "governance": "業務別",
+    "partner": "業務別",
+    "decision": "業務別"
+  },
+  "layouts": {
+    "explorer": "一覧・検索・フィルタ・短い詳細",
+    "reader": "長文・本文とFig・根拠",
+    "comparison": "同一評価条件の比較",
+    "canvas": "関係図・地図"
+  },
+  "views": {
+    "today": {
+      "group": "observe",
+      "layout": "explorer",
+      "purpose": "編集面"
+    },
+    "timeline": {
+      "group": "observe",
+      "layout": "explorer",
+      "purpose": "時系列"
+    },
+    "reports": {
+      "group": "read",
+      "layout": "explorer",
+      "detail_layout": "reader",
+      "purpose": "書架・精読"
+    },
+    "lexicon": {
+      "group": "explore",
+      "layout": "explorer",
+      "purpose": "辞典"
+    },
+    "players": {
+      "group": "explore",
+      "layout": "explorer",
+      "purpose": "名鑑"
+    },
+    "atlas": {
+      "group": "explore",
+      "layout": "canvas",
+      "purpose": "関係探索"
+    },
+    "radar": {
+      "group": "explore",
+      "layout": "comparison",
+      "purpose": "観測分布"
+    },
+    "figures": {
+      "group": "explore",
+      "layout": "explorer",
+      "purpose": "図版目録"
+    },
+    "business": {
+      "group": "act",
+      "layout": "explorer",
+      "detail_layout": "reader",
+      "purpose": "機会検討"
+    },
+    "evidence": {
+      "group": "act",
+      "layout": "explorer",
+      "purpose": "根拠台帳"
+    }
+  },
+  "figure_placement": {
+    "preferred": "same-section-after-related-content",
+    "fallback": "existing-figure-list",
+    "future_manifest": "product-id-and-revision",
+    "require_explicit_mapping": true
+  },
+  "defaults": {
+    "language": "ja",
+    "preserve_record_links": true,
+    "preserve_edition_contracts": true
+  },
+  "notes": [
+    "推奨本文量は上限・最低量の強制ではない。既存edition-contractsが優先。",
+    "時間は設計目安で実測値ではない。",
+    "UI表示密度を変えても根拠・状態・注意を消さない。",
+    "現行Schemaに存在しないPresentation Manifestを生成しない。"
+  ]
+}

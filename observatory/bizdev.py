@@ -297,8 +297,12 @@ def write_reports(report,out,demo):
           '## フェーズ別の機会と未充足条件']
     for d in report['dossiers']:
         rid=d['ref']['id'];rows.append(f"- [{plain(d['title'])}](dossiers/{rid}.md) — {plain(d['phase'])} / 未確認チェック {sum(g['state']=='review-required' for g in d['gates'])} / {plain(d['review_state'])}")
+    rows+=['## 需要と能力の接続仮説（協業・実需要を保証しない）']
+    rows += [f"- {reftext([m['demand_ref']])} × {reftext([m['capability_ref']])} / 共通する語彙 {reftext(m['shared_entity_refs'])} / {plain(m['state'])}" for m in report['matches']] or ['- 接続候補なし。']
+    rows+=['## 検証機会の分布（記録件数）']
+    rows += [f"- {plain(k)}: {v}件" for k,v in report['counts']['validation_environments'].items()] or ['- 検証記録なし。']
     rows+=['## 方針の変更（適用の有無は担当者が確認）']
-    rows += [f"- {plain(p['id'])} — {plain(p['change'])}" for p in report['policy_changes']] or ['- 比較期間に変更なし、または比較未指定。']
+    rows += [f"- {plain(p['id'])} — {plain(p['change'])} / 追加領域: {plain(', '.join(p['focus_added']) or 'なし')} / 追加制約: {plain(', '.join(p['constraints_added']) or 'なし')} / 削除領域: {plain(', '.join(p['focus_removed']) or 'なし')} / 削除制約: {plain(', '.join(p['constraints_removed']) or 'なし')}" for p in report['policy_changes']] or ['- 比較期間に変更なし、または比較未指定。']
     rows+=['## 資本転換の記録件数（資本額・実現価値ではない）']
     rows += [f"- {plain(p['stage'])} / {plain(p['status'])}: {p['records']}件" for p in report['capital_status_counts']] or ['- なし']
     (out/'portfolio.md').write_text('\n\n'.join(rows)+'\n',encoding='utf-8')

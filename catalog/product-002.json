@@ -22,6 +22,28 @@
     "title": "2026-11-20｜実世界の経験を事業・学習・検証の資産に変える"
   },
   {
+    "id": "prd-20261121-brief",
+    "period": {
+      "end": "2026-11-21",
+      "start": "2026-11-21"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-21｜60秒 Brief：観測限定：再掲と新規事象を区別する"
+  },
+  {
+    "id": "prd-20261121-daily-standard",
+    "period": {
+      "end": "2026-11-21",
+      "start": "2026-11-21"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-21｜観測限定：再掲と新規事象を区別する"
+  },
+  {
     "id": "prd-20261122-brief",
     "period": {
       "end": "2026-11-22",

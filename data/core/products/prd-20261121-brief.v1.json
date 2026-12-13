@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261121-brief",
+  "manifest_id": "run-c9641622bec0c390670d",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-21",
+    "start": "2026-11-21"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "11/21は重要な独立新規事象の一次根拠が不足。Bot Autoの当日発表とRoboColumbusの開催結果は未確認。前日決算・先行論文の再掲を除き、次回は企業発表・原資料・主催者結果を確認する。"
+        }
+      ],
+      "heading": "観測範囲と根拠の不足"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-21｜60秒 Brief：観測限定：再掲と新規事象を区別する",
+  "type": "product"
+}

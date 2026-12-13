@@ -1,0 +1,7 @@
+{
+  "base_commit": "6dbc88689d5203a66d0b3a8ea218be7218d5d6b3",
+  "packet_digest": "db3815805bf1d4444466352021483749546d2e13c360b706b79a990a66396d10",
+  "packet_path": "intake/daily-backfill/2026-11-21/6dbc88689d52.json",
+  "run_id": "run-c9641622bec0c390670d",
+  "schema_version": "1.0"
+}

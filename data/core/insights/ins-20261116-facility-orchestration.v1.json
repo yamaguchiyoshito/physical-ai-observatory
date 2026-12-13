@@ -1,0 +1,26 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-iris-ntt-west-multi-robot",
+      "revision": 1
+    },
+    {
+      "id": "evt-iris-jilby-unidy",
+      "revision": 1
+    },
+    {
+      "id": "evt-ugo-nova-ntt-west",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261116-facility-orchestration",
+  "interpretation": "複数機体を統合するには施設の観測、業務指示、機体への割当、実行結果、例外時の権限と復旧を分けて管理する必要がある。",
+  "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "施設全体の状態管理と機体固有の行動を分離する",
+  "type": "insight"
+}

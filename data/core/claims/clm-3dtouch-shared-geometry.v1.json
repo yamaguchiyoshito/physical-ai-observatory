@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者の方法。触覚センサ・機体校正に依存する。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-3dtouch-paper",
+        "revision": 1
+      },
+      "support": "3DTouchはRGB-Dの点群と五指の触覚位置・力ベクトルを機体の基準座標で表し、物体・手の相対関係をVLAの行動生成へ使う。"
+    }
+  ],
+  "id": "clm-3dtouch-shared-geometry",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "3DTouchはRGB-Dの点群と五指の触覚位置・力ベクトルを機体の基準座標で表し、物体・手の相対関係をVLAの行動生成へ使う。",
+  "status": "verified",
+  "title": "視覚と触覚の共有座標表現",
+  "type": "claim"
+}

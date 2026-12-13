@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者見積。設定・計算・描画・レビューの条件に依存し、全現場の人件費や実機試験コストを含む総費用とは異なる。",
+  "evidence": [
+    {
+      "locator": "著者要旨／Cost",
+      "source": {
+        "id": "src-pyrua-datafarm-paper",
+        "revision": 1
+      },
+      "support": "著者は追加1エピソード平均0.80ドル、3視点データ1時間平均107ドルと報告した。"
+    }
+  ],
+  "id": "clm-pyrua-datafarm-cost",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者は追加1エピソード平均0.80ドル、3視点データ1時間平均107ドルと報告した。",
+  "status": "verified",
+  "title": "合成データ生産費用の報告",
+  "type": "claim"
+}

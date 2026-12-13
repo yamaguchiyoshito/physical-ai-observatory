@@ -1,5 +1,19 @@
 [
   {
+    "claim_kind": "research-result",
+    "id": "clm-3dtouch-real-evaluation",
+    "revision": 1,
+    "status": "verified",
+    "title": "接触操作の比較評価"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-3dtouch-shared-geometry",
+    "revision": 1,
+    "status": "verified",
+    "title": "視覚と触覚の共有座標表現"
+  },
+  {
     "claim_kind": "announcement",
     "id": "clm-agibot-genie-studio-2-01",
     "revision": 1,
@@ -238,6 +252,27 @@
     "title": "AWS支援の範囲"
   },
   {
+    "claim_kind": "plan",
+    "id": "clm-bd-gf-atlas-pilot",
+    "revision": 1,
+    "status": "verified",
+    "title": "Atlasの工場試験予定"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-bd-gf-singapore-missions",
+    "revision": 1,
+    "status": "verified",
+    "title": "シンガポールの運用実績"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-bd-gf-spot-expansion",
+    "revision": 1,
+    "status": "verified",
+    "title": "半導体工場への点検機体展開"
+  },
+  {
     "claim_kind": "announcement",
     "id": "clm-bfl-mimic-acquisition-01",
     "revision": 1,
@@ -383,40 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "世界行動モデルの計算時間"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-foveawam-ontimebench",
-    "revision": 1,
-    "status": "verified",
-    "title": "計算中も場面が変化する評価"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-foveawam-representation",
-    "revision": 1,
-    "status": "verified",
-    "title": "動的操作向けの役割別空間表現"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-franka-fr3-duo-native",
-    "revision": 1,
-    "status": "verified",
-    "title": "学習機体との適合"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-franka-mobile-fr3-duo-plan",
-    "revision": 1,
-    "status": "verified",
-    "title": "移動型機体の提供予定"
-  },
-  {
-    "claim_kind": "policy",
-    "id": "clm-frontia-project-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "FRONTiaプロジェクト名称の公表：主張1"
   }
 ]

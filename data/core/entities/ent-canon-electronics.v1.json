@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Canon Electronics",
+  "categories": [
+    "manufacturing"
+  ],
+  "classification": "public",
+  "definition": "精密機器の量産・受託製造を行いugo mini G2の生産を受託する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-ugo-mini-g2-canon-ems",
+        "revision": 1
+      },
+      "support": "精密機器の量産・受託製造を行いugo mini G2の生産を受託する企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-canon-electronics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Canon Electronics",
+  "type": "entity"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "JILBY",
+  "categories": [
+    "cleaning"
+  ],
+  "classification": "public",
+  "definition": "法人向けの床面清掃ロボット。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-iris-jilby-unidy",
+        "revision": 1
+      },
+      "support": "法人向けの床面清掃ロボット。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-jilby",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "JILBY",
+  "type": "entity"
+}

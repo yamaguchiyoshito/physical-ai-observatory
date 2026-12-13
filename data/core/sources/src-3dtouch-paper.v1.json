@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-3dtouch-paper",
+  "notes": "直接open失敗。著者要旨・初回メタデータを https://borowiecki.dev/abs/2611.23961 で確認。11/18 UTC。",
+  "published_on": "2026-11-18",
+  "publisher": "Xin Zhang et al.",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.23961"
+}

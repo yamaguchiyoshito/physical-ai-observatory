@@ -1,0 +1,22 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-airoa-0-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-ugo-mini-g2-canon-ems",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261102-experience-and-supply",
+  "interpretation": "AIRoA-0の人間実演による経験収集とugoの量産委託は、実機台数に依存する学習データ収集と、導入・検証に必要な機体供給をそれぞれ改善する異なる取り組み。",
+  "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "経験の生産と機体の生産を別の供給制約として扱う",
+  "type": "insight"
+}

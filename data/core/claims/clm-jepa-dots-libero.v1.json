@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "学習済み課題のシミュレーション評価。未学習課題、実機、他論文の異なるプロトコルとの比較は別。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-jepa-dots-paper",
+        "revision": 1
+      },
+      "support": "著者は約39.1Mパラメータで学習済みLIBERO40課題の閉ループ評価における総成功率84.9%を報告した。"
+    }
+  ],
+  "id": "clm-jepa-dots-libero",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者は約39.1Mパラメータで学習済みLIBERO40課題の閉ループ評価における総成功率84.9%を報告した。",
+  "status": "verified",
+  "title": "学習済みLIBERO課題での評価",
+  "type": "claim"
+}

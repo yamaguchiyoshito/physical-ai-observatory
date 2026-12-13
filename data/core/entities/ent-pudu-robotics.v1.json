@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Pudu Robotics",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "用途別の商用・家庭向けロボットを展開する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-pudu-european-summit-20261104",
+        "revision": 1
+      },
+      "support": "用途別の商用・家庭向けロボットを展開する企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-pudu-robotics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Pudu Robotics",
+  "type": "entity"
+}

@@ -1,0 +1,83 @@
+{
+  "caption": "3DTouchの要旨を整理した概念図。個別の制御・校正手順は示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "rgbd",
+      "label": "位置",
+      "relation": "information-flow",
+      "to": "frame"
+    },
+    {
+      "from": "touch",
+      "label": "接触",
+      "relation": "information-flow",
+      "to": "frame"
+    },
+    {
+      "from": "frame",
+      "label": "相対関係",
+      "relation": "sequence",
+      "to": "relation"
+    },
+    {
+      "from": "relation",
+      "label": "条件",
+      "relation": "information-flow",
+      "to": "action"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261118-visuotactile-geometry",
+  "message": "視覚・触覚の共有3D座標を行動生成へ使う",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "rgbd",
+      "label": "RGB-D点群",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "touch",
+      "label": "指先の位置・力",
+      "role": "observation",
+      "row": 2
+    },
+    {
+      "column": 1,
+      "id": "frame",
+      "label": "機体基準の3D座標",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 2,
+      "id": "relation",
+      "label": "手と物体の幾何関係",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 3,
+      "id": "action",
+      "label": "VLAの行動生成",
+      "role": "knowledge",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "refs": [
+    {
+      "id": "clm-3dtouch-shared-geometry",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "視覚・触覚の共有3D座標を行動生成へ使う",
+  "type": "figure"
+}

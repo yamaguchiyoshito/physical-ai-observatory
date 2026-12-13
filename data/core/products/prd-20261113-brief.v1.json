@@ -1,0 +1,85 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261113-brief",
+  "manifest_id": "run-5d1841e988789cb0e974",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-13",
+    "start": "2026-11-13"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-pear-simulation-rl",
+              "revision": 1
+            },
+            {
+              "id": "clm-pear-libero-real",
+              "revision": 1
+            },
+            {
+              "id": "clm-xnova-genbaken-demo",
+              "revision": 1
+            },
+            {
+              "id": "clm-ntt-west-kyoto-training",
+              "revision": 1
+            }
+          ],
+          "text": "PEARは仮想強化学習から実機へ転移を報告。XNOVAは巡回基盤を展示、NTT西日本等は実機演習を含む人材育成を計画。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261113-implementation-capacity",
+              "revision": 1
+            }
+          ],
+          "text": "学習・現場適応・人材は別の供給能力。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-pear-libero-real",
+              "revision": 1
+            },
+            {
+              "id": "clm-xnova-genbaken-provision",
+              "revision": 1
+            },
+            {
+              "id": "clm-ntt-west-kyoto-training",
+              "revision": 1
+            }
+          ],
+          "text": "実機評価・導入工数・技能獲得を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-13｜60秒 Brief：仮想学習・現場適応・実機人材を独立に設計する",
+  "type": "product"
+}

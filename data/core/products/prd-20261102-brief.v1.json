@@ -1,0 +1,77 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261102-brief",
+  "manifest_id": "run-084be0c0500406feefb1",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-02",
+    "start": "2026-11-02"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-airoa-0-paper-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-ugo-mini-g2-canon-ems",
+              "revision": 1
+            }
+          ],
+          "text": "AIRoA-0は手持ち実演による学習を報告。ugoはmini G2の生産をキヤノン電子へ委託した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261102-experience-and-supply",
+              "revision": 1
+            }
+          ],
+          "text": "経験と機体供給の制約を独立に扱う。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-ugo-mini-g2-canon-ems",
+              "revision": 1
+            },
+            {
+              "id": "clm-ugo-mini-g1-shipments",
+              "revision": 1
+            },
+            {
+              "id": "clm-airoa-0-paper-02",
+              "revision": 1
+            }
+          ],
+          "text": "変換工数、校正、出荷から稼働までを追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-02｜60秒 Brief：学習経験と機体供給のボトルネックを分ける",
+  "type": "product"
+}

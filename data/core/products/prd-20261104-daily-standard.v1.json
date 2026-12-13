@@ -1,0 +1,142 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261104-shared-intelligence",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261104-daily-standard",
+  "manifest_id": "run-21dccada2b6d36914199",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-04",
+    "start": "2026-11-04"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "11/4の研究・事業戦略を選択的に観測。Puduは11/6掲載の資料で11/4の事象を確認した。Liber-0は初回公表日の根拠不足のため日次の確定候補から除いた。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-groundingpi-perception",
+              "revision": 1
+            },
+            {
+              "id": "clm-groundingpi-sim",
+              "revision": 1
+            }
+          ],
+          "text": "XPENGと大学研究者のGroundingPIは物理世界の視覚認識に焦点を当てる4Bのモデルで、34の認識ベンチマークの平均73.68を報告した。シミュレーション操作とデータ効率への適用も発表したが、認識の平均スコアをロボットの実機操作成功率に読み替えてはならない。モデルとコードの公開は発表主体の説明であり、配布物や利用条件の独立確認は別途必要である。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-pudu-one-brain-strategy",
+              "revision": 1
+            },
+            {
+              "id": "clm-pudu-six-product-lines",
+              "revision": 1
+            }
+          ],
+          "text": "Puduは欧州パートナー向けの会合で複数の身体へ知能を再利用する戦略を公表した。配送、清掃、工場搬送、汎用身体知能、商用芝刈り、家庭芝刈りの6製品群を対象にし、共通のAI・OS・技能と、用途別のハードウェア・運動制御を組み合わせる方向である。実際に一つの学習済みモデルが全製品のタスクをこなすことを確認した発表ではない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261104-perception-and-embodiment",
+              "revision": 1
+            }
+          ],
+          "text": "認識、行動の選択、機体制御を分けると、何を複数のロボットで共有できるかを評価しやすい。例えば通路と障害物の位置、操作対象の識別、言語による目的の理解は異なる用途に共通する場合がある。しかし清掃の経路計画、荷物の搬送、手による把持では出力する行動と機体の制約が違う。共通認識で同じ物体を識別できても、機体固有の到達可能性や動作時間、接触条件が変われば成功条件は変わる。共通化する知能のインターフェースを明示し、その下の身体固有制御を検証することが重要になる。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-groundingpi-perception",
+              "revision": 1
+            },
+            {
+              "id": "clm-groundingpi-sim",
+              "revision": 1
+            }
+          ],
+          "text": "GroundingPIの認識評価は、空間のどの位置に対象があるかを判断する前段に関する根拠となる。操作に移るには位置や姿勢の推定誤差が許容されるかを評価する必要がある。例えば認識結果が数センチずれても問題のない搬送ルートの選択と、小さな部品への接触位置決めでは、同じ誤差が異なる失敗をもたらす。認識精度に加え、行動側の許容誤差、再観測や修正の回数を測ると、どの認識能力を共通部品にできるか判断しやすくなる。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-pudu-one-brain-strategy",
+              "revision": 1
+            },
+            {
+              "id": "clm-pudu-six-product-lines",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261104-perception-and-embodiment",
+              "revision": 1
+            }
+          ],
+          "text": "事業上、共通知能を整備することで各製品の開発工数を減らせる可能性がある一方、共通部品の変更が複数機体に及ぶため検証範囲が広がる。共通モデルの版を更新した際は、機体別アダプタとタスク別の安全・性能試験を独立して管理し、共通化による再利用効果と回帰評価コストの両方を計測する必要がある。製品群の多さをそのまま知能の再利用率や運用成果と評価しないことが、この戦略を追跡する上で重要である。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "提供元の発表範囲。研究の評価条件・独立再現・機体間の実際の技能再利用率は未確認。Puduの事象日と掲載日は区別。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-groundingpi-perception",
+              "revision": 1
+            },
+            {
+              "id": "clm-groundingpi-sim",
+              "revision": 1
+            },
+            {
+              "id": "clm-pudu-one-brain-strategy",
+              "revision": 1
+            },
+            {
+              "id": "clm-pudu-six-product-lines",
+              "revision": 1
+            }
+          ],
+          "text": "認識誤差と操作失敗の関係、機体別アダプタ工数、共通技能の再利用率、モデル更新時の全機体回帰試験の負荷、用途別の稼働実績を追う。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-04｜共通知能と用途ごとの身体制約を切り分ける",
+  "type": "product"
+}

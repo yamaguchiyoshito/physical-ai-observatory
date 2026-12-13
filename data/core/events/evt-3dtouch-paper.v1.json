@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-3dtouch-shared-geometry",
+      "revision": 1
+    },
+    {
+      "id": "clm-3dtouch-real-evaluation",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-3dtouch",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-18:3dtouch-paper",
+  "event_kind": "research",
+  "id": "evt-3dtouch-paper",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-18",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "共有座標の触覚と幾何関係をVLAへ組み込む研究。",
+  "title": "3DTouch：視覚・触覚を3D空間で接続する操作モデル",
+  "type": "event"
+}

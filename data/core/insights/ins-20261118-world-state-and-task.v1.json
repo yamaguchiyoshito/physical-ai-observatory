@@ -1,0 +1,26 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-genie-4-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "evt-jepa-dots-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-3dtouch-paper",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261118-world-state-and-task",
+  "interpretation": "Genieの対話的世界生成、JEPA Dotsのタスクと動力学の表現分離、3DTouchの接触情報の統合は異なる目的を扱う。目的を変更したことと物理状態が変化したことを区別する。",
+  "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "目的、物理状態、観測の表現を分離する",
+  "type": "insight"
+}

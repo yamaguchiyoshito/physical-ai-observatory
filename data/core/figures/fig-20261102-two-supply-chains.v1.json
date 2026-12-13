@@ -1,0 +1,83 @@
+{
+  "caption": "二つの事象から構成した設計上の整理。両社の連携構成ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "human",
+      "label": "実演",
+      "relation": "information-flow",
+      "to": "data"
+    },
+    {
+      "from": "factory",
+      "label": "供給",
+      "relation": "sequence",
+      "to": "hardware"
+    },
+    {
+      "from": "data",
+      "label": "方策",
+      "relation": "association",
+      "to": "field"
+    },
+    {
+      "from": "hardware",
+      "label": "実行",
+      "relation": "association",
+      "to": "field"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261102-two-supply-chains",
+  "message": "学習経験と機体の二つの供給経路",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "human",
+      "label": "人の操作記録",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "data",
+      "label": "学習経験",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "factory",
+      "label": "量産・品質管理",
+      "role": "observation",
+      "row": 2
+    },
+    {
+      "column": 1,
+      "id": "hardware",
+      "label": "機体・保守部品",
+      "role": "knowledge",
+      "row": 2
+    },
+    {
+      "column": 2,
+      "id": "field",
+      "label": "現場検証と運用",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "refs": [
+    {
+      "id": "ins-20261102-experience-and-supply",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "学習経験と機体の二つの供給経路",
+  "type": "figure"
+}

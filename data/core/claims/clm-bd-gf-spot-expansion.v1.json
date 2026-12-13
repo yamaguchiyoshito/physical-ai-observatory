@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "展開計画。全拠点で導入完了したという報告ではない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-boston-dynamics-globalfoundries",
+        "revision": 1
+      },
+      "support": "GlobalFoundriesとBoston DynamicsはSpotの設備管理への展開を米国2拠点、ドイツ、シンガポールへ拡大すると発表した。"
+    }
+  ],
+  "id": "clm-bd-gf-spot-expansion",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "GlobalFoundriesとBoston DynamicsはSpotの設備管理への展開を米国2拠点、ドイツ、シンガポールへ拡大すると発表した。",
+  "status": "verified",
+  "title": "半導体工場への点検機体展開",
+  "type": "claim"
+}

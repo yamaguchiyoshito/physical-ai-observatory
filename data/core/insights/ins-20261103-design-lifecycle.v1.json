@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-rhoda-mobile-dva",
+      "revision": 1
+    },
+    {
+      "id": "evt-stretch-gen2",
+      "revision": 1
+    },
+    {
+      "id": "evt-pyrua-datafarm-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-openai-physical-engineering",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261103-design-lifecycle",
+  "interpretation": "Mobile DVAの方策拡張、DataFarmの学習経験生成、Stretchの運用データによる改良、設計業務支援を異なる改善対象として扱う。",
+  "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "データ生産、方策、機体の保守、設計変更を一つの開発ライフサイクルとして捉える",
+  "type": "insight"
+}

@@ -1,0 +1,85 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261116-brief",
+  "manifest_id": "run-c8aa4cd00e6424bbc792",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-16",
+    "start": "2026-11-16"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-iris-ntt-west-camera-robot",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-heterogeneous",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-jilby-unidy-delivery",
+              "revision": 1
+            },
+            {
+              "id": "clm-ugo-nova-ntt-west-introduction",
+              "revision": 1
+            }
+          ],
+          "text": "アイリス・NTT西日本はカメラとJILBY、JILBYとugo Novaの連携を検証。同日には納入・機体導入事例も公表された。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261116-facility-orchestration",
+              "revision": 1
+            }
+          ],
+          "text": "施設全体の状態管理と機体固有の実行を分ける。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-iris-ntt-west-platform",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-heterogeneous",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-jilby-unidy-delivery",
+              "revision": 1
+            }
+          ],
+          "text": "接続、復旧、品質、業務削減を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-16｜60秒 Brief：異種ロボットと施設設備を業務として統合する",
+  "type": "product"
+}

@@ -1,0 +1,50 @@
+{
+  "accepted_at": "2026-12-13T19:20:36.570503+09:00",
+  "added": [
+    {
+      "id": "src-ugo-mini-g2-canon-ems",
+      "revision": 1
+    },
+    {
+      "id": "clm-ugo-mini-g2-canon-ems",
+      "revision": 1
+    },
+    {
+      "id": "clm-ugo-mini-g1-shipments",
+      "revision": 1
+    },
+    {
+      "id": "ent-canon-electronics",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo-mini-g2",
+      "revision": 1
+    },
+    {
+      "id": "evt-ugo-mini-g2-canon-ems",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261102-experience-and-supply",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261102-two-supply-chains",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261102-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261102-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "fdfdf188095d1261800197548efb7dd86d3497e794dcdc85809176bbae5c94af",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-084be0c0500406feefb1",
+  "warnings": []
+}

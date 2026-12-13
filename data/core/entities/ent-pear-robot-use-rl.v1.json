@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "PEAR",
+  "categories": [
+    "reinforcement-learning"
+  ],
+  "classification": "public",
+  "definition": "推論モデルのロボット使用能力をシミュレーションで事後学習する基盤。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-pear-paper",
+        "revision": 1
+      },
+      "support": "推論モデルのロボット使用能力をシミュレーションで事後学習する基盤。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-pear-robot-use-rl",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "PEAR",
+  "type": "entity"
+}

@@ -1,5 +1,166 @@
 [
   {
+    "claim_kind": "research-result",
+    "id": "clm-pyrua-datafarm-evaluation",
+    "revision": 1,
+    "status": "verified",
+    "title": "実機タスクの比較評価"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pyrua-datafarm-method",
+    "revision": 1,
+    "status": "verified",
+    "title": "実演から合成データ生産工程を構成"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-renesas-rzt2n-design",
+    "revision": 1,
+    "status": "verified",
+    "title": "制御装置の実装構成"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-renesas-rzt2n-integration",
+    "revision": 1,
+    "status": "verified",
+    "title": "モータ制御とアプリケーション処理の統合"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rhoda-mobile-dva-policy",
+    "revision": 1,
+    "status": "verified",
+    "title": "移動と操作の統合方策"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ricoh-latent-action-model-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "リコー：潜在行動表現による機体非依存学習：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ricoh-latent-action-model-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "リコー：潜在行動表現による機体非依存学習：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rldx-1-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1：巧緻性を中心とする身体知能：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rldx-1-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1：巧緻性を中心とする身体知能：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rlwrld-dexbench-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "巧緻操作の評価範囲"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rlwrld-gtc-taipei-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1のGTC Taipei展示：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rlwrld-gtc-taipei-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1のGTC Taipei展示：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ropedia-xperience2-dataset",
+    "revision": 1,
+    "status": "verified",
+    "title": "環境と人の作業の共同取得"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-ropedia-xperience2-reuse",
+    "revision": 1,
+    "status": "verified",
+    "title": "取得データの再利用"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rynnbrain-10-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.0のコード・モデル公開：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rynnbrain-10-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.0のコード・モデル公開：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-rynnbrain-11-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-rynnbrain-11-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-serve-tmobile-partnership-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Serve Robotics・T-Mobile：通信と分散推論の連携：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-serve-tmobile-partnership-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Serve Robotics・T-Mobile：通信と分散推論の連携：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-skild-cross-embodiment",
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild Brainの設計目標"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-skild-data-flywheel",
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild AIの学習資源"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-skild-series-c-funding",
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild AIシリーズC調達額"
+  },
+  {
     "claim_kind": "announcement",
     "id": "clm-skild-series-c-lead",
     "revision": 1,
@@ -26,6 +187,13 @@
     "revision": 1,
     "status": "verified",
     "title": "間接業務を起点とする検討"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-stretch-gen2-uptime",
+    "revision": 1,
+    "status": "verified",
+    "title": "運用データを利用した機体改良"
   },
   {
     "claim_kind": "announcement",
@@ -61,6 +229,27 @@
     "revision": 1,
     "status": "verified",
     "title": "テレメトリによる環境較正"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-ugo-mini-g1-shipments",
+    "revision": 1,
+    "status": "verified",
+    "title": "従来機の累計出荷"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ugo-mini-g2-canon-ems",
+    "revision": 1,
+    "status": "verified",
+    "title": "生産委託と提供計画"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-ugo-nova-ntt-west-introduction",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Novaの導入と展示予定"
   },
   {
     "claim_kind": "announcement",
@@ -173,5 +362,19 @@
     "revision": 1,
     "status": "verified",
     "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-xnova-genbaken-demo",
+    "revision": 1,
+    "status": "verified",
+    "title": "現場向け巡回と施工ロボット"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-xnova-genbaken-provision",
+    "revision": 1,
+    "status": "verified",
+    "title": "建設向け提供計画"
   }
 ]

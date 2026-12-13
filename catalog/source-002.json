@@ -1,5 +1,68 @@
 [
   {
+    "id": "src-noetra-investors",
+    "published_on": "2026-07-16",
+    "publisher": "Noetra・ソニーグループ等",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデルの開発に向けて本格始動",
+    "url": "https://www.sony.com/ja/SonyInfo/News/Press/202607/26-0716/"
+  },
+  {
+    "id": "src-noetra-nvidia-infrastructure",
+    "published_on": "2026-07-16",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "日本政府、産業界のリーダー、NVIDIA が世界初となる国家 AI インフラを始動",
+    "url": "https://blogs.nvidia.co.jp/blog/japan-government-industrial-leaders-and-nvidia-launch-the-worlds-first-national-ai-infrastructure/?trk=public_post_comment-text"
+  },
+  {
+    "id": "src-ntt-physical-control-adapter-20261111",
+    "published_on": "2026-11-11",
+    "publisher": "NTT",
+    "revision": 1,
+    "status": "verified",
+    "title": "ロボットが「動く前に未来を予測」、失敗を回避するフィジカルAI技術を開発",
+    "url": "https://group.ntt/jp/newsrelease/2026/11/11/261111b.html"
+  },
+  {
+    "id": "src-ntt-west-kyoto-physical-ai-training",
+    "published_on": "2026-11-13",
+    "publisher": "NTT西日本",
+    "revision": 1,
+    "status": "verified",
+    "title": "NTT西日本がフィジカルAIの発展・振興に向け京都大学と連携を強化",
+    "url": "https://www.ntt-west.co.jp/news/2611/261113a.html"
+  },
+  {
+    "id": "src-nvidia-alpamayo-20260105",
+    "published_on": "2026-01-05",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "Building Autonomous Vehicles That Reason with NVIDIA Alpamayo",
+    "url": "https://developer.nvidia.com/blog/building-autonomous-vehicles-that-reason-with-nvidia-alpamayo/?linkId=100000401196583&ncid=so-link-442337-vt03"
+  },
+  {
+    "id": "src-nvidia-ces-2026",
+    "published_on": "2026-01-05",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA Releases New Physical AI Models as Global Partners Unveil Next-Generation Robots",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-releases-new-physical-ai-models-as-global-partners-unveil-next-generation-robots?linkId=100000401170428"
+  },
+  {
+    "id": "src-nvidia-corl-20261109",
+    "published_on": "2026-11-09",
+    "publisher": "NVIDIA",
+    "revision": 1,
+    "status": "verified",
+    "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
+    "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/"
+  },
+  {
     "id": "src-nvidia-gtc-ecosystem",
     "published_on": "2026-03-16",
     "publisher": "NVIDIA",
@@ -16,6 +79,15 @@
     "status": "verified",
     "title": "NVIDIA Expands Open Model Families to Power the Next Wave of Agentic, Physical and Healthcare AI",
     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Open-Model-Families-to-Power-the-Next-Wave-of-Agentic-Physical-and-Healthcare-AI/default.aspx"
+  },
+  {
+    "id": "src-openai-physical-engineering",
+    "published_on": "2026-11-03",
+    "publisher": "OpenAI",
+    "revision": 1,
+    "status": "verified",
+    "title": "Accelerating engineering for the physical world",
+    "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/"
   },
   {
     "id": "src-openai-prism-20260127",
@@ -43,6 +115,15 @@
     "status": "verified",
     "title": "Path Robotics Announces $300 Million Series E Financing at $2.45 Billion Valuation",
     "url": "https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian"
+  },
+  {
+    "id": "src-pear-paper",
+    "published_on": "2026-11-13",
+    "publisher": "Jiaming Tang et al.",
+    "revision": 1,
+    "status": "verified",
+    "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+    "url": "https://arxiv.org/abs/2611.18562"
   },
   {
     "id": "src-pi-07",
@@ -90,6 +171,24 @@
     "url": "https://www.preferred.jp/ja/news/pr20260909?=2"
   },
   {
+    "id": "src-pudu-european-summit-20261104",
+    "published_on": "2026-11-06",
+    "publisher": "Pudu Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Pudu Robotics Unveils One Brain, Multiple Embodiments Strategy",
+    "url": "https://www.pudurobotics.com/en/news/pudu-robotics-european-partner-summit-2026"
+  },
+  {
+    "id": "src-pyrua-datafarm-paper",
+    "published_on": "2026-11-03",
+    "publisher": "Kewei Zhang et al.",
+    "revision": 1,
+    "status": "verified",
+    "title": "PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data",
+    "url": "https://arxiv.org/abs/2611.05320"
+  },
+  {
     "id": "src-renesas-rzt2n",
     "published_on": "2026-11-05",
     "publisher": "Renesas",
@@ -97,6 +196,15 @@
     "status": "verified",
     "title": "New RZ/T2N MPU Integrates Motor Control, Industrial Ethernet and Application Processing for Robots and Industrial Equipment",
     "url": "https://www.renesas.com/en/about/newsroom/new-rzt2n-mpu-integrates-motor-control-industrial-ethernet-and-application-processing-robots-and?trk=public_post_comment-text"
+  },
+  {
+    "id": "src-rhoda-mobile-dva",
+    "published_on": "2026-11-03",
+    "publisher": "Rhoda AI",
+    "revision": 1,
+    "status": "verified",
+    "title": "Mobile DVA: A Single Video-Action Policy for Manipulation and Mobility",
+    "url": "https://www.rhoda.ai/research/mobile-dva"
   },
   {
     "id": "src-ricoh-latent-action-model",
@@ -198,6 +306,24 @@
     "url": "https://research.tutorintelligence.com/ti0-1"
   },
   {
+    "id": "src-ugo-mini-g2-canon-ems",
+    "published_on": "2026-11-02",
+    "publisher": "ugo",
+    "revision": 1,
+    "status": "verified",
+    "title": "キヤノン電子にAIロボット「ugo mini G2」の生産を委託",
+    "url": "https://ugo.plus/information/2026/11/02/canonems/"
+  },
+  {
+    "id": "src-ugo-nova-ntt-west",
+    "published_on": "2026-11-16",
+    "publisher": "ugo",
+    "revision": 1,
+    "status": "verified",
+    "title": "NTT西日本にugo Novaを導入、NTT R&D FORUM 2026で公開",
+    "url": "https://ugo.plus/information/2026/11/16/nttwest_nova/"
+  },
+  {
     "id": "src-ugo-physical-ai-fabric",
     "published_on": "2026-09-16",
     "publisher": "ugo",
@@ -250,5 +376,23 @@
     "status": "verified",
     "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集",
     "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+  },
+  {
+    "id": "src-xnova-genbaken-expo",
+    "published_on": "2026-11-13",
+    "publisher": "XNOVA",
+    "revision": 1,
+    "status": "verified",
+    "title": "XNOVA、建設現場向けロボット基盤「現場犬」の展示と提供体制を公表",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000086773.html"
+  },
+  {
+    "id": "src-xpeng-groundingpi",
+    "published_on": "2026-11-04",
+    "publisher": "XPENG",
+    "revision": 1,
+    "status": "verified",
+    "title": "XPENG Researchers and Academic Partners Introduce GroundingPI, an Open-Source Visual Perception Model for Physical AI",
+    "url": "https://www.xpeng.com/pressroom/news/01a1a60de92ba181a8f48a02aa970133"
   }
 ]

@@ -1,0 +1,70 @@
+{
+  "accepted_at": "2026-12-13T19:20:47.537117+09:00",
+  "added": [
+    {
+      "id": "src-jepa-dots-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-3dtouch-paper",
+      "revision": 1
+    },
+    {
+      "id": "clm-jepa-dots-dual-latent",
+      "revision": 1
+    },
+    {
+      "id": "clm-jepa-dots-libero",
+      "revision": 1
+    },
+    {
+      "id": "clm-3dtouch-shared-geometry",
+      "revision": 1
+    },
+    {
+      "id": "clm-3dtouch-real-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "ent-jepa-dots",
+      "revision": 1
+    },
+    {
+      "id": "ent-3dtouch",
+      "revision": 1
+    },
+    {
+      "id": "evt-jepa-dots-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-3dtouch-paper",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261118-world-state-and-task",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261118-task-dynamics",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261118-visuotactile-geometry",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261118-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261118-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "ff48ff20db274e9976b9b58fefbbd9a72ad68519e49f18810365108c0584c479",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-7075568cf31aadd7cd48",
+  "warnings": []
+}

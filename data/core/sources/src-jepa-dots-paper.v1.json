@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-jepa-dots-paper",
+  "notes": "直接open失敗。著者要旨のミラー https://searcharxiv.org/abs/2611.24062 と既存再調査台帳で初出・内容を照合。",
+  "published_on": "2026-11-18",
+  "publisher": "Xianhao Pan et al.",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.24062"
+}

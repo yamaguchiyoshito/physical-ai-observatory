@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "GroundingPI",
+  "categories": [
+    "perception"
+  ],
+  "classification": "public",
+  "definition": "物理AI向けの視覚的な認識・位置特定を扱うモデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-xpeng-groundingpi",
+        "revision": 1
+      },
+      "support": "物理AI向けの視覚的な認識・位置特定を扱うモデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-groundingpi",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "GroundingPI",
+  "type": "entity"
+}

@@ -1,6 +1,16 @@
 [
   {
     "aliases": [],
+    "canonical_name": "3DTouch",
+    "entity_type": "model",
+    "id": "ent-3dtouch",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "3DTouch"
+  },
+  {
+    "aliases": [],
     "canonical_name": "4NE1 Gen 4",
     "entity_type": "product",
     "id": "ent-4ne1-gen-4",
@@ -368,6 +378,26 @@
   },
   {
     "aliases": [],
+    "canonical_name": "Spot",
+    "entity_type": "product",
+    "id": "ent-boston-dynamics-spot",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Spot"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Canon Electronics",
+    "entity_type": "organization",
+    "id": "ent-canon-electronics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Canon Electronics"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Carolina Parada",
     "entity_type": "person",
     "id": "ent-carolina-parada",
@@ -600,37 +630,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Embodied Reasoning"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "FamilyMart",
-    "entity_type": "organization",
-    "id": "ent-familymart",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "FamilyMart"
-  },
-  {
-    "aliases": [
-      "ファナック"
-    ],
-    "canonical_name": "FANUC",
-    "entity_type": "organization",
-    "id": "ent-fanuc",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "FANUC"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "FAR-1",
-    "entity_type": "model",
-    "id": "ent-far-1",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "FAR-1"
   }
 ]

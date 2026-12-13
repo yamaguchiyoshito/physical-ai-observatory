@@ -1,0 +1,36 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-xnova-genbaken-demo",
+      "revision": 1
+    },
+    {
+      "id": "clm-xnova-genbaken-provision",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-xnova",
+      "revision": 1
+    },
+    {
+      "id": "ent-genbaken",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-13:xnova-genbaken-expo",
+  "event_kind": "announcement",
+  "id": "evt-xnova-genbaken-expo",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "複数機体対応の巡回基盤と提供予定を公表。",
+  "title": "XNOVA：建設現場向け自律巡回の展示・提供計画",
+  "type": "event"
+}

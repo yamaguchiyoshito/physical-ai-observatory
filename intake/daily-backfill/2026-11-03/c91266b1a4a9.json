@@ -1,0 +1,866 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "c91266b1a4a9df47ed6d2a17420706faac575520",
+  "model": "GPT-6.2",
+  "notes": "2026-12-13 JST選択的遡及調査。一次発表の検索取得本文、著者プロジェクト資料・要旨の転載、既存Claimに基づく。直接取得の失敗と改訂時点を明示。全探索枠・独立再現・全文検証は未完了。",
+  "period": {
+    "end": "2026-11-03",
+    "start": "2026-11-03"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-rhoda-mobile-dva",
+      "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。",
+      "published_on": "2026-11-03",
+      "publisher": "Rhoda AI",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Mobile DVA: A Single Video-Action Policy for Manipulation and Mobility",
+      "type": "source",
+      "url": "https://www.rhoda.ai/research/mobile-dva"
+    },
+    {
+      "classification": "public",
+      "id": "src-boston-dynamics-stretch-gen2",
+      "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。",
+      "published_on": "2026-11-03",
+      "publisher": "Boston Dynamics",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Boston Dynamics Launches Next Generation Stretch Robot",
+      "type": "source",
+      "url": "https://bostondynamics.com/news/boston-dynamics-launches-next-generation-stretch-robot/"
+    },
+    {
+      "classification": "public",
+      "id": "src-pyrua-datafarm-paper",
+      "notes": "arXiv直接openは失敗。著者論文要旨のHugging Face掲載 https://huggingface.co/papers/2611.05320 と著者資料 https://dagroup-pku.github.io/PyRUA-Lean/docs/papers/datafarm/ の評価表で照合。11/3 UTC初回。",
+      "published_on": "2026-11-03",
+      "publisher": "Kewei Zhang et al.",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data",
+      "type": "source",
+      "url": "https://arxiv.org/abs/2611.05320"
+    },
+    {
+      "classification": "public",
+      "id": "src-openai-physical-engineering",
+      "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。",
+      "published_on": "2026-11-03",
+      "publisher": "OpenAI",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Accelerating engineering for the physical world",
+      "type": "source",
+      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者の特定課題の報告。一般的な移動性能・安全性ではない。",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-rhoda-mobile-dva",
+            "revision": 1
+          },
+          "support": "Rhodaは動画予測に基づき腕と台車を単一方策で制御するMobile DVAを発表し、新規移動課題を最少15分の追加ロボットデータで学習できたと報告した。"
+        }
+      ],
+      "id": "clm-rhoda-mobile-dva-policy",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Rhodaは動画予測に基づき腕と台車を単一方策で制御するMobile DVAを発表し、新規移動課題を最少15分の追加ロボットデータで学習できたと報告した。",
+      "status": "verified",
+      "title": "移動と操作の統合方策",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "10万時間は従来世代の分析データ。新機種の稼働時間・MTBF改善値は未確認。",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-boston-dynamics-stretch-gen2",
+            "revision": 1
+          },
+          "support": "Boston Dynamicsは従来Stretchの10万時間超の運用データを分析し、耐久性とモジュール部品の交換性を重視したGen 2を発表した。"
+        }
+      ],
+      "id": "clm-stretch-gen2-uptime",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Boston Dynamicsは従来Stretchの10万時間超の運用データを分析し、耐久性とモジュール部品の交換性を重視したGen 2を発表した。",
+      "status": "verified",
+      "title": "運用データを利用した機体改良",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者による研究方法。生成された全データの精度・安全性を保証しない。",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-pyrua-datafarm-paper",
+            "revision": 1
+          },
+          "support": "DataFarmは1回の較正実演を起点にコーディングエージェントが仮想環境、制御器、成功判定器を作り、同期した複数視点の動画と行動ラベルを生成する。"
+        }
+      ],
+      "id": "clm-pyrua-datafarm-method",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "DataFarmは1回の較正実演を起点にコーディングエージェントが仮想環境、制御器、成功判定器を作り、同期した複数視点の動画と行動ラベルを生成する。",
+      "status": "verified",
+      "title": "実演から合成データ生産工程を構成",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "π0.5、各データ源100学習エピソード、5課題×20試行/条件。著者評価で独立再現なし。",
+      "evidence": [
+        {
+          "locator": "著者要旨／Results: Real Robot",
+          "source": {
+            "id": "src-pyrua-datafarm-paper",
+            "revision": 1
+          },
+          "support": "著者はPiPERの実機5タスク、各条件100試行で遠隔操作データ学習84成功対DataFarm学習93成功、未経験の布・照明では46対87成功と報告した。"
+        }
+      ],
+      "id": "clm-pyrua-datafarm-evaluation",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "著者はPiPERの実機5タスク、各条件100試行で遠隔操作データ学習84成功対DataFarm学習93成功、未経験の布・照明では46対87成功と報告した。",
+      "status": "verified",
+      "title": "実機タスクの比較評価",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者見積。設定・計算・描画・レビューの条件に依存し、全現場の人件費や実機試験コストを含む総費用とは異なる。",
+      "evidence": [
+        {
+          "locator": "著者要旨／Cost",
+          "source": {
+            "id": "src-pyrua-datafarm-paper",
+            "revision": 1
+          },
+          "support": "著者は追加1エピソード平均0.80ドル、3視点データ1時間平均107ドルと報告した。"
+        }
+      ],
+      "id": "clm-pyrua-datafarm-cost",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "著者は追加1エピソード平均0.80ドル、3視点データ1時間平均107ドルと報告した。",
+      "status": "verified",
+      "title": "合成データ生産費用の報告",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "提供主体の進展報告。無人製造・設計検証の完了・一般的な削減率を意味しない。",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-openai-physical-engineering",
+            "revision": 1
+          },
+          "support": "OpenAIは機械・電気・システム設計、図面準備、シミュレーション設定、分野間の変更調整をモデルで支援する研究・事例を公表した。"
+        }
+      ],
+      "id": "clm-openai-physical-engineering-scope",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "OpenAIは機械・電気・システム設計、図面準備、シミュレーション設定、分野間の変更調整をモデルで支援する研究・事例を公表した。",
+      "status": "verified",
+      "title": "物理製品設計へのモデル利用",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Rhoda AI",
+      "categories": [
+        "robot-learning"
+      ],
+      "classification": "public",
+      "definition": "動画・行動予測によるロボット方策を開発する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-rhoda-mobile-dva",
+            "revision": 1
+          },
+          "support": "動画・行動予測によるロボット方策を開発する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-rhoda-ai",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Rhoda AI",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Mobile DVA",
+      "categories": [
+        "world-action-model"
+      ],
+      "classification": "public",
+      "definition": "台車移動と操作を単一方策で扱うRhodaの動画行動モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-rhoda-mobile-dva",
+            "revision": 1
+          },
+          "support": "台車移動と操作を単一方策で扱うRhodaの動画行動モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-mobile-dva",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Mobile DVA",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Stretch Gen 2",
+      "categories": [
+        "logistics"
+      ],
+      "classification": "public",
+      "definition": "トレーラー荷下ろし向けのBoston Dynamics第2世代ロボット。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-boston-dynamics-stretch-gen2",
+            "revision": 1
+          },
+          "support": "トレーラー荷下ろし向けのBoston Dynamics第2世代ロボット。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-stretch-gen2",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Stretch Gen 2",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "PyRUA-DataFarm",
+      "categories": [
+        "data-generation"
+      ],
+      "classification": "public",
+      "definition": "実演で較正された仮想環境から行動ラベル付き動画を生産する研究手法。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-pyrua-datafarm-paper",
+            "revision": 1
+          },
+          "support": "実演で較正された仮想環境から行動ラベル付き動画を生産する研究手法。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-pyrua-datafarm",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "PyRUA-DataFarm",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-rhoda-mobile-dva-policy",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-rhoda-ai",
+          "revision": 1
+        },
+        {
+          "id": "ent-mobile-dva",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-03:rhoda-mobile-dva",
+      "event_kind": "research",
+      "id": "evt-rhoda-mobile-dva",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-03",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "少量の追加データで移動動作を学習する方式を公表。",
+      "title": "Rhoda：移動と操作を統合するMobile DVA",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-stretch-gen2-uptime",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-boston-dynamics",
+          "revision": 1
+        },
+        {
+          "id": "ent-stretch-gen2",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-03:stretch-gen2",
+      "event_kind": "announcement",
+      "id": "evt-stretch-gen2",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-03",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "従来機の稼働データを利用した次世代機の発表。",
+      "title": "Boston Dynamics：保守性を重視したStretch Gen 2",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-pyrua-datafarm-method",
+          "revision": 1
+        },
+        {
+          "id": "clm-pyrua-datafarm-evaluation",
+          "revision": 1
+        },
+        {
+          "id": "clm-pyrua-datafarm-cost",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-pyrua-datafarm",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-03:pyrua-datafarm-paper",
+      "event_kind": "research",
+      "id": "evt-pyrua-datafarm-paper",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-03",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "較正実演から仮想環境・評価・映像データを生成する研究。",
+      "title": "PyRUA-DataFarm：実機向け学習データの合成",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-openai-physical-engineering-scope",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-openai",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-03:openai-physical-engineering",
+      "event_kind": "announcement",
+      "id": "evt-openai-physical-engineering",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-03",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "図面、シミュレーション、機械・電気・ソフトの設計調整を支援する研究を公表。",
+      "title": "OpenAI：物理製品エンジニアリングへのAI支援",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-rhoda-mobile-dva",
+          "revision": 1
+        },
+        {
+          "id": "evt-stretch-gen2",
+          "revision": 1
+        },
+        {
+          "id": "evt-pyrua-datafarm-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-openai-physical-engineering",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261103-design-lifecycle",
+      "interpretation": "Mobile DVAの方策拡張、DataFarmの学習経験生成、Stretchの運用データによる改良、設計業務支援を異なる改善対象として扱う。",
+      "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "データ生産、方策、機体の保守、設計変更を一つの開発ライフサイクルとして捉える",
+      "type": "insight"
+    },
+    {
+      "caption": "著者・企業報告に基づく。同一評価条件内の値であり独立再現ではない。",
+      "classification": "public",
+      "data": [
+        {
+          "label": "既知・遠隔操作",
+          "value": 84
+        },
+        {
+          "label": "既知・DataFarm",
+          "value": 93
+        },
+        {
+          "label": "外観変更・遠隔操作",
+          "value": 46
+        },
+        {
+          "label": "外観変更・DataFarm",
+          "value": 87
+        }
+      ],
+      "evaluation_conditions": "各データ源100学習エピソードで学習したπ0.5、PiPER、5実機タスク×20試行。既知シーンと未見の布・照明を別条件として表示。",
+      "evidence_type": "measured",
+      "figure_kind": "quantitative",
+      "id": "fig-20261103-datafarm-trials",
+      "message": "実機5タスクのデータ源別成功試行数",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "refs": [
+        {
+          "id": "clm-pyrua-datafarm-evaluation",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "実機5タスクのデータ源別成功試行数",
+      "type": "figure",
+      "unit": "成功/100試行"
+    },
+    {
+      "caption": "著者の方法を整理した概念図。具体的なネットワーク構造や費用保証ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "demo",
+          "label": "較正",
+          "relation": "information-flow",
+          "to": "sim"
+        },
+        {
+          "from": "sim",
+          "label": "実行",
+          "relation": "sequence",
+          "to": "rollout"
+        },
+        {
+          "from": "rollout",
+          "label": "描画・選別",
+          "relation": "sequence",
+          "to": "video"
+        },
+        {
+          "from": "video",
+          "label": "学習",
+          "relation": "information-flow",
+          "to": "policy"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261103-datafarm-process",
+      "message": "較正実演から実機用の学習データを生成する",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "demo",
+          "label": "較正実演",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "sim",
+          "label": "環境と制御器",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "rollout",
+          "label": "仮想軌跡と判定",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "video",
+          "label": "同期動画・行動",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 3,
+          "id": "policy",
+          "label": "学習・実機評価",
+          "role": "observation",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "refs": [
+        {
+          "id": "clm-pyrua-datafarm-method",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "較正実演から実機用の学習データを生成する",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261103-datafarm-trials",
+          "revision": 1
+        },
+        {
+          "id": "fig-20261103-datafarm-process",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261103-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-03",
+        "start": "2026-11-03"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11月3日の選択的遡及観測。PyRUAは論文初回UTC日付を用い、著者のプロジェクト文書で評価分母を補強した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-rhoda-mobile-dva-policy",
+                  "revision": 1
+                }
+              ],
+              "text": "RhodaのMobile DVAは、動画から場面の変化を予測して腕と台車の行動を決める方式を拡張した。著者は新たな移動課題に最少15分の追加データで適応できたと述べる。別のナビゲーション計画器を必要としない構成は特定の実験における特徴であり、一般的な障害物回避性能や実運用の安全性を保証するものではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-stretch-gen2-uptime",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-openai-physical-engineering-scope",
+                  "revision": 1
+                }
+              ],
+              "text": "Stretch Gen 2は従来世代の10万時間超の運用データを分析し、停止要因に対処するための機体構造と交換部品の設計を改めた。新型の性能評価ではなく従来機の現場経験が設計入力になった点が重要である。OpenAIも機械・電気・システム設計をまたいで図面作成、シミュレーション設定、変更調整を支援する研究を公表した。いずれも製品設計を無人化したという発表ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-pyrua-datafarm-method",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pyrua-datafarm-evaluation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pyrua-datafarm-cost",
+                  "revision": 1
+                }
+              ],
+              "text": "PyRUA-DataFarmは較正実演1件から仮想環境と制御器・成功判定器を構成し、同期した複数視点の映像と行動ラベルを生産する。著者報告では同数の学習エピソードを使った比較で実機の既知シーン93/100対84/100、未見の布と照明87/100対46/100とした。追加1エピソード平均0.80ドル、3視点の1時間107ドルという費用も報告した。実機5作業の限定評価であり、すべての現場で遠隔操作より安いという結論にはならない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261103-design-lifecycle",
+                  "revision": 1
+                }
+              ],
+              "text": "方策改善、データ作成、機体の構造変更は異なる反復である。Mobile DVAは対象にする行動空間を拡大し、DataFarmは方策を学習させるための経験の生産方法を変える。Stretchの事例では現場で故障・停止した経験を機械部品の改良に使う。学習された方策が改善されても、物理部品が摩耗して動作できない時間が残れば工程の処理量は増えない。逆に機体の稼働率が向上しても、未知の荷物や配置への適応が不足する場合には人の例外処理が残る。この二つの失敗を同一の性能指標へまとめると、必要な投資を判断しにくくなる。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-pyrua-datafarm-method",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pyrua-datafarm-evaluation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pyrua-datafarm-cost",
+                  "revision": 1
+                }
+              ],
+              "text": "DataFarmで独立した成功判定器を使う構成は、合成データの生産と採用を分ける設計として重要である。生成された映像が自然であっても行動ラベルがその映像と整合しない場合は誤った学習を引き起こす。仮想環境で動作が成立したという判定に加え、視点間の整合、物理的に実行可能な軌跡、実機評価への転移を別々に検査する必要がある。費用比較にも較正・判定器の整備・学習・実機確認を含める。論文の費用は特定工程を対象としており、量産導入の総費用を表すものではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-stretch-gen2-uptime",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-openai-physical-engineering-scope",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261103-design-lifecycle",
+                  "revision": 1
+                }
+              ],
+              "text": "設計変更の支援技術をロボット開発に応用する場合は、方策、機構設計、部品表、制御ソフト、試験条件の依存を管理することが重要になる。例えば部品の交換性を改善するための機構変更がカメラの取り付け位置や質量分布へ影響するなら、学習済み方策の評価も必要になる。設計変更時に影響を受ける検証項目を明示し、結果と変更を一緒に保存する仕組みが、反復の速度と再現性の両方に関係する。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "研究者の自己報告と企業発表に依拠。全文・全試験条件、独立再現、量産稼働実績は未確認。費用や成功率を異なる方式・条件へ外挿しない。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-rhoda-mobile-dva-policy",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-stretch-gen2-uptime",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pyrua-datafarm-evaluation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pyrua-datafarm-cost",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-openai-physical-engineering-scope",
+                  "revision": 1
+                }
+              ],
+              "text": "追加データの有効量、合成エピソードの採用率、実機との差、故障の平均復旧時間、部品交換による停止時間、設計変更後の再試験工数を別々に測る。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-03｜学習・機体保守・エンジニアリングを反復する開発",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261103-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-03",
+        "start": "2026-11-03"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-rhoda-mobile-dva-policy",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pyrua-datafarm-evaluation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-stretch-gen2-uptime",
+                  "revision": 1
+                }
+              ],
+              "text": "Mobile DVAは移動と操作を統合。DataFarmは実機5タスクの比較を報告し、Stretch Gen 2は従来機10万時間超のデータを設計に活用した。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261103-design-lifecycle",
+                  "revision": 1
+                }
+              ],
+              "text": "経験、方策、機体の改良を独立した反復として管理する。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-pyrua-datafarm-evaluation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pyrua-datafarm-cost",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-stretch-gen2-uptime",
+                  "revision": 1
+                }
+              ],
+              "text": "転移性能、データ単価、停止・復旧、再試験を追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-03｜60秒 Brief：学習・機体保守・エンジニアリングを反復する開発",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

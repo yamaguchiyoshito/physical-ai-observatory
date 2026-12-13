@@ -1,0 +1,36 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-groundingpi-perception",
+      "revision": 1
+    },
+    {
+      "id": "clm-groundingpi-sim",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-xpeng",
+      "revision": 1
+    },
+    {
+      "id": "ent-groundingpi",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-04:xpeng-groundingpi",
+  "event_kind": "research",
+  "id": "evt-xpeng-groundingpi",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-04",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "認識モデルとシミュレーションへの適用を発表。",
+  "title": "XPENG等：物理世界の視覚認識モデルGroundingPI",
+  "type": "event"
+}

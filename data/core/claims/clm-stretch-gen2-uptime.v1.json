@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "10万時間は従来世代の分析データ。新機種の稼働時間・MTBF改善値は未確認。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-boston-dynamics-stretch-gen2",
+        "revision": 1
+      },
+      "support": "Boston Dynamicsは従来Stretchの10万時間超の運用データを分析し、耐久性とモジュール部品の交換性を重視したGen 2を発表した。"
+    }
+  ],
+  "id": "clm-stretch-gen2-uptime",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Boston Dynamicsは従来Stretchの10万時間超の運用データを分析し、耐久性とモジュール部品の交換性を重視したGen 2を発表した。",
+  "status": "verified",
+  "title": "運用データを利用した機体改良",
+  "type": "claim"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "開発計画。研修実施人数・技能向上・事業効果は未確認。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-ntt-west-kyoto-physical-ai-training",
+        "revision": 1
+      },
+      "support": "NTT西日本は京都大学成長戦略本部との連携強化とXPACとの共同プログラム開発を発表し、理論・技術動向の学習と実機演習を組み合わせるとした。"
+    }
+  ],
+  "id": "clm-ntt-west-kyoto-training",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NTT西日本は京都大学成長戦略本部との連携強化とXPACとの共同プログラム開発を発表し、理論・技術動向の学習と実機演習を組み合わせるとした。",
+  "status": "verified",
+  "title": "実機演習を含む人材育成計画",
+  "type": "claim"
+}

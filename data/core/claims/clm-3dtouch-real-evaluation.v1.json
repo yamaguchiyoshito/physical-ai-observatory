@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者報告の同研究内比較。絶対成功率、試行分母、他機体への転移は要旨だけでは確定しない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-3dtouch-paper",
+        "revision": 1
+      },
+      "support": "著者はUR7eとXHandの実機5作業で平均成功率が対応するVLA基準に対し42ポイント、最良の比較方式に対し20ポイント改善したと報告した。"
+    }
+  ],
+  "id": "clm-3dtouch-real-evaluation",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者はUR7eとXHandの実機5作業で平均成功率が対応するVLA基準に対し42ポイント、最良の比較方式に対し20ポイント改善したと報告した。",
+  "status": "verified",
+  "title": "接触操作の比較評価",
+  "type": "claim"
+}

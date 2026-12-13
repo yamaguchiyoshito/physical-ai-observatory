@@ -1,0 +1,70 @@
+{
+  "accepted_at": "2026-12-13T19:20:40.079689+09:00",
+  "added": [
+    {
+      "id": "src-xpeng-groundingpi",
+      "revision": 1
+    },
+    {
+      "id": "src-pudu-european-summit-20261104",
+      "revision": 1
+    },
+    {
+      "id": "clm-groundingpi-perception",
+      "revision": 1
+    },
+    {
+      "id": "clm-groundingpi-sim",
+      "revision": 1
+    },
+    {
+      "id": "clm-pudu-one-brain-strategy",
+      "revision": 1
+    },
+    {
+      "id": "clm-pudu-six-product-lines",
+      "revision": 1
+    },
+    {
+      "id": "ent-xpeng",
+      "revision": 1
+    },
+    {
+      "id": "ent-groundingpi",
+      "revision": 1
+    },
+    {
+      "id": "ent-pudu-robotics",
+      "revision": 1
+    },
+    {
+      "id": "evt-xpeng-groundingpi",
+      "revision": 1
+    },
+    {
+      "id": "evt-pudu-european-summit",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261104-perception-and-embodiment",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261104-shared-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261104-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261104-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "a003f9750ae33d6e31dc05fab137281cbf8db9a22253435314aab97000d4fde7",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-21dccada2b6d36914199",
+  "warnings": []
+}

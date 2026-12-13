@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "製品群の紹介。全製品の共通モデル利用や出荷・稼働実績とは別。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-pudu-european-summit-20261104",
+        "revision": 1
+      },
+      "support": "Puduは配送・清掃・産業搬送・汎用身体知能・業務用芝刈り・家庭芝刈りの6製品ラインを同サミットで紹介した。"
+    }
+  ],
+  "id": "clm-pudu-six-product-lines",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Puduは配送・清掃・産業搬送・汎用身体知能・業務用芝刈り・家庭芝刈りの6製品ラインを同サミットで紹介した。",
+  "status": "verified",
+  "title": "用途別の製品群",
+  "type": "claim"
+}

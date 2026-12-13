@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "発表日は11/2。生産開始は月単位。提供・出荷・稼働実績を未確認。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-ugo-mini-g2-canon-ems",
+        "revision": 1
+      },
+      "support": "ugoはキヤノン電子の美里事業所で2026年10月からugo mini G2をEMSで生産し、11月24日から順次提供する予定と発表した。"
+    }
+  ],
+  "id": "clm-ugo-mini-g2-canon-ems",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "ugoはキヤノン電子の美里事業所で2026年10月からugo mini G2をEMSで生産し、11月24日から順次提供する予定と発表した。",
+  "status": "verified",
+  "title": "生産委託と提供計画",
+  "type": "claim"
+}

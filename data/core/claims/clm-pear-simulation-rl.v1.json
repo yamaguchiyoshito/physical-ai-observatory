@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "事後学習の条件。基盤モデルの事前学習に実演データがないという主張ではない。",
+  "evidence": [
+    {
+      "locator": "調査時点v2 Abstract",
+      "source": {
+        "id": "src-pear-paper",
+        "revision": 1
+      },
+      "support": "PEARは公開重み27B推論モデルを実演なしのシミュレーション強化学習で事後学習し、実機の行動を生成する方式を提案した。"
+    }
+  ],
+  "id": "clm-pear-simulation-rl",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "PEARは公開重み27B推論モデルを実演なしのシミュレーション強化学習で事後学習し、実機の行動を生成する方式を提案した。",
+  "status": "verified",
+  "title": "実演なしの事後学習",
+  "type": "claim"
+}

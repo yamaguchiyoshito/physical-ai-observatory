@@ -1,0 +1,81 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261118-brief",
+  "manifest_id": "run-7075568cf31aadd7cd48",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-18",
+    "start": "2026-11-18"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-genie-4-project-genie-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-jepa-dots-dual-latent",
+              "revision": 1
+            },
+            {
+              "id": "clm-3dtouch-shared-geometry",
+              "revision": 1
+            }
+          ],
+          "text": "Genie 4の限定提供、JEPA Dotsの目的と物理予測の分離、3DTouchの共有3D触覚表現を観測。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261118-world-state-and-task",
+              "revision": 1
+            }
+          ],
+          "text": "目的の変更と物理状態の変化、観測の誤差を分ける。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-jepa-dots-dual-latent",
+              "revision": 1
+            },
+            {
+              "id": "clm-3dtouch-shared-geometry",
+              "revision": 1
+            },
+            {
+              "id": "clm-3dtouch-real-evaluation",
+              "revision": 1
+            }
+          ],
+          "text": "予測整合、触覚校正、実機評価を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-18｜60秒 Brief：世界状態・目的・接触情報の表現を分ける",
+  "type": "product"
+}

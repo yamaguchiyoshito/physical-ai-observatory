@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "3DTouch",
+  "categories": [
+    "tactile-feedback"
+  ],
+  "classification": "public",
+  "definition": "視覚と触覚の共有3D表現をVLAへ利用する操作モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-3dtouch-paper",
+        "revision": 1
+      },
+      "support": "視覚と触覚の共有3D表現をVLAへ利用する操作モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-3dtouch",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "3DTouch",
+  "type": "entity"
+}

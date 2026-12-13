@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Iris Ohyama",
+  "categories": [
+    "facility-management"
+  ],
+  "classification": "public",
+  "definition": "清掃ロボット等を提供し施設管理の共同検証を進める企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-iris-ntt-west-multi-robot",
+        "revision": 1
+      },
+      "support": "清掃ロボット等を提供し施設管理の共同検証を進める企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-iris-ohyama",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Iris Ohyama",
+  "type": "entity"
+}

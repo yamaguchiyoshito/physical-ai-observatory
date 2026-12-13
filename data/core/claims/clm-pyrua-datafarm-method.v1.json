@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者による研究方法。生成された全データの精度・安全性を保証しない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-pyrua-datafarm-paper",
+        "revision": 1
+      },
+      "support": "DataFarmは1回の較正実演を起点にコーディングエージェントが仮想環境、制御器、成功判定器を作り、同期した複数視点の動画と行動ラベルを生成する。"
+    }
+  ],
+  "id": "clm-pyrua-datafarm-method",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "DataFarmは1回の較正実演を起点にコーディングエージェントが仮想環境、制御器、成功判定器を作り、同期した複数視点の動画と行動ラベルを生成する。",
+  "status": "verified",
+  "title": "実演から合成データ生産工程を構成",
+  "type": "claim"
+}

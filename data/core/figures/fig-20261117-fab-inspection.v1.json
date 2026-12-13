@@ -1,0 +1,74 @@
+{
+  "caption": "運用実績から整理した評価境界。保全システムの実装仕様や故障防止の因果を示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "mission",
+      "label": "観測",
+      "relation": "information-flow",
+      "to": "measure"
+    },
+    {
+      "from": "measure",
+      "label": "比較",
+      "relation": "information-flow",
+      "to": "judge"
+    },
+    {
+      "from": "judge",
+      "label": "判断材料",
+      "relation": "association",
+      "to": "maintenance"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261117-fab-inspection",
+  "message": "点検記録から保全判断に至る業務境界",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "mission",
+      "label": "巡回ミッション",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "measure",
+      "label": "点検点のデータ",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "judge",
+      "label": "異常・傾向の判断",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "maintenance",
+      "label": "保全計画・対応",
+      "role": "insight",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "refs": [
+    {
+      "id": "clm-bd-gf-singapore-missions",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261117-inspection-maturity",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "点検記録から保全判断に至る業務境界",
+  "type": "figure"
+}

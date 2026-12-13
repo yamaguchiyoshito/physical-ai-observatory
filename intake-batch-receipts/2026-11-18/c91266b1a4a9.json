@@ -1,0 +1,51 @@
+{
+  "base_commit": "c91266b1a4a9df47ed6d2a17420706faac575520",
+  "children": [
+    {
+      "day": "2026-11-02",
+      "packet_digest": "f5624a09eb890a060ce2c1800ae8fe6b407050ac6ad570dad1397e13d3ecbdbe",
+      "packet_path": "intake/daily-backfill/2026-11-02/c91266b1a4a9.json",
+      "run_id": "run-084be0c0500406feefb1"
+    },
+    {
+      "day": "2026-11-03",
+      "packet_digest": "21000092e036333d30066c23ed87323110afa8795654c18c29163c40c81e14a0",
+      "packet_path": "intake/daily-backfill/2026-11-03/c91266b1a4a9.json",
+      "run_id": "run-0db75495e15f5d0b8d84"
+    },
+    {
+      "day": "2026-11-04",
+      "packet_digest": "966c572375399851e89089392488fe41a66999b5646220825822caf46ade8ba5",
+      "packet_path": "intake/daily-backfill/2026-11-04/c91266b1a4a9.json",
+      "run_id": "run-21dccada2b6d36914199"
+    },
+    {
+      "day": "2026-11-13",
+      "packet_digest": "de982d79704fed5d4e179cd0e8ea4645f57e8c9ee34970f2b529f89a4a2579f3",
+      "packet_path": "intake/daily-backfill/2026-11-13/c91266b1a4a9.json",
+      "run_id": "run-5d1841e988789cb0e974"
+    },
+    {
+      "day": "2026-11-16",
+      "packet_digest": "30335659601781a8f43e16c9b26f2e2ad2a891edda180c09e217e1ca23c683c7",
+      "packet_path": "intake/daily-backfill/2026-11-16/c91266b1a4a9.json",
+      "run_id": "run-c8aa4cd00e6424bbc792"
+    },
+    {
+      "day": "2026-11-17",
+      "packet_digest": "83028161bb0209ab40a54ea320cd18f4eebde85ce7a5faa64b28b4a35c795438",
+      "packet_path": "intake/daily-backfill/2026-11-17/c91266b1a4a9.json",
+      "run_id": "run-51dff8e796b24ba7292f"
+    },
+    {
+      "day": "2026-11-18",
+      "packet_digest": "5303b4a217d13b7132ae1fa7f0ff2f34c3195532b5b60726a04e7446e6c14511",
+      "packet_path": "intake/daily-backfill/2026-11-18/c91266b1a4a9.json",
+      "run_id": "run-7075568cf31aadd7cd48"
+    }
+  ],
+  "packet_digest": "61d38dfadb21d64380b56c8f07d14eb0fa0e493bdf0752c993241c38150bd75c",
+  "packet_path": "intake/daily-backfill-batch/2026-11-18/c91266b1a4a9.json",
+  "publication": "not-published",
+  "schema_version": "1.0"
+}

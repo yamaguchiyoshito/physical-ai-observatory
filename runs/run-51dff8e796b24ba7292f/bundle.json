@@ -1,0 +1,516 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-12-13 JST選択的遡及調査。一次発表の検索取得本文、著者プロジェクト資料・要旨の転載、既存Claimに基づく。直接取得の失敗と改訂時点を明示。全探索枠・独立再現・全文検証は未完了。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-boston-dynamics-globalfoundries",
+      "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。",
+      "published_on": "2026-11-17",
+      "publisher": "Boston Dynamics・GlobalFoundries",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Boston Dynamics and GlobalFoundries Expand Robotics Collaboration",
+      "type": "source",
+      "url": "https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "展開計画。全拠点で導入完了したという報告ではない。",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-boston-dynamics-globalfoundries",
+            "revision": 1
+          },
+          "support": "GlobalFoundriesとBoston DynamicsはSpotの設備管理への展開を米国2拠点、ドイツ、シンガポールへ拡大すると発表した。"
+        }
+      ],
+      "id": "clm-bd-gf-spot-expansion",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "GlobalFoundriesとBoston DynamicsはSpotの設備管理への展開を米国2拠点、ドイツ、シンガポールへ拡大すると発表した。",
+      "status": "verified",
+      "title": "半導体工場への点検機体展開",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "commercial-result",
+      "classification": "public",
+      "conditions": "会社報告。点検件数とミッション分母は異なる。異常検知精度・事故率・全工場の稼働率ではない。",
+      "evidence": [
+        {
+          "locator": "既存運用の説明",
+          "source": {
+            "id": "src-boston-dynamics-globalfoundries",
+            "revision": 1
+          },
+          "support": "両社はシンガポールの2台のSpotが4月以降に約900km移動、9万件超の点検を行い、ミッション成功率99%を記録したと報告した。"
+        }
+      ],
+      "id": "clm-bd-gf-singapore-missions",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "両社はシンガポールの2台のSpotが4月以降に約900km移動、9万件超の点検を行い、ミッション成功率99%を記録したと報告した。",
+      "status": "verified",
+      "title": "シンガポールの運用実績",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "実証予定。既存Spotの99%をAtlasの評価として扱わない。",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-boston-dynamics-globalfoundries",
+            "revision": 1
+          },
+          "support": "GlobalFoundriesは半導体製造でAtlasのearly adopter programを利用し、2027年初頭から現地試験を始める予定と発表した。"
+        }
+      ],
+      "id": "clm-bd-gf-atlas-pilot",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "GlobalFoundriesは半導体製造でAtlasのearly adopter programを利用し、2027年初頭から現地試験を始める予定と発表した。",
+      "status": "verified",
+      "title": "Atlasの工場試験予定",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "GlobalFoundries",
+      "categories": [
+        "semiconductor"
+      ],
+      "classification": "public",
+      "definition": "複数地域で半導体製造拠点を運用する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-boston-dynamics-globalfoundries",
+            "revision": 1
+          },
+          "support": "複数地域で半導体製造拠点を運用する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-globalfoundries",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "GlobalFoundries",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Spot",
+      "categories": [
+        "inspection"
+      ],
+      "classification": "public",
+      "definition": "移動しながら点検・観測を行うBoston Dynamicsの四足歩行ロボット。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-boston-dynamics-globalfoundries",
+            "revision": 1
+          },
+          "support": "移動しながら点検・観測を行うBoston Dynamicsの四足歩行ロボット。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-boston-dynamics-spot",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Spot",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-bd-gf-spot-expansion",
+          "revision": 1
+        },
+        {
+          "id": "clm-bd-gf-singapore-missions",
+          "revision": 1
+        },
+        {
+          "id": "clm-bd-gf-atlas-pilot",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-boston-dynamics",
+          "revision": 1
+        },
+        {
+          "id": "ent-atlas",
+          "revision": 1
+        },
+        {
+          "id": "ent-globalfoundries",
+          "revision": 1
+        },
+        {
+          "id": "ent-boston-dynamics-spot",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-17:boston-dynamics-globalfoundries",
+      "event_kind": "partnership",
+      "id": "evt-boston-dynamics-globalfoundries",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-17",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "Spotの既存運用結果、拠点拡大とAtlas試験予定を公表。",
+      "title": "Boston Dynamics・GlobalFoundries：点検の展開拡大とAtlas試験計画",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-boston-dynamics-globalfoundries",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261117-inspection-maturity",
+      "interpretation": "Spotでの施設点検の反復実績は対象業務を絞った運用能力を観測する根拠。Atlasの新規作業評価は別の機体・行動・安全条件として扱う。",
+      "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "点検の継続運用と新しい身体による作業の成熟度を分ける",
+      "type": "insight"
+    },
+    {
+      "caption": "運用実績から整理した評価境界。保全システムの実装仕様や故障防止の因果を示さない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "mission",
+          "label": "観測",
+          "relation": "information-flow",
+          "to": "measure"
+        },
+        {
+          "from": "measure",
+          "label": "比較",
+          "relation": "information-flow",
+          "to": "judge"
+        },
+        {
+          "from": "judge",
+          "label": "判断材料",
+          "relation": "association",
+          "to": "maintenance"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261117-fab-inspection",
+      "message": "点検記録から保全判断に至る業務境界",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "mission",
+          "label": "巡回ミッション",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "measure",
+          "label": "点検点のデータ",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "judge",
+          "label": "異常・傾向の判断",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 3,
+          "id": "maintenance",
+          "label": "保全計画・対応",
+          "role": "insight",
+          "row": 0
+        }
+      ],
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "refs": [
+        {
+          "id": "clm-bd-gf-singapore-missions",
+          "revision": 1
+        },
+        {
+          "id": "ins-20261117-inspection-maturity",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "点検記録から保全判断に至る業務境界",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261117-fab-inspection",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261117-daily-standard",
+      "manifest_id": "run-51dff8e796b24ba7292f",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-17",
+        "start": "2026-11-17"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11/17付のBoston Dynamics・GlobalFoundries共同発表を対象とする。既存Spot運用、展開計画、Atlas試験予定を一事象の中で区分する。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-bd-gf-spot-expansion",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-singapore-missions",
+                  "revision": 1
+                }
+              ],
+              "text": "GlobalFoundriesとBoston DynamicsはSpotによる設備管理の適用範囲を米国2拠点、ドイツ、シンガポールに広げると発表した。既存のバーモント州拠点で4年以上運用した経験があると説明する。シンガポールでは2台が4月以降に約900kmを移動し、9万件超の点検を実施、ミッション成功率99%と報告した。点検点の件数とミッション数は別の単位であり、99%を点検対象の異常検知精度として扱わない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-bd-gf-atlas-pilot",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-singapore-missions",
+                  "revision": 1
+                }
+              ],
+              "text": "同じ発表でGlobalFoundriesはAtlasを半導体製造で試験する初期利用プログラムへの参加を説明し、2027年初頭から現地試験を始める予定を示した。Spotに関する既存の稼働経験と、Atlasに関する新しい機体・作業の検証は別である。Spotで得られた点検ミッションの成功率はAtlasの操作性能を示すものではない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261117-inspection-maturity",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-spot-expansion",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-singapore-missions",
+                  "revision": 1
+                }
+              ],
+              "text": "半導体工場の点検業務では、ロボットが指定地点に到達して観測を取得できること、観測が品質基準を満たすこと、異常を正しく判定できること、実際に保全対応を行うことを分ける必要がある。ミッション成功は点検経路と作業の実行に関する指標になるが、測定値の誤差、異常の見逃し、設備停止時間の変化を直接表すわけではない。9万件の点検が同じ種類の設備で繰り返されたか、異なる地点を網羅しているかによっても評価の意味が変わる。異なる拠点へ展開する際には、機体単体だけでなく、各拠点の地図、観測位置、設備の識別、点検頻度、保全記録との接続を移植する必要がある。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-bd-gf-atlas-pilot",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261117-inspection-maturity",
+                  "revision": 1
+                }
+              ],
+              "text": "移動観測を中心とするSpotの利用と、人型のAtlasによる作業検証は、同じ施設内であっても異なるリスクと運用要件を持つ。観測対象へ接近するだけの場合と、部品や設備に力を加える場合では、身体制御、接触の許容範囲、停止と復旧の方式が異なる。既存機体で蓄積された施設の地図や点検点の情報は新しい作業の検討材料になる可能性があるが、実行する動作を検証せずに知識や安全性がそのまま移転できるとは考えない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-bd-gf-singapore-missions",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-spot-expansion",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261117-inspection-maturity",
+                  "revision": 1
+                }
+              ],
+              "text": "産業化の指標としては、導入台数、計測した設備数、継続稼働時間、ミッション成功率を個別に記録する。実際の経済性は人による巡回時間の削減、異常の早期発見、復旧時の負担、ロボット自体の保守費用によって変わる。約900kmや9万件という反復の規模は運用データの蓄積を示す材料だが、これらから設備故障の削減率や顧客の投資回収額を計算する根拠はない。次の拠点で同じ計測方法を使うことが、機体と施設の差を比較する前提になる。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "企業の共同発表。ミッションの正確な試行数、点検品質、停止理由、保全改善の独立評価は未確認。Atlasの試験予定は実績と区別。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-bd-gf-spot-expansion",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-singapore-missions",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-atlas-pilot",
+                  "revision": 1
+                }
+              ],
+              "text": "ミッション分母、点検点別の成功・未達、異常検知の精度、再計画・復旧時間、拠点別の接続工数と保全成果を測る。Atlasの試験では対象作業・接触・停止条件を別に設定する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-17｜半導体工場における点検実績と新機体の試験を分ける",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261117-brief",
+      "manifest_id": "run-51dff8e796b24ba7292f",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-17",
+        "start": "2026-11-17"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-bd-gf-singapore-missions",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-atlas-pilot",
+                  "revision": 1
+                }
+              ],
+              "text": "GlobalFoundriesのシンガポール拠点でSpot2台が9万件超の点検とミッション成功率99%を報告。Atlasは2027年初頭に試験予定。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261117-inspection-maturity",
+                  "revision": 1
+                }
+              ],
+              "text": "点検の稼働実績と新機体の操作試験を分ける。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-bd-gf-spot-expansion",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-singapore-missions",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bd-gf-atlas-pilot",
+                  "revision": 1
+                }
+              ],
+              "text": "点検品質、復旧、拠点適応、Atlasの評価条件を追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-17｜60秒 Brief：半導体工場における点検実績と新機体の試験を分ける",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-51dff8e796b24ba7292f",
+  "schema_version": "1.0"
+}

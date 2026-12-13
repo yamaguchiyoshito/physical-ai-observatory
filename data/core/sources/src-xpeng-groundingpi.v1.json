@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-xpeng-groundingpi",
+  "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。",
+  "published_on": "2026-11-04",
+  "publisher": "XPENG",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "XPENG Researchers and Academic Partners Introduce GroundingPI, an Open-Source Visual Perception Model for Physical AI",
+  "type": "source",
+  "url": "https://www.xpeng.com/pressroom/news/01a1a60de92ba181a8f48a02aa970133"
+}

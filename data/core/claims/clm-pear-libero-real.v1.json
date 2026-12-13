@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "調査時点のv2要旨。実機とLIBEROは評価環境が異なる。試行分母等の詳細とv1との差は未精査。",
+  "evidence": [
+    {
+      "locator": "v2 Abstract",
+      "source": {
+        "id": "src-pear-paper",
+        "revision": 1
+      },
+      "support": "著者はLIBEROで1.6%から74.4%への改善、学習に使わなかった双腕実機で学習前0%・学習後60%を報告した。"
+    }
+  ],
+  "id": "clm-pear-libero-real",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者はLIBEROで1.6%から74.4%への改善、学習に使わなかった双腕実機で学習前0%・学習後60%を報告した。",
+  "status": "verified",
+  "title": "仮想・実機評価の著者報告",
+  "type": "claim"
+}

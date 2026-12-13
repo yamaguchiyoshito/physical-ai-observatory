@@ -1,6 +1,38 @@
 [
   {
     "aliases": [],
+    "canonical_name": "FamilyMart",
+    "entity_type": "organization",
+    "id": "ent-familymart",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FamilyMart"
+  },
+  {
+    "aliases": [
+      "ファナック"
+    ],
+    "canonical_name": "FANUC",
+    "entity_type": "organization",
+    "id": "ent-fanuc",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FANUC"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "FAR-1",
+    "entity_type": "model",
+    "id": "ent-far-1",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "FAR-1"
+  },
+  {
+    "aliases": [],
     "canonical_name": "FAR-1 Navigation",
     "entity_type": "model",
     "id": "ent-far-1-navigation",
@@ -173,6 +205,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "現場犬 (GENBA-KEN)",
+    "entity_type": "product",
+    "id": "ent-genbaken",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "現場犬 (GENBA-KEN)"
+  },
+  {
+    "aliases": [],
     "canonical_name": "GENE-26.5",
     "entity_type": "model",
     "id": "ent-gene-26-5",
@@ -220,6 +262,16 @@
     "revision": 1,
     "status": "verified",
     "title": "Genie 4"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "GlobalFoundries",
+    "entity_type": "organization",
+    "id": "ent-globalfoundries",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "GlobalFoundries"
   },
   {
     "aliases": [],
@@ -316,6 +368,16 @@
     "revision": 1,
     "status": "verified",
     "title": "Isaac GR00T Reference Humanoid Robot"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "GroundingPI",
+    "entity_type": "model",
+    "id": "ent-groundingpi",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "GroundingPI"
   },
   {
     "aliases": [],
@@ -433,6 +495,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "Iris Ohyama",
+    "entity_type": "organization",
+    "id": "ent-iris-ohyama",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Iris Ohyama"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Isaac Lab 3.0",
     "entity_type": "product",
     "id": "ent-isaac-lab-3-0",
@@ -504,6 +576,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "JEPA Dots",
+    "entity_type": "model",
+    "id": "ent-jepa-dots",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "JEPA Dots"
+  },
+  {
+    "aliases": [],
     "canonical_name": "NVIDIA Jetson Thor",
     "entity_type": "product",
     "id": "ent-jetson-thor",
@@ -524,6 +606,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "JILBY",
+    "entity_type": "product",
+    "id": "ent-jilby",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "JILBY"
+  },
+  {
+    "aliases": [],
     "canonical_name": "J-POWER",
     "entity_type": "organization",
     "id": "ent-jpower",
@@ -531,98 +623,5 @@
     "revision": 1,
     "status": "verified",
     "title": "J-POWER"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Kei Ota",
-    "entity_type": "person",
-    "id": "ent-kei-ota",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Kei Ota"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "松井健",
-    "entity_type": "person",
-    "id": "ent-ken-matsui",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "松井健"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Kimi K2.5",
-    "entity_type": "model",
-    "id": "ent-kimi-k2-5",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Kimi K2.5"
-  },
-  {
-    "aliases": [
-      "LAM",
-      "潜在行動モデル"
-    ],
-    "canonical_name": "Latent Action Model",
-    "entity_type": "technology",
-    "id": "ent-latent-action-model",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Latent Action Model"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Laura Graesser",
-    "entity_type": "person",
-    "id": "ent-laura-graesser",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Laura Graesser"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "LeRobot",
-    "entity_type": "product",
-    "id": "ent-lerobot",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "LeRobot"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Lila Sciences",
-    "entity_type": "organization",
-    "id": "ent-lila-sciences",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Lila Sciences"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Macnica",
-    "entity_type": "organization",
-    "id": "ent-macnica",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Macnica"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Marco Pavone",
-    "entity_type": "person",
-    "id": "ent-marco-pavone",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Marco Pavone"
   }
 ]

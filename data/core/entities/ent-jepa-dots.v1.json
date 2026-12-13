@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "JEPA Dots",
+  "categories": [
+    "world-model"
+  ],
+  "classification": "public",
+  "definition": "タスク条件と物理予測の潜在表現を分離する世界モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-jepa-dots-paper",
+        "revision": 1
+      },
+      "support": "タスク条件と物理予測の潜在表現を分離する世界モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-jepa-dots",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "JEPA Dots",
+  "type": "entity"
+}

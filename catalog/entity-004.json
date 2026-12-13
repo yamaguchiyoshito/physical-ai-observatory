@@ -1,5 +1,179 @@
 [
   {
+    "aliases": [
+      "RLT"
+    ],
+    "canonical_name": "RL Tokens",
+    "entity_type": "technology",
+    "id": "ent-rl-tokens",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RL Tokens"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RLDX-1",
+    "entity_type": "model",
+    "id": "ent-rldx-1",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RLDX-1"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RLWRLD",
+    "entity_type": "organization",
+    "id": "ent-rlwrld",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RLWRLD"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Robert Playter",
+    "entity_type": "person",
+    "id": "ent-robert-playter",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Robert Playter"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RoboCasa Kitchen",
+    "entity_type": "benchmark",
+    "id": "ent-robocasa-kitchen",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboCasa Kitchen"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Robotec.ai",
+    "entity_type": "organization",
+    "id": "ent-robotec-ai",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Robotec.ai"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Ropedia Xperience 2",
+    "entity_type": "dataset",
+    "id": "ent-ropedia-xperience-2",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Ropedia Xperience 2"
+  },
+  {
+    "aliases": [
+      "ROS"
+    ],
+    "canonical_name": "Robot Operating System",
+    "entity_type": "standard",
+    "id": "ent-ros",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Robot Operating System"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Ruijie Zheng",
+    "entity_type": "person",
+    "id": "ent-ruijie-zheng",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Ruijie Zheng"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RxR-CE",
+    "entity_type": "benchmark",
+    "id": "ent-rxr-ce",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RxR-CE"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RynnBrain 1.0",
+    "entity_type": "model",
+    "id": "ent-rynnbrain-1-0",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.0"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RynnBrain 1.1",
+    "entity_type": "model",
+    "id": "ent-rynnbrain-1-1",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain 1.1"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RynnBrain-Bench",
+    "entity_type": "benchmark",
+    "id": "ent-rynnbrain-bench",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RynnBrain-Bench"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "RZ/T2N",
+    "entity_type": "product",
+    "id": "ent-rzt2n",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RZ/T2N"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ScanAR",
+    "entity_type": "technology",
+    "id": "ent-scanar",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ScanAR"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Serve Robotics",
+    "entity_type": "organization",
+    "id": "ent-serve-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Serve Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Sharpa",
+    "entity_type": "organization",
+    "id": "ent-sharpa",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Sharpa"
+  },
+  {
     "aliases": [],
     "canonical_name": "青木俊介",
     "entity_type": "person",
@@ -58,6 +232,16 @@
     "revision": 1,
     "status": "verified",
     "title": "ソニーグループ"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Stretch Gen 2",
+    "entity_type": "product",
+    "id": "ent-stretch-gen2",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Stretch Gen 2"
   },
   {
     "aliases": [],
@@ -187,6 +371,16 @@
     "revision": 1,
     "status": "verified",
     "title": "ugo Data Factory"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo mini G2",
+    "entity_type": "product",
+    "id": "ent-ugo-mini-g2",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo mini G2"
   },
   {
     "aliases": [],
@@ -381,6 +575,26 @@
     "revision": 1,
     "status": "verified",
     "title": "Xiaomi-Robotics-U1"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "XNOVA",
+    "entity_type": "organization",
+    "id": "ent-xnova",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "XNOVA"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "XPENG",
+    "entity_type": "organization",
+    "id": "ent-xpeng",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "XPENG"
   },
   {
     "aliases": [

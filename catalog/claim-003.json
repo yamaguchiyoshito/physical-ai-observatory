@@ -1,6 +1,97 @@
 [
   {
     "claim_kind": "announcement",
+    "id": "clm-lerobot-v070-streaming",
+    "revision": 1,
+    "status": "verified",
+    "title": "学習データの直接利用"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-memories-replay-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Memories Replay：人間の作業映像のアノテーション：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-memories-replay-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Memories Replay：人間の作業映像のアノテーション：主張2"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-meti-ai-robotics-strategy-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "日本政府のAIロボティクス戦略の決定：主張1"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-meti-ai-robotics-strategy-revision-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "AIロボティクス戦略の改訂：主張1"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-meti-robotics-strategy-meeting-1",
+    "revision": 1,
+    "status": "verified",
+    "title": "第1回戦略検討会議"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-molmoact-2-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "MolmoAct 2：オープンなロボット基盤モデル：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-molmoact-2-training-assets-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "MolmoAct 2の学習資産公開とLeRobot統合：主張1"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-molmoact-2-training-assets-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "MolmoAct 2の学習資産公開とLeRobot統合：主張2"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-mujin-green-logistics-cells",
+    "revision": 1,
+    "status": "verified",
+    "title": "自動倉庫とロボットセルの連携"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-mujin-green-logistics-control",
+    "revision": 1,
+    "status": "verified",
+    "title": "3D認識と動的積み付け"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-mujin-green-logistics-throughput",
+    "revision": 1,
+    "status": "verified",
+    "title": "単体ロボット処理能力"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-mujoco-v400-plasticity",
+    "revision": 1,
+    "status": "verified",
+    "title": "弾塑性変形の状態表現"
+  },
+  {
+    "claim_kind": "announcement",
     "id": "clm-mujoco-v400-python",
     "revision": 1,
     "status": "verified",
@@ -126,6 +217,13 @@
     "title": "棚積み作業の比較評価"
   },
   {
+    "claim_kind": "plan",
+    "id": "clm-ntt-west-kyoto-training",
+    "revision": 1,
+    "status": "verified",
+    "title": "実機演習を含む人材育成計画"
+  },
+  {
     "claim_kind": "announcement",
     "id": "clm-nvidia-gtc-ecosystem-01",
     "revision": 1,
@@ -154,6 +252,13 @@
     "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5：主張2"
   },
   {
+    "claim_kind": "announcement",
+    "id": "clm-openai-physical-engineering-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "物理製品設計へのモデル利用"
+  },
+  {
     "claim_kind": "research-result",
     "id": "clm-panasonic-t-rex-01",
     "revision": 1,
@@ -180,6 +285,20 @@
     "revision": 1,
     "status": "verified",
     "title": "Series E調達"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pear-libero-real",
+    "revision": 1,
+    "status": "verified",
+    "title": "仮想・実機評価の著者報告"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pear-simulation-rl",
+    "revision": 1,
+    "status": "verified",
+    "title": "実演なしの事後学習"
   },
   {
     "claim_kind": "research-result",
@@ -281,142 +400,23 @@
   },
   {
     "claim_kind": "announcement",
-    "id": "clm-renesas-rzt2n-design",
+    "id": "clm-pudu-one-brain-strategy",
     "revision": 1,
     "status": "verified",
-    "title": "制御装置の実装構成"
+    "title": "共通技術基盤と機体別の設計"
   },
   {
     "claim_kind": "announcement",
-    "id": "clm-renesas-rzt2n-integration",
+    "id": "clm-pudu-six-product-lines",
     "revision": 1,
     "status": "verified",
-    "title": "モータ制御とアプリケーション処理の統合"
+    "title": "用途別の製品群"
   },
   {
     "claim_kind": "research-result",
-    "id": "clm-ricoh-latent-action-model-01",
+    "id": "clm-pyrua-datafarm-cost",
     "revision": 1,
     "status": "verified",
-    "title": "リコー：潜在行動表現による機体非依存学習：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-ricoh-latent-action-model-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "リコー：潜在行動表現による機体非依存学習：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-rldx-1-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "RLDX-1：巧緻性を中心とする身体知能：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-rldx-1-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "RLDX-1：巧緻性を中心とする身体知能：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-rlwrld-dexbench-scope",
-    "revision": 1,
-    "status": "verified",
-    "title": "巧緻操作の評価範囲"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-rlwrld-gtc-taipei-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "RLDX-1のGTC Taipei展示：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-rlwrld-gtc-taipei-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "RLDX-1のGTC Taipei展示：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-ropedia-xperience2-dataset",
-    "revision": 1,
-    "status": "verified",
-    "title": "環境と人の作業の共同取得"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-ropedia-xperience2-reuse",
-    "revision": 1,
-    "status": "verified",
-    "title": "取得データの再利用"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-rynnbrain-10-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "RynnBrain 1.0のコード・モデル公開：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-rynnbrain-10-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "RynnBrain 1.0のコード・モデル公開：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-rynnbrain-11-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-rynnbrain-11-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "RynnBrain 1.1：身体性認識モデルの拡張：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-serve-tmobile-partnership-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Serve Robotics・T-Mobile：通信と分散推論の連携：主張1"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-serve-tmobile-partnership-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Serve Robotics・T-Mobile：通信と分散推論の連携：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-skild-cross-embodiment",
-    "revision": 1,
-    "status": "verified",
-    "title": "Skild Brainの設計目標"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-skild-data-flywheel",
-    "revision": 1,
-    "status": "verified",
-    "title": "Skild AIの学習資源"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-skild-series-c-funding",
-    "revision": 1,
-    "status": "verified",
-    "title": "Skild AIシリーズC調達額"
+    "title": "合成データ生産費用の報告"
   }
 ]

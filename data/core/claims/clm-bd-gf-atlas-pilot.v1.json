@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "実証予定。既存Spotの99%をAtlasの評価として扱わない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-boston-dynamics-globalfoundries",
+        "revision": 1
+      },
+      "support": "GlobalFoundriesは半導体製造でAtlasのearly adopter programを利用し、2027年初頭から現地試験を始める予定と発表した。"
+    }
+  ],
+  "id": "clm-bd-gf-atlas-pilot",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "GlobalFoundriesは半導体製造でAtlasのearly adopter programを利用し、2027年初頭から現地試験を始める予定と発表した。",
+  "status": "verified",
+  "title": "Atlasの工場試験予定",
+  "type": "claim"
+}

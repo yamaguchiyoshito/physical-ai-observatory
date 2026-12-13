@@ -1,0 +1,23 @@
+{
+  "claim_kind": "deployment",
+  "classification": "public",
+  "conditions": "納入・デモを区別する。2店舗で同一の商用構成が稼働しているとは断定しない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-iris-jilby-unidy",
+        "revision": 1
+      },
+      "support": "アイリスオーヤマはユニディ2店舗へのJILBY納入を公表した。松戸店の稼働写真はデモ機との注記があり、菅野店は1台と記載した。"
+    }
+  ],
+  "id": "clm-iris-jilby-unidy-delivery",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "アイリスオーヤマはユニディ2店舗へのJILBY納入を公表した。松戸店の稼働写真はデモ機との注記があり、菅野店は1台と記載した。",
+  "status": "verified",
+  "title": "清掃ロボットの店舗事例",
+  "type": "claim"
+}

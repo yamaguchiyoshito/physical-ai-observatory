@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者の研究方法。あらゆる物理条件で予測が正しいことを保証しない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-jepa-dots-paper",
+        "revision": 1
+      },
+      "support": "JEPA Dotsは言語条件付きのタスク表現と、観測・行動に基づく物理変化の予測表現を分離し、固定された観測と行動に対して指示だけが変わっても予測を不変にする設計を提案した。"
+    }
+  ],
+  "id": "clm-jepa-dots-dual-latent",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "JEPA Dotsは言語条件付きのタスク表現と、観測・行動に基づく物理変化の予測表現を分離し、固定された観測と行動に対して指示だけが変わっても予測を不変にする設計を提案した。",
+  "status": "verified",
+  "title": "指示と物理予測の潜在表現分離",
+  "type": "claim"
+}

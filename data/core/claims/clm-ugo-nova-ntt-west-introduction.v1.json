@@ -1,0 +1,23 @@
+{
+  "claim_kind": "deployment",
+  "classification": "public",
+  "conditions": "導入の公表。工場での作業・稼働実績を示さない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-ugo-nova-ntt-west",
+        "revision": 1
+      },
+      "support": "ugoはNTT西日本へのugo Nova導入を公表し、11/18からの研究フォーラム等での展示を予定した。"
+    }
+  ],
+  "id": "clm-ugo-nova-ntt-west-introduction",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "ugoはNTT西日本へのugo Nova導入を公表し、11/18からの研究フォーラム等での展示を予定した。",
+  "status": "verified",
+  "title": "ugo Novaの導入と展示予定",
+  "type": "claim"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Stretch Gen 2",
+  "categories": [
+    "logistics"
+  ],
+  "classification": "public",
+  "definition": "トレーラー荷下ろし向けのBoston Dynamics第2世代ロボット。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-boston-dynamics-stretch-gen2",
+        "revision": 1
+      },
+      "support": "トレーラー荷下ろし向けのBoston Dynamics第2世代ロボット。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-stretch-gen2",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Stretch Gen 2",
+  "type": "entity"
+}

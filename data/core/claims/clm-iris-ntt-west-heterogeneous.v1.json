@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "技術検証。全メーカーへの対応、商用稼働、障害時復旧は未確認。",
+  "evidence": [
+    {
+      "locator": "共同実証概要",
+      "source": {
+        "id": "src-iris-ntt-west-multi-robot",
+        "revision": 1
+      },
+      "support": "両社はJILBYとugo Novaが情報を共有し、作業を分担・連携する技術を検証したと発表した。"
+    }
+  ],
+  "id": "clm-iris-ntt-west-heterogeneous",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "両社はJILBYとugo Novaが情報を共有し、作業を分担・連携する技術を検証したと発表した。",
+  "status": "verified",
+  "title": "異種ロボット間の情報共有",
+  "type": "claim"
+}

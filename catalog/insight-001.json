@@ -66,6 +66,24 @@
     "title": "経験の転移・触覚・閉ループ行動"
   },
   {
+    "id": "ins-20261102-experience-and-supply",
+    "revision": 1,
+    "status": "draft",
+    "title": "経験の生産と機体の生産を別の供給制約として扱う"
+  },
+  {
+    "id": "ins-20261103-design-lifecycle",
+    "revision": 1,
+    "status": "draft",
+    "title": "データ生産、方策、機体の保守、設計変更を一つの開発ライフサイクルとして捉える"
+  },
+  {
+    "id": "ins-20261104-perception-and-embodiment",
+    "revision": 1,
+    "status": "draft",
+    "title": "知覚の共通化と機体別の実行能力を分ける"
+  },
+  {
     "id": "ins-20261105-control-boundaries",
     "revision": 1,
     "status": "draft",
@@ -100,6 +118,30 @@
     "revision": 1,
     "status": "draft",
     "title": "能力の普及を制約するデータ・身体・運用・資本"
+  },
+  {
+    "id": "ins-20261113-implementation-capacity",
+    "revision": 1,
+    "status": "draft",
+    "title": "事後学習・現場適応・実装人材という三つの供給能力"
+  },
+  {
+    "id": "ins-20261116-facility-orchestration",
+    "revision": 1,
+    "status": "draft",
+    "title": "施設全体の状態管理と機体固有の行動を分離する"
+  },
+  {
+    "id": "ins-20261117-inspection-maturity",
+    "revision": 1,
+    "status": "draft",
+    "title": "点検の継続運用と新しい身体による作業の成熟度を分ける"
+  },
+  {
+    "id": "ins-20261118-world-state-and-task",
+    "revision": 1,
+    "status": "draft",
+    "title": "目的、物理状態、観測の表現を分離する"
   },
   {
     "id": "ins-20261119-workflow-closure",

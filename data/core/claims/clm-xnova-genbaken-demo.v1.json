@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "展示デモ。建設現場の長期自律運用・安全性・省力化実績ではない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-xnova-genbaken-expo",
+        "revision": 1
+      },
+      "support": "XNOVAは11月11〜13日の展示会で四足歩行向けナビゲーション現場犬と電動工具を使う双腕機を実演したと公表した。"
+    }
+  ],
+  "id": "clm-xnova-genbaken-demo",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "XNOVAは11月11〜13日の展示会で四足歩行向けナビゲーション現場犬と電動工具を使う双腕機を実演したと公表した。",
+  "status": "verified",
+  "title": "現場向け巡回と施工ロボット",
+  "type": "claim"
+}

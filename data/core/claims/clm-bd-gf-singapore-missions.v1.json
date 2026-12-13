@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "会社報告。点検件数とミッション分母は異なる。異常検知精度・事故率・全工場の稼働率ではない。",
+  "evidence": [
+    {
+      "locator": "既存運用の説明",
+      "source": {
+        "id": "src-boston-dynamics-globalfoundries",
+        "revision": 1
+      },
+      "support": "両社はシンガポールの2台のSpotが4月以降に約900km移動、9万件超の点検を行い、ミッション成功率99%を記録したと報告した。"
+    }
+  ],
+  "id": "clm-bd-gf-singapore-missions",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "両社はシンガポールの2台のSpotが4月以降に約900km移動、9万件超の点検を行い、ミッション成功率99%を記録したと報告した。",
+  "status": "verified",
+  "title": "シンガポールの運用実績",
+  "type": "claim"
+}

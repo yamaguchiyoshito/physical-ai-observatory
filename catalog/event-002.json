@@ -2,6 +2,276 @@
   {
     "claim_refs": [
       {
+        "id": "clm-noetra-investors-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-noetra-investors-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-sony-group",
+        "revision": 1
+      },
+      {
+        "id": "ent-nec",
+        "revision": 1
+      },
+      {
+        "id": "ent-honda",
+        "revision": 1
+      },
+      {
+        "id": "ent-hirotora-tamba",
+        "revision": 1
+      },
+      {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      {
+        "id": "ent-softbank",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-07-16:noetra-investors",
+    "id": "evt-noetra-investors",
+    "occurred_on": "2026-07-16",
+    "published_on": "2026-07-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "Noetra：国内44社からの出資を発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-noetra-nvidia-infrastructure-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-noetra-nvidia-infrastructure-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-nvidia-dsx",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia-vera-rubin",
+        "revision": 1
+      },
+      {
+        "id": "ent-noetra",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-07-16:noetra-nvidia-infrastructure",
+    "id": "evt-noetra-nvidia-infrastructure",
+    "occurred_on": "2026-07-16",
+    "published_on": "2026-07-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "NoetraとNVIDIAの計算基盤構築計画"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-ntt-physical-control-adapter-method",
+        "revision": 1
+      },
+      {
+        "id": "clm-ntt-physical-control-adapter-shelf",
+        "revision": 1
+      },
+      {
+        "id": "clm-ntt-physical-control-adapter-deployment",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ntt",
+        "revision": 1
+      },
+      {
+        "id": "ent-ntt-physical-control-adapter",
+        "revision": 1
+      },
+      {
+        "id": "ent-mujin",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-11:ntt-physical-control-adapter",
+    "id": "evt-ntt-physical-control-adapter",
+    "occurred_on": null,
+    "published_on": "2026-11-11",
+    "revision": 1,
+    "status": "verified",
+    "title": "NTT：物理法則を組み込む実行前の行動評価"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-ntt-west-kyoto-training",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ntt-west",
+        "revision": 1
+      },
+      {
+        "id": "ent-kyoto-university",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-13:ntt-west-kyoto-physical-ai-training",
+    "id": "evt-ntt-west-kyoto-physical-ai-training",
+    "occurred_on": null,
+    "published_on": "2026-11-13",
+    "revision": 1,
+    "status": "verified",
+    "title": "NTT西日本・京都大学：Physical AI人材育成"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-ces-open-models",
+        "revision": 1
+      },
+      {
+        "id": "clm-ces-evaluation",
+        "revision": 1
+      },
+      {
+        "id": "clm-ces-osmo",
+        "revision": 1
+      },
+      {
+        "id": "clm-ces-lerobot",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-cosmos-reason-2",
+        "revision": 1
+      },
+      {
+        "id": "ent-cosmos-predict-2-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-cosmos-transfer-2-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-groot-n1-6",
+        "revision": 1
+      },
+      {
+        "id": "ent-isaac-lab-arena",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia-osmo",
+        "revision": 1
+      },
+      {
+        "id": "ent-hugging-face",
+        "revision": 1
+      },
+      {
+        "id": "ent-lerobot",
+        "revision": 1
+      },
+      {
+        "id": "ent-jensen-huang",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      },
+      {
+        "id": "ent-world-model",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-01-05:nvidia-ces-20260105",
+    "id": "evt-nvidia-ces-20260105",
+    "occurred_on": "2026-01-05",
+    "published_on": "2026-01-05",
+    "revision": 1,
+    "status": "verified",
+    "title": "CES：ロボティクス開発基盤の拡充"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-nvidia-gtc-ecosystem-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-nvidia-gtc-ecosystem-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-abb-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-fanuc",
+        "revision": 1
+      },
+      {
+        "id": "ent-yaskawa",
+        "revision": 1
+      },
+      {
+        "id": "ent-figure-ai",
+        "revision": 1
+      },
+      {
+        "id": "ent-agibot",
+        "revision": 1
+      },
+      {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      {
+        "id": "ent-skild-ai",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-03-16:nvidia-gtc-ecosystem",
+    "id": "evt-nvidia-gtc-ecosystem",
+    "occurred_on": "2026-03-16",
+    "published_on": "2026-03-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "GTC：ロボティクス企業との開発・導入協業"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-nvidia-gtc-models-01",
         "revision": 1
       },
@@ -39,6 +309,27 @@
     "revision": 1,
     "status": "verified",
     "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-openai-physical-engineering-scope",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-openai",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-03:openai-physical-engineering",
+    "id": "evt-openai-physical-engineering",
+    "occurred_on": null,
+    "published_on": "2026-11-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "OpenAI：物理製品エンジニアリングへのAI支援"
   },
   {
     "claim_refs": [
@@ -105,6 +396,31 @@
     "revision": 1,
     "status": "verified",
     "title": "Path Robotics：製造用途のPhysical AI拡大に向けた資金調達"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-pear-simulation-rl",
+        "revision": 1
+      },
+      {
+        "id": "clm-pear-libero-real",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-pear-robot-use-rl",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-13:pear-paper",
+    "id": "evt-pear-paper",
+    "occurred_on": null,
+    "published_on": "2026-11-13",
+    "revision": 1,
+    "status": "verified",
+    "title": "PEAR：仮想強化学習によるロボット使用推論"
   },
   {
     "claim_refs": [
@@ -360,6 +676,60 @@
   {
     "claim_refs": [
       {
+        "id": "clm-pudu-one-brain-strategy",
+        "revision": 1
+      },
+      {
+        "id": "clm-pudu-six-product-lines",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-pudu-robotics",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-04:pudu-european-summit",
+    "id": "evt-pudu-european-summit",
+    "occurred_on": "2026-11-04",
+    "published_on": "2026-11-06",
+    "revision": 1,
+    "status": "verified",
+    "title": "Pudu：共通知能と用途別機体の戦略"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-pyrua-datafarm-method",
+        "revision": 1
+      },
+      {
+        "id": "clm-pyrua-datafarm-evaluation",
+        "revision": 1
+      },
+      {
+        "id": "clm-pyrua-datafarm-cost",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-pyrua-datafarm",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-03:pyrua-datafarm-paper",
+    "id": "evt-pyrua-datafarm-paper",
+    "occurred_on": null,
+    "published_on": "2026-11-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "PyRUA-DataFarm：実機向け学習データの合成"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-renesas-rzt2n-integration",
         "revision": 1
       },
@@ -385,6 +755,31 @@
     "revision": 1,
     "status": "verified",
     "title": "ルネサス：制御・通信・処理を統合するRZ/T2N"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-rhoda-mobile-dva-policy",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-rhoda-ai",
+        "revision": 1
+      },
+      {
+        "id": "ent-mobile-dva",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-03:rhoda-mobile-dva",
+    "id": "evt-rhoda-mobile-dva",
+    "occurred_on": null,
+    "published_on": "2026-11-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Rhoda：移動と操作を統合するMobile DVA"
   },
   {
     "claim_refs": [
@@ -735,6 +1130,31 @@
   {
     "claim_refs": [
       {
+        "id": "clm-stretch-gen2-uptime",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-boston-dynamics",
+        "revision": 1
+      },
+      {
+        "id": "ent-stretch-gen2",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-03:stretch-gen2",
+    "id": "evt-stretch-gen2",
+    "occurred_on": null,
+    "published_on": "2026-11-03",
+    "revision": 1,
+    "status": "verified",
+    "title": "Boston Dynamics：保守性を重視したStretch Gen 2"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-tges-macnica-inspection-agreement",
         "revision": 1
       },
@@ -797,6 +1217,68 @@
     "revision": 1,
     "status": "verified",
     "title": "TI-0.1：仮想学習と実機評価を反復するTRACE"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-ugo-mini-g2-canon-ems",
+        "revision": 1
+      },
+      {
+        "id": "clm-ugo-mini-g1-shipments",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ugo",
+        "revision": 1
+      },
+      {
+        "id": "ent-canon-electronics",
+        "revision": 1
+      },
+      {
+        "id": "ent-ugo-mini-g2",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-02:ugo-mini-g2-canon-ems",
+    "id": "evt-ugo-mini-g2-canon-ems",
+    "occurred_on": null,
+    "published_on": "2026-11-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo：点検AIロボットの量産体制をEMSへ拡張"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-ugo-nova-ntt-west-introduction",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ugo",
+        "revision": 1
+      },
+      {
+        "id": "ent-ugo-nova",
+        "revision": 1
+      },
+      {
+        "id": "ent-ntt-west",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-16:ugo-nova-ntt-west",
+    "id": "evt-ugo-nova-ntt-west",
+    "occurred_on": null,
+    "published_on": "2026-11-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo：NTT西日本へのNova導入"
   },
   {
     "claim_refs": [
@@ -1031,5 +1513,63 @@
     "revision": 1,
     "status": "verified",
     "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-xnova-genbaken-demo",
+        "revision": 1
+      },
+      {
+        "id": "clm-xnova-genbaken-provision",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-xnova",
+        "revision": 1
+      },
+      {
+        "id": "ent-genbaken",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-13:xnova-genbaken-expo",
+    "id": "evt-xnova-genbaken-expo",
+    "occurred_on": null,
+    "published_on": "2026-11-13",
+    "revision": 1,
+    "status": "verified",
+    "title": "XNOVA：建設現場向け自律巡回の展示・提供計画"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-groundingpi-perception",
+        "revision": 1
+      },
+      {
+        "id": "clm-groundingpi-sim",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-xpeng",
+        "revision": 1
+      },
+      {
+        "id": "ent-groundingpi",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-04:xpeng-groundingpi",
+    "id": "evt-xpeng-groundingpi",
+    "occurred_on": null,
+    "published_on": "2026-11-04",
+    "revision": 1,
+    "status": "verified",
+    "title": "XPENG等：物理世界の視覚認識モデルGroundingPI"
   }
 ]

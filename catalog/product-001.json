@@ -242,6 +242,72 @@
     "title": "2026-11｜経験の転移・触覚・閉ループ行動"
   },
   {
+    "id": "prd-20261102-brief",
+    "period": {
+      "end": "2026-11-02",
+      "start": "2026-11-02"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-02｜60秒 Brief：学習経験と機体供給のボトルネックを分ける"
+  },
+  {
+    "id": "prd-20261102-daily-standard",
+    "period": {
+      "end": "2026-11-02",
+      "start": "2026-11-02"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-02｜学習経験と機体供給のボトルネックを分ける"
+  },
+  {
+    "id": "prd-20261103-brief",
+    "period": {
+      "end": "2026-11-03",
+      "start": "2026-11-03"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-03｜60秒 Brief：学習・機体保守・エンジニアリングを反復する開発"
+  },
+  {
+    "id": "prd-20261103-daily-standard",
+    "period": {
+      "end": "2026-11-03",
+      "start": "2026-11-03"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-03｜学習・機体保守・エンジニアリングを反復する開発"
+  },
+  {
+    "id": "prd-20261104-brief",
+    "period": {
+      "end": "2026-11-04",
+      "start": "2026-11-04"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-04｜60秒 Brief：共通知能と用途ごとの身体制約を切り分ける"
+  },
+  {
+    "id": "prd-20261104-daily-standard",
+    "period": {
+      "end": "2026-11-04",
+      "start": "2026-11-04"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-04｜共通知能と用途ごとの身体制約を切り分ける"
+  },
+  {
     "id": "prd-20261105-brief",
     "period": {
       "end": "2026-11-05",
@@ -372,6 +438,94 @@
     "revision": 1,
     "status": "draft",
     "title": "2026-11-12｜能力の普及を制約するデータ・身体・運用・資本"
+  },
+  {
+    "id": "prd-20261113-brief",
+    "period": {
+      "end": "2026-11-13",
+      "start": "2026-11-13"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-13｜60秒 Brief：仮想学習・現場適応・実機人材を独立に設計する"
+  },
+  {
+    "id": "prd-20261113-daily-standard",
+    "period": {
+      "end": "2026-11-13",
+      "start": "2026-11-13"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-13｜仮想学習・現場適応・実機人材を独立に設計する"
+  },
+  {
+    "id": "prd-20261116-brief",
+    "period": {
+      "end": "2026-11-16",
+      "start": "2026-11-16"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-16｜60秒 Brief：異種ロボットと施設設備を業務として統合する"
+  },
+  {
+    "id": "prd-20261116-daily-standard",
+    "period": {
+      "end": "2026-11-16",
+      "start": "2026-11-16"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-16｜異種ロボットと施設設備を業務として統合する"
+  },
+  {
+    "id": "prd-20261117-brief",
+    "period": {
+      "end": "2026-11-17",
+      "start": "2026-11-17"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-17｜60秒 Brief：半導体工場における点検実績と新機体の試験を分ける"
+  },
+  {
+    "id": "prd-20261117-daily-standard",
+    "period": {
+      "end": "2026-11-17",
+      "start": "2026-11-17"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-17｜半導体工場における点検実績と新機体の試験を分ける"
+  },
+  {
+    "id": "prd-20261118-brief",
+    "period": {
+      "end": "2026-11-18",
+      "start": "2026-11-18"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-18｜60秒 Brief：世界状態・目的・接触情報の表現を分ける"
+  },
+  {
+    "id": "prd-20261118-daily-standard",
+    "period": {
+      "end": "2026-11-18",
+      "start": "2026-11-18"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-11-18｜世界状態・目的・接触情報の表現を分ける"
   },
   {
     "id": "prd-20261119-brief",

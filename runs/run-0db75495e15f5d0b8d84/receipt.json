@@ -1,0 +1,102 @@
+{
+  "accepted_at": "2026-12-13T19:20:38.309564+09:00",
+  "added": [
+    {
+      "id": "src-rhoda-mobile-dva",
+      "revision": 1
+    },
+    {
+      "id": "src-boston-dynamics-stretch-gen2",
+      "revision": 1
+    },
+    {
+      "id": "src-pyrua-datafarm-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-openai-physical-engineering",
+      "revision": 1
+    },
+    {
+      "id": "clm-rhoda-mobile-dva-policy",
+      "revision": 1
+    },
+    {
+      "id": "clm-stretch-gen2-uptime",
+      "revision": 1
+    },
+    {
+      "id": "clm-pyrua-datafarm-method",
+      "revision": 1
+    },
+    {
+      "id": "clm-pyrua-datafarm-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "clm-pyrua-datafarm-cost",
+      "revision": 1
+    },
+    {
+      "id": "clm-openai-physical-engineering-scope",
+      "revision": 1
+    },
+    {
+      "id": "ent-rhoda-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-mobile-dva",
+      "revision": 1
+    },
+    {
+      "id": "ent-stretch-gen2",
+      "revision": 1
+    },
+    {
+      "id": "ent-pyrua-datafarm",
+      "revision": 1
+    },
+    {
+      "id": "evt-rhoda-mobile-dva",
+      "revision": 1
+    },
+    {
+      "id": "evt-stretch-gen2",
+      "revision": 1
+    },
+    {
+      "id": "evt-pyrua-datafarm-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-openai-physical-engineering",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261103-design-lifecycle",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261103-datafarm-trials",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261103-datafarm-process",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261103-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261103-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "b5f0a3e59af27117a079703b5c410c991ab90fd53c9884be8f1c47ce83a08722",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-0db75495e15f5d0b8d84",
+  "warnings": []
+}

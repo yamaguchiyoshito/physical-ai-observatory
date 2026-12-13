@@ -1,0 +1,65 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261115-brief",
+  "manifest_id": "run-ecd5aee927b0a6c0ffde",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-15",
+    "start": "2026-11-15"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-ictu-physical-ai-workshop-20261115",
+              "revision": 1
+            }
+          ],
+          "text": "ICTUは11/15にセンサー配線・移動ロボットの組立・プログラム・試験を行う実機演習を開催したと報告。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261115-embodied-engineering-skills",
+              "revision": 1
+            }
+          ],
+          "text": "実機での観測・制御・原因特定を学習成果として捉える。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-ictu-physical-ai-workshop-20261115",
+              "revision": 1
+            }
+          ],
+          "text": "教材・再現手順・演習後の活動を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-15｜60秒 Brief：実機演習からPhysical AIの実装・検証能力を形成する",
+  "type": "product"
+}

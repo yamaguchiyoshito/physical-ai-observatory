@@ -1,0 +1,73 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261128-brief",
+  "manifest_id": "run-e06d7369e9d3dd295da9",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-28",
+    "start": "2026-11-28"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-robodojo-agent-track-update-20261128",
+              "revision": 1
+            },
+            {
+              "id": "clm-robodojo-agent-track-separate-mixed",
+              "revision": 1
+            }
+          ],
+          "text": "RoboDojoは11/28に旧条件提出の評価継続とSeparate/Mixed表示の区分を公表。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261128-evaluation-version-governance",
+              "revision": 1
+            }
+          ],
+          "text": "旧結果を保持しても現行規則の結果と同じ条件で比較しない。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-robodojo-agent-track-update-20261128",
+              "revision": 1
+            },
+            {
+              "id": "clm-robodojo-agent-track-separate-mixed",
+              "revision": 1
+            }
+          ],
+          "text": "規則版、逸脱、再評価を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-28｜60秒 Brief：ロボット評価の規則変更と過去結果の再利用を両立する",
+  "type": "product"
+}

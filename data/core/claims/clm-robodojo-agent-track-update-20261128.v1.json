@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "運営者の移行方針。非準拠は自動的に不正を意味しない。個別提出の適合性を独立検証していない。",
+  "evidence": [
+    {
+      "locator": "News 2026/11/28",
+      "source": {
+        "id": "src-robodojo-leaderboard-governance",
+        "revision": 1
+      },
+      "support": "RoboDojoは11月28日に、11/14以前に評価待ちとなっていた最新規則非準拠のAgent Track提出について、逸脱の説明と強調したアスタリスクを付けて評価を行う方針を示した。"
+    }
+  ],
+  "id": "clm-robodojo-agent-track-update-20261128",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RoboDojoは11月28日に、11/14以前に評価待ちとなっていた最新規則非準拠のAgent Track提出について、逸脱の説明と強調したアスタリスクを付けて評価を行う方針を示した。",
+  "status": "verified",
+  "title": "移行期の提出結果を区別して掲載",
+  "type": "claim"
+}

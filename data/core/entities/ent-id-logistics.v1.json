@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "ID Logistics",
+  "categories": [
+    "logistics"
+  ],
+  "classification": "public",
+  "definition": "物流施設の運営と契約物流サービスを提供する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表本文",
+      "source": {
+        "id": "src-id-logistics-terra-robotics-202611",
+        "revision": 1
+      },
+      "support": "物流施設の運営と契約物流サービスを提供する企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-id-logistics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "ID Logistics",
+  "type": "entity"
+}

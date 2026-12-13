@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-robodojo-leaderboard-governance",
+  "notes": "2026-12-13取得時点の公式更新履歴。11/14および11/28の規則変更記載を区別する。後日の順位表を11/14の順位として使用しない。",
+  "published_on": null,
+  "publisher": "RoboDojo",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "RoboDojo Leaderboard — Robot Manipulation Policy Rankings",
+  "type": "source",
+  "url": "https://robodojo-benchmark.com/leaderboard?bench=sim"
+}

@@ -1,0 +1,134 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261114-evaluation-contract",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261114-daily-standard",
+  "manifest_id": "run-b870ad2cdd8ba8568939",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-14",
+    "start": "2026-11-14"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "11/14の研究拠点開設は主催者の開催後報告で確認した。RoboDojoの規則変更は運営者の公式更新履歴に日付が明記される。提供日と観測日を区別し、後日の順位表の結果を当日の実績として利用しない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-ictu-physical-ai-hub-launch",
+              "revision": 1
+            }
+          ],
+          "text": "ベトナムのICTUでは11月14日、QuanSkillとのAI Research and Innovation Hubが開設され、QuanRobotics等の関係者が参加するPhysical AI Conventionが開催されたと主催者が事後報告した。研究から実環境での利用へ移行する際の検証や技術基盤、人材育成を扱う講演・討論を行ったという。拠点は応用研究、学生の開発、大学・産業界の連携を継続するための場として説明される。これは研究活動の実施基盤に関する事象であり、新たなロボットモデルの性能改善や商用化の実績とは異なる。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-robodojo-agent-rules-20261114",
+              "revision": 1
+            }
+          ],
+          "text": "RoboDojoは11月14日の更新でAgent Trackの公式評価規則とタスク記述を公開し、評価要件を明確にしてタスク指示を標準化したと説明した。最新規則に合わない既存の提出にはアスタリスクと説明を付ける方針も公表した。評価に使う手段や課題指示が変わる場合、結果の得点だけでは厳密に比較できないため、提出条件を明示する必要がある。今回確認したのは規則公開・変更履歴であり、個々の提出の適合性や再評価の結果を検証したものではない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261114-shared-research-infrastructure",
+              "revision": 1
+            },
+            {
+              "id": "clm-ictu-physical-ai-hub-launch",
+              "revision": 1
+            },
+            {
+              "id": "clm-robodojo-agent-rules-20261114",
+              "revision": 1
+            }
+          ],
+          "text": "Physical AIの技術を普及させるには、研究者が実機・仮想環境を利用できること、別の研究者が同じ試験を再実行できること、研究成果と現場の課題を結び付ける場があることが必要になる。研究拠点の開設は、個々の研究結果を供給するというより、それらを繰り返し生産し検証する環境を形成する事象として観測できる。一方、ベンチマークの評価規則は、計測した結果を他者が理解し利用するための契約になる。機材や人材の整備と評価条件の共有は、同じ研究基盤の異なる側面である。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-robodojo-agent-rules-20261114",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261114-shared-research-infrastructure",
+              "revision": 1
+            }
+          ],
+          "text": "特にエージェントによるロボット制御は、固定された学習済み方策による評価と異なる条件が生じる場合がある。許可される情報、モデル呼び出し、試験中に変更できるコードや技能、課題記述の粒度が違えば、同じ成功率でも示している能力の意味が変わる。比較に使用する規則と評価実行の版を関連付け、旧条件の結果を無条件に現行結果と混在させないことが重要になる。旧規則で得た結果を保持することと、新規則に準拠した結果と同等に扱うことも別の判断である。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261114-shared-research-infrastructure",
+              "revision": 1
+            },
+            {
+              "id": "clm-ictu-physical-ai-hub-launch",
+              "revision": 1
+            },
+            {
+              "id": "clm-robodojo-agent-rules-20261114",
+              "revision": 1
+            }
+          ],
+          "text": "産学連携でも同じ考え方を適用できる。教育・共同研究で作成した技能や試験を次のチームが利用するには、ソースコードだけでなく機体・センサーの構成、データの取得方法、試験条件、許容される変更範囲を保存する必要がある。研究拠点の継続活動を評価する際は、参加者数・講演数ではなく、再利用可能な研究資産の形成、第三者の再現、共同研究の継続と現場検証への接続を別々に追いたい。これは主催者が報告した成果ではなく、観測上の評価軸の提案である。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "主催者と運営者の一次公開資料の範囲。研究成果や個別提出の独立検証、規則の全条文、産業実装効果は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-ictu-physical-ai-hub-launch",
+              "revision": 1
+            },
+            {
+              "id": "clm-robodojo-agent-rules-20261114",
+              "revision": 1
+            }
+          ],
+          "text": "研究拠点は公開された研究資産、共同研究、実機検証の成果を追う。RoboDojoは規則版、提出条件、例外表示、同一条件による再評価と11/28の続報を確認する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-14｜研究拠点と評価規則をPhysical AIの共有基盤にする",
+  "type": "product"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業の技術連携説明。全工程での採用・性能改善を意味しない。",
+  "evidence": [
+    {
+      "locator": "Samsung Advances Semiconductor Engineering",
+      "source": {
+        "id": "src-nvidia-korea-physical-ai-ecosystem",
+        "revision": 1
+      },
+      "support": "NVIDIAはSamsungとの連携で疎線形系を扱うcuISS・cuDSSや物理AIを半導体工程・材料・デバイスの解析に利用する取り組みを公表した。"
+    }
+  ],
+  "id": "clm-nvidia-korea-samsung-physics",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAはSamsungとの連携で疎線形系を扱うcuISS・cuDSSや物理AIを半導体工程・材料・デバイスの解析に利用する取り組みを公表した。",
+  "status": "verified",
+  "title": "半導体設計・材料解析へのAI物理モデル",
+  "type": "claim"
+}

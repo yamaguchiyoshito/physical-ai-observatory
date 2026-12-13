@@ -1,6 +1,26 @@
 [
   {
     "aliases": [],
+    "canonical_name": "Iris Ohyama",
+    "entity_type": "organization",
+    "id": "ent-iris-ohyama",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Iris Ohyama"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Isaac Lab 3.0",
+    "entity_type": "product",
+    "id": "ent-isaac-lab-3-0",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaac Lab 3.0"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Isaac Lab-Arena",
     "entity_type": "product",
     "id": "ent-isaac-lab-arena",
@@ -112,6 +132,26 @@
   },
   {
     "aliases": [],
+    "canonical_name": "Kakao Mobility",
+    "entity_type": "organization",
+    "id": "ent-kakao-mobility",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Kakao Mobility"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Korean Agency for Technology and Standards",
+    "entity_type": "organization",
+    "id": "ent-kats",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Korean Agency for Technology and Standards"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Kawasaki Heavy Industries",
     "entity_type": "organization",
     "id": "ent-kawasaki-heavy-industries",
@@ -149,6 +189,16 @@
     "revision": 1,
     "status": "verified",
     "title": "Kimi K2.5"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "KS robot manipulation learning dataset proposal",
+    "entity_type": "standard",
+    "id": "ent-ks-robot-manipulation-learning-dataset-proposal",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "KS robot manipulation learning dataset proposal"
   },
   {
     "aliases": [],
@@ -192,6 +242,26 @@
     "revision": 1,
     "status": "verified",
     "title": "LeRobot"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "CLOiD",
+    "entity_type": "product",
+    "id": "ent-lg-cloid",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "CLOiD"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "LG Electronics",
+    "entity_type": "organization",
+    "id": "ent-lg-electronics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "LG Electronics"
   },
   {
     "aliases": [],
@@ -547,82 +617,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Prism"
-  },
-  {
-    "aliases": [
-      "Panasonic HD",
-      "パナソニックHD"
-    ],
-    "canonical_name": "パナソニック ホールディングス",
-    "entity_type": "organization",
-    "id": "ent-panasonic-hd",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "パナソニック ホールディングス"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Path Robotics",
-    "entity_type": "organization",
-    "id": "ent-path-robotics",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Path Robotics"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "PEAR",
-    "entity_type": "technology",
-    "id": "ent-pear-robot-use-rl",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "PEAR"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Peng Xu",
-    "entity_type": "person",
-    "id": "ent-peng-xu",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Peng Xu"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "PhysicalAI-Autonomous-Vehicles",
-    "entity_type": "dataset",
-    "id": "ent-physical-ai-autonomous-vehicles",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "PhysicalAI-Autonomous-Vehicles"
-  },
-  {
-    "aliases": [
-      "π"
-    ],
-    "canonical_name": "Physical Intelligence",
-    "entity_type": "organization",
-    "id": "ent-physical-intelligence",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Physical Intelligence"
-  },
-  {
-    "aliases": [
-      "pi0.5"
-    ],
-    "canonical_name": "π0.5",
-    "entity_type": "model",
-    "id": "ent-pi-0-5",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "π0.5"
   }
 ]

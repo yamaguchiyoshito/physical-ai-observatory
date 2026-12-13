@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-nvidia-korea-physical-ai-ecosystem",
+  "notes": "個別ブログの表示日11/8。AI Day Seoulのライブ更新は11/9 UTCに同記事を紹介（https://blogs.nvidia.com/ai-day-seoul-2026/）。個別記事の日付で整理し公表時刻の差を保持。直接openは失敗し検索取得本文を照合。",
+  "published_on": "2026-11-08",
+  "publisher": "NVIDIA",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Korea Advances Physical AI Across Industries With NVIDIA",
+  "type": "source",
+  "url": "https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem/"
+}

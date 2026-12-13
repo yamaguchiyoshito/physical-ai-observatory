@@ -16,7 +16,7 @@
     "strategy": 0
   },
   "eligible_candidates": 1,
-  "eligible_established": 263,
+  "eligible_established": 274,
   "eligible_open_queries": 12,
   "note": "検索計画のみ。社内方針なしのため戦略枠を既知/探索へ比例再配分。URL自動巡回・外部送信なし。",
   "queries": [
@@ -58,6 +58,15 @@
     },
     {
       "entity_ref": {
+        "id": "ent-ks-robot-manipulation-learning-dataset-proposal",
+        "revision": 1
+      },
+      "lane": "established",
+      "query": "\"KS robot manipulation learning dataset proposal\" physical AI robotics",
+      "reason": "rotating verified vocabulary"
+    },
+    {
+      "entity_ref": {
         "id": "ent-kyoto-university",
         "revision": 1
       },
@@ -90,6 +99,24 @@
       },
       "lane": "established",
       "query": "\"LeRobot\" physical AI robotics",
+      "reason": "rotating verified vocabulary"
+    },
+    {
+      "entity_ref": {
+        "id": "ent-lg-cloid",
+        "revision": 1
+      },
+      "lane": "established",
+      "query": "\"CLOiD\" physical AI robotics",
+      "reason": "rotating verified vocabulary"
+    },
+    {
+      "entity_ref": {
+        "id": "ent-lg-electronics",
+        "revision": 1
+      },
+      "lane": "established",
+      "query": "\"LG Electronics\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {
@@ -180,33 +207,6 @@
       },
       "lane": "established",
       "query": "\"mimic robotics\" physical AI robotics",
-      "reason": "rotating verified vocabulary"
-    },
-    {
-      "entity_ref": {
-        "id": "ent-mobile-dva",
-        "revision": 1
-      },
-      "lane": "established",
-      "query": "\"Mobile DVA\" physical AI robotics",
-      "reason": "rotating verified vocabulary"
-    },
-    {
-      "entity_ref": {
-        "id": "ent-molmoact-2",
-        "revision": 1
-      },
-      "lane": "established",
-      "query": "\"MolmoAct 2\" physical AI robotics",
-      "reason": "rotating verified vocabulary"
-    },
-    {
-      "entity_ref": {
-        "id": "ent-moonshot-ai",
-        "revision": 1
-      },
-      "lane": "established",
-      "query": "\"Moonshot AI\" physical AI robotics",
       "reason": "rotating verified vocabulary"
     },
     {

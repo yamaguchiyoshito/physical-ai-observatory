@@ -1,0 +1,93 @@
+{
+  "caption": "実機教育の概念図。主催者の具体的カリキュラムや試験手順そのものではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "sensor",
+      "label": "観測",
+      "relation": "information-flow",
+      "to": "program"
+    },
+    {
+      "from": "program",
+      "label": "指令",
+      "relation": "command-flow",
+      "to": "drive"
+    },
+    {
+      "from": "drive",
+      "label": "結果",
+      "relation": "information-flow",
+      "to": "test"
+    },
+    {
+      "from": "test",
+      "label": "原因確認",
+      "relation": "feedback",
+      "to": "fix"
+    },
+    {
+      "from": "fix",
+      "label": "再試験",
+      "relation": "sequence",
+      "to": "sensor"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261115-robotics-learning-loop",
+  "message": "実機演習で確認する観測・制御・再検証のループ",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "sensor",
+      "label": "センサー入力",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "program",
+      "label": "処理・判断",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "drive",
+      "label": "モータの動作",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "test",
+      "label": "結果の確認",
+      "role": "knowledge",
+      "row": 2
+    },
+    {
+      "column": 0,
+      "id": "fix",
+      "label": "配線・設定の修正",
+      "role": "knowledge",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "refs": [
+    {
+      "id": "clm-ictu-physical-ai-workshop-20261115",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261115-embodied-engineering-skills",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "実機演習で確認する観測・制御・再検証のループ",
+  "type": "figure"
+}

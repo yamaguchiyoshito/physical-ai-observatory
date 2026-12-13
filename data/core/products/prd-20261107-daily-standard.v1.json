@@ -1,0 +1,30 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261107-daily-standard",
+  "manifest_id": "run-ab2c9a387493a294dd3d",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-07",
+    "start": "2026-11-07"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026年12月13日の遡及調査で、11月7日付のロボティクス・Physical AIニュースを検索した。選択的に確認した二次集約にはVFlashとPyRUA-REALが含まれたが、原論文の初回投稿はそれぞれ11/5 UTC（https://arxiv.org/abs/2611.08449）、11/4 UTC（https://arxiv.org/abs/2611.06768）である。11/7の独立した初出として重複登録しない。NVIDIAのCoRL関連フォーラムは11/9の既存発表と関連し、新規製品・研究成果とは区別した。玉川大学の10/30付案内（https://www.tamagawa.ac.jp/college_of_engineering/news/detail/detail_20261029.html）は11/7の特別講義と7〜8日の展示を予定するが、今回の取得資料は事前告知であり、実施結果を確定できない。このため当日の重要な新規事象を正本へ追加していない。観測不足は事象がなかったことを意味しない。次回は主催機関の開催報告、研究の原資料と版履歴、製品発表を追加確認する。30検索枠の全実行や全媒体の網羅はしていない。"
+        }
+      ],
+      "heading": "観測範囲と根拠の不足"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-07｜観測限定：研究の初出と再掲、教育企画を区別する",
+  "type": "product"
+}

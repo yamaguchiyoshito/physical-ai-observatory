@@ -1,0 +1,74 @@
+{
+  "caption": "規則の更新内容に基づく概念図。個別の評価・採点手順の全仕様ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "rules",
+      "label": "評価条件",
+      "relation": "dependency",
+      "to": "run"
+    },
+    {
+      "from": "run",
+      "label": "試験記録",
+      "relation": "information-flow",
+      "to": "meta"
+    },
+    {
+      "from": "meta",
+      "label": "条件で区分",
+      "relation": "association",
+      "to": "result"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261114-evaluation-contract",
+  "message": "評価条件を記録して結果の比較可能性を維持する",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "rules",
+      "label": "規則・課題記述",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "run",
+      "label": "評価実行",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "meta",
+      "label": "条件・逸脱を記録",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "result",
+      "label": "比較対象の選択",
+      "role": "insight",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "refs": [
+    {
+      "id": "clm-robodojo-agent-rules-20261114",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261114-shared-research-infrastructure",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "評価条件を記録して結果の比較可能性を維持する",
+  "type": "figure"
+}

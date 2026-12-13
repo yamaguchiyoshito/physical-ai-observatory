@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "RoboDojo",
+  "categories": [
+    "evaluation"
+  ],
+  "classification": "public",
+  "definition": "汎用ロボット操作方策を仮想・実機で評価するベンチマーク。",
+  "entity_type": "benchmark",
+  "evidence": [
+    {
+      "locator": "発表本文",
+      "source": {
+        "id": "src-robodojo-leaderboard-governance",
+        "revision": 1
+      },
+      "support": "汎用ロボット操作方策を仮想・実機で評価するベンチマーク。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-robodojo",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "RoboDojo",
+  "type": "entity"
+}

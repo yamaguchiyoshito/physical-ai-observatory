@@ -599,6 +599,26 @@
   },
   {
     "aliases": [],
+    "canonical_name": "Thai Nguyen University of Information and Communication Technology",
+    "entity_type": "organization",
+    "id": "ent-ictu-thai-nguyen",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Thai Nguyen University of Information and Communication Technology"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ID Logistics",
+    "entity_type": "organization",
+    "id": "ent-id-logistics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ID Logistics"
+  },
+  {
+    "aliases": [],
     "canonical_name": "INSOL-HIGH",
     "entity_type": "organization",
     "id": "ent-insol-high",
@@ -606,25 +626,5 @@
     "revision": 1,
     "status": "verified",
     "title": "INSOL-HIGH"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Iris Ohyama",
-    "entity_type": "organization",
-    "id": "ent-iris-ohyama",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Iris Ohyama"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Isaac Lab 3.0",
-    "entity_type": "product",
-    "id": "ent-isaac-lab-3-0",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Isaac Lab 3.0"
   }
 ]

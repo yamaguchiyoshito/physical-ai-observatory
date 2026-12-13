@@ -1,0 +1,18 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-nvidia-korea-physical-ai-ecosystem",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261108-physics-and-deployment",
+  "interpretation": "材料・熱解析、ロボット方策の学習と検証、車載での実行はいずれも物理世界に対応するが、評価対象と制約が異なる。計算の高速化を実機・事業の成果へ外挿せず、近似精度と実行条件を管理する。",
+  "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "物理解析・経験生成・実機評価を別々の計算工程として改善する",
+  "type": "insight"
+}

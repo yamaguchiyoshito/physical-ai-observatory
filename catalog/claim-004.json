@@ -1,5 +1,96 @@
 [
   {
+    "claim_kind": "plan",
+    "id": "clm-nvidia-korea-kakao-l4",
+    "revision": 1,
+    "status": "verified",
+    "title": "自動運転開発の連携計画"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-nvidia-korea-lg-cloid-flywheel",
+    "revision": 1,
+    "status": "verified",
+    "title": "工場ロボットの学習・評価ループ"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-nvidia-korea-samsung-homogenization",
+    "revision": 1,
+    "status": "verified",
+    "title": "特定熱・機械解析の計算時間"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-nvidia-korea-samsung-physics",
+    "revision": 1,
+    "status": "verified",
+    "title": "半導体設計・材料解析へのAI物理モデル"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-openai-physical-engineering-scope",
+    "revision": 1,
+    "status": "verified",
+    "title": "物理製品設計へのモデル利用"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-panasonic-t-rex-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Rex：触覚に即応するロボット操作AI：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-panasonic-t-rex-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "T-Rex：触覚に即応するロボット操作AI：主張2"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-path-robotics-arr",
+    "revision": 1,
+    "status": "verified",
+    "title": "継続収益の増加"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-path-robotics-series-e",
+    "revision": 1,
+    "status": "verified",
+    "title": "Series E調達"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pear-libero-real",
+    "revision": 1,
+    "status": "verified",
+    "title": "仮想・実機評価の著者報告"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pear-simulation-rl",
+    "revision": 1,
+    "status": "verified",
+    "title": "実演なしの事後学習"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-07-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7：多様な技能の構成的汎化：主張1"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-pi-07-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "π0.7：多様な技能の構成的汎化：主張2"
+  },
+  {
     "claim_kind": "research-result",
     "id": "clm-pi-07-03",
     "revision": 1,
@@ -231,6 +322,27 @@
     "title": "職業作業の一人称データ規模"
   },
   {
+    "claim_kind": "announcement",
+    "id": "clm-robodojo-agent-rules-20261114",
+    "revision": 1,
+    "status": "verified",
+    "title": "エージェント評価条件の明文化"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-robodojo-agent-track-separate-mixed",
+    "revision": 1,
+    "status": "verified",
+    "title": "規則準拠結果と移行期結果の表示区分"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-robodojo-agent-track-update-20261128",
+    "revision": 1,
+    "status": "verified",
+    "title": "移行期の提出結果を区別して掲載"
+  },
+  {
     "claim_kind": "deployment",
     "id": "clm-robotera-china-post-fleet",
     "revision": 1,
@@ -306,117 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "シミュレーション学習から実機への転移"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-sensenova-roborsi-routing",
-    "revision": 1,
-    "status": "verified",
-    "title": "VLAとコード制御の選択"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-serve-tmobile-partnership-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Serve Robotics・T-Mobile：通信と分散推論の連携：主張1"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-serve-tmobile-partnership-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Serve Robotics・T-Mobile：通信と分散推論の連携：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-skild-cross-embodiment",
-    "revision": 1,
-    "status": "verified",
-    "title": "Skild Brainの設計目標"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-skild-data-flywheel",
-    "revision": 1,
-    "status": "verified",
-    "title": "Skild AIの学習資源"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-skild-series-c-funding",
-    "revision": 1,
-    "status": "verified",
-    "title": "Skild AIシリーズC調達額"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-skild-series-c-lead",
-    "revision": 1,
-    "status": "verified",
-    "title": "SoftBankの主導"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-skild-series-c-valuation",
-    "revision": 1,
-    "status": "verified",
-    "title": "Skild AI評価額"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-sompo-ntt-care-agreement",
-    "revision": 1,
-    "status": "verified",
-    "title": "介護分野の協定"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-sompo-ntt-care-scope",
-    "revision": 1,
-    "status": "verified",
-    "title": "間接業務を起点とする検討"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-stretch-gen2-uptime",
-    "revision": 1,
-    "status": "verified",
-    "title": "運用データを利用した機体改良"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-tges-macnica-inspection-agreement",
-    "revision": 1,
-    "status": "verified",
-    "title": "自律点検への共同実証"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-tges-macnica-inspection-loop",
-    "revision": 1,
-    "status": "verified",
-    "title": "実設備の仮想環境化と実機検証"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-tges-macnica-inspection-scope",
-    "revision": 1,
-    "status": "verified",
-    "title": "業務の段階的拡大"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-tutor-trace-closed-loop",
-    "revision": 1,
-    "status": "verified",
-    "title": "学習・実機検証の反復"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-tutor-trace-reconstruction",
-    "revision": 1,
-    "status": "verified",
-    "title": "テレメトリによる環境較正"
   }
 ]

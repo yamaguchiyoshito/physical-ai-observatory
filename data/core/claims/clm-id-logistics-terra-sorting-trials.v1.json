@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "企業報告の限定的な試験。成功試行数、処理能力、連続稼働、商用導入は未確認。",
+  "evidence": [
+    {
+      "locator": "1〜2頁の初期試験",
+      "source": {
+        "id": "src-id-logistics-terra-robotics-202611",
+        "revision": 1
+      },
+      "support": "両社はドイツのGriesheimとLöhneでUnitree G1 EDU6を各1台使い、段ボール箱と袋状荷物を識別・仕分けする初期検証を行ったと公表した。"
+    }
+  ],
+  "id": "clm-id-logistics-terra-sorting-trials",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "両社はドイツのGriesheimとLöhneでUnitree G1 EDU6を各1台使い、段ボール箱と袋状荷物を識別・仕分けする初期検証を行ったと公表した。",
+  "status": "verified",
+  "title": "二拠点の同型機体で仕分けを検証",
+  "type": "claim"
+}

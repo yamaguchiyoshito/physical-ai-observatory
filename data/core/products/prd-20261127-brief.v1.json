@@ -1,0 +1,73 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261127-brief",
+  "manifest_id": "run-266d90b6314378284e4d",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-27",
+    "start": "2026-11-27"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-kats-robot-dataset-consultation",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-lifecycle",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-synchronization",
+              "revision": 1
+            }
+          ],
+          "text": "韓国KATSは11/27からロボット操作学習データのKS制定案について60日間の意見募集を開始。生成工程・時系列同期・保存・メタデータを対象とする。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261127-robot-data-interoperability",
+              "revision": 1
+            }
+          ],
+          "text": "形式の共通化と身体間の技能移植・品質を分ける。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-kats-robot-dataset-standard-roadmap",
+              "revision": 1
+            }
+          ],
+          "text": "最終規格・品質評価・企業の採用を確認。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-27｜60秒 Brief：ロボット操作学習データの共有を支える国家標準案",
+  "type": "product"
+}

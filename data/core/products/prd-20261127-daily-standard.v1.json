@@ -1,0 +1,150 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261127-data-standard-lifecycle",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261127-daily-standard",
+  "manifest_id": "run-266d90b6314378284e4d",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-27",
+    "start": "2026-11-27"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "11/27付の韓国国家技術標準院の公式発表と政策資料を遡及確認した。国家標準の制定案であり、確定規格ではない。川崎重工とBeckhoffの11/27日本側資料は11/26の既存MOUに関連するため別事象に数えない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-kats-robot-dataset-consultation",
+              "revision": 1
+            }
+          ],
+          "text": "韓国産業通商部の国家技術標準院は、人型ロボット等の操作学習データを共有・活用しやすくする目的で、ロボット操作学習用データセットの国家標準（KS）制定案を公表した。11月27日から60日間の予告公示を行い、産業界から意見を募集する。企業や機体によって記録の構造や属性が異なり、データの共有・再利用が難しいことを背景として挙げている。現時点で標準の成立や規制上の義務化を示すものではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-kats-robot-dataset-lifecycle",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-synchronization",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-standard-roadmap",
+              "revision": 1
+            }
+          ],
+          "text": "政府発表は、データセットの計画、収集、前処理、保存などの生成工程の要求を示し、作業を行う環境、作業内容、過程を記録するデータ構造を定義する方向を説明している。作業中の画像・音声などのセンサー情報と、ロボットの状態・行動のデータを時間順で対応させること、保存とメタデータの形式を整理することを含む。産業界の意見を反映して2027年上半期のKS制定を目指し、品質検証や評価に関する標準を2027年初めに開発して国際標準へ提案する計画も示した。具体的なフィールド、同期誤差の数値要件、品質基準の全条文は今回の資料から確定しない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261127-robot-data-interoperability",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-lifecycle",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-synchronization",
+              "revision": 1
+            }
+          ],
+          "text": "11月のAIRoA-0、Ropedia、RoboCap-10kでは、人の実演、環境の3D計測、一人称作業データをロボット学習へ利用する取り組みを観測した。これらはそれぞれ収集装置、観測表現、タスクの構成、機体への変換方式が異なる。データを企業や開発環境を越えて利用するには、画像・動作のファイルを渡すだけでは足りない。どの機体・センサー・座標系・時刻・作業条件で記録されたか、どの前処理を行ったかを判断できる必要がある。記録形式を共通化することは、その判断のために必要な情報を相互に解釈できる状態へ近づける。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261127-robot-data-interoperability",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-lifecycle",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-synchronization",
+              "revision": 1
+            }
+          ],
+          "text": "ただし同じ形式で記録したデータが、そのまま異なる身体へ適用できるわけではない。状態や行動を表す座標、把持器の構造、関節の可動範囲、センサー精度、記録周期が違うと、同じ作業でも動作の変換が必要になる。また映像と行動が同期していても、対象物の位置・力・接触状態が必要な精度で得られているかは別の評価である。標準化の効果を測る際は、形式変換工数、必要な属性が欠損する割合、機体間の変換誤差、追加実演や再学習に必要な負担を分ける。データ交換可能性と技能移植の成功を同一視しない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261127-robot-data-interoperability",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-standard-roadmap",
+              "revision": 1
+            }
+          ],
+          "text": "組織横断でPhysical AI開発を行う場合、この種の標準を学習データのインターフェース契約として捉えることができる。収集前に作業の定義・機体設定・計測方法を明記し、生成後に版・変換履歴・品質の検査結果・利用条件を保持する。学習資産を更新したとき、どのモデルと評価がその版を使ったかを追跡できれば、データの誤りや仕様変更に起因する影響を特定しやすい。国際標準化の提案と実際の採用時期は不確実であり、現時点で特定形式へ固定するのではなく、データ契約と変換層を独立に設計することが望ましい。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "政府公式の発表概要に基づく。制定案全文・最終条文、国際採択、各企業の採用・性能・費用への効果は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-kats-robot-dataset-consultation",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-lifecycle",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-synchronization",
+              "revision": 1
+            },
+            {
+              "id": "clm-kats-robot-dataset-standard-roadmap",
+              "revision": 1
+            }
+          ],
+          "text": "予告公示後の改訂内容と最終KS、同期・メタデータ・品質評価の要求、国際提案、実際の企業間データ交換・再学習工数を追う。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-27｜ロボット操作学習データの共有を支える国家標準案",
+  "type": "product"
+}

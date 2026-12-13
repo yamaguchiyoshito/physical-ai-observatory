@@ -1,0 +1,104 @@
+{
+  "caption": "RoboDojoの移行方針を示す説明図。個別提出の採点手順や適合性判定の実装を表すものではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "old",
+      "label": "例外記録",
+      "relation": "information-flow",
+      "to": "tag"
+    },
+    {
+      "from": "new",
+      "label": "検証",
+      "relation": "information-flow",
+      "to": "check"
+    },
+    {
+      "from": "tag",
+      "label": "区分掲載",
+      "relation": "association",
+      "to": "mixed"
+    },
+    {
+      "from": "check",
+      "label": "比較候補",
+      "relation": "association",
+      "to": "mixed"
+    },
+    {
+      "from": "check",
+      "label": "準拠結果",
+      "relation": "dependency",
+      "to": "official"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261128-evaluation-migration",
+  "message": "評価規則の版と例外を分離する結果管理",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "old",
+      "label": "旧条件の提出",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "new",
+      "label": "現行条件の提出",
+      "role": "observation",
+      "row": 2
+    },
+    {
+      "column": 1,
+      "id": "tag",
+      "label": "逸脱条件を明記",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "check",
+      "label": "準拠条件を確認",
+      "role": "knowledge",
+      "row": 2
+    },
+    {
+      "column": 2,
+      "id": "mixed",
+      "label": "Mixed表示",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "official",
+      "label": "Separate表示",
+      "role": "knowledge",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "refs": [
+    {
+      "id": "clm-robodojo-agent-track-update-20261128",
+      "revision": 1
+    },
+    {
+      "id": "clm-robodojo-agent-track-separate-mixed",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261128-evaluation-version-governance",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "評価規則の版と例外を分離する結果管理",
+  "type": "figure"
+}

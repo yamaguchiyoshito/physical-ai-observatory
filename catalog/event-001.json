@@ -1622,6 +1622,93 @@
   {
     "claim_refs": [
       {
+        "id": "clm-ictu-physical-ai-hub-launch",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ictu-thai-nguyen",
+        "revision": 1
+      },
+      {
+        "id": "ent-quanrobotics",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-14:ictu-physical-ai-hub-launch",
+    "id": "evt-ictu-physical-ai-hub-launch",
+    "occurred_on": "2026-11-14",
+    "published_on": null,
+    "revision": 1,
+    "status": "verified",
+    "title": "ICTU・QuanSkill：Physical AI研究拠点を開設"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-ictu-physical-ai-workshop-20261115",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-ictu-thai-nguyen",
+        "revision": 1
+      },
+      {
+        "id": "ent-quanrobotics",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-15:ictu-physical-ai-workshop-20261115",
+    "id": "evt-ictu-physical-ai-workshop-20261115",
+    "occurred_on": "2026-11-15",
+    "published_on": null,
+    "revision": 1,
+    "status": "verified",
+    "title": "ICTU：Physical AIの実機ハンズオンを開催"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-id-logistics-terra-effective",
+        "revision": 1
+      },
+      {
+        "id": "clm-id-logistics-terra-sorting-trials",
+        "revision": 1
+      },
+      {
+        "id": "clm-id-logistics-terra-pilot",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-id-logistics",
+        "revision": 1
+      },
+      {
+        "id": "ent-terra-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-unitree",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-01:id-logistics-terra-partnership",
+    "id": "evt-id-logistics-terra-partnership",
+    "occurred_on": "2026-11-01",
+    "published_on": null,
+    "revision": 1,
+    "status": "verified",
+    "title": "ID Logistics・Terra Robotics：倉庫内の人型ロボット活用に向けた提携"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-iris-jilby-unidy-delivery",
         "revision": 1
       }
@@ -1918,6 +2005,43 @@
   {
     "claim_refs": [
       {
+        "id": "clm-kats-robot-dataset-consultation",
+        "revision": 1
+      },
+      {
+        "id": "clm-kats-robot-dataset-lifecycle",
+        "revision": 1
+      },
+      {
+        "id": "clm-kats-robot-dataset-synchronization",
+        "revision": 1
+      },
+      {
+        "id": "clm-kats-robot-dataset-standard-roadmap",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-kats",
+        "revision": 1
+      },
+      {
+        "id": "ent-ks-robot-manipulation-learning-dataset-proposal",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-27:kats-robot-manipulation-dataset-ks-proposal",
+    "id": "evt-kats-robot-manipulation-dataset-ks-proposal",
+    "occurred_on": "2026-11-27",
+    "published_on": "2026-11-27",
+    "revision": 1,
+    "status": "verified",
+    "title": "韓国KATS：ロボット操作学習データの国家標準案を公表"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-kawasaki-beckhoff-open-control",
         "revision": 1
       }
@@ -2038,101 +2162,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Memories Replay：人間の作業映像のアノテーション"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-meti-robotics-strategy-meeting-1",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-meti",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-01-21:meti-ai-robotics-20260121",
-    "id": "evt-meti-ai-robotics-20260121",
-    "occurred_on": "2026-01-21",
-    "published_on": null,
-    "revision": 1,
-    "status": "verified",
-    "title": "第1回AIロボティクス戦略検討会議"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-meti-ai-robotics-strategy-01",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-japan-ai-robotics-strategy",
-        "revision": 1
-      },
-      {
-        "id": "ent-meti",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-03-26:meti-ai-robotics-strategy",
-    "id": "evt-meti-ai-robotics-strategy",
-    "occurred_on": "2026-03-26",
-    "published_on": null,
-    "revision": 1,
-    "status": "verified",
-    "title": "日本政府のAIロボティクス戦略の決定"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-meti-ai-robotics-strategy-revision-01",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-japan-ai-robotics-strategy",
-        "revision": 1
-      },
-      {
-        "id": "ent-meti",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-05-27:meti-ai-robotics-strategy-revision",
-    "id": "evt-meti-ai-robotics-strategy-revision",
-    "occurred_on": "2026-05-27",
-    "published_on": null,
-    "revision": 1,
-    "status": "verified",
-    "title": "AIロボティクス戦略の改訂"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-molmoact-2-01",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-ai2",
-        "revision": 1
-      },
-      {
-        "id": "ent-molmoact-2",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-05-05:molmoact-2",
-    "id": "evt-molmoact-2",
-    "occurred_on": "2026-05-05",
-    "published_on": "2026-05-05",
-    "revision": 1,
-    "status": "verified",
-    "title": "MolmoAct 2：オープンなロボット基盤モデル"
   }
 ]

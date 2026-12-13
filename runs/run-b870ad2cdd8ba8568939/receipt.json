@@ -1,0 +1,62 @@
+{
+  "accepted_at": "2026-12-13T19:36:06.499168+09:00",
+  "added": [
+    {
+      "id": "src-ictu-physical-ai-convention-2026",
+      "revision": 1
+    },
+    {
+      "id": "src-robodojo-leaderboard-governance",
+      "revision": 1
+    },
+    {
+      "id": "clm-ictu-physical-ai-hub-launch",
+      "revision": 1
+    },
+    {
+      "id": "clm-robodojo-agent-rules-20261114",
+      "revision": 1
+    },
+    {
+      "id": "ent-ictu-thai-nguyen",
+      "revision": 1
+    },
+    {
+      "id": "ent-quanrobotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-robodojo",
+      "revision": 1
+    },
+    {
+      "id": "evt-ictu-physical-ai-hub-launch",
+      "revision": 1
+    },
+    {
+      "id": "evt-robodojo-agent-rules-20261114",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261114-shared-research-infrastructure",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261114-evaluation-contract",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261114-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261114-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "decd323fd82fcff37f06224ebfe0f6ee3abc4e5041b350bb717bce2c1f8ea3dc",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-b870ad2cdd8ba8568939",
+  "warnings": []
+}

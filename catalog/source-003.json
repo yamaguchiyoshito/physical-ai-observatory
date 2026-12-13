@@ -1,5 +1,50 @@
 [
   {
+    "id": "src-xiaomi-robotics-0",
+    "published_on": "2026-02-12",
+    "publisher": "Xiaomi Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の発表",
+    "url": "https://robotics.xiaomi.com/xiaomi-robotics-0.html"
+  },
+  {
+    "id": "src-xiaomi-robotics-0-posttrain",
+    "published_on": null,
+    "publisher": "Xiaomi Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi Robotics research index",
+    "url": "https://robotics.xiaomi.com/"
+  },
+  {
+    "id": "src-xiaomi-robotics-1",
+    "published_on": "2026-07-16",
+    "publisher": "Xiaomi Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1",
+    "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html"
+  },
+  {
+    "id": "src-xiaomi-robotics-u1",
+    "published_on": "2026-12-02",
+    "publisher": "Xiaomi Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集",
+    "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+  },
+  {
+    "id": "src-xnova-genbaken-expo",
+    "published_on": "2026-11-13",
+    "publisher": "XNOVA",
+    "revision": 1,
+    "status": "verified",
+    "title": "XNOVA、建設現場向けロボット基盤「現場犬」の展示と提供体制を公表",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000086773.html"
+  },
+  {
     "id": "src-xpeng-groundingpi",
     "published_on": "2026-11-04",
     "publisher": "XPENG",

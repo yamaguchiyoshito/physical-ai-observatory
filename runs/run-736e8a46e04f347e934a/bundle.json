@@ -1,0 +1,630 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-12-13の選択的遡及調査。公式取得本文・開催後報告・規則変更履歴に基づく。事象日と公表日を区別し、直接再取得失敗を明記。全探索枠、全文精査、独立再現は未完了。11/7は限定形式。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-nvidia-korea-physical-ai-ecosystem",
+      "notes": "個別ブログの表示日11/8。AI Day Seoulのライブ更新は11/9 UTCに同記事を紹介（https://blogs.nvidia.com/ai-day-seoul-2026/）。個別記事の日付で整理し公表時刻の差を保持。直接openは失敗し検索取得本文を照合。",
+      "published_on": "2026-11-08",
+      "publisher": "NVIDIA",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Korea Advances Physical AI Across Industries With NVIDIA",
+      "type": "source",
+      "url": "https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "企業の技術連携説明。全工程での採用・性能改善を意味しない。",
+      "evidence": [
+        {
+          "locator": "Samsung Advances Semiconductor Engineering",
+          "source": {
+            "id": "src-nvidia-korea-physical-ai-ecosystem",
+            "revision": 1
+          },
+          "support": "NVIDIAはSamsungとの連携で疎線形系を扱うcuISS・cuDSSや物理AIを半導体工程・材料・デバイスの解析に利用する取り組みを公表した。"
+        }
+      ],
+      "id": "clm-nvidia-korea-samsung-physics",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAはSamsungとの連携で疎線形系を扱うcuISS・cuDSSや物理AIを半導体工程・材料・デバイスの解析に利用する取り組みを公表した。",
+      "status": "verified",
+      "title": "半導体設計・材料解析へのAI物理モデル",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "格子・計算方法・ハードウェアを同時に変えた個別事例。GPUの単独性能比較、同精度の保証、全解析への一般化ではない。",
+      "evidence": [
+        {
+          "locator": "Samsung / PhysicsNeMo",
+          "source": {
+            "id": "src-nvidia-korea-physical-ai-ecosystem",
+            "revision": 1
+          },
+          "support": "NVIDIAはAIで推定した有効材料特性と粗格子・GPUを組み合わせるSamsungの事例で、32コアCPUの細格子計算約18時間に対しGPU粗格子計算41秒、約1600倍と報告した。"
+        }
+      ],
+      "id": "clm-nvidia-korea-samsung-homogenization",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAはAIで推定した有効材料特性と粗格子・GPUを組み合わせるSamsungの事例で、32コアCPUの細格子計算約18時間に対しGPU粗格子計算41秒、約1600倍と報告した。",
+      "status": "verified",
+      "title": "特定熱・機械解析の計算時間",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "企業報告の実演と開発工程。商用継続稼働、実験分母、省力化効果は未確認。",
+      "evidence": [
+        {
+          "locator": "LG Electronics Advances Robot Learning and Factory Simulation",
+          "source": {
+            "id": "src-nvidia-korea-physical-ai-ecosystem",
+            "revision": 1
+          },
+          "support": "NVIDIAとLGはCLOiDを用いたGR00Tベースの製造作業を実工場で実演し、実データ取得、Cosmosによる拡張、GR00T学習、Jetson AGX Thorでの実行、仮想評価をつなぐ工程を説明した。"
+        }
+      ],
+      "id": "clm-nvidia-korea-lg-cloid-flywheel",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAとLGはCLOiDを用いたGR00Tベースの製造作業を実工場で実演し、実データ取得、Cosmosによる拡張、GR00T学習、Jetson AGX Thorでの実行、仮想評価をつなぐ工程を説明した。",
+      "status": "verified",
+      "title": "工場ロボットの学習・評価ループ",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "計画。無人運行の実績、認証、商用化の確定日ではない。",
+      "evidence": [
+        {
+          "locator": "Kakao Mobility Collaborates",
+          "source": {
+            "id": "src-nvidia-korea-physical-ai-ecosystem",
+            "revision": 1
+          },
+          "support": "Kakao Mobilityは独自の運転ソフトとNVIDIAの車載計算・安全関連基盤を組み合わせ、Kiaの用途別車両でL4システムを開発する計画を示した。"
+        }
+      ],
+      "id": "clm-nvidia-korea-kakao-l4",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Kakao Mobilityは独自の運転ソフトとNVIDIAの車載計算・安全関連基盤を組み合わせ、Kiaの用途別車両でL4システムを開発する計画を示した。",
+      "status": "verified",
+      "title": "自動運転開発の連携計画",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Samsung Electronics",
+      "categories": [
+        "semiconductor"
+      ],
+      "classification": "public",
+      "definition": "半導体・電子機器を開発製造する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文",
+          "source": {
+            "id": "src-nvidia-korea-physical-ai-ecosystem",
+            "revision": 1
+          },
+          "support": "半導体・電子機器を開発製造する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-samsung-electronics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Samsung Electronics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "LG Electronics",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "電子機器とロボットの開発を行う企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文",
+          "source": {
+            "id": "src-nvidia-korea-physical-ai-ecosystem",
+            "revision": 1
+          },
+          "support": "電子機器とロボットの開発を行う企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-lg-electronics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "LG Electronics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Kakao Mobility",
+      "categories": [
+        "autonomous-driving"
+      ],
+      "classification": "public",
+      "definition": "モビリティサービスと運転システムの開発を行う企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文",
+          "source": {
+            "id": "src-nvidia-korea-physical-ai-ecosystem",
+            "revision": 1
+          },
+          "support": "モビリティサービスと運転システムの開発を行う企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-kakao-mobility",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Kakao Mobility",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "CLOiD",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "LGが製造作業の学習・実演に用いるロボット。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "発表本文",
+          "source": {
+            "id": "src-nvidia-korea-physical-ai-ecosystem",
+            "revision": 1
+          },
+          "support": "LGが製造作業の学習・実演に用いるロボット。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-lg-cloid",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "CLOiD",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-nvidia-korea-samsung-physics",
+          "revision": 1
+        },
+        {
+          "id": "clm-nvidia-korea-samsung-homogenization",
+          "revision": 1
+        },
+        {
+          "id": "clm-nvidia-korea-lg-cloid-flywheel",
+          "revision": 1
+        },
+        {
+          "id": "clm-nvidia-korea-kakao-l4",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-nvidia",
+          "revision": 1
+        },
+        {
+          "id": "ent-samsung-electronics",
+          "revision": 1
+        },
+        {
+          "id": "ent-lg-electronics",
+          "revision": 1
+        },
+        {
+          "id": "ent-kakao-mobility",
+          "revision": 1
+        },
+        {
+          "id": "ent-lg-cloid",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-08:nvidia-korea-physical-ai-ecosystem",
+      "event_kind": "announcement",
+      "id": "evt-nvidia-korea-physical-ai-ecosystem",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-08",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "半導体解析、工場作業の学習・実演、自動運転開発計画を発表。",
+      "title": "NVIDIA・韓国企業：物理解析とロボット学習・運転システム",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-nvidia-korea-physical-ai-ecosystem",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261108-physics-and-deployment",
+      "interpretation": "材料・熱解析、ロボット方策の学習と検証、車載での実行はいずれも物理世界に対応するが、評価対象と制約が異なる。計算の高速化を実機・事業の成果へ外挿せず、近似精度と実行条件を管理する。",
+      "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "物理解析・経験生成・実機評価を別々の計算工程として改善する",
+      "type": "insight"
+    },
+    {
+      "caption": "NVIDIA・LG発表の開発工程を概念化。製造ラインの実運用仕様や成果を示さない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "data",
+          "label": "経験",
+          "relation": "information-flow",
+          "to": "aug"
+        },
+        {
+          "from": "aug",
+          "label": "学習資産",
+          "relation": "information-flow",
+          "to": "train"
+        },
+        {
+          "from": "train",
+          "label": "方策",
+          "relation": "sequence",
+          "to": "exec"
+        },
+        {
+          "from": "exec",
+          "label": "結果",
+          "relation": "information-flow",
+          "to": "eval"
+        },
+        {
+          "from": "eval",
+          "label": "次の収集",
+          "relation": "feedback",
+          "to": "data"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261108-cloid-data-flywheel",
+      "message": "現場データ・仮想経験・方策学習・実機評価の循環",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "data",
+          "label": "現場のデータ取得",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "aug",
+          "label": "Cosmosで拡張",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "train",
+          "label": "GR00T学習",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 3,
+          "id": "exec",
+          "label": "機体での実行",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 3,
+          "id": "eval",
+          "label": "仮想・実機の評価",
+          "role": "knowledge",
+          "row": 2
+        }
+      ],
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "refs": [
+        {
+          "id": "clm-nvidia-korea-lg-cloid-flywheel",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "現場データ・仮想経験・方策学習・実機評価の循環",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261108-cloid-data-flywheel",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261108-daily-standard",
+      "manifest_id": "run-736e8a46e04f347e934a",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-08",
+        "start": "2026-11-08"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11/8表示のNVIDIA公式ブログを遡及確認。11/9 UTCのイベント更新にも同記事が載るため、公表時刻に差があることを記録した。別途の11/9 CoRL発表と混同しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-nvidia-korea-samsung-physics",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-samsung-homogenization",
+                  "revision": 1
+                }
+              ],
+              "text": "NVIDIAは韓国の企業とのPhysical AI連携について、Samsungの半導体設計と材料解析へのGPU・AI物理技術の適用を説明した。特定の熱・機械解析ではAIによる有効材料特性の推定、格子の粗化、GPU計算を組み合わせ、32コアCPUによる細格子計算約18時間に対して41秒と報告する。比較は計算方式と格子・ハードウェアを同時に変えた結果であり、GPU単体の高速化倍率ではない。解析結果の許容誤差、精度の再現性は別に評価する必要がある。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-nvidia-korea-lg-cloid-flywheel",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-kakao-l4",
+                  "revision": 1
+                }
+              ],
+              "text": "LGとの連携ではCLOiDによる製造作業の実演と、現場データの収集、Cosmosによる経験の拡張、GR00Tの学習、Jetson AGX Thorでの機体実行、シミュレーション評価をつなぐ開発工程を報告した。今後も反復的に方策を検証・改善すると説明する。Kakao Mobilityとの連携は独自運転ソフトと車載計算・安全関連技術を統合し、L4運転システムを開発する計画である。二つの事象はいずれも特定用途の研究・開発の進展であり、継続した商用運用を保証するものではない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261108-physics-and-deployment",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-samsung-physics",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-samsung-homogenization",
+                  "revision": 1
+                }
+              ],
+              "text": "Physical AIを扱う計算資源は用途別に制約が異なる。物理解析では、数値的な近似をどの精度で許容するかと計算時間の関係が重要になる。高精度な細格子解析に代わって粗格子と推定特性を使えば時間を短縮できる可能性があるが、必要な評価精度を満たすことが成立条件である。比較時はハードウェアの変更による効果とモデル・数値手法の変更による効果を分けて管理する。解析が速くなること自体を設計品質の向上や半導体製造の歩留まり改善として評価してはならない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261108-physics-and-deployment",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-lg-cloid-flywheel",
+                  "revision": 1
+                }
+              ],
+              "text": "ロボット学習の工程も、経験を収集する能力、観測から追加データを生成する能力、方策を訓練する能力、実機で結果を確認する能力に分けられる。実機のデータを使うことで仮想環境が実際の作業に近づく可能性があるが、生成データの妥当性と実機評価の精度を別に検証する必要がある。工場ごとの設備・機体・対象部品が変わる場合、データの再利用範囲、変更時の再学習・再試験、検証の責任境界を記録することが重要になる。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261108-physics-and-deployment",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-lg-cloid-flywheel",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-kakao-l4",
+                  "revision": 1
+                }
+              ],
+              "text": "車載システムでは学習時の計算資源と車両上で判断を実行する計算資源を分け、安全関連の設計・試験を独立に行う必要がある。工場ロボットにも同様に、学習・仮想評価の高速化と実行時の停止条件は別の問題として存在する。産業全体で共通基盤を導入する意義は、計算能力の規模に加えてデータ、評価環境、制御インターフェース、検証結果を再利用できることにある。今回の企業発表だけからその再利用効果を定量的に確定することはできない。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "企業ブログの検索取得本文に限定。直接再取得、数値解析の精度・実機の試行条件・継続稼働、安全認証の独立検証は未実施。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-nvidia-korea-samsung-homogenization",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-lg-cloid-flywheel",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-kakao-l4",
+                  "revision": 1
+                }
+              ],
+              "text": "熱・機械解析は同等精度での時間と誤差、ロボットは仮想・実機の成功率・再学習工数、車両は適用範囲・検証手順・安全評価を追う。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-08｜産業の物理解析とロボット学習を計算・検証基盤で支える",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261108-brief",
+      "manifest_id": "run-736e8a46e04f347e934a",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-08",
+        "start": "2026-11-08"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-nvidia-korea-samsung-physics",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-samsung-homogenization",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-lg-cloid-flywheel",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-kakao-l4",
+                  "revision": 1
+                }
+              ],
+              "text": "NVIDIAは韓国企業との半導体物理解析、LGの工場ロボット学習・実演、Kakao MobilityのL4開発計画を公表。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261108-physics-and-deployment",
+                  "revision": 1
+                }
+              ],
+              "text": "物理解析の近似精度、経験生成、実機検証を分ける。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-nvidia-korea-samsung-homogenization",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-lg-cloid-flywheel",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-nvidia-korea-kakao-l4",
+                  "revision": 1
+                }
+              ],
+              "text": "同等条件の解析時間と現場検証を追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-08｜60秒 Brief：産業の物理解析とロボット学習を計算・検証基盤で支える",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-736e8a46e04f347e934a",
+  "schema_version": "1.0"
+}

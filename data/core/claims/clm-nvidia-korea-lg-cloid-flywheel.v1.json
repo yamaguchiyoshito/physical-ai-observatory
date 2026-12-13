@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "企業報告の実演と開発工程。商用継続稼働、実験分母、省力化効果は未確認。",
+  "evidence": [
+    {
+      "locator": "LG Electronics Advances Robot Learning and Factory Simulation",
+      "source": {
+        "id": "src-nvidia-korea-physical-ai-ecosystem",
+        "revision": 1
+      },
+      "support": "NVIDIAとLGはCLOiDを用いたGR00Tベースの製造作業を実工場で実演し、実データ取得、Cosmosによる拡張、GR00T学習、Jetson AGX Thorでの実行、仮想評価をつなぐ工程を説明した。"
+    }
+  ],
+  "id": "clm-nvidia-korea-lg-cloid-flywheel",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAとLGはCLOiDを用いたGR00Tベースの製造作業を実工場で実演し、実データ取得、Cosmosによる拡張、GR00T学習、Jetson AGX Thorでの実行、仮想評価をつなぐ工程を説明した。",
+  "status": "verified",
+  "title": "工場ロボットの学習・評価ループ",
+  "type": "claim"
+}

@@ -371,6 +371,41 @@
     "title": "現場の外観と衝突形状の変換"
   },
   {
+    "claim_kind": "announcement",
+    "id": "clm-ictu-physical-ai-hub-launch",
+    "revision": 1,
+    "status": "verified",
+    "title": "研究・産学連携拠点の開設"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-ictu-physical-ai-workshop-20261115",
+    "revision": 1,
+    "status": "verified",
+    "title": "実機演習の開催"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-id-logistics-terra-effective",
+    "revision": 1,
+    "status": "verified",
+    "title": "物流の戦略提携の発効日"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-id-logistics-terra-pilot",
+    "revision": 1,
+    "status": "verified",
+    "title": "実物流拠点での試験計画"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-id-logistics-terra-sorting-trials",
+    "revision": 1,
+    "status": "verified",
+    "title": "二拠点の同型機体で仕分けを検証"
+  },
+  {
     "claim_kind": "deployment",
     "id": "clm-iris-jilby-unidy-delivery",
     "revision": 1,
@@ -383,40 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "カメラから清掃ロボットへの指示"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-iris-ntt-west-heterogeneous",
-    "revision": 1,
-    "status": "verified",
-    "title": "異種ロボット間の情報共有"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-iris-ntt-west-platform",
-    "revision": 1,
-    "status": "verified",
-    "title": "施設情報を統合する構成"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-isaac-platform-berlin-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Isaacの拡張：Isaac OS・Isaac Lab 3.0：主張1"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-isaac-platform-berlin-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Isaacの拡張：Isaac OS・Isaac Lab 3.0：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-isaac-reference-humanoid-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "GR00T Reference Humanoid Robot：研究用参照機体：主張1"
   }
 ]

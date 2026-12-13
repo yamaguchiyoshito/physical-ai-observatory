@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "開催後の主催者記録。教育の到達率、参加人数、実験結果の独立評価ではない。",
+  "evidence": [
+    {
+      "locator": "Highlights / Workshops / Day 02",
+      "source": {
+        "id": "src-ictu-physical-ai-convention-2026",
+        "revision": 1
+      },
+      "support": "主催者は11月15日にICTUで実機ワークショップを開催し、学生が小グループでセンサーを配線し移動ロボットを組み立て、動作をプログラムして試験したと報告した。"
+    }
+  ],
+  "id": "clm-ictu-physical-ai-workshop-20261115",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "主催者は11月15日にICTUで実機ワークショップを開催し、学生が小グループでセンサーを配線し移動ロボットを組み立て、動作をプログラムして試験したと報告した。",
+  "status": "verified",
+  "title": "実機演習の開催",
+  "type": "claim"
+}

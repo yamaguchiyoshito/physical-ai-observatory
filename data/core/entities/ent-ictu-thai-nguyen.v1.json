@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Thai Nguyen University of Information and Communication Technology",
+  "categories": [
+    "education"
+  ],
+  "classification": "public",
+  "definition": "ベトナムで情報通信技術の教育研究とPhysical AI研究拠点を運営する大学。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表本文",
+      "source": {
+        "id": "src-ictu-physical-ai-convention-2026",
+        "revision": 1
+      },
+      "support": "ベトナムで情報通信技術の教育研究とPhysical AI研究拠点を運営する大学。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-ictu-thai-nguyen",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Thai Nguyen University of Information and Communication Technology",
+  "type": "entity"
+}

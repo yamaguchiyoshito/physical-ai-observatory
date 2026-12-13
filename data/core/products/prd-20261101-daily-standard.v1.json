@@ -1,0 +1,142 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261101-warehouse-pilot-gates",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261101-daily-standard",
+  "manifest_id": "run-ec686f0569a76d51f7e5",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-01",
+    "start": "2026-11-01"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "対象は11/1に発効した物流提携。企業資料は11月付で日単位の公表日が確認できず、11/2の報道は補助的に照合した。後日確認した事象を当日知っていた情報とはみなさない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-id-logistics-terra-effective",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-sorting-trials",
+              "revision": 1
+            }
+          ],
+          "text": "ID LogisticsとTerra Roboticsは11月1日発効の戦略提携を公表し、人型ロボットの物流業務への適用を検討する。ドイツのGriesheimとLöhneに同型のUnitree G1 EDU6を各1台用意し、段ボール箱と袋状の荷物を識別して仕分けする初期検証を行ったと説明している。二つの開発拠点で同型機体を使うことでプログラミング方法を合わせ、共同で仕分け工程を開発したという。企業発表の試験結果であり、実際の倉庫で商用稼働を開始した報告ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-id-logistics-terra-pilot",
+              "revision": 1
+            }
+          ],
+          "text": "今後は候補となる4〜5の業務を洗い出し、技術・運用要件を決め、6か月以内にドイツの物流拠点で最初のpilotを行う計画である。pilot用の機体の選択と実際のプログラム開発・稼働評価はこれからの工程とされる。今回の資料からは試行の成功率、処理量、連続稼働時間、導入費用や労働時間の削減量を確定できない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261101-lab-to-warehouse",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-sorting-trials",
+              "revision": 1
+            }
+          ],
+          "text": "物流業務でロボットを活用する際は、物品の認識、把持・配置、上位設備との連携、業務上の例外処理を分けて検討する必要がある。箱と袋を区別して所定位置に置けることは、対象作業を実機で検証できる一つの段階である。ただし物流現場の荷物は重量、形状、外観、変形しやすさ、入荷間隔などが異なる。ある条件で仕分けできたという結果が、荷物の流れ全体を自律的に処理できることを示すわけではない。業務への適用には、先行工程からの供給、後続工程の受け入れ条件、異常品や詰まりが発生した際の人の対応を含めて試験する必要がある。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261101-lab-to-warehouse",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-sorting-trials",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-pilot",
+              "revision": 1
+            }
+          ],
+          "text": "同一の機体を二拠点で使う方式は、機構・制御仕様をそろえた状態で共同開発を進める方法として理解できる。変更前後のプログラム、試験対象物、環境条件、校正状態を記録すれば、観測された性能差がプログラムの違いか実機の個体差かを調べやすくなる。実拠点で別の機体を採用する場合は、把持器、到達可能な範囲、制御周期、停止時の挙動などの差を再評価する必要がある。同型機体で技能を開発した成果を、機種間の移植性へ自動的に一般化することはできない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261101-lab-to-warehouse",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-effective",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-pilot",
+              "revision": 1
+            }
+          ],
+          "text": "事業判断では、対象業務の選定からpilot、安定稼働までを別々の状態にする。候補業務を選ぶ段階では人手の作業量や例外の頻度、対象の標準化可能性を把握する。pilotでは実際の処理量と作業品質、停止・復旧、人との安全な役割分担を測る。その結果に基づいて保守・導入・監督に必要な費用を含めて経済性を判断する。提携の発効日や予定期間は事業開発の進行を知る情報であり、経済効果を計測した結果ではない。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "公式PDFは検索取得本文までの照合。直接再取得できなかった。独立再現、全試験条件、導入後の結果、正確な公表日は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-id-logistics-terra-sorting-trials",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-pilot",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261101-lab-to-warehouse",
+              "revision": 1
+            }
+          ],
+          "text": "二拠点で使う共通の作業定義・試験データ、荷物別の成功率と処理時間、例外処理、pilotの対象工程と機体選択、現場稼働時の保守・監督負担を追跡する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-01｜物流ロボットの共同開発を実業務の評価へつなぐ",
+  "type": "product"
+}

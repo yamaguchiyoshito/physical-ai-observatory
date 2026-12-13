@@ -1,0 +1,433 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "0bc465394b9ee7087286406b280c34b9d9f4d343",
+  "model": "GPT-6.2",
+  "notes": "2026-12-13の選択的遡及調査。公式取得本文・開催後報告・規則変更履歴に基づく。事象日と公表日を区別し、直接再取得失敗を明記。全探索枠、全文精査、独立再現は未完了。11/7は限定形式。",
+  "period": {
+    "end": "2026-11-28",
+    "start": "2026-11-28"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "運営者の移行方針。非準拠は自動的に不正を意味しない。個別提出の適合性を独立検証していない。",
+      "evidence": [
+        {
+          "locator": "News 2026/11/28",
+          "source": {
+            "id": "src-robodojo-leaderboard-governance",
+            "revision": 1
+          },
+          "support": "RoboDojoは11月28日に、11/14以前に評価待ちとなっていた最新規則非準拠のAgent Track提出について、逸脱の説明と強調したアスタリスクを付けて評価を行う方針を示した。"
+        }
+      ],
+      "id": "clm-robodojo-agent-track-update-20261128",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "RoboDojoは11月28日に、11/14以前に評価待ちとなっていた最新規則非準拠のAgent Track提出について、逸脱の説明と強調したアスタリスクを付けて評価を行う方針を示した。",
+      "status": "verified",
+      "title": "移行期の提出結果を区別して掲載",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "表示・集計規則の更新。Mixed内の順位と準拠結果の順位を同じ比較条件として扱わない。",
+      "evidence": [
+        {
+          "locator": "News 2026/11/28",
+          "source": {
+            "id": "src-robodojo-leaderboard-governance",
+            "revision": 1
+          },
+          "support": "RoboDojoはSeparate表示のRoboDojo-Agentと、例外付き提出を順位に含めるMixed表示のRoboDojo-Agent*を区別し、アスタリスク結果は完全準拠の公式Agent Track結果ではないと説明した。"
+        }
+      ],
+      "id": "clm-robodojo-agent-track-separate-mixed",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "RoboDojoはSeparate表示のRoboDojo-Agentと、例外付き提出を順位に含めるMixed表示のRoboDojo-Agent*を区別し、アスタリスク結果は完全準拠の公式Agent Track結果ではないと説明した。",
+      "status": "verified",
+      "title": "規則準拠結果と移行期結果の表示区分",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-robodojo-agent-track-update-20261128",
+          "revision": 1
+        },
+        {
+          "id": "clm-robodojo-agent-track-separate-mixed",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-robodojo",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-28:robodojo-agent-track-update-20261128",
+      "event_kind": "announcement",
+      "id": "evt-robodojo-agent-track-update-20261128",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-11-28",
+      "published_on": "2026-11-28",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "旧条件で待機していたAgent Track提出の評価継続とSeparate/Mixed表示を発表。",
+      "title": "RoboDojo：評価規則移行期の結果表示を区分",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-robodojo-agent-track-update-20261128",
+          "revision": 1
+        },
+        {
+          "id": "evt-robodojo-agent-rules-20261114",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261128-evaluation-version-governance",
+      "interpretation": "11/14の評価規則明文化と11/28の例外表示は、評価資産の版・実行条件・移行期の扱いが得点の意味を左右することを示す。研究の継続性と比較可能性の両方を維持する設計が必要。",
+      "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "評価規則の変更履歴を性能結果と一緒に保存する",
+      "type": "insight"
+    },
+    {
+      "caption": "RoboDojoの移行方針を示す説明図。個別提出の採点手順や適合性判定の実装を表すものではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "old",
+          "label": "例外記録",
+          "relation": "information-flow",
+          "to": "tag"
+        },
+        {
+          "from": "new",
+          "label": "検証",
+          "relation": "information-flow",
+          "to": "check"
+        },
+        {
+          "from": "tag",
+          "label": "区分掲載",
+          "relation": "association",
+          "to": "mixed"
+        },
+        {
+          "from": "check",
+          "label": "比較候補",
+          "relation": "association",
+          "to": "mixed"
+        },
+        {
+          "from": "check",
+          "label": "準拠結果",
+          "relation": "dependency",
+          "to": "official"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261128-evaluation-migration",
+      "message": "評価規則の版と例外を分離する結果管理",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "old",
+          "label": "旧条件の提出",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "new",
+          "label": "現行条件の提出",
+          "role": "observation",
+          "row": 2
+        },
+        {
+          "column": 1,
+          "id": "tag",
+          "label": "逸脱条件を明記",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "check",
+          "label": "準拠条件を確認",
+          "role": "knowledge",
+          "row": 2
+        },
+        {
+          "column": 2,
+          "id": "mixed",
+          "label": "Mixed表示",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "official",
+          "label": "Separate表示",
+          "role": "knowledge",
+          "row": 2
+        }
+      ],
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "refs": [
+        {
+          "id": "clm-robodojo-agent-track-update-20261128",
+          "revision": 1
+        },
+        {
+          "id": "clm-robodojo-agent-track-separate-mixed",
+          "revision": 1
+        },
+        {
+          "id": "ins-20261128-evaluation-version-governance",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "評価規則の版と例外を分離する結果管理",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261128-evaluation-migration",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261128-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-28",
+        "start": "2026-11-28"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11/28のRoboDojo公式更新履歴を確認した。11/14の規則公開を先行事象として参照する。最新の順位表を当日の結果として遡及利用しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-robodojo-agent-track-update-20261128",
+                  "revision": 1
+                }
+              ],
+              "text": "RoboDojoは11月28日、11月14日以前から評価の順番を待っていたAgent Track提出のうち最新の規則に適合しないものについても、費やされた開発努力を考慮し評価する方針を公表した。逸脱内容を説明し、アスタリスクを強調して表示する。評価条件をそろえるための新しい規則と、移行期に提出された成果を保持することを分けて扱う運営上の変更である。非準拠という分類は、個別の提出者の不正や性能の低さを意味しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-robodojo-agent-track-separate-mixed",
+                  "revision": 1
+                }
+              ],
+              "text": "運営者は、SeparateモードのRoboDojo-Agentと、例外付きの提出も順位表示に含めるMixedモードのRoboDojo-Agent*を区分すると説明した。アスタリスク付きの結果は完全に現行規則へ準拠した公式Agent Trackの結果ではないと明記する。11月14日の評価規則・課題記述の公開から続く運用上の更新であり、新しいモデルの成功率の報告とは別の事象である。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261128-evaluation-version-governance",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robodojo-agent-track-update-20261128",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robodojo-agent-track-separate-mixed",
+                  "revision": 1
+                }
+              ],
+              "text": "ベンチマークの評価値は、モデルの能力だけではなく、そのモデルに与えられた情報と実行条件の組合せに対する観測である。例えばエージェントが試行中に利用できる外部情報や計算資源、技能を再利用できる範囲、試験時に変更できるコードの条件が異なれば、得点が同じでも評価対象が同じとは限らない。新規則を設ける場合、過去の得点を破棄してしまうと研究の変遷を追跡しにくくなる。一方、過去結果と現行条件の結果を同一順位に並べると比較可能性が損なわれる。条件と結果を一緒に保存し、閲覧・分析時に対象を選択できるようにする設計が必要になる。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261128-evaluation-version-governance",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robodojo-agent-track-separate-mixed",
+                  "revision": 1
+                }
+              ],
+              "text": "Physical AIの開発プロセスでは、評価環境や物理エンジンの更新によって、同じ方策の評価値が変化することがある。データの収集・前処理条件の変更でも同様の問題が生じる。評価規則の版、課題集合、モデル・技能版、実行資源、許可された操作、試行回数を対応付けて保存することが、結果を比較する前提になる。現行条件から逸脱する結果を例外として保管するときは、どの条件が異なるかを明示し、同一条件の回帰試験を優先する。例外付きの順位は探索の参考になっても、規則に準拠した比較を置き換えない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261128-evaluation-version-governance",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robodojo-agent-track-update-20261128",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-regharness-governance",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-kats-robot-dataset-lifecycle",
+                  "revision": 1
+                }
+              ],
+              "text": "11月25日のRegHarnessは実行時の統制と技能改訂を分離する研究として観測した。この研究の評価値を別のベンチマークへ転用して順位を作ることはできないが、技能の変更をどの条件で認めるかという問題は共通する。開発側が実行結果から技能を更新する能力と、評価側がその更新の許容範囲を明示する能力を別々に設計する。27日の韓国のデータ標準案も記録の共通化を扱うが、評価規則の準拠・性能比較とは別の範囲を対象にしている。データ契約・実行契約・評価契約を独立した知識資産として管理する観点が重要になる。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "運営者の公式更新履歴に基づく。評価規則全文と個別の逸脱記録、再評価・独立再現は未確認。北九州の実機ハッカソンは事前案内と参加者の後日記録を確認したが、主催者の結果資料未確認のため別の技術Eventとしては追加していない。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-robodojo-agent-track-update-20261128",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robodojo-agent-track-separate-mixed",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261128-evaluation-version-governance",
+                  "revision": 1
+                }
+              ],
+              "text": "規則版、Separate/Mixedの表示条件、提出ごとの例外、再評価時の条件一致、運営者による評価プロトコル改訂を追跡する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-28｜ロボット評価の規則変更と過去結果の再利用を両立する",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261128-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-28",
+        "start": "2026-11-28"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-robodojo-agent-track-update-20261128",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robodojo-agent-track-separate-mixed",
+                  "revision": 1
+                }
+              ],
+              "text": "RoboDojoは11/28に旧条件提出の評価継続とSeparate/Mixed表示の区分を公表。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261128-evaluation-version-governance",
+                  "revision": 1
+                }
+              ],
+              "text": "旧結果を保持しても現行規則の結果と同じ条件で比較しない。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-robodojo-agent-track-update-20261128",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-robodojo-agent-track-separate-mixed",
+                  "revision": 1
+                }
+              ],
+              "text": "規則版、逸脱、再評価を追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-28｜60秒 Brief：ロボット評価の規則変更と過去結果の再利用を両立する",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

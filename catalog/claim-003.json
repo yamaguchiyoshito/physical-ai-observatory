@@ -1,5 +1,40 @@
 [
   {
+    "claim_kind": "research-result",
+    "id": "clm-iris-ntt-west-heterogeneous",
+    "revision": 1,
+    "status": "verified",
+    "title": "異種ロボット間の情報共有"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-iris-ntt-west-platform",
+    "revision": 1,
+    "status": "verified",
+    "title": "施設情報を統合する構成"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-isaac-platform-berlin-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaacの拡張：Isaac OS・Isaac Lab 3.0：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-isaac-platform-berlin-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Isaacの拡張：Isaac OS・Isaac Lab 3.0：主張2"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-isaac-reference-humanoid-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "GR00T Reference Humanoid Robot：研究用参照機体：主張1"
+  },
+  {
     "claim_kind": "plan",
     "id": "clm-isaac-reference-humanoid-02",
     "revision": 1,
@@ -68,6 +103,34 @@
     "revision": 1,
     "status": "verified",
     "title": "シミュレーションと現場の閉ループ設計"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-kats-robot-dataset-consultation",
+    "revision": 1,
+    "status": "verified",
+    "title": "ロボット操作学習データセットの国家標準案"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-kats-robot-dataset-lifecycle",
+    "revision": 1,
+    "status": "verified",
+    "title": "生成工程とデータ構造の標準化"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-kats-robot-dataset-standard-roadmap",
+    "revision": 1,
+    "status": "verified",
+    "title": "標準の制定・品質評価・国際提案の計画"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-kats-robot-dataset-synchronization",
+    "revision": 1,
+    "status": "verified",
+    "title": "センサーと行動データの時系列対応"
   },
   {
     "claim_kind": "announcement",
@@ -355,68 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "GTC：GR00T N1.7・Cosmos 3・Alpamayo 1.5：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-openai-physical-engineering-scope",
-    "revision": 1,
-    "status": "verified",
-    "title": "物理製品設計へのモデル利用"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-panasonic-t-rex-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "T-Rex：触覚に即応するロボット操作AI：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-panasonic-t-rex-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "T-Rex：触覚に即応するロボット操作AI：主張2"
-  },
-  {
-    "claim_kind": "commercial-result",
-    "id": "clm-path-robotics-arr",
-    "revision": 1,
-    "status": "verified",
-    "title": "継続収益の増加"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-path-robotics-series-e",
-    "revision": 1,
-    "status": "verified",
-    "title": "Series E調達"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pear-libero-real",
-    "revision": 1,
-    "status": "verified",
-    "title": "仮想・実機評価の著者報告"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pear-simulation-rl",
-    "revision": 1,
-    "status": "verified",
-    "title": "実演なしの事後学習"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-07-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "π0.7：多様な技能の構成的汎化：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-07-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "π0.7：多様な技能の構成的汎化：主張2"
   }
 ]

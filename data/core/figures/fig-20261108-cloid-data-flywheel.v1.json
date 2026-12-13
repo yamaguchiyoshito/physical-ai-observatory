@@ -1,0 +1,89 @@
+{
+  "caption": "NVIDIA・LG発表の開発工程を概念化。製造ラインの実運用仕様や成果を示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "data",
+      "label": "経験",
+      "relation": "information-flow",
+      "to": "aug"
+    },
+    {
+      "from": "aug",
+      "label": "学習資産",
+      "relation": "information-flow",
+      "to": "train"
+    },
+    {
+      "from": "train",
+      "label": "方策",
+      "relation": "sequence",
+      "to": "exec"
+    },
+    {
+      "from": "exec",
+      "label": "結果",
+      "relation": "information-flow",
+      "to": "eval"
+    },
+    {
+      "from": "eval",
+      "label": "次の収集",
+      "relation": "feedback",
+      "to": "data"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261108-cloid-data-flywheel",
+  "message": "現場データ・仮想経験・方策学習・実機評価の循環",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "data",
+      "label": "現場のデータ取得",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "aug",
+      "label": "Cosmosで拡張",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "train",
+      "label": "GR00T学習",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "exec",
+      "label": "機体での実行",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "eval",
+      "label": "仮想・実機の評価",
+      "role": "knowledge",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "refs": [
+    {
+      "id": "clm-nvidia-korea-lg-cloid-flywheel",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "現場データ・仮想経験・方策学習・実機評価の循環",
+  "type": "figure"
+}

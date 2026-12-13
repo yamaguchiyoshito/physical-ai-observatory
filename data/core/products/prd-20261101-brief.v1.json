@@ -1,0 +1,77 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261101-brief",
+  "manifest_id": "run-ec686f0569a76d51f7e5",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-01",
+    "start": "2026-11-01"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-id-logistics-terra-effective",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-sorting-trials",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-pilot",
+              "revision": 1
+            }
+          ],
+          "text": "11/1発効のID Logistics・Terra Robotics提携。二拠点で同型G1を使った仕分け検証と現場pilot計画を公表。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261101-lab-to-warehouse",
+              "revision": 1
+            }
+          ],
+          "text": "技能開発・現場適合・商用稼働を別々に評価する。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-id-logistics-terra-sorting-trials",
+              "revision": 1
+            },
+            {
+              "id": "clm-id-logistics-terra-pilot",
+              "revision": 1
+            }
+          ],
+          "text": "対象業務、処理量、例外、pilotの実績を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-01｜60秒 Brief：物流ロボットの共同開発を実業務の評価へつなぐ",
+  "type": "product"
+}

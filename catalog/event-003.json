@@ -2,6 +2,245 @@
   {
     "claim_refs": [
       {
+        "id": "clm-weride-q3-2026-revenue",
+        "revision": 1
+      },
+      {
+        "id": "clm-weride-q3-2026-robotaxi",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-weride",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-20:weride-q3-2026",
+    "id": "evt-weride-q3-2026",
+    "occurred_on": null,
+    "published_on": "2026-11-20",
+    "revision": 1,
+    "status": "verified",
+    "title": "WeRide：2026年Q3の運用・データ事業収益"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-weride-wrd3-competition-win",
+        "revision": 1
+      },
+      {
+        "id": "clm-weride-wrd3-adas",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-weride",
+        "revision": 1
+      },
+      {
+        "id": "ent-weride-wrd-3-0",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-22:weride-wrd3-competition",
+    "id": "evt-weride-wrd3-competition",
+    "occurred_on": null,
+    "published_on": "2026-11-22",
+    "revision": 1,
+    "status": "verified",
+    "title": "WeRide：運転支援の競技評価"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-xiaomi-robotics-0-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-xiaomi-robotics-0-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-xiaomi-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-xiaomi-robotics-0",
+        "revision": 1
+      },
+      {
+        "id": "ent-asynchronous-execution",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-02-12:xiaomi-robotics-0",
+    "id": "evt-xiaomi-robotics-0",
+    "occurred_on": "2026-02-12",
+    "published_on": "2026-02-12",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の発表"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-xiaomi-robotics-0-posttrain-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-xiaomi-robotics-0-posttrain-02",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-xiaomi-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-xiaomi-robotics-0",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-04-27:xiaomi-robotics-0-posttrain",
+    "id": "evt-xiaomi-robotics-0-posttrain",
+    "occurred_on": "2026-04-27",
+    "published_on": null,
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-0の事後学習パイプライン公開"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-xiaomi-robotics-1-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-xiaomi-robotics-1-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-xiaomi-robotics-1-03",
+        "revision": 1
+      },
+      {
+        "id": "clm-xiaomi-robotics-1-04",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-xiaomi-robotics-1",
+        "revision": 1
+      },
+      {
+        "id": "ent-umi",
+        "revision": 1
+      },
+      {
+        "id": "ent-pi-0-5",
+        "revision": 1
+      },
+      {
+        "id": "ent-xiaomi-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-vla",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-07-16:xiaomi-robotics-1",
+    "id": "evt-xiaomi-robotics-1",
+    "occurred_on": "2026-07-16",
+    "published_on": "2026-07-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-1：大規模な機体非依存データ学習"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-xiaomi-robotics-u1-01",
+        "revision": 1
+      },
+      {
+        "id": "clm-xiaomi-robotics-u1-02",
+        "revision": 1
+      },
+      {
+        "id": "clm-xiaomi-robotics-u1-03",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-xiaomi-robotics-u1",
+        "revision": 1
+      },
+      {
+        "id": "ent-scanar",
+        "revision": 1
+      },
+      {
+        "id": "ent-xiaomi-robotics",
+        "revision": 1
+      },
+      {
+        "id": "ent-xiaomi-robotics-1",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-12-02:xiaomi-robotics-u1",
+    "id": "evt-xiaomi-robotics-u1",
+    "occurred_on": "2026-12-02",
+    "published_on": "2026-12-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "Xiaomi-Robotics-U1：複数視点の整合的なデータ編集"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-xnova-genbaken-demo",
+        "revision": 1
+      },
+      {
+        "id": "clm-xnova-genbaken-provision",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-xnova",
+        "revision": 1
+      },
+      {
+        "id": "ent-genbaken",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-13:xnova-genbaken-expo",
+    "id": "evt-xnova-genbaken-expo",
+    "occurred_on": null,
+    "published_on": "2026-11-13",
+    "revision": 1,
+    "status": "verified",
+    "title": "XNOVA：建設現場向け自律巡回の展示・提供計画"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-groundingpi-perception",
         "revision": 1
       },

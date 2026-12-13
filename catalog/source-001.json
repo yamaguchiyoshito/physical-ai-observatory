@@ -405,6 +405,24 @@
     "url": "https://prtimes.jp/main/html/rd/p/000000161.000023638.html"
   },
   {
+    "id": "src-ictu-physical-ai-convention-2026",
+    "published_on": null,
+    "publisher": "QuanRobotics × ICTU",
+    "revision": 1,
+    "status": "verified",
+    "title": "Physical AI Convention 2026: Highlights",
+    "url": "https://pai.quanrobotics.org/"
+  },
+  {
+    "id": "src-id-logistics-terra-robotics-202611",
+    "published_on": null,
+    "publisher": "ID Logistics",
+    "revision": 1,
+    "status": "verified",
+    "title": "ID Logistics and Terra Robotics Pave the Way for Humanoid Robotics in Contract Logistics",
+    "url": "https://www.id-logistics.com/media/2026/11/PR-ID-Logistics-Humanoid-Robots-Germany.pdf"
+  },
+  {
     "id": "src-iris-jilby-unidy",
     "published_on": "2026-11-16",
     "publisher": "アイリスオーヤマ",
@@ -477,6 +495,15 @@
     "url": "https://www.hitachi.com/ja-jp/press/articles/2026/11/1119/"
   },
   {
+    "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+    "published_on": "2026-11-27",
+    "publisher": "韓国産業通商部 国家技術標準院（KATS）",
+    "revision": 1,
+    "status": "verified",
+    "title": "AI 로봇이 배우는 동작 데이터, 국가표준(KS)으로 체계화 추진",
+    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172462/view?mno=&pageIndex=1"
+  },
+  {
     "id": "src-kawasaki-beckhoff-mou",
     "published_on": "2026-11-26",
     "publisher": "Beckhoff Automation",
@@ -511,32 +538,5 @@
     "status": "verified",
     "title": "LeRobot v0.7.0: From Terabytes to Prompting Robots",
     "url": "https://huggingface.co/blog/lerobot/lerobot-release-v070"
-  },
-  {
-    "id": "src-memories-replay",
-    "published_on": "2026-12-08",
-    "publisher": "Memories.ai",
-    "revision": 1,
-    "status": "verified",
-    "title": "Memories Replay Labels Robot Training Video at Frontier Accuracy, ~270x Cheaper",
-    "url": "https://www.einpresswire.com/article/961163453/memories-replay-labels-robot-training-video-at-frontier-accuracy-270x-cheaper"
-  },
-  {
-    "id": "src-meti-ai-robotics-meeting-1",
-    "published_on": null,
-    "publisher": "経済産業省",
-    "revision": 1,
-    "status": "verified",
-    "title": "第1回 AIロボティクス戦略検討会議",
-    "url": "https://www.meti.go.jp/shingikai/mono_info_service/ai_robotics_strategy/001.html"
-  },
-  {
-    "id": "src-meti-ai-robotics-strategy",
-    "published_on": null,
-    "publisher": "経済産業省",
-    "revision": 1,
-    "status": "verified",
-    "title": "日本政府のAIロボティクス戦略の決定",
-    "url": "https://www.meti.go.jp/policy/mono_info_service/mono/robot/index.html"
   }
 ]

@@ -1,0 +1,58 @@
+{
+  "accepted_at": "2026-12-13T19:36:12.185272+09:00",
+  "added": [
+    {
+      "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+      "revision": 1
+    },
+    {
+      "id": "clm-kats-robot-dataset-consultation",
+      "revision": 1
+    },
+    {
+      "id": "clm-kats-robot-dataset-lifecycle",
+      "revision": 1
+    },
+    {
+      "id": "clm-kats-robot-dataset-synchronization",
+      "revision": 1
+    },
+    {
+      "id": "clm-kats-robot-dataset-standard-roadmap",
+      "revision": 1
+    },
+    {
+      "id": "ent-kats",
+      "revision": 1
+    },
+    {
+      "id": "ent-ks-robot-manipulation-learning-dataset-proposal",
+      "revision": 1
+    },
+    {
+      "id": "evt-kats-robot-manipulation-dataset-ks-proposal",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261127-robot-data-interoperability",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261127-data-standard-lifecycle",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261127-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261127-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "5dd4749346b42b859ed5bfba316c58bb9969a24b141e8b2fe5e2d397c85de03c",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-266d90b6314378284e4d",
+  "warnings": []
+}

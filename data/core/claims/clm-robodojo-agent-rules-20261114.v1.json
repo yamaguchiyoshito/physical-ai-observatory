@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "ベンチマーク運営者の評価規則の更新。個別モデルの性能改善・不正認定ではない。規則の条文全文は未精査。",
+  "evidence": [
+    {
+      "locator": "News 2026/11/14",
+      "source": {
+        "id": "src-robodojo-leaderboard-governance",
+        "revision": 1
+      },
+      "support": "RoboDojoは11月14日の公式更新履歴でAgent Trackの評価規則・課題記述の公開、タスク指示の標準化、更新規則から外れる既存提出のアスタリスク表示と説明を公表した。"
+    }
+  ],
+  "id": "clm-robodojo-agent-rules-20261114",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RoboDojoは11月14日の公式更新履歴でAgent Trackの評価規則・課題記述の公開、タスク指示の標準化、更新規則から外れる既存提出のアスタリスク表示と説明を公表した。",
+  "status": "verified",
+  "title": "エージェント評価条件の明文化",
+  "type": "claim"
+}

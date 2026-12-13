@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "LG Electronics",
+  "categories": [
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "電子機器とロボットの開発を行う企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表本文",
+      "source": {
+        "id": "src-nvidia-korea-physical-ai-ecosystem",
+        "revision": 1
+      },
+      "support": "電子機器とロボットの開発を行う企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-lg-electronics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "LG Electronics",
+  "type": "entity"
+}

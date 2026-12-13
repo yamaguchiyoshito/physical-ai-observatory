@@ -1,0 +1,78 @@
+{
+  "caption": "発表された計画を整理した概念図。pilot完了・商用稼働を示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "test",
+      "label": "技能の結果",
+      "relation": "information-flow",
+      "to": "req"
+    },
+    {
+      "from": "req",
+      "label": "条件設定",
+      "relation": "dependency",
+      "to": "pilot"
+    },
+    {
+      "from": "pilot",
+      "label": "実績評価",
+      "relation": "association",
+      "to": "decision"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261101-warehouse-pilot-gates",
+  "message": "共同開発から現場pilotへ移す検証段階",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "test",
+      "label": "二拠点の初期試験",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "req",
+      "label": "候補業務・要件",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "pilot",
+      "label": "実物流拠点の試験",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "decision",
+      "label": "導入判断",
+      "role": "insight",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "refs": [
+    {
+      "id": "clm-id-logistics-terra-sorting-trials",
+      "revision": 1
+    },
+    {
+      "id": "clm-id-logistics-terra-pilot",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261101-lab-to-warehouse",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "共同開発から現場pilotへ移す検証段階",
+  "type": "figure"
+}

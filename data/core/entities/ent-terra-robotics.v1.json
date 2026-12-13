@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Terra Robotics",
+  "categories": [
+    "system-integration"
+  ],
+  "classification": "public",
+  "definition": "物流向け人型ロボットの応用検討でID Logisticsと提携する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "発表本文",
+      "source": {
+        "id": "src-id-logistics-terra-robotics-202611",
+        "revision": 1
+      },
+      "support": "物流向け人型ロボットの応用検討でID Logisticsと提携する企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-terra-robotics",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Terra Robotics",
+  "type": "entity"
+}

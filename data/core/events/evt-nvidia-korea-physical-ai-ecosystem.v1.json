@@ -1,0 +1,56 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-nvidia-korea-samsung-physics",
+      "revision": 1
+    },
+    {
+      "id": "clm-nvidia-korea-samsung-homogenization",
+      "revision": 1
+    },
+    {
+      "id": "clm-nvidia-korea-lg-cloid-flywheel",
+      "revision": 1
+    },
+    {
+      "id": "clm-nvidia-korea-kakao-l4",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "ent-samsung-electronics",
+      "revision": 1
+    },
+    {
+      "id": "ent-lg-electronics",
+      "revision": 1
+    },
+    {
+      "id": "ent-kakao-mobility",
+      "revision": 1
+    },
+    {
+      "id": "ent-lg-cloid",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-08:nvidia-korea-physical-ai-ecosystem",
+  "event_kind": "announcement",
+  "id": "evt-nvidia-korea-physical-ai-ecosystem",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-08",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "半導体解析、工場作業の学習・実演、自動運転開発計画を発表。",
+  "title": "NVIDIA・韓国企業：物理解析とロボット学習・運転システム",
+  "type": "event"
+}

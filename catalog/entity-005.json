@@ -1,5 +1,122 @@
 [
   {
+    "aliases": [
+      "TUM",
+      "ミュンヘン工科大学"
+    ],
+    "canonical_name": "Technical University of Munich",
+    "entity_type": "organization",
+    "id": "ent-tum",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Technical University of Munich"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "TUM RoboGym",
+    "entity_type": "product",
+    "id": "ent-tum-robogym",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "TUM RoboGym"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Tutor Intelligence",
+    "entity_type": "organization",
+    "id": "ent-tutor-intelligence",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Tutor Intelligence"
+  },
+  {
+    "aliases": [
+      "ｕｇｏ株式会社"
+    ],
+    "canonical_name": "ugo",
+    "entity_type": "organization",
+    "id": "ent-ugo",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo Data Factory",
+    "entity_type": "product",
+    "id": "ent-ugo-data-factory",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Data Factory"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo mini G2",
+    "entity_type": "product",
+    "id": "ent-ugo-mini-g2",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo mini G2"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo Model Lab",
+    "entity_type": "product",
+    "id": "ent-ugo-model-lab",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Model Lab"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo Nova",
+    "entity_type": "product",
+    "id": "ent-ugo-nova",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Nova"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ugo Physical AI Fabric",
+    "entity_type": "product",
+    "id": "ent-ugo-physical-ai-fabric",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ugo Physical AI Fabric"
+  },
+  {
+    "aliases": [
+      "UMI"
+    ],
+    "canonical_name": "Universal Manipulation Interface",
+    "entity_type": "technology",
+    "id": "ent-umi",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Universal Manipulation Interface"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Unitree",
+    "entity_type": "organization",
+    "id": "ent-unitree",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Unitree"
+  },
+  {
     "aliases": [],
     "canonical_name": "Unitree H2 Plus",
     "entity_type": "product",

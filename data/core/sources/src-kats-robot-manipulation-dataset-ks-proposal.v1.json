@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+  "notes": "公式HTML発表とKDI政策資料 https://eiec.kdi.re.kr/policy/materialView.do?depth1=L0000&depth2=L0200&device=&num=290297&pg=&pp=&search_txt=&topic=&J を照合。11/27公開・意見募集開始。標準案の全条文は未確認。",
+  "published_on": "2026-11-27",
+  "publisher": "韓国産業通商部 国家技術標準院（KATS）",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "AI 로봇이 배우는 동작 데이터, 국가표준(KS)으로 체계화 추진",
+  "type": "source",
+  "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172462/view?mno=&pageIndex=1"
+}

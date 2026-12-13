@@ -1,0 +1,22 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-ictu-physical-ai-hub-launch",
+      "revision": 1
+    },
+    {
+      "id": "evt-robodojo-agent-rules-20261114",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261114-shared-research-infrastructure",
+  "interpretation": "研究拠点の開設は実装能力の共有、評価規則の明文化は比較可能な知識の共有に関わる。人材・環境・評価条件を独立した研究基盤として整備する必要がある。",
+  "limitations": "公開資料を基に構成した編集上の解釈。実績・因果関係・他方式への一般化を証明しない。",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "研究の普及に必要な共有実験環境と評価規約",
+  "type": "insight"
+}

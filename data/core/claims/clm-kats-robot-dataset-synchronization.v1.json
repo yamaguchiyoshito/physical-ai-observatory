@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "案の概要。同期精度の数値要件、通信プロトコル、各機体の相互運用性は未確認。",
+  "evidence": [
+    {
+      "locator": "標準案の内容",
+      "source": {
+        "id": "src-kats-robot-manipulation-dataset-ks-proposal",
+        "revision": 1
+      },
+      "support": "案は映像・音声等のセンサー情報とロボットの状態・行動データを時間順で対応させ、保存方法とメタデータ形式を整理する方針を示す。"
+    }
+  ],
+  "id": "clm-kats-robot-dataset-synchronization",
+  "recorded_at": "2026-12-13T19:30:46+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "案は映像・音声等のセンサー情報とロボットの状態・行動データを時間順で対応させ、保存方法とメタデータ形式を整理する方針を示す。",
+  "status": "verified",
+  "title": "センサーと行動データの時系列対応",
+  "type": "claim"
+}

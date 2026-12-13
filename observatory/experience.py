@@ -4,6 +4,8 @@ from __future__ import annotations
 import base64
 import hashlib
 import json
+import os
+import re
 from collections import Counter
 from datetime import datetime
 from html import escape
@@ -88,6 +90,9 @@ def build_experience(store: Path, mode: str, out: Path, *, preview=False, png=Fa
             cairosvg.svg2png(bytestring=svg.encode('utf-8'), write_to=str(folder / f'{name}.png'), scale=1.5)
             figures[name]['png'] = f'figures/{name}.png'
     presentation = dict(theme['presentation'])
+    revision = os.environ.get('GITHUB_SHA', '')
+    if re.fullmatch(r'[0-9a-f]{40}', revision):
+        presentation['build_revision'] = revision
     if hidden_views:
         # Navigation only: records, states and evidence in the payload are unchanged.
         known = {v['id'] for g in presentation['navigation'] for v in g['views']}
@@ -106,7 +111,7 @@ def build_experience(store: Path, mode: str, out: Path, *, preview=False, png=Fa
         'figures': figures,
         'stale': [rid(r) for r in current.values() if stale_references(r, visible)] if preview else [],
     }
-    css = theme['css'] + (ASSETS/'app.css').read_text(encoding='utf-8') + '\n' + (ASSETS/'reader.css').read_text(encoding='utf-8') + '\n' + (ASSETS/'exploration.css').read_text(encoding='utf-8')
+    css = theme['css'] + (ASSETS/'app.css').read_text(encoding='utf-8') + '\n' + (ASSETS/'reader.css').read_text(encoding='utf-8') + '\n' + (ASSETS/'exploration.css').read_text(encoding='utf-8') + '\n' + (ASSETS/'reading-focus.css').read_text(encoding='utf-8')
     js = (ASSETS/'app.js').read_text(encoding='utf-8')
     if '</script' in js.lower() or '</style' in css.lower():
         raise ContractError('unsafe trusted template terminator')

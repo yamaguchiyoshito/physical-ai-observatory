@@ -9,7 +9,7 @@ The repository is public by owner decision (2026-12-13). Repository source, Core
 - The synthetic demo fixture is not distributed.
 - Public navigation offers 概要・タイムライン・レポート・用語集・プレイヤー only. 知識アトラス・観測分布・図解ライブラリ・事業機会・根拠資料 are hidden from navigation (`PUBLIC_HIDDEN_VIEWS`); record detail, citations and figures inside reports are unchanged.
 - No organization overlay, non-public classification, private preview ZIP, repository source or raw store in the Pages artifact. No review state is changed.
-- Manual workflow_dispatch on main only; no PR, schedule, or push-triggered publication. A human chooses to run the workflow.
+- Manual workflow_dispatch on main, or an explicit change to config/pages-release.json merged into main. The latter is a versioned deployment request. Ordinary UI/data changes, PR and schedule events do not publish. The owner-requested reading-focus release preserves the existing public Core opt-in.
 
 ## One-time setup
 1. Open Settings → Pages in this repository.
@@ -27,3 +27,6 @@ The builder compares the embedded JSON payload against the exact permitted recor
 
 ## Release policy
 For public knowledge release, obtain the separate human review and approval required by the existing Product/Figure contracts and rerun Pages. Do not promote drafts solely to populate a website; the opt-in build shows them as drafts instead.
+
+## Release identity
+The public HTML displays the short build SHA in the sidebar/footer. Verify the deployment's head SHA and success in Actions. A Pages release marker change requests deployment of that main commit, using its boolean include_unapproved value; changing any other file alone does not deploy.

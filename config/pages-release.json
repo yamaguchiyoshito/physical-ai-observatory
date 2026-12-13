@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "request": "reading-focus-2026-12-13",
+  "include_unapproved": true,
+  "reason": "Owner requested actual Pages update of reading UI; existing public Core scope retained."
+}

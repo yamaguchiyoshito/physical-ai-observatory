@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "6dbc88689d5203a66d0b3a8ea218be7218d5d6b3",
+  "period_type": "daily-backfill",
+  "period": {
+    "start": "2026-11-21",
+    "end": "2026-11-21"
+  },
+  "as_of": "2026-12-13",
+  "model": "GPT-6.2",
+  "records": [
+    {
+      "schema_version": "1.0",
+      "id": "prd-20261121-daily-standard",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "classification": "public",
+      "title": "2026-11-21｜観測限定：再掲と新規事象を区別する",
+      "type": "product",
+      "status": "draft",
+      "profile": "daily-standard",
+      "period": {
+        "start": "2026-11-21",
+        "end": "2026-11-21"
+      },
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "sections": [
+        {
+          "heading": "観測範囲と根拠の不足",
+          "blocks": [
+            {
+              "kind": "context",
+              "text": "2026年12月13日の遡及調査で11月21日付の研究・産業ニュースと公式発表を再検索した。WeRideのQ3決算は11/20、JEPA Dots・3DTouchの初回論文は11/18 UTCであり、週末の再掲を独立事象にしない。Bot Autoの輸送予約開始とする11/21の二次記事を発見したが、同社の公式ニュース・プレス一覧（https://bot.auto/media、https://bot.auto/press）から当日付の開始発表は確認できなかった。屋外自律ローバー競技RoboColumbus-Plusは主催者の公式案内（https://www.dprg.org/robocolumbus-2026/）で11/21の実施予定を確認したが、2026年大会の結果を取得できず、開催・技術成果の確定には用いない。このため独立した重要事象を追加せず限定形式とする。未確認は事象が存在しなかったことを意味しない。次回は原論文の公開履歴、企業の開始発表、競技主催者の開催後結果を確認する。検索枠の全実行、全媒体・全発表の網羅はしていない。",
+              "refs": []
+            }
+          ]
+        }
+      ],
+      "figure_refs": []
+    },
+    {
+      "schema_version": "1.0",
+      "id": "prd-20261121-brief",
+      "revision": 1,
+      "recorded_at": "2026-12-13T19:30:46+09:00",
+      "classification": "public",
+      "title": "2026-11-21｜60秒 Brief：観測限定：再掲と新規事象を区別する",
+      "type": "product",
+      "status": "draft",
+      "profile": "brief",
+      "period": {
+        "start": "2026-11-21",
+        "end": "2026-11-21"
+      },
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "sections": [
+        {
+          "heading": "観測範囲と根拠の不足",
+          "blocks": [
+            {
+              "kind": "context",
+              "text": "11/21は重要な独立新規事象の一次根拠が不足。Bot Autoの当日発表とRoboColumbusの開催結果は未確認。前日決算・先行論文の再掲を除き、次回は企業発表・原資料・主催者結果を確認する。",
+              "refs": []
+            }
+          ]
+        }
+      ],
+      "figure_refs": []
+    }
+  ],
+  "notes": "選択的遡及調査で当日の独立事象の根拠が不足したため、既存の限定形式を利用。架空Event・Claim・Figを作らない。"
+}

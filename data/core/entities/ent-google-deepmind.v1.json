@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Google DeepMind",
+  "categories": [
+    "embodied-intelligence",
+    "world-models"
+  ],
+  "classification": "public",
+  "definition": "AIモデルを研究開発する組織。Atlasの基盤モデル連携先として発表された。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "Google DeepMindとの協業段落",
+      "source": {
+        "id": "src-boston-dynamics-atlas-20260105",
+        "revision": 1
+      },
+      "support": "AIモデルを研究開発する組織。Atlasの基盤モデル連携先として発表された。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-google-deepmind",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Google DeepMind",
+  "type": "entity"
+}

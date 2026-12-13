@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Prism",
+  "categories": [
+    "agent-ai",
+    "research"
+  ],
+  "classification": "public",
+  "definition": "科学研究の執筆・共同作業をAIで支援するワークスペース。2026年1月発表時点の定義。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "Introducing Prismの冒頭",
+      "source": {
+        "id": "src-openai-prism-20260127",
+        "revision": 1
+      },
+      "support": "科学研究の執筆・共同作業をAIで支援するワークスペース。2026年1月発表時点の定義。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-openai-prism",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Prism",
+  "type": "entity"
+}

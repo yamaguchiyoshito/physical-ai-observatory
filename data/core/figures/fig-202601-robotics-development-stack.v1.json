@@ -1,0 +1,88 @@
+{
+  "caption": "NVIDIA発表を概念的に再構成。矢印は機能間の利用関係の例で、製品の必須依存や正式な構成図ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "data",
+      "label": "学習資源",
+      "relation": "information-flow",
+      "to": "policy"
+    },
+    {
+      "from": "policy",
+      "label": "評価対象",
+      "relation": "information-flow",
+      "to": "eval"
+    },
+    {
+      "from": "orchestrate",
+      "label": "学習処理",
+      "relation": "dependency",
+      "to": "policy"
+    },
+    {
+      "from": "orchestrate",
+      "label": "評価処理",
+      "relation": "dependency",
+      "to": "eval"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202601-robotics-development-stack",
+  "message": "1月のNVIDIA発表でモデル・世界生成・シミュレーション評価・計算管理が別の機能として提供された。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "data",
+      "label": "世界モデル・合成データ",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "policy",
+      "label": "身体知能・行動方策",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "eval",
+      "label": "シミュレーション評価",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "orchestrate",
+      "label": "計算ワークフロー管理",
+      "role": "observation",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "refs": [
+    {
+      "id": "clm-ces-open-models",
+      "revision": 1
+    },
+    {
+      "id": "clm-ces-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "clm-ces-osmo",
+      "revision": 1
+    },
+    {
+      "id": "clm-alpamayo-closed-loop",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "フィジカルAI開発の機能分担",
+  "type": "figure"
+}

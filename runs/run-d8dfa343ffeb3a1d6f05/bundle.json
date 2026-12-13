@@ -1,0 +1,3795 @@
+{
+  "model": "GPT-6.2",
+  "notes": "1月の選択的な一次情報再検証。後日更新資料は出典注記。verifiedは資料との照合状態であり人の承認や第三者検証ではない。公開未承認。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-nvidia-ces-2026",
+      "notes": "発表主体の一次資料。2026年12月13日に遡及確認。",
+      "published_on": "2026-01-05",
+      "publisher": "NVIDIA",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "NVIDIA Releases New Physical AI Models as Global Partners Unveil Next-Generation Robots",
+      "type": "source",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-releases-new-physical-ai-models-as-global-partners-unveil-next-generation-robots?linkId=100000401170428"
+    },
+    {
+      "classification": "public",
+      "id": "src-nvidia-alpamayo-20260105",
+      "notes": "発表主体の一次資料。2026年12月13日に遡及確認。",
+      "published_on": "2026-01-05",
+      "publisher": "NVIDIA",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Building Autonomous Vehicles That Reason with NVIDIA Alpamayo",
+      "type": "source",
+      "url": "https://developer.nvidia.com/blog/building-autonomous-vehicles-that-reason-with-nvidia-alpamayo/?linkId=100000401196583&ncid=so-link-442337-vt03"
+    },
+    {
+      "classification": "public",
+      "id": "src-boston-dynamics-atlas-20260105",
+      "notes": "発表主体の一次資料。2026年12月13日に遡及確認。",
+      "published_on": "2026-01-05",
+      "publisher": "Boston Dynamics",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Boston Dynamics Unveils New Atlas Robot to Revolutionize Industry",
+      "type": "source",
+      "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/?trk=public_post_comment-text"
+    },
+    {
+      "classification": "public",
+      "id": "src-skild-series-c-20260114",
+      "notes": "発表主体の一次資料。2026年12月13日に遡及確認。",
+      "published_on": "2026-01-14",
+      "publisher": "Skild AI",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Announcing Series C",
+      "type": "source",
+      "url": "https://skild.ai/blogs/series-c"
+    },
+    {
+      "classification": "public",
+      "id": "src-meti-ai-robotics-meeting-1",
+      "notes": "開催日は2026-01-21。ページの最終更新日は2026-02-02。初回公開日は未確認。",
+      "published_on": null,
+      "publisher": "経済産業省",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "第1回 AIロボティクス戦略検討会議",
+      "type": "source",
+      "url": "https://www.meti.go.jp/shingikai/mono_info_service/ai_robotics_strategy/001.html"
+    },
+    {
+      "classification": "public",
+      "id": "src-aws-japan-physical-ai-program-20260127",
+      "notes": "発表主体の一次資料。2026年12月13日に遡及確認。",
+      "published_on": "2026-01-27",
+      "publisher": "AWS Japan",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "フィジカル AI 開発支援プログラム by AWS ジャパン",
+      "type": "source",
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-japan-physical-ai-development-support-program/"
+    },
+    {
+      "classification": "public",
+      "id": "src-kimi-k25-tech",
+      "notes": "本文に掲載日を確認できなかったためnull。発表日は別の公式ヘルプで確認。",
+      "published_on": null,
+      "publisher": "Moonshot AI",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Kimi K2.5: Visual Agentic Intelligence",
+      "type": "source",
+      "url": "https://www.kimi.com/en/blog/kimi-k2-5"
+    },
+    {
+      "classification": "public",
+      "id": "src-kimi-agent-swarm-help",
+      "notes": "後日更新されたヘルプ。2026-01-27のK2.5発表に関する記述だけを使用。",
+      "published_on": null,
+      "publisher": "Moonshot AI",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Kimi Agent Swarm Multi-Agent Collaboration Mode",
+      "type": "source",
+      "url": "https://www.kimi.com/en/help/agent/agent-swarm"
+    },
+    {
+      "classification": "public",
+      "id": "src-google-project-genie-20260129",
+      "notes": "発表主体の一次資料。2026年12月13日に遡及確認。",
+      "published_on": "2026-01-29",
+      "publisher": "Google",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Project Genie: Experimenting with infinite, interactive worlds",
+      "type": "source",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/?trk=article-ssr-frontend-pulse_little-text-block"
+    },
+    {
+      "classification": "public",
+      "id": "src-openai-prism-20260127",
+      "notes": "記事冒頭には後日の2027-01-01終了予定の追記もある。1月当時の提供開始と区別する。",
+      "published_on": "2026-01-27",
+      "publisher": "OpenAI",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Introducing Prism",
+      "type": "source",
+      "url": "https://openai.com/index/introducing-prism/"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "NVIDIA",
+      "categories": [
+        "edge-compute",
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "GPUおよびフィジカルAI向けモデル・開発基盤を提供する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "News Summary",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "GPUおよびフィジカルAI向けモデル・開発基盤を提供する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-nvidia",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "NVIDIA",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Cosmos Reason 2",
+      "categories": [
+        "world-models"
+      ],
+      "classification": "public",
+      "definition": "物理環境の認識・推論を対象とするNVIDIAの視覚言語モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "New Open Models Advance Robot Learning and Reasoning",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "物理環境の認識・推論を対象とするNVIDIAの視覚言語モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-cosmos-reason-2",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Cosmos Reason 2",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Cosmos Predict 2.5",
+      "categories": [
+        "world-models",
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "物理環境の合成データ生成や評価に使われるNVIDIAの世界モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "New Open Models Advance Robot Learning and Reasoning",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "物理環境の合成データ生成や評価に使われるNVIDIAの世界モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-cosmos-predict-2-5",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Cosmos Predict 2.5",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Cosmos Transfer 2.5",
+      "categories": [
+        "world-models",
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "合成データ生成やシミュレーション評価に利用するNVIDIAの世界モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "New Open Models Advance Robot Learning and Reasoning",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "合成データ生成やシミュレーション評価に利用するNVIDIAの世界モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-cosmos-transfer-2-5",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Cosmos Transfer 2.5",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "GR00T N1.6"
+      ],
+      "canonical_name": "Isaac GR00T N1.6",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "ヒューマノイドの全身動作を対象とするVLAモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "New Open Models Advance Robot Learning and Reasoning",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "ヒューマノイドの全身動作を対象とするVLAモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-groot-n1-6",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Isaac GR00T N1.6",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Isaac Lab-Arena",
+      "categories": [
+        "data-and-simulation",
+        "safety"
+      ],
+      "classification": "public",
+      "definition": "シミュレーション上でロボット方策を評価するフレームワーク。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "New Open-Source Simulation and Compute Frameworks for Robotics Development",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "シミュレーション上でロボット方策を評価するフレームワーク。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-isaac-lab-arena",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Isaac Lab-Arena",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "OSMO"
+      ],
+      "canonical_name": "NVIDIA OSMO",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "合成データ生成・学習・テストなどの計算ワークフローを管理するフレームワーク。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "New Open-Source Simulation and Compute Frameworks for Robotics Development",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "合成データ生成・学習・テストなどの計算ワークフローを管理するフレームワーク。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-nvidia-osmo",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "NVIDIA OSMO",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Hugging Face",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "機械学習モデル・データ・ロボティクスツールの共有基盤を提供する組織。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "NVIDIA and Hugging Face Accelerate Open-Source Physical AI Development",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "機械学習モデル・データ・ロボティクスツールの共有基盤を提供する組織。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-hugging-face",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Hugging Face",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "LeRobot",
+      "categories": [
+        "robotics",
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "Hugging Faceのロボティクス向けオープンソース開発ツール群。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "News Summary",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "Hugging Faceのロボティクス向けオープンソース開発ツール群。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-lerobot",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "LeRobot",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Jensen Huang",
+      "categories": [
+        "market-and-policy"
+      ],
+      "classification": "public",
+      "definition": "CES 2026の発表資料でNVIDIAの創業者兼CEOとして記載された人物。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "冒頭のCEOコメント",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "CES 2026の発表資料でNVIDIAの創業者兼CEOとして記載された人物。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-jensen-huang",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "name_ja": "ジェンスン・フアン",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Jensen Huang",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "VLA",
+        "VLA model"
+      ],
+      "canonical_name": "Vision-Language-Action",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "視覚・言語の情報を条件として行動を生成するモデル群。入出力や制御構成は実装により異なる。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "GR00T N1.6の説明",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "視覚・言語の情報を条件として行動を生成するモデル群。入出力や制御構成は実装により異なる。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-vla",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "name_ja": "視覚言語行動モデル",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Vision-Language-Action",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "World Model",
+      "categories": [
+        "world-models"
+      ],
+      "classification": "public",
+      "definition": "環境の状態やその変化を表現・予測するモデル。予測形式や物理的整合性は実装に依存する。",
+      "entity_type": "concept",
+      "evidence": [
+        {
+          "locator": "Cosmos Predict / Transferの説明",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "環境の状態やその変化を表現・予測するモデル。予測形式や物理的整合性は実装に依存する。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-world-model",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "name_ja": "ワールドモデル",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "World Model",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Alpamayo-R1-10B",
+      "categories": [
+        "embodied-intelligence",
+        "autonomous-driving"
+      ],
+      "classification": "public",
+      "definition": "自動運転向けの走行軌跡と判断理由の記述を生成するモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "Alpamayo-R1-10B model",
+          "source": {
+            "id": "src-nvidia-alpamayo-20260105",
+            "revision": 1
+          },
+          "support": "自動運転向けの走行軌跡と判断理由の記述を生成するモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-alpamayo-r1-10b",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Alpamayo-R1-10B",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "AlpaSim",
+      "categories": [
+        "data-and-simulation",
+        "safety"
+      ],
+      "classification": "public",
+      "definition": "自動運転の閉ループ評価に用いるシミュレーション基盤。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "AlpaSim",
+          "source": {
+            "id": "src-nvidia-alpamayo-20260105",
+            "revision": 1
+          },
+          "support": "自動運転の閉ループ評価に用いるシミュレーション基盤。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-alpasim",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "AlpaSim",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "PhysicalAI-Autonomous-Vehicles",
+      "categories": [
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "複数センサーによる走行データセット。",
+      "entity_type": "dataset",
+      "evidence": [
+        {
+          "locator": "PhysicalAI-Autonomous-Vehicles dataset",
+          "source": {
+            "id": "src-nvidia-alpamayo-20260105",
+            "revision": 1
+          },
+          "support": "複数センサーによる走行データセット。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-physical-ai-autonomous-vehicles",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "PhysicalAI-Autonomous-Vehicles",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Marco Pavone",
+      "categories": [
+        "autonomous-driving"
+      ],
+      "classification": "public",
+      "definition": "NVIDIAの2026年1月5日付Alpamayo技術解説の著者。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "著者欄",
+          "source": {
+            "id": "src-nvidia-alpamayo-20260105",
+            "revision": 1
+          },
+          "support": "NVIDIAの2026年1月5日付Alpamayo技術解説の著者。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-marco-pavone",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Marco Pavone",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Closed-loop evaluation",
+      "categories": [
+        "safety",
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "行動後の環境変化を次の観測に反映して評価する方法。",
+      "entity_type": "concept",
+      "evidence": [
+        {
+          "locator": "閉ループ評価の説明",
+          "source": {
+            "id": "src-nvidia-alpamayo-20260105",
+            "revision": 1
+          },
+          "support": "行動後の環境変化を次の観測に反映して評価する方法。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-closed-loop-evaluation",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "name_ja": "閉ループ評価",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Closed-loop evaluation",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Boston Dynamics",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "産業向け移動ロボット・ヒューマノイドを開発する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "About Boston Dynamics",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "産業向け移動ロボット・ヒューマノイドを開発する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-boston-dynamics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Boston Dynamics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Atlas",
+      "categories": [
+        "robotics",
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "Boston Dynamicsの電動ヒューマノイド。2026年1月に製品版を発表。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "製品版発表の冒頭",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "Boston Dynamicsの電動ヒューマノイド。2026年1月に製品版を発表。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-atlas",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Atlas",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Orbit",
+      "categories": [
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "AtlasとMES・WMSなどの産業システムとの接続に利用されるBoston Dynamicsのソフトウェア。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "MES/WMS接続の説明",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "AtlasとMES・WMSなどの産業システムとの接続に利用されるBoston Dynamicsのソフトウェア。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-boston-dynamics-orbit",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Orbit",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Hyundai Motor Group",
+      "categories": [
+        "industrial-adoption"
+      ],
+      "classification": "public",
+      "definition": "Boston Dynamicsの大株主として発表資料に記載された自動車グループ。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "Hyundai Motor Groupに関する段落",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "Boston Dynamicsの大株主として発表資料に記載された自動車グループ。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-hyundai-motor-group",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Hyundai Motor Group",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Google DeepMind",
+      "categories": [
+        "embodied-intelligence",
+        "world-models"
+      ],
+      "classification": "public",
+      "definition": "AIモデルを研究開発する組織。Atlasの基盤モデル連携先として発表された。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "Google DeepMindとの協業段落",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "AIモデルを研究開発する組織。Atlasの基盤モデル連携先として発表された。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-google-deepmind",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Google DeepMind",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Robert Playter",
+      "categories": [
+        "robotics"
+      ],
+      "classification": "public",
+      "definition": "Atlas製品版発表時にBoston DynamicsのCEOとして記載された人物。",
+      "entity_type": "person",
+      "evidence": [
+        {
+          "locator": "CEOコメント",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "Atlas製品版発表時にBoston DynamicsのCEOとして記載された人物。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-robert-playter",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Robert Playter",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Skild AI",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "機体横断的なロボット基盤モデルを開発する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "The Vision: Omni-Bodied Intelligence",
+          "source": {
+            "id": "src-skild-series-c-20260114",
+            "revision": 1
+          },
+          "support": "機体横断的なロボット基盤モデルを開発する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-skild-ai",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Skild AI",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Skild Brain",
+      "categories": [
+        "embodied-intelligence"
+      ],
+      "classification": "public",
+      "definition": "異なるタスク・機体での汎用化を目指すSkild AIのロボット基盤モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "The Vision: Omni-Bodied Intelligence",
+          "source": {
+            "id": "src-skild-series-c-20260114",
+            "revision": 1
+          },
+          "support": "異なるタスク・機体での汎用化を目指すSkild AIのロボット基盤モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-skild-brain",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Skild Brain",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "SoftBank",
+      "categories": [
+        "market-and-policy"
+      ],
+      "classification": "public",
+      "definition": "Skild AIのシリーズCを主導した投資主体。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "冒頭の資金調達段落",
+          "source": {
+            "id": "src-skild-series-c-20260114",
+            "revision": 1
+          },
+          "support": "Skild AIのシリーズCを主導した投資主体。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-softbank",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "SoftBank",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "METI"
+      ],
+      "canonical_name": "経済産業省",
+      "categories": [
+        "market-and-policy"
+      ],
+      "classification": "public",
+      "definition": "AIロボティクス戦略検討会議の開催情報を公表する日本の行政機関。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "会議名・問い合わせ先",
+          "source": {
+            "id": "src-meti-ai-robotics-meeting-1",
+            "revision": 1
+          },
+          "support": "AIロボティクス戦略検討会議の開催情報を公表する日本の行政機関。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-meti",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "経済産業省",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "AWSジャパン"
+      ],
+      "canonical_name": "AWS Japan",
+      "categories": [
+        "market-and-policy",
+        "data-and-simulation"
+      ],
+      "classification": "public",
+      "definition": "日本に拠点を持つ企業・団体のフィジカルAI開発を支援するAWSの日本組織。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "プログラム概要",
+          "source": {
+            "id": "src-aws-japan-physical-ai-program-20260127",
+            "revision": 1
+          },
+          "support": "日本に拠点を持つ企業・団体のフィジカルAI開発を支援するAWSの日本組織。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-aws-japan",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "AWS Japan",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "フィジカルAI開発支援プログラム by AWS ジャパン",
+      "categories": [
+        "market-and-policy"
+      ],
+      "classification": "public",
+      "definition": "ロボット基盤モデル開発を技術・クラウド費用・交流・事業展開の面から支援するプログラム。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "プログラム内容",
+          "source": {
+            "id": "src-aws-japan-physical-ai-program-20260127",
+            "revision": 1
+          },
+          "support": "ロボット基盤モデル開発を技術・クラウド費用・交流・事業展開の面から支援するプログラム。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-aws-physical-ai-development-support",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "フィジカルAI開発支援プログラム by AWS ジャパン",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Moonshot AI",
+      "categories": [
+        "agent-ai"
+      ],
+      "classification": "public",
+      "definition": "Kimi K2.5を開発・提供するAI企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "Agent Swarm Capabilities",
+          "source": {
+            "id": "src-kimi-agent-swarm-help",
+            "revision": 1
+          },
+          "support": "Kimi K2.5を開発・提供するAI企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-moonshot-ai",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Moonshot AI",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Kimi K2.5",
+      "categories": [
+        "agent-ai"
+      ],
+      "classification": "public",
+      "definition": "画像・テキストを扱い、複数のサブエージェントの編成機能を持つモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "冒頭のモデル概要",
+          "source": {
+            "id": "src-kimi-k25-tech",
+            "revision": 1
+          },
+          "support": "画像・テキストを扱い、複数のサブエージェントの編成機能を持つモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-kimi-k2-5",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Kimi K2.5",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Agent Swarm",
+      "categories": [
+        "agent-ai"
+      ],
+      "classification": "public",
+      "definition": "複数のサブエージェントに作業を分配・並列実行する方式。Kimiの発表では自律編成を特徴とする。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "冒頭のAgent Swarm説明",
+          "source": {
+            "id": "src-kimi-k25-tech",
+            "revision": 1
+          },
+          "support": "複数のサブエージェントに作業を分配・並列実行する方式。Kimiの発表では自律編成を特徴とする。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-agent-swarm",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Agent Swarm",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Project Genie",
+      "categories": [
+        "world-models"
+      ],
+      "classification": "public",
+      "definition": "生成されたインタラクティブ環境を探索・操作する研究プロトタイプ。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "冒頭の提供対象とプロトタイプ説明",
+          "source": {
+            "id": "src-google-project-genie-20260129",
+            "revision": 1
+          },
+          "support": "生成されたインタラクティブ環境を探索・操作する研究プロトタイプ。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-project-genie",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Project Genie",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Genie 3",
+      "categories": [
+        "world-models"
+      ],
+      "classification": "public",
+      "definition": "インタラクティブな環境を生成するGoogle DeepMindのワールドモデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "Genie 3の先行研究説明",
+          "source": {
+            "id": "src-google-project-genie-20260129",
+            "revision": 1
+          },
+          "support": "インタラクティブな環境を生成するGoogle DeepMindのワールドモデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-genie-3",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Genie 3",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "OpenAI",
+      "categories": [
+        "agent-ai"
+      ],
+      "classification": "public",
+      "definition": "AIモデルおよび研究支援ワークスペースを開発・提供する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "Introducing Prism",
+          "source": {
+            "id": "src-openai-prism-20260127",
+            "revision": 1
+          },
+          "support": "AIモデルおよび研究支援ワークスペースを開発・提供する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-openai",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "OpenAI",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Prism",
+      "categories": [
+        "agent-ai",
+        "research"
+      ],
+      "classification": "public",
+      "definition": "科学研究の執筆・共同作業をAIで支援するワークスペース。2026年1月発表時点の定義。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "Introducing Prismの冒頭",
+          "source": {
+            "id": "src-openai-prism-20260127",
+            "revision": 1
+          },
+          "support": "科学研究の執筆・共同作業をAIで支援するワークスペース。2026年1月発表時点の定義。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-openai-prism",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Prism",
+      "type": "entity"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "2026-01-05の企業発表。個別モデルの実機性能や商用利用条件は未検証。",
+      "evidence": [
+        {
+          "locator": "New Open Models Advance Robot Learning and Reasoning",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "NVIDIAはCESでCosmos Predict 2.5、Transfer 2.5、Reason 2、Isaac GR00T N1.6を発表した。"
+        }
+      ],
+      "id": "clm-ces-open-models",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAはCESでCosmos Predict 2.5、Transfer 2.5、Reason 2、Isaac GR00T N1.6を発表した。",
+      "status": "verified",
+      "title": "CosmosとGR00Tの新モデル",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表時点の機能説明。実機安全認証ではない。",
+      "evidence": [
+        {
+          "locator": "New Open-Source Simulation and Compute Frameworks for Robotics Development",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "NVIDIAはシミュレーションでロボット方策を評価するIsaac Lab-Arenaを公開した。"
+        }
+      ],
+      "id": "clm-ces-evaluation",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAはシミュレーションでロボット方策を評価するIsaac Lab-Arenaを公開した。",
+      "status": "verified",
+      "title": "Isaac Lab-Arena",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "企業発表。速度改善の定量比較は対象外。",
+      "evidence": [
+        {
+          "locator": "New Open-Source Simulation and Compute Frameworks for Robotics Development",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "NVIDIAはロボット開発ワークフローを複数の計算環境で管理するOSMOを発表した。"
+        }
+      ],
+      "id": "clm-ces-osmo",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAはロボット開発ワークフローを複数の計算環境で管理するOSMOを発表した。",
+      "status": "verified",
+      "title": "NVIDIA OSMO",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "企業発表。個別機能の利用可能性は未検証。",
+      "evidence": [
+        {
+          "locator": "News Summary",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "NVIDIAとHugging FaceはIsaacのオープンモデル・ライブラリをLeRobotに統合すると発表した。"
+        }
+      ],
+      "id": "clm-ces-lerobot",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NVIDIAとHugging FaceはIsaacのオープンモデル・ライブラリをLeRobotに統合すると発表した。",
+      "status": "verified",
+      "title": "LeRobot連携",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-ces-open-models",
+          "revision": 1
+        },
+        {
+          "id": "clm-ces-evaluation",
+          "revision": 1
+        },
+        {
+          "id": "clm-ces-osmo",
+          "revision": 1
+        },
+        {
+          "id": "clm-ces-lerobot",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-nvidia",
+          "revision": 1
+        },
+        {
+          "id": "ent-cosmos-reason-2",
+          "revision": 1
+        },
+        {
+          "id": "ent-cosmos-predict-2-5",
+          "revision": 1
+        },
+        {
+          "id": "ent-cosmos-transfer-2-5",
+          "revision": 1
+        },
+        {
+          "id": "ent-groot-n1-6",
+          "revision": 1
+        },
+        {
+          "id": "ent-isaac-lab-arena",
+          "revision": 1
+        },
+        {
+          "id": "ent-nvidia-osmo",
+          "revision": 1
+        },
+        {
+          "id": "ent-hugging-face",
+          "revision": 1
+        },
+        {
+          "id": "ent-lerobot",
+          "revision": 1
+        },
+        {
+          "id": "ent-jensen-huang",
+          "revision": 1
+        },
+        {
+          "id": "ent-vla",
+          "revision": 1
+        },
+        {
+          "id": "ent-world-model",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-01-05:nvidia-ces-20260105",
+      "event_kind": "announcement",
+      "id": "evt-nvidia-ces-20260105",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-01-05",
+      "published_on": "2026-01-05",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "モデル、評価、計算管理、オープン開発ツールを一体で拡充。",
+      "title": "CES：ロボティクス開発基盤の拡充",
+      "type": "event"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "NVIDIAの技術報告。理由の忠実性や実車安全性は保証しない。",
+      "evidence": [
+        {
+          "locator": "Alpamayo-R1-10B model",
+          "source": {
+            "id": "src-nvidia-alpamayo-20260105",
+            "revision": 1
+          },
+          "support": "Alpamayo-R1-10Bは走行軌跡と人が読める判断理由の記述を生成する。"
+        }
+      ],
+      "id": "clm-alpamayo-outputs",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Alpamayo-R1-10Bは走行軌跡と人が読める判断理由の記述を生成する。",
+      "status": "verified",
+      "title": "Alpamayoの出力",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "提供者によるデータセット規模の記載。収録条件の網羅性は未検証。",
+      "evidence": [
+        {
+          "locator": "PhysicalAI-Autonomous-Vehicles dataset",
+          "source": {
+            "id": "src-nvidia-alpamayo-20260105",
+            "revision": 1
+          },
+          "support": "PhysicalAI-Autonomous-Vehiclesは1,727時間、25カ国、2,500超の都市の走行データを含むと報告された。"
+        }
+      ],
+      "id": "clm-alpamayo-dataset",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "PhysicalAI-Autonomous-Vehiclesは1,727時間、25カ国、2,500超の都市の走行データを含むと報告された。",
+      "status": "verified",
+      "title": "走行データの規模",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "シミュレーション上の評価。実車認証とは区別。",
+      "evidence": [
+        {
+          "locator": "AlpaSim enables closed-loop evaluation",
+          "source": {
+            "id": "src-nvidia-alpamayo-20260105",
+            "revision": 1
+          },
+          "support": "AlpaSimは行動結果をシミュレーションに反映する閉ループ評価を支援する。"
+        }
+      ],
+      "id": "clm-alpamayo-closed-loop",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "AlpaSimは行動結果をシミュレーションに反映する閉ループ評価を支援する。",
+      "status": "verified",
+      "title": "AlpaSimの閉ループ評価",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-alpamayo-outputs",
+          "revision": 1
+        },
+        {
+          "id": "clm-alpamayo-dataset",
+          "revision": 1
+        },
+        {
+          "id": "clm-alpamayo-closed-loop",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-nvidia",
+          "revision": 1
+        },
+        {
+          "id": "ent-alpamayo-r1-10b",
+          "revision": 1
+        },
+        {
+          "id": "ent-alpasim",
+          "revision": 1
+        },
+        {
+          "id": "ent-physical-ai-autonomous-vehicles",
+          "revision": 1
+        },
+        {
+          "id": "ent-marco-pavone",
+          "revision": 1
+        },
+        {
+          "id": "ent-closed-loop-evaluation",
+          "revision": 1
+        },
+        {
+          "id": "ent-vla",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-01-05:alpamayo-20260105",
+      "event_kind": "announcement",
+      "id": "evt-alpamayo-20260105",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-01-05",
+      "published_on": "2026-01-05",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "推論型VLAとデータセット・閉ループ評価の開発エコシステム。",
+      "title": "Alpamayo：推論型自動運転モデルと評価環境",
+      "type": "event"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "製品発表。舞台実演は試作機。商用稼働実績とは区別。",
+      "evidence": [
+        {
+          "locator": "冒頭の製品版公開段落",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "Boston DynamicsはCESで電動ヒューマノイドAtlasの製品版を公開した。"
+        }
+      ],
+      "id": "clm-atlas-product-announcement",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Boston DynamicsはCESで電動ヒューマノイドAtlasの製品版を公開した。",
+      "status": "verified",
+      "title": "Atlas製品版公開",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "1月発表時点の予定。実際の納品・稼働台数は未確認。",
+      "evidence": [
+        {
+          "locator": "The company will begin production... の段落",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "Boston Dynamicsは2026年のAtlas出荷先としてHyundaiのRMACとGoogle DeepMindを発表した。"
+        }
+      ],
+      "id": "clm-atlas-deployment-plan",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Boston Dynamicsは2026年のAtlas出荷先としてHyundaiのRMACとGoogle DeepMindを発表した。",
+      "status": "verified",
+      "title": "Atlasの2026年出荷計画",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "メーカー公称仕様。",
+      "evidence": [
+        {
+          "locator": "Atlas has 56 degrees of freedomの段落",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "発表資料ではAtlasの自由度は56とされる。"
+        }
+      ],
+      "id": "clm-atlas-dof",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "発表資料ではAtlasの自由度は56とされる。",
+      "status": "verified",
+      "title": "Atlasの自由度",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "提供者による機能説明。個別顧客の統合工数・運用品質は未確認。",
+      "evidence": [
+        {
+          "locator": "MES/WMS接続の段落",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "発表資料はOrbitを通じたMES・WMS等との接続を説明している。"
+        }
+      ],
+      "id": "clm-atlas-orbit-integration",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "発表資料はOrbitを通じたMES・WMS等との接続を説明している。",
+      "status": "verified",
+      "title": "Atlasと産業システムの接続",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "協業の目的。統合完了を意味しない。",
+      "evidence": [
+        {
+          "locator": "Google DeepMindとの協業段落",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "Boston DynamicsはGoogle DeepMindの基盤モデルをAtlasに統合するための協業を発表した。"
+        }
+      ],
+      "id": "clm-atlas-deepmind-partner",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Boston DynamicsはGoogle DeepMindの基盤モデルをAtlasに統合するための協業を発表した。",
+      "status": "verified",
+      "title": "Google DeepMindとの協業",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-atlas-product-announcement",
+          "revision": 1
+        },
+        {
+          "id": "clm-atlas-deployment-plan",
+          "revision": 1
+        },
+        {
+          "id": "clm-atlas-dof",
+          "revision": 1
+        },
+        {
+          "id": "clm-atlas-orbit-integration",
+          "revision": 1
+        },
+        {
+          "id": "clm-atlas-deepmind-partner",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-boston-dynamics",
+          "revision": 1
+        },
+        {
+          "id": "ent-atlas",
+          "revision": 1
+        },
+        {
+          "id": "ent-boston-dynamics-orbit",
+          "revision": 1
+        },
+        {
+          "id": "ent-hyundai-motor-group",
+          "revision": 1
+        },
+        {
+          "id": "ent-google-deepmind",
+          "revision": 1
+        },
+        {
+          "id": "ent-robert-playter",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-01-05:atlas-20260105",
+      "event_kind": "announcement",
+      "id": "evt-atlas-20260105",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-01-05",
+      "published_on": "2026-01-05",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "製品版を発表し、産業システムとの接続と出荷計画を示した。",
+      "title": "Atlas：製品版公開と導入計画",
+      "type": "event"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表企業による調達額。売上・利益とは異なる。",
+      "evidence": [
+        {
+          "locator": "冒頭の資金調達段落",
+          "source": {
+            "id": "src-skild-series-c-20260114",
+            "revision": 1
+          },
+          "support": "Skild AIは14億米ドルの資金調達を発表した。"
+        }
+      ],
+      "id": "clm-skild-series-c-funding",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Skild AIは14億米ドルの資金調達を発表した。",
+      "status": "verified",
+      "title": "Skild AIシリーズC調達額",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表企業による評価額。調達額とは異なる。",
+      "evidence": [
+        {
+          "locator": "冒頭の資金調達段落",
+          "source": {
+            "id": "src-skild-series-c-20260114",
+            "revision": 1
+          },
+          "support": "Skild AIは今回の調達による企業評価額が140億米ドルを超えたと発表した。"
+        }
+      ],
+      "id": "clm-skild-series-c-valuation",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Skild AIは今回の調達による企業評価額が140億米ドルを超えたと発表した。",
+      "status": "verified",
+      "title": "Skild AI評価額",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "投資主体としての発表。具体的な契約条件は未確認。",
+      "evidence": [
+        {
+          "locator": "冒頭の資金調達段落",
+          "source": {
+            "id": "src-skild-series-c-20260114",
+            "revision": 1
+          },
+          "support": "Skild AIはSoftBankがシリーズCを主導したと発表した。"
+        }
+      ],
+      "id": "clm-skild-series-c-lead",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Skild AIはSoftBankがシリーズCを主導したと発表した。",
+      "status": "verified",
+      "title": "SoftBankの主導",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "企業の説明。任意の機体・タスクへの対応を実証したとは扱わない。",
+      "evidence": [
+        {
+          "locator": "The Vision: Omni-Bodied Intelligence",
+          "source": {
+            "id": "src-skild-series-c-20260114",
+            "revision": 1
+          },
+          "support": "Skild Brainは機体やタスクを横断する汎用化を目標とする。"
+        }
+      ],
+      "id": "clm-skild-cross-embodiment",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Skild Brainは機体やタスクを横断する汎用化を目標とする。",
+      "status": "verified",
+      "title": "Skild Brainの設計目標",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "企業による学習方針説明。個々の寄与率は未確認。",
+      "evidence": [
+        {
+          "locator": "The Skild Data Flywheel",
+          "source": {
+            "id": "src-skild-series-c-20260114",
+            "revision": 1
+          },
+          "support": "Skild AIはシミュレーション、映像、遠隔操作、実世界導入の四つを学習資源として説明した。"
+        }
+      ],
+      "id": "clm-skild-data-flywheel",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Skild AIはシミュレーション、映像、遠隔操作、実世界導入の四つを学習資源として説明した。",
+      "status": "verified",
+      "title": "Skild AIの学習資源",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-skild-series-c-funding",
+          "revision": 1
+        },
+        {
+          "id": "clm-skild-series-c-valuation",
+          "revision": 1
+        },
+        {
+          "id": "clm-skild-series-c-lead",
+          "revision": 1
+        },
+        {
+          "id": "clm-skild-cross-embodiment",
+          "revision": 1
+        },
+        {
+          "id": "clm-skild-data-flywheel",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-skild-ai",
+          "revision": 1
+        },
+        {
+          "id": "ent-skild-brain",
+          "revision": 1
+        },
+        {
+          "id": "ent-softbank",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-01-14:skild-series-c-20260114",
+      "event_kind": "funding",
+      "id": "evt-skild-series-c-20260114",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-01-14",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "機体横断型の知能開発を目的とする大型資金調達。",
+      "title": "Skild AI：シリーズC資金調達",
+      "type": "event"
+    },
+    {
+      "claim_kind": "policy",
+      "classification": "public",
+      "conditions": "開催記録。戦略決定や予算採択を意味しない。",
+      "evidence": [
+        {
+          "locator": "開催日",
+          "source": {
+            "id": "src-meti-ai-robotics-meeting-1",
+            "revision": 1
+          },
+          "support": "経済産業省は2026年1月21日に第1回AIロボティクス戦略検討会議を開催した。"
+        }
+      ],
+      "id": "clm-meti-robotics-strategy-meeting-1",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "経済産業省は2026年1月21日に第1回AIロボティクス戦略検討会議を開催した。",
+      "status": "verified",
+      "title": "第1回戦略検討会議",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-meti-robotics-strategy-meeting-1",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-meti",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-01-21:meti-ai-robotics-20260121",
+      "event_kind": "policy",
+      "id": "evt-meti-ai-robotics-20260121",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-01-21",
+      "published_on": null,
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "国内政策形成の観測点。",
+      "title": "第1回AIロボティクス戦略検討会議",
+      "type": "event"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "日本に法人または拠点を持つ企業・団体が対象。1月時点の案内。",
+      "evidence": [
+        {
+          "locator": "応募受付を開始",
+          "source": {
+            "id": "src-aws-japan-physical-ai-program-20260127",
+            "revision": 1
+          },
+          "support": "AWS Japanは2026年1月27日にフィジカルAI開発支援プログラムの応募受付を開始した。"
+        }
+      ],
+      "id": "clm-aws-physical-ai-application",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "AWS Japanは2026年1月27日にフィジカルAI開発支援プログラムの応募受付を開始した。",
+      "status": "verified",
+      "title": "AWS支援プログラム応募開始",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "2026-01-27時点の予定上限。採択企業ごとの支給額や実績ではない。",
+      "evidence": [
+        {
+          "locator": "脚注2",
+          "source": {
+            "id": "src-aws-japan-physical-ai-program-20260127",
+            "revision": 1
+          },
+          "support": "プログラム全体のAWSクレジット提供は最大600万米ドル規模を予定していた。"
+        }
+      ],
+      "id": "clm-aws-physical-ai-credits",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "プログラム全体のAWSクレジット提供は最大600万米ドル規模を予定していた。",
+      "status": "verified",
+      "title": "AWS支援のクレジット予定規模",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "支援予定。個別企業の成果や採択は未確認。",
+      "evidence": [
+        {
+          "locator": "プログラム内容",
+          "source": {
+            "id": "src-aws-japan-physical-ai-program-20260127",
+            "revision": 1
+          },
+          "support": "AWSは技術支援、クレジット、コミュニティ形成、事業展開支援を提供すると発表した。"
+        }
+      ],
+      "id": "clm-aws-physical-ai-support",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "AWSは技術支援、クレジット、コミュニティ形成、事業展開支援を提供すると発表した。",
+      "status": "verified",
+      "title": "AWS支援の範囲",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-aws-physical-ai-application",
+          "revision": 1
+        },
+        {
+          "id": "clm-aws-physical-ai-credits",
+          "revision": 1
+        },
+        {
+          "id": "clm-aws-physical-ai-support",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-aws-japan",
+          "revision": 1
+        },
+        {
+          "id": "ent-aws-physical-ai-development-support",
+          "revision": 1
+        },
+        {
+          "id": "ent-vla",
+          "revision": 1
+        },
+        {
+          "id": "ent-world-model",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-01-27:aws-physical-ai-20260127",
+      "event_kind": "announcement",
+      "id": "evt-aws-physical-ai-20260127",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-01-27",
+      "published_on": "2026-01-27",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "国内企業向けの開発・事業展開支援制度を発表。",
+      "title": "AWS Japan：フィジカルAI開発支援",
+      "type": "event"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "後日更新された公式ヘルプによる遡及確認。",
+      "evidence": [
+        {
+          "locator": "Agent Swarm Capabilities",
+          "source": {
+            "id": "src-kimi-agent-swarm-help",
+            "revision": 1
+          },
+          "support": "Moonshot AIは2026年1月27日にKimi K2.5とAgent Swarmを発表した。"
+        }
+      ],
+      "id": "clm-kimi-k25-release-date",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Moonshot AIは2026年1月27日にKimi K2.5とAgent Swarmを発表した。",
+      "status": "verified",
+      "title": "Kimi K2.5公開日",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "K2.5発表時の上限。後継版や物理ロボットの協調能力ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭のAgent Swarm説明",
+          "source": {
+            "id": "src-kimi-k25-tech",
+            "revision": 1
+          },
+          "support": "Kimi K2.5は最大100サブエージェントによる並列作業をサポートすると発表された。"
+        }
+      ],
+      "id": "clm-kimi-k25-swarm-limit",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Kimi K2.5は最大100サブエージェントによる並列作業をサポートすると発表された。",
+      "status": "verified",
+      "title": "K2.5のサブエージェント規模",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "開発元の最大値。対象タスクの分割可能性に依存し、一般保証ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭のAgent Swarm説明",
+          "source": {
+            "id": "src-kimi-k25-tech",
+            "revision": 1
+          },
+          "support": "Kimi K2.5の開発元は単一エージェントと比較し実行時間を最大4.5倍高速化すると報告した。"
+        }
+      ],
+      "id": "clm-kimi-k25-swarm-speed",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Kimi K2.5の開発元は単一エージェントと比較し実行時間を最大4.5倍高速化すると報告した。",
+      "status": "verified",
+      "title": "Agent Swarmの高速化",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-kimi-k25-release-date",
+          "revision": 1
+        },
+        {
+          "id": "clm-kimi-k25-swarm-limit",
+          "revision": 1
+        },
+        {
+          "id": "clm-kimi-k25-swarm-speed",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-moonshot-ai",
+          "revision": 1
+        },
+        {
+          "id": "ent-kimi-k2-5",
+          "revision": 1
+        },
+        {
+          "id": "ent-agent-swarm",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-01-27:kimi-k25-20260127",
+      "event_kind": "release",
+      "id": "evt-kimi-k25-20260127",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-01-27",
+      "published_on": "2026-01-27",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "デジタルエージェントの並列化。身体制御への応用は未検証。",
+      "title": "Kimi K2.5：Agent Swarm",
+      "type": "event"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "米国の18歳以上のGoogle AI Ultra利用者向けの当時の限定提供。",
+      "evidence": [
+        {
+          "locator": "Starting todayの段落",
+          "source": {
+            "id": "src-google-project-genie-20260129",
+            "revision": 1
+          },
+          "support": "Googleは2026年1月29日にProject Genieの研究プロトタイプの提供を開始した。"
+        }
+      ],
+      "id": "clm-project-genie-release",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Googleは2026年1月29日にProject Genieの研究プロトタイプの提供を開始した。",
+      "status": "verified",
+      "title": "Project Genie提供開始",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "物理的正確性やロボット訓練への有用性を保証しない。",
+      "evidence": [
+        {
+          "locator": "冒頭のプロトタイプ説明",
+          "source": {
+            "id": "src-google-project-genie-20260129",
+            "revision": 1
+          },
+          "support": "Project Genieはユーザーが生成した環境を作成・探索・リミックスできる研究プロトタイプである。"
+        }
+      ],
+      "id": "clm-project-genie-worlds",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Project Genieはユーザーが生成した環境を作成・探索・リミックスできる研究プロトタイプである。",
+      "status": "verified",
+      "title": "インタラクティブ環境の生成",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-project-genie-release",
+          "revision": 1
+        },
+        {
+          "id": "clm-project-genie-worlds",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-google-deepmind",
+          "revision": 1
+        },
+        {
+          "id": "ent-project-genie",
+          "revision": 1
+        },
+        {
+          "id": "ent-genie-3",
+          "revision": 1
+        },
+        {
+          "id": "ent-world-model",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-01-29:project-genie-20260129",
+      "event_kind": "release",
+      "id": "evt-project-genie-20260129",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-01-29",
+      "published_on": "2026-01-29",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "限定研究提供として対話的な世界生成を展開。",
+      "title": "Project Genie：生成世界の探索",
+      "type": "event"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "1月発表時点の提供開始。現在の継続可否とは分離。",
+      "evidence": [
+        {
+          "locator": "Introducing Prismの冒頭",
+          "source": {
+            "id": "src-openai-prism-20260127",
+            "revision": 1
+          },
+          "support": "OpenAIは2026年1月27日に科学研究の執筆・共同作業用ワークスペースPrismを発表した。"
+        }
+      ],
+      "id": "clm-prism-release",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "OpenAIは2026年1月27日に科学研究の執筆・共同作業用ワークスペースPrismを発表した。",
+      "status": "verified",
+      "title": "Prism提供開始",
+      "type": "claim"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-prism-release",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-openai",
+          "revision": 1
+        },
+        {
+          "id": "ent-openai-prism",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-01-27:prism-20260127",
+      "event_kind": "release",
+      "id": "evt-prism-20260127",
+      "observed_on": "2026-12-13",
+      "occurred_on": "2026-01-27",
+      "published_on": "2026-01-27",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "科学研究のワークフロー支援。フィジカルAI固有の性能ではない。",
+      "title": "OpenAI：研究ワークスペースPrism",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "新モデル・開発フレームワークの説明",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "NVIDIAが自社のモデルまたは基盤として発表した。"
+        }
+      ],
+      "id": "rel-cosmos-reason-2-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-cosmos-reason-2",
+        "revision": 1
+      },
+      "title": "Cosmos Reason 2の開発主体",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "新モデル・開発フレームワークの説明",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "NVIDIAが自社のモデルまたは基盤として発表した。"
+        }
+      ],
+      "id": "rel-cosmos-predict-2-5-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-cosmos-predict-2-5",
+        "revision": 1
+      },
+      "title": "Cosmos Predict 2.5の開発主体",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "新モデル・開発フレームワークの説明",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "NVIDIAが自社のモデルまたは基盤として発表した。"
+        }
+      ],
+      "id": "rel-cosmos-transfer-2-5-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-cosmos-transfer-2-5",
+        "revision": 1
+      },
+      "title": "Cosmos Transfer 2.5の開発主体",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "新モデル・開発フレームワークの説明",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "NVIDIAが自社のモデルまたは基盤として発表した。"
+        }
+      ],
+      "id": "rel-groot-n1-6-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-groot-n1-6",
+        "revision": 1
+      },
+      "title": "Isaac GR00T N1.6の開発主体",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "新モデル・開発フレームワークの説明",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "NVIDIAが自社のモデルまたは基盤として発表した。"
+        }
+      ],
+      "id": "rel-isaac-lab-arena-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-isaac-lab-arena",
+        "revision": 1
+      },
+      "title": "Isaac Lab-Arenaの開発主体",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "新モデル・開発フレームワークの説明",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "NVIDIAが自社のモデルまたは基盤として発表した。"
+        }
+      ],
+      "id": "rel-nvidia-osmo-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-nvidia-osmo",
+        "revision": 1
+      },
+      "title": "NVIDIA OSMOの開発主体",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "GR00T N1.6の説明",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "ヒューマノイド向けVLAとして説明されている。"
+        }
+      ],
+      "id": "rel-groot-vla",
+      "object": {
+        "id": "ent-vla",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "specializes",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-groot-n1-6",
+        "revision": 1
+      },
+      "title": "GR00T N1.6とVLA",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Cosmosモデルの説明",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "世界モデルとして説明されている。"
+        }
+      ],
+      "id": "rel-cosmos-predict-2-5-world-model",
+      "object": {
+        "id": "ent-world-model",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "specializes",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-cosmos-predict-2-5",
+        "revision": 1
+      },
+      "title": "Cosmos Predict 2.5とWorld Model",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Cosmosモデルの説明",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "世界モデルとして説明されている。"
+        }
+      ],
+      "id": "rel-cosmos-transfer-2-5-world-model",
+      "object": {
+        "id": "ent-world-model",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "specializes",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-cosmos-transfer-2-5",
+        "revision": 1
+      },
+      "title": "Cosmos Transfer 2.5とWorld Model",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": "2026-01-05",
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "News Summary",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "IsaacとLeRobotの統合を発表。"
+        }
+      ],
+      "id": "rel-nvidia-hugging-face-ces",
+      "object": {
+        "id": "ent-hugging-face",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "partners_with",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "title": "NVIDIAとHugging Faceの連携",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "CEOコメント",
+          "source": {
+            "id": "src-nvidia-ces-2026",
+            "revision": 1
+          },
+          "support": "発表時に創業者兼CEOとして記載。"
+        }
+      ],
+      "id": "rel-jensen-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "employed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-jensen-huang",
+        "revision": 1
+      },
+      "title": "Jensen HuangのNVIDIAでの役割",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "モデル概要",
+          "source": {
+            "id": "src-nvidia-alpamayo-20260105",
+            "revision": 1
+          },
+          "support": "NVIDIAの技術解説に自社モデルとして記載。"
+        }
+      ],
+      "id": "rel-alpamayo-nvidia",
+      "object": {
+        "id": "ent-nvidia",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-alpamayo-r1-10b",
+        "revision": 1
+      },
+      "title": "Alpamayoの開発主体",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "推論型VLAの説明",
+          "source": {
+            "id": "src-nvidia-alpamayo-20260105",
+            "revision": 1
+          },
+          "support": "自動運転を対象とするVLAモデル。"
+        }
+      ],
+      "id": "rel-alpamayo-vla",
+      "object": {
+        "id": "ent-vla",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "specializes",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-alpamayo-r1-10b",
+        "revision": 1
+      },
+      "title": "AlpamayoとVLA",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "AlpaSimの説明",
+          "source": {
+            "id": "src-nvidia-alpamayo-20260105",
+            "revision": 1
+          },
+          "support": "閉ループ評価を支援。"
+        }
+      ],
+      "id": "rel-alpasim-closed-loop",
+      "object": {
+        "id": "ent-closed-loop-evaluation",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-alpasim",
+        "revision": 1
+      },
+      "title": "AlpaSimと閉ループ評価",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "製品版発表",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "Boston Dynamicsが製品版を発表。"
+        }
+      ],
+      "id": "rel-atlas-boston-dynamics",
+      "object": {
+        "id": "ent-boston-dynamics",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-atlas",
+        "revision": 1
+      },
+      "title": "Atlasの開発主体",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "MES/WMS接続の段落",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "Orbitを介した産業システム接続を説明。"
+        }
+      ],
+      "id": "rel-atlas-orbit",
+      "object": {
+        "id": "ent-boston-dynamics-orbit",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-atlas",
+        "revision": 1
+      },
+      "title": "AtlasとOrbit",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": "2026-01-05",
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "協業段落",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "Atlasへのモデル統合を目指す協業を発表。"
+        }
+      ],
+      "id": "rel-boston-deepmind-20260105",
+      "object": {
+        "id": "ent-google-deepmind",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "partners_with",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-boston-dynamics",
+        "revision": 1
+      },
+      "title": "Boston DynamicsとGoogle DeepMindの協業",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "CEOコメント",
+          "source": {
+            "id": "src-boston-dynamics-atlas-20260105",
+            "revision": 1
+          },
+          "support": "発表時にCEOと記載。"
+        }
+      ],
+      "id": "rel-playter-boston-dynamics",
+      "object": {
+        "id": "ent-boston-dynamics",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "employed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-robert-playter",
+        "revision": 1
+      },
+      "title": "Robert Playterの所属",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "The Vision: Omni-Bodied Intelligence",
+          "source": {
+            "id": "src-skild-series-c-20260114",
+            "revision": 1
+          },
+          "support": "Skild AIが自社モデルとして説明。"
+        }
+      ],
+      "id": "rel-skild-brain-skild-ai",
+      "object": {
+        "id": "ent-skild-ai",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-skild-brain",
+        "revision": 1
+      },
+      "title": "Skild Brainの開発主体",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": "2026-01-14",
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "資金調達段落",
+          "source": {
+            "id": "src-skild-series-c-20260114",
+            "revision": 1
+          },
+          "support": "SoftBankがシリーズCを主導。"
+        }
+      ],
+      "id": "rel-softbank-skild-investment",
+      "object": {
+        "id": "ent-skild-ai",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "invested_in",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-softbank",
+        "revision": 1
+      },
+      "title": "SoftBankのSkild AIへの投資",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Agent Swarm Capabilities",
+          "source": {
+            "id": "src-kimi-agent-swarm-help",
+            "revision": 1
+          },
+          "support": "Moonshot AIがK2.5を公開。"
+        }
+      ],
+      "id": "rel-kimi-k25-moonshot",
+      "object": {
+        "id": "ent-moonshot-ai",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-kimi-k2-5",
+        "revision": 1
+      },
+      "title": "Kimi K2.5の開発主体",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "冒頭のAgent Swarm説明",
+          "source": {
+            "id": "src-kimi-k25-tech",
+            "revision": 1
+          },
+          "support": "K2.5がAgent Swarmを導入。"
+        }
+      ],
+      "id": "rel-kimi-k25-swarm",
+      "object": {
+        "id": "ent-agent-swarm",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "uses",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-kimi-k2-5",
+        "revision": 1
+      },
+      "title": "Kimi K2.5とAgent Swarm",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Genie 3の先行研究説明",
+          "source": {
+            "id": "src-google-project-genie-20260129",
+            "revision": 1
+          },
+          "support": "Genie 3の研究から提供を拡大。"
+        }
+      ],
+      "id": "rel-project-genie-genie3",
+      "object": {
+        "id": "ent-genie-3",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "based_on",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-project-genie",
+        "revision": 1
+      },
+      "title": "Project Genieのモデル基盤",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "Genie 3の先行研究説明",
+          "source": {
+            "id": "src-google-project-genie-20260129",
+            "revision": 1
+          },
+          "support": "インタラクティブ環境を生成するワールドモデル。"
+        }
+      ],
+      "id": "rel-genie3-world-model",
+      "object": {
+        "id": "ent-world-model",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "specializes",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-genie-3",
+        "revision": 1
+      },
+      "title": "Genie 3とWorld Model",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "effective_from": null,
+      "effective_until": null,
+      "evidence": [
+        {
+          "locator": "冒頭の製品発表",
+          "source": {
+            "id": "src-openai-prism-20260127",
+            "revision": 1
+          },
+          "support": "OpenAIが製品を発表。"
+        }
+      ],
+      "id": "rel-prism-openai",
+      "object": {
+        "id": "ent-openai",
+        "revision": 1
+      },
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "relation_type": "developed_by",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "subject": {
+        "id": "ent-openai-prism",
+        "revision": 1
+      },
+      "title": "Prismの開発主体",
+      "type": "relation"
+    },
+    {
+      "classification": "public",
+      "context": "Skild AIの発表で使われる表現。一般概念として定義を確定する前に研究上の用例と企業固有の意味を照合する。",
+      "evidence": [
+        {
+          "locator": "The Vision: Omni-Bodied Intelligence",
+          "source": {
+            "id": "src-skild-series-c-20260114",
+            "revision": 1
+          },
+          "support": "同社の機体横断型知能に関する表現。"
+        }
+      ],
+      "id": "can-omni-bodied-intelligence",
+      "possible_matches": [],
+      "proposed_type": "concept",
+      "raw_term": "Omni-Bodied Intelligence",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "candidate",
+      "title": "Omni-Bodied Intelligence",
+      "type": "candidate"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-nvidia-ces-20260105",
+          "revision": 1
+        },
+        {
+          "id": "evt-alpamayo-20260105",
+          "revision": 1
+        },
+        {
+          "id": "evt-atlas-20260105",
+          "revision": 1
+        },
+        {
+          "id": "evt-skild-series-c-20260114",
+          "revision": 1
+        },
+        {
+          "id": "evt-aws-physical-ai-20260127",
+          "revision": 1
+        }
+      ],
+      "id": "ins-202601-physical-ai-stack",
+      "interpretation": "CESとAtlas、Skild AIの発表を横断すると、機体、基盤モデル、学習・評価環境、既存業務への統合という異なる機能に事業機会が現れる。",
+      "limitations": "選択した企業の発表からの解釈であり、業界全体の市場規模や水平分業の成立を実証していない。",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "1月：開発・評価・実行の責務分離",
+      "type": "insight"
+    },
+    {
+      "classification": "public",
+      "counterevidence_refs": [],
+      "id": "hyp-physical-ai-testing-adjacency",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "refutation_condition": "顧客課題が実在しない、既存のメーカー機能のみで十分、または統合・安全性検証費用が便益を上回る場合は保留・再設計。",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "機体・モデル・評価環境の組み合わせが増えると、変更影響分析と回帰検証を提供する事業機会が形成される可能性がある。",
+      "status": "proposed",
+      "support_refs": [
+        {
+          "id": "clm-ces-evaluation",
+          "revision": 1
+        },
+        {
+          "id": "clm-alpamayo-closed-loop",
+          "revision": 1
+        },
+        {
+          "id": "clm-atlas-orbit-integration",
+          "revision": 1
+        },
+        {
+          "id": "ins-202601-physical-ai-stack",
+          "revision": 1
+        }
+      ],
+      "test_plan": "ロボット導入企業・メーカーの担当者に検証業務の負荷と支払意思を確認し、実機またはシミュレーションで更新前後の同一タスクの評価工数・再現性を比較する。",
+      "title": "身体知能の評価・統合がSIerの隣接事業になる",
+      "type": "hypothesis"
+    },
+    {
+      "caption": "NVIDIA発表を概念的に再構成。矢印は機能間の利用関係の例で、製品の必須依存や正式な構成図ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "data",
+          "label": "学習資源",
+          "relation": "information-flow",
+          "to": "policy"
+        },
+        {
+          "from": "policy",
+          "label": "評価対象",
+          "relation": "information-flow",
+          "to": "eval"
+        },
+        {
+          "from": "orchestrate",
+          "label": "学習処理",
+          "relation": "dependency",
+          "to": "policy"
+        },
+        {
+          "from": "orchestrate",
+          "label": "評価処理",
+          "relation": "dependency",
+          "to": "eval"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-202601-robotics-development-stack",
+      "message": "1月のNVIDIA発表でモデル・世界生成・シミュレーション評価・計算管理が別の機能として提供された。",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "data",
+          "label": "世界モデル・合成データ",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "policy",
+          "label": "身体知能・行動方策",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "eval",
+          "label": "シミュレーション評価",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "orchestrate",
+          "label": "計算ワークフロー管理",
+          "role": "observation",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "refs": [
+        {
+          "id": "clm-ces-open-models",
+          "revision": 1
+        },
+        {
+          "id": "clm-ces-evaluation",
+          "revision": 1
+        },
+        {
+          "id": "clm-ces-osmo",
+          "revision": 1
+        },
+        {
+          "id": "clm-alpamayo-closed-loop",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "フィジカルAI開発の機能分担",
+      "type": "figure"
+    },
+    {
+      "caption": "Boston Dynamicsの発表に基づく模式図。具体的な通信仕様、導入完了、安全性保証は示していない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "business",
+          "label": "情報連携",
+          "relation": "association",
+          "to": "orbit"
+        },
+        {
+          "from": "orbit",
+          "label": "機体連携",
+          "relation": "association",
+          "to": "atlas"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-202601-atlas-enterprise-integration",
+      "message": "製品発表では身体と業務システムの間に統合ソフトウェアが置かれている。",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "business",
+          "label": "MES・WMS等",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "orbit",
+          "label": "Orbit",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "atlas",
+          "label": "Atlas",
+          "role": "insight",
+          "row": 0
+        }
+      ],
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "refs": [
+        {
+          "id": "clm-atlas-product-announcement",
+          "revision": 1
+        },
+        {
+          "id": "clm-atlas-orbit-integration",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "Atlasと業務システムの接続",
+      "type": "figure"
+    },
+    {
+      "caption": "Skild AI自身の説明を再構成。データの比率・性能向上の因果効果は未確認。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "pre",
+          "label": "学習入力",
+          "relation": "information-flow",
+          "to": "model"
+        },
+        {
+          "from": "post",
+          "label": "追加学習",
+          "relation": "information-flow",
+          "to": "model"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-202601-skild-learning-resources",
+      "message": "シミュレーション・映像による事前学習と遠隔操作・実世界導入による事後学習を分ける。",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "pre",
+          "label": "事前学習：シミュレーション・映像",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "post",
+          "label": "事後学習：遠隔操作・現場",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 1,
+          "id": "model",
+          "label": "Skild Brain",
+          "role": "insight",
+          "row": 0
+        }
+      ],
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "refs": [
+        {
+          "id": "clm-skild-data-flywheel",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "Skild AIが示した学習資源",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202601-robotics-development-stack",
+          "revision": 1
+        },
+        {
+          "id": "fig-202601-atlas-enterprise-integration",
+          "revision": 1
+        },
+        {
+          "id": "fig-202601-skild-learning-resources",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202601-backfill-standard",
+      "manifest_id": "run-d8dfa343ffeb3a1d6f05",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-01-31",
+        "start": "2026-01-01"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026年1月の遡及調査（観測日2026-12-13）。主要な一次情報10件を再確認した選択的な初回バックフィル。全発表の網羅、第三者検証、当時の知識状態の完全再現ではない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-202601-physical-ai-stack",
+                  "revision": 1
+                }
+              ],
+              "text": "身体知能だけでなく、学習環境、シミュレーション評価、機体と業務の統合、開発支援が独立した観測対象になっている。"
+            }
+          ],
+          "heading": "結論"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ces-open-models",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ces-evaluation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ces-osmo",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ces-lerobot",
+                  "revision": 1
+                }
+              ],
+              "text": "1/5 NVIDIA：新しいCosmos・GR00T、Isaac Lab-Arena、OSMO、LeRobot連携を発表。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-alpamayo-outputs",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-alpamayo-dataset",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-alpamayo-closed-loop",
+                  "revision": 1
+                }
+              ],
+              "text": "1/5 Alpamayo：走行軌跡・理由記述を生成するモデル、走行データ、閉ループ評価を提示。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-atlas-product-announcement",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-atlas-deployment-plan",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-atlas-dof",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-atlas-orbit-integration",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-atlas-deepmind-partner",
+                  "revision": 1
+                }
+              ],
+              "text": "1/5 Atlas：製品版公開、HyundaiとGoogle DeepMind向け出荷計画、Orbitによる産業システムとの接続を発表。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-skild-series-c-funding",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-skild-series-c-valuation",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-skild-series-c-lead",
+                  "revision": 1
+                }
+              ],
+              "text": "1/14 Skild AI：14億米ドルの調達、140億米ドル超の評価額を発表。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-meti-robotics-strategy-meeting-1",
+                  "revision": 1
+                }
+              ],
+              "text": "1/21 経済産業省：第1回AIロボティクス戦略検討会議開催。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-aws-physical-ai-application",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-aws-physical-ai-credits",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-aws-physical-ai-support",
+                  "revision": 1
+                }
+              ],
+              "text": "1/27 AWS Japan：開発支援の応募受付を開始。クレジット提供予定は全体で最大600万米ドル規模。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-kimi-k25-release-date",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-kimi-k25-swarm-limit",
+                  "revision": 1
+                }
+              ],
+              "text": "1/27 Kimi K2.5：Agent Swarmを発表。デジタルエージェントの並列化に関する動向。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-prism-release",
+                  "revision": 1
+                }
+              ],
+              "text": "1/27 OpenAI：科学研究用ワークスペースPrismの提供開始を発表。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-project-genie-release",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-project-genie-worlds",
+                  "revision": 1
+                }
+              ],
+              "text": "1/29 Project Genie：米国の対象利用者に生成環境の研究プロトタイプを提供。"
+            }
+          ],
+          "heading": "主要動向"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-physical-ai-testing-adjacency",
+                  "revision": 1
+                }
+              ],
+              "text": "機体・モデル・評価環境の組み合わせが増えると、変更影響分析と回帰検証を提供する事業機会が形成される可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-physical-ai-testing-adjacency",
+                  "revision": 1
+                }
+              ],
+              "text": "モデル更新に伴う再検証の現場負荷を確認し、閉ループ評価と既存業務統合の適用条件を整理する。社内の需要・予算・協業関係はまだ未確認。"
+            }
+          ],
+          "heading": "事業仮説と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026年1月｜フィジカルAIの開発エコシステム",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-202601-robotics-development-stack",
+          "revision": 1
+        },
+        {
+          "id": "fig-202601-skild-learning-resources",
+          "revision": 1
+        }
+      ],
+      "id": "prd-202601-backfill-research",
+      "manifest_id": "run-d8dfa343ffeb3a1d6f05",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-01-31",
+        "start": "2026-01-01"
+      },
+      "profile": "research",
+      "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "2026年1月の遡及調査（観測日2026-12-13）。主要な一次情報10件を再確認した選択的な初回バックフィル。全発表の網羅、第三者検証、当時の知識状態の完全再現ではない。"
+            }
+          ],
+          "heading": "対象と限界"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ces-open-models",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ces-evaluation",
+                  "revision": 1
+                }
+              ],
+              "text": "GR00T N1.6はヒューマノイド向けVLAとして発表された。Isaac Lab-Arenaは仮想環境で方策を評価する。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-alpamayo-outputs",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-alpamayo-dataset",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-alpamayo-closed-loop",
+                  "revision": 1
+                }
+              ],
+              "text": "Alpamayo-R1-10Bは走行軌跡と判断理由を生成し、AlpaSimで閉ループ評価を支援する。データセット規模は1,727時間と報告された。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-skild-data-flywheel",
+                  "revision": 1
+                }
+              ],
+              "text": "Skild AIはシミュレーション・映像・遠隔操作・現場稼働を学習資源としていると説明した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-project-genie-release",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-project-genie-worlds",
+                  "revision": 1
+                }
+              ],
+              "text": "Project Genieは限定的な研究提供であり、操作可能な生成世界を扱う。"
+            }
+          ],
+          "heading": "技術比較"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-alpamayo-closed-loop",
+                  "revision": 1
+                },
+                {
+                  "id": "evt-project-genie-20260129",
+                  "revision": 1
+                }
+              ],
+              "text": "学習用の世界表現と安全性評価に必要な物理的忠実性は区別する。統合システムの評価では、モデルの単発予測だけではなく、状態変化を含む閉ループの再現性が課題になる。"
+            },
+            {
+              "kind": "hypothesis",
+              "refs": [
+                {
+                  "id": "hyp-physical-ai-testing-adjacency",
+                  "revision": 1
+                }
+              ],
+              "text": "機体・モデル・評価環境の組み合わせが増えると、変更影響分析と回帰検証を提供する事業機会が形成される可能性がある。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "hyp-physical-ai-testing-adjacency",
+                  "revision": 1
+                }
+              ],
+              "text": "同じタスクに対するモデル更新前後の成功率、介入頻度、評価工数、シミュレーションと実機の差分を測定する。"
+            }
+          ],
+          "heading": "研究課題"
+        }
+      ],
+      "status": "draft",
+      "title": "2026年1月｜研究ダイジェスト：学習・評価・実機統合",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-d8dfa343ffeb3a1d6f05",
+  "schema_version": "1.0"
+}

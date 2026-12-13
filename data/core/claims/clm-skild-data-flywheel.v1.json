@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業による学習方針説明。個々の寄与率は未確認。",
+  "evidence": [
+    {
+      "locator": "The Skild Data Flywheel",
+      "source": {
+        "id": "src-skild-series-c-20260114",
+        "revision": 1
+      },
+      "support": "Skild AIはシミュレーション、映像、遠隔操作、実世界導入の四つを学習資源として説明した。"
+    }
+  ],
+  "id": "clm-skild-data-flywheel",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Skild AIはシミュレーション、映像、遠隔操作、実世界導入の四つを学習資源として説明した。",
+  "status": "verified",
+  "title": "Skild AIの学習資源",
+  "type": "claim"
+}

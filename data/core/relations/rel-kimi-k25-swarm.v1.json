@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "冒頭のAgent Swarm説明",
+      "source": {
+        "id": "src-kimi-k25-tech",
+        "revision": 1
+      },
+      "support": "K2.5がAgent Swarmを導入。"
+    }
+  ],
+  "id": "rel-kimi-k25-swarm",
+  "object": {
+    "id": "ent-agent-swarm",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "relation_type": "uses",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-kimi-k2-5",
+    "revision": 1
+  },
+  "title": "Kimi K2.5とAgent Swarm",
+  "type": "relation"
+}

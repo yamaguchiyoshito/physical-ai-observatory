@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業の説明。任意の機体・タスクへの対応を実証したとは扱わない。",
+  "evidence": [
+    {
+      "locator": "The Vision: Omni-Bodied Intelligence",
+      "source": {
+        "id": "src-skild-series-c-20260114",
+        "revision": 1
+      },
+      "support": "Skild Brainは機体やタスクを横断する汎用化を目標とする。"
+    }
+  ],
+  "id": "clm-skild-cross-embodiment",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Skild Brainは機体やタスクを横断する汎用化を目標とする。",
+  "status": "verified",
+  "title": "Skild Brainの設計目標",
+  "type": "claim"
+}

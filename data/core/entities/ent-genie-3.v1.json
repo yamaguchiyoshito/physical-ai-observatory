@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Genie 3",
+  "categories": [
+    "world-models"
+  ],
+  "classification": "public",
+  "definition": "インタラクティブな環境を生成するGoogle DeepMindのワールドモデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "Genie 3の先行研究説明",
+      "source": {
+        "id": "src-google-project-genie-20260129",
+        "revision": 1
+      },
+      "support": "インタラクティブな環境を生成するGoogle DeepMindのワールドモデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-genie-3",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Genie 3",
+  "type": "entity"
+}

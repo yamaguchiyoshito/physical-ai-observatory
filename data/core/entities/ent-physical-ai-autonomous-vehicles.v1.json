@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "PhysicalAI-Autonomous-Vehicles",
+  "categories": [
+    "data-and-simulation"
+  ],
+  "classification": "public",
+  "definition": "複数センサーによる走行データセット。",
+  "entity_type": "dataset",
+  "evidence": [
+    {
+      "locator": "PhysicalAI-Autonomous-Vehicles dataset",
+      "source": {
+        "id": "src-nvidia-alpamayo-20260105",
+        "revision": 1
+      },
+      "support": "複数センサーによる走行データセット。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-physical-ai-autonomous-vehicles",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "PhysicalAI-Autonomous-Vehicles",
+  "type": "entity"
+}

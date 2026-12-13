@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Agent Swarm",
+  "categories": [
+    "agent-ai"
+  ],
+  "classification": "public",
+  "definition": "複数のサブエージェントに作業を分配・並列実行する方式。Kimiの発表では自律編成を特徴とする。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "冒頭のAgent Swarm説明",
+      "source": {
+        "id": "src-kimi-k25-tech",
+        "revision": 1
+      },
+      "support": "複数のサブエージェントに作業を分配・並列実行する方式。Kimiの発表では自律編成を特徴とする。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-agent-swarm",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Agent Swarm",
+  "type": "entity"
+}

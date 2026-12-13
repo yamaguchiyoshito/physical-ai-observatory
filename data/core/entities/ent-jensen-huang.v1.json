@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Jensen Huang",
+  "categories": [
+    "market-and-policy"
+  ],
+  "classification": "public",
+  "definition": "CES 2026の発表資料でNVIDIAの創業者兼CEOとして記載された人物。",
+  "entity_type": "person",
+  "evidence": [
+    {
+      "locator": "冒頭のCEOコメント",
+      "source": {
+        "id": "src-nvidia-ces-2026",
+        "revision": 1
+      },
+      "support": "CES 2026の発表資料でNVIDIAの創業者兼CEOとして記載された人物。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-jensen-huang",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "name_ja": "ジェンスン・フアン",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Jensen Huang",
+  "type": "entity"
+}

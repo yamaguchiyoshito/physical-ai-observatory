@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Alpamayo-R1-10B",
+  "categories": [
+    "embodied-intelligence",
+    "autonomous-driving"
+  ],
+  "classification": "public",
+  "definition": "自動運転向けの走行軌跡と判断理由の記述を生成するモデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "Alpamayo-R1-10B model",
+      "source": {
+        "id": "src-nvidia-alpamayo-20260105",
+        "revision": 1
+      },
+      "support": "自動運転向けの走行軌跡と判断理由の記述を生成するモデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-alpamayo-r1-10b",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Alpamayo-R1-10B",
+  "type": "entity"
+}

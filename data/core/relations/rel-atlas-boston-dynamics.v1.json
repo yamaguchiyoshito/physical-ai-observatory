@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "製品版発表",
+      "source": {
+        "id": "src-boston-dynamics-atlas-20260105",
+        "revision": 1
+      },
+      "support": "Boston Dynamicsが製品版を発表。"
+    }
+  ],
+  "id": "rel-atlas-boston-dynamics",
+  "object": {
+    "id": "ent-boston-dynamics",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-atlas",
+    "revision": 1
+  },
+  "title": "Atlasの開発主体",
+  "type": "relation"
+}

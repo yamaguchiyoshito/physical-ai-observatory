@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "提供者による機能説明。個別顧客の統合工数・運用品質は未確認。",
+  "evidence": [
+    {
+      "locator": "MES/WMS接続の段落",
+      "source": {
+        "id": "src-boston-dynamics-atlas-20260105",
+        "revision": 1
+      },
+      "support": "発表資料はOrbitを通じたMES・WMS等との接続を説明している。"
+    }
+  ],
+  "id": "clm-atlas-orbit-integration",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "発表資料はOrbitを通じたMES・WMS等との接続を説明している。",
+  "status": "verified",
+  "title": "Atlasと産業システムの接続",
+  "type": "claim"
+}

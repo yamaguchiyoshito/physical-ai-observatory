@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業発表。速度改善の定量比較は対象外。",
+  "evidence": [
+    {
+      "locator": "New Open-Source Simulation and Compute Frameworks for Robotics Development",
+      "source": {
+        "id": "src-nvidia-ces-2026",
+        "revision": 1
+      },
+      "support": "NVIDIAはロボット開発ワークフローを複数の計算環境で管理するOSMOを発表した。"
+    }
+  ],
+  "id": "clm-ces-osmo",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAはロボット開発ワークフローを複数の計算環境で管理するOSMOを発表した。",
+  "status": "verified",
+  "title": "NVIDIA OSMO",
+  "type": "claim"
+}

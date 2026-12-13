@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": "2026-01-05",
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "News Summary",
+      "source": {
+        "id": "src-nvidia-ces-2026",
+        "revision": 1
+      },
+      "support": "IsaacとLeRobotの統合を発表。"
+    }
+  ],
+  "id": "rel-nvidia-hugging-face-ces",
+  "object": {
+    "id": "ent-hugging-face",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "relation_type": "partners_with",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-nvidia",
+    "revision": 1
+  },
+  "title": "NVIDIAとHugging Faceの連携",
+  "type": "relation"
+}

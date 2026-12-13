@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "製品発表。舞台実演は試作機。商用稼働実績とは区別。",
+  "evidence": [
+    {
+      "locator": "冒頭の製品版公開段落",
+      "source": {
+        "id": "src-boston-dynamics-atlas-20260105",
+        "revision": 1
+      },
+      "support": "Boston DynamicsはCESで電動ヒューマノイドAtlasの製品版を公開した。"
+    }
+  ],
+  "id": "clm-atlas-product-announcement",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Boston DynamicsはCESで電動ヒューマノイドAtlasの製品版を公開した。",
+  "status": "verified",
+  "title": "Atlas製品版公開",
+  "type": "claim"
+}

@@ -1,0 +1,61 @@
+{
+  "caption": "Boston Dynamicsの発表に基づく模式図。具体的な通信仕様、導入完了、安全性保証は示していない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "business",
+      "label": "情報連携",
+      "relation": "association",
+      "to": "orbit"
+    },
+    {
+      "from": "orbit",
+      "label": "機体連携",
+      "relation": "association",
+      "to": "atlas"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-202601-atlas-enterprise-integration",
+  "message": "製品発表では身体と業務システムの間に統合ソフトウェアが置かれている。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "business",
+      "label": "MES・WMS等",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "orbit",
+      "label": "Orbit",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "atlas",
+      "label": "Atlas",
+      "role": "insight",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "refs": [
+    {
+      "id": "clm-atlas-product-announcement",
+      "revision": 1
+    },
+    {
+      "id": "clm-atlas-orbit-integration",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "Atlasと業務システムの接続",
+  "type": "figure"
+}

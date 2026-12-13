@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "NVIDIA",
+  "categories": [
+    "edge-compute",
+    "robotics"
+  ],
+  "classification": "public",
+  "definition": "GPUおよびフィジカルAI向けモデル・開発基盤を提供する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "News Summary",
+      "source": {
+        "id": "src-nvidia-ces-2026",
+        "revision": 1
+      },
+      "support": "GPUおよびフィジカルAI向けモデル・開発基盤を提供する企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-nvidia",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "NVIDIA",
+  "type": "entity"
+}

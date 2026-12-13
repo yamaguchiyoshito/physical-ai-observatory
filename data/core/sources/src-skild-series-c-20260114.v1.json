@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-skild-series-c-20260114",
+  "notes": "発表主体の一次資料。2026年12月13日に遡及確認。",
+  "published_on": "2026-01-14",
+  "publisher": "Skild AI",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Announcing Series C",
+  "type": "source",
+  "url": "https://skild.ai/blogs/series-c"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Kimi K2.5",
+  "categories": [
+    "agent-ai"
+  ],
+  "classification": "public",
+  "definition": "画像・テキストを扱い、複数のサブエージェントの編成機能を持つモデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "冒頭のモデル概要",
+      "source": {
+        "id": "src-kimi-k25-tech",
+        "revision": 1
+      },
+      "support": "画像・テキストを扱い、複数のサブエージェントの編成機能を持つモデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-kimi-k2-5",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Kimi K2.5",
+  "type": "entity"
+}

@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-nvidia-alpamayo-20260105",
+  "notes": "発表主体の一次資料。2026年12月13日に遡及確認。",
+  "published_on": "2026-01-05",
+  "publisher": "NVIDIA",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Building Autonomous Vehicles That Reason with NVIDIA Alpamayo",
+  "type": "source",
+  "url": "https://developer.nvidia.com/blog/building-autonomous-vehicles-that-reason-with-nvidia-alpamayo/?linkId=100000401196583&ncid=so-link-442337-vt03"
+}

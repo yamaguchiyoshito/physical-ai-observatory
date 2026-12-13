@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-kimi-agent-swarm-help",
+  "notes": "後日更新されたヘルプ。2026-01-27のK2.5発表に関する記述だけを使用。",
+  "published_on": null,
+  "publisher": "Moonshot AI",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Kimi Agent Swarm Multi-Agent Collaboration Mode",
+  "type": "source",
+  "url": "https://www.kimi.com/en/help/agent/agent-swarm"
+}

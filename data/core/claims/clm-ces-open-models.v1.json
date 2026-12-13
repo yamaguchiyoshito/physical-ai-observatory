@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "2026-01-05の企業発表。個別モデルの実機性能や商用利用条件は未検証。",
+  "evidence": [
+    {
+      "locator": "New Open Models Advance Robot Learning and Reasoning",
+      "source": {
+        "id": "src-nvidia-ces-2026",
+        "revision": 1
+      },
+      "support": "NVIDIAはCESでCosmos Predict 2.5、Transfer 2.5、Reason 2、Isaac GR00T N1.6を発表した。"
+    }
+  ],
+  "id": "clm-ces-open-models",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "NVIDIAはCESでCosmos Predict 2.5、Transfer 2.5、Reason 2、Isaac GR00T N1.6を発表した。",
+  "status": "verified",
+  "title": "CosmosとGR00Tの新モデル",
+  "type": "claim"
+}

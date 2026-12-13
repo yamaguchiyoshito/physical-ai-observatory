@@ -1,0 +1,139 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-202601-robotics-development-stack",
+      "revision": 1
+    },
+    {
+      "id": "fig-202601-skild-learning-resources",
+      "revision": 1
+    }
+  ],
+  "id": "prd-202601-backfill-research",
+  "manifest_id": "run-d8dfa343ffeb3a1d6f05",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-01-31",
+    "start": "2026-01-01"
+  },
+  "profile": "research",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "2026年1月の遡及調査（観測日2026-12-13）。主要な一次情報10件を再確認した選択的な初回バックフィル。全発表の網羅、第三者検証、当時の知識状態の完全再現ではない。"
+        }
+      ],
+      "heading": "対象と限界"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-ces-open-models",
+              "revision": 1
+            },
+            {
+              "id": "clm-ces-evaluation",
+              "revision": 1
+            }
+          ],
+          "text": "GR00T N1.6はヒューマノイド向けVLAとして発表された。Isaac Lab-Arenaは仮想環境で方策を評価する。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-alpamayo-outputs",
+              "revision": 1
+            },
+            {
+              "id": "clm-alpamayo-dataset",
+              "revision": 1
+            },
+            {
+              "id": "clm-alpamayo-closed-loop",
+              "revision": 1
+            }
+          ],
+          "text": "Alpamayo-R1-10Bは走行軌跡と判断理由を生成し、AlpaSimで閉ループ評価を支援する。データセット規模は1,727時間と報告された。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-skild-data-flywheel",
+              "revision": 1
+            }
+          ],
+          "text": "Skild AIはシミュレーション・映像・遠隔操作・現場稼働を学習資源としていると説明した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-project-genie-release",
+              "revision": 1
+            },
+            {
+              "id": "clm-project-genie-worlds",
+              "revision": 1
+            }
+          ],
+          "text": "Project Genieは限定的な研究提供であり、操作可能な生成世界を扱う。"
+        }
+      ],
+      "heading": "技術比較"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-alpamayo-closed-loop",
+              "revision": 1
+            },
+            {
+              "id": "evt-project-genie-20260129",
+              "revision": 1
+            }
+          ],
+          "text": "学習用の世界表現と安全性評価に必要な物理的忠実性は区別する。統合システムの評価では、モデルの単発予測だけではなく、状態変化を含む閉ループの再現性が課題になる。"
+        },
+        {
+          "kind": "hypothesis",
+          "refs": [
+            {
+              "id": "hyp-physical-ai-testing-adjacency",
+              "revision": 1
+            }
+          ],
+          "text": "機体・モデル・評価環境の組み合わせが増えると、変更影響分析と回帰検証を提供する事業機会が形成される可能性がある。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "hyp-physical-ai-testing-adjacency",
+              "revision": 1
+            }
+          ],
+          "text": "同じタスクに対するモデル更新前後の成功率、介入頻度、評価工数、シミュレーションと実機の差分を測定する。"
+        }
+      ],
+      "heading": "研究課題"
+    }
+  ],
+  "status": "draft",
+  "title": "2026年1月｜研究ダイジェスト：学習・評価・実機統合",
+  "type": "product"
+}

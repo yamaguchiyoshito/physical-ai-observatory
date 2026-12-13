@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "後日更新された公式ヘルプによる遡及確認。",
+  "evidence": [
+    {
+      "locator": "Agent Swarm Capabilities",
+      "source": {
+        "id": "src-kimi-agent-swarm-help",
+        "revision": 1
+      },
+      "support": "Moonshot AIは2026年1月27日にKimi K2.5とAgent Swarmを発表した。"
+    }
+  ],
+  "id": "clm-kimi-k25-release-date",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Moonshot AIは2026年1月27日にKimi K2.5とAgent Swarmを発表した。",
+  "status": "verified",
+  "title": "Kimi K2.5公開日",
+  "type": "claim"
+}

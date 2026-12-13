@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "Genie 3の先行研究説明",
+      "source": {
+        "id": "src-google-project-genie-20260129",
+        "revision": 1
+      },
+      "support": "インタラクティブ環境を生成するワールドモデル。"
+    }
+  ],
+  "id": "rel-genie3-world-model",
+  "object": {
+    "id": "ent-world-model",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "relation_type": "specializes",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-genie-3",
+    "revision": 1
+  },
+  "title": "Genie 3とWorld Model",
+  "type": "relation"
+}

@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-prism-release",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-openai",
+      "revision": 1
+    },
+    {
+      "id": "ent-openai-prism",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-01-27:prism-20260127",
+  "event_kind": "release",
+  "id": "evt-prism-20260127",
+  "observed_on": "2026-12-13",
+  "occurred_on": "2026-01-27",
+  "published_on": "2026-01-27",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "科学研究のワークフロー支援。フィジカルAI固有の性能ではない。",
+  "title": "OpenAI：研究ワークスペースPrism",
+  "type": "event"
+}

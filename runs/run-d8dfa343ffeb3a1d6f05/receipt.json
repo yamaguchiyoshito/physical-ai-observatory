@@ -1,0 +1,470 @@
+{
+  "accepted_at": "2026-12-13T12:17:04.037557+09:00",
+  "added": [
+    {
+      "id": "src-nvidia-ces-2026",
+      "revision": 1
+    },
+    {
+      "id": "src-nvidia-alpamayo-20260105",
+      "revision": 1
+    },
+    {
+      "id": "src-boston-dynamics-atlas-20260105",
+      "revision": 1
+    },
+    {
+      "id": "src-skild-series-c-20260114",
+      "revision": 1
+    },
+    {
+      "id": "src-meti-ai-robotics-meeting-1",
+      "revision": 1
+    },
+    {
+      "id": "src-aws-japan-physical-ai-program-20260127",
+      "revision": 1
+    },
+    {
+      "id": "src-kimi-k25-tech",
+      "revision": 1
+    },
+    {
+      "id": "src-kimi-agent-swarm-help",
+      "revision": 1
+    },
+    {
+      "id": "src-google-project-genie-20260129",
+      "revision": 1
+    },
+    {
+      "id": "src-openai-prism-20260127",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-reason-2",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-predict-2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-cosmos-transfer-2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-groot-n1-6",
+      "revision": 1
+    },
+    {
+      "id": "ent-isaac-lab-arena",
+      "revision": 1
+    },
+    {
+      "id": "ent-nvidia-osmo",
+      "revision": 1
+    },
+    {
+      "id": "ent-hugging-face",
+      "revision": 1
+    },
+    {
+      "id": "ent-lerobot",
+      "revision": 1
+    },
+    {
+      "id": "ent-jensen-huang",
+      "revision": 1
+    },
+    {
+      "id": "ent-vla",
+      "revision": 1
+    },
+    {
+      "id": "ent-world-model",
+      "revision": 1
+    },
+    {
+      "id": "ent-alpamayo-r1-10b",
+      "revision": 1
+    },
+    {
+      "id": "ent-alpasim",
+      "revision": 1
+    },
+    {
+      "id": "ent-physical-ai-autonomous-vehicles",
+      "revision": 1
+    },
+    {
+      "id": "ent-marco-pavone",
+      "revision": 1
+    },
+    {
+      "id": "ent-closed-loop-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "ent-boston-dynamics",
+      "revision": 1
+    },
+    {
+      "id": "ent-atlas",
+      "revision": 1
+    },
+    {
+      "id": "ent-boston-dynamics-orbit",
+      "revision": 1
+    },
+    {
+      "id": "ent-hyundai-motor-group",
+      "revision": 1
+    },
+    {
+      "id": "ent-google-deepmind",
+      "revision": 1
+    },
+    {
+      "id": "ent-robert-playter",
+      "revision": 1
+    },
+    {
+      "id": "ent-skild-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-skild-brain",
+      "revision": 1
+    },
+    {
+      "id": "ent-softbank",
+      "revision": 1
+    },
+    {
+      "id": "ent-meti",
+      "revision": 1
+    },
+    {
+      "id": "ent-aws-japan",
+      "revision": 1
+    },
+    {
+      "id": "ent-aws-physical-ai-development-support",
+      "revision": 1
+    },
+    {
+      "id": "ent-moonshot-ai",
+      "revision": 1
+    },
+    {
+      "id": "ent-kimi-k2-5",
+      "revision": 1
+    },
+    {
+      "id": "ent-agent-swarm",
+      "revision": 1
+    },
+    {
+      "id": "ent-project-genie",
+      "revision": 1
+    },
+    {
+      "id": "ent-genie-3",
+      "revision": 1
+    },
+    {
+      "id": "ent-openai",
+      "revision": 1
+    },
+    {
+      "id": "ent-openai-prism",
+      "revision": 1
+    },
+    {
+      "id": "clm-ces-open-models",
+      "revision": 1
+    },
+    {
+      "id": "clm-ces-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "clm-ces-osmo",
+      "revision": 1
+    },
+    {
+      "id": "clm-ces-lerobot",
+      "revision": 1
+    },
+    {
+      "id": "evt-nvidia-ces-20260105",
+      "revision": 1
+    },
+    {
+      "id": "clm-alpamayo-outputs",
+      "revision": 1
+    },
+    {
+      "id": "clm-alpamayo-dataset",
+      "revision": 1
+    },
+    {
+      "id": "clm-alpamayo-closed-loop",
+      "revision": 1
+    },
+    {
+      "id": "evt-alpamayo-20260105",
+      "revision": 1
+    },
+    {
+      "id": "clm-atlas-product-announcement",
+      "revision": 1
+    },
+    {
+      "id": "clm-atlas-deployment-plan",
+      "revision": 1
+    },
+    {
+      "id": "clm-atlas-dof",
+      "revision": 1
+    },
+    {
+      "id": "clm-atlas-orbit-integration",
+      "revision": 1
+    },
+    {
+      "id": "clm-atlas-deepmind-partner",
+      "revision": 1
+    },
+    {
+      "id": "evt-atlas-20260105",
+      "revision": 1
+    },
+    {
+      "id": "clm-skild-series-c-funding",
+      "revision": 1
+    },
+    {
+      "id": "clm-skild-series-c-valuation",
+      "revision": 1
+    },
+    {
+      "id": "clm-skild-series-c-lead",
+      "revision": 1
+    },
+    {
+      "id": "clm-skild-cross-embodiment",
+      "revision": 1
+    },
+    {
+      "id": "clm-skild-data-flywheel",
+      "revision": 1
+    },
+    {
+      "id": "evt-skild-series-c-20260114",
+      "revision": 1
+    },
+    {
+      "id": "clm-meti-robotics-strategy-meeting-1",
+      "revision": 1
+    },
+    {
+      "id": "evt-meti-ai-robotics-20260121",
+      "revision": 1
+    },
+    {
+      "id": "clm-aws-physical-ai-application",
+      "revision": 1
+    },
+    {
+      "id": "clm-aws-physical-ai-credits",
+      "revision": 1
+    },
+    {
+      "id": "clm-aws-physical-ai-support",
+      "revision": 1
+    },
+    {
+      "id": "evt-aws-physical-ai-20260127",
+      "revision": 1
+    },
+    {
+      "id": "clm-kimi-k25-release-date",
+      "revision": 1
+    },
+    {
+      "id": "clm-kimi-k25-swarm-limit",
+      "revision": 1
+    },
+    {
+      "id": "clm-kimi-k25-swarm-speed",
+      "revision": 1
+    },
+    {
+      "id": "evt-kimi-k25-20260127",
+      "revision": 1
+    },
+    {
+      "id": "clm-project-genie-release",
+      "revision": 1
+    },
+    {
+      "id": "clm-project-genie-worlds",
+      "revision": 1
+    },
+    {
+      "id": "evt-project-genie-20260129",
+      "revision": 1
+    },
+    {
+      "id": "clm-prism-release",
+      "revision": 1
+    },
+    {
+      "id": "evt-prism-20260127",
+      "revision": 1
+    },
+    {
+      "id": "rel-cosmos-reason-2-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-cosmos-predict-2-5-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-cosmos-transfer-2-5-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-groot-n1-6-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-isaac-lab-arena-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-nvidia-osmo-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-groot-vla",
+      "revision": 1
+    },
+    {
+      "id": "rel-cosmos-predict-2-5-world-model",
+      "revision": 1
+    },
+    {
+      "id": "rel-cosmos-transfer-2-5-world-model",
+      "revision": 1
+    },
+    {
+      "id": "rel-nvidia-hugging-face-ces",
+      "revision": 1
+    },
+    {
+      "id": "rel-jensen-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-alpamayo-nvidia",
+      "revision": 1
+    },
+    {
+      "id": "rel-alpamayo-vla",
+      "revision": 1
+    },
+    {
+      "id": "rel-alpasim-closed-loop",
+      "revision": 1
+    },
+    {
+      "id": "rel-atlas-boston-dynamics",
+      "revision": 1
+    },
+    {
+      "id": "rel-atlas-orbit",
+      "revision": 1
+    },
+    {
+      "id": "rel-boston-deepmind-20260105",
+      "revision": 1
+    },
+    {
+      "id": "rel-playter-boston-dynamics",
+      "revision": 1
+    },
+    {
+      "id": "rel-skild-brain-skild-ai",
+      "revision": 1
+    },
+    {
+      "id": "rel-softbank-skild-investment",
+      "revision": 1
+    },
+    {
+      "id": "rel-kimi-k25-moonshot",
+      "revision": 1
+    },
+    {
+      "id": "rel-kimi-k25-swarm",
+      "revision": 1
+    },
+    {
+      "id": "rel-project-genie-genie3",
+      "revision": 1
+    },
+    {
+      "id": "rel-genie3-world-model",
+      "revision": 1
+    },
+    {
+      "id": "rel-prism-openai",
+      "revision": 1
+    },
+    {
+      "id": "can-omni-bodied-intelligence",
+      "revision": 1
+    },
+    {
+      "id": "ins-202601-physical-ai-stack",
+      "revision": 1
+    },
+    {
+      "id": "hyp-physical-ai-testing-adjacency",
+      "revision": 1
+    },
+    {
+      "id": "fig-202601-robotics-development-stack",
+      "revision": 1
+    },
+    {
+      "id": "fig-202601-atlas-enterprise-integration",
+      "revision": 1
+    },
+    {
+      "id": "fig-202601-skild-learning-resources",
+      "revision": 1
+    },
+    {
+      "id": "prd-202601-backfill-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-202601-backfill-research",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "709299963f23a926d3b1755f8b4ec159f4210ac7fa88ef043db96dc1b2dfd2f5",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-d8dfa343ffeb3a1d6f05",
+  "warnings": []
+}

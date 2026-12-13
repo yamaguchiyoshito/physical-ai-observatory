@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "支援予定。個別企業の成果や採択は未確認。",
+  "evidence": [
+    {
+      "locator": "プログラム内容",
+      "source": {
+        "id": "src-aws-japan-physical-ai-program-20260127",
+        "revision": 1
+      },
+      "support": "AWSは技術支援、クレジット、コミュニティ形成、事業展開支援を提供すると発表した。"
+    }
+  ],
+  "id": "clm-aws-physical-ai-support",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "AWSは技術支援、クレジット、コミュニティ形成、事業展開支援を提供すると発表した。",
+  "status": "verified",
+  "title": "AWS支援の範囲",
+  "type": "claim"
+}

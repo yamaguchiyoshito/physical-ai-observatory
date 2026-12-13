@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "World Model",
+  "categories": [
+    "world-models"
+  ],
+  "classification": "public",
+  "definition": "環境の状態やその変化を表現・予測するモデル。予測形式や物理的整合性は実装に依存する。",
+  "entity_type": "concept",
+  "evidence": [
+    {
+      "locator": "Cosmos Predict / Transferの説明",
+      "source": {
+        "id": "src-nvidia-ces-2026",
+        "revision": 1
+      },
+      "support": "環境の状態やその変化を表現・予測するモデル。予測形式や物理的整合性は実装に依存する。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-world-model",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "name_ja": "ワールドモデル",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "World Model",
+  "type": "entity"
+}

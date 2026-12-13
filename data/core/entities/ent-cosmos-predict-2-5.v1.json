@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Cosmos Predict 2.5",
+  "categories": [
+    "world-models",
+    "data-and-simulation"
+  ],
+  "classification": "public",
+  "definition": "物理環境の合成データ生成や評価に使われるNVIDIAの世界モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "New Open Models Advance Robot Learning and Reasoning",
+      "source": {
+        "id": "src-nvidia-ces-2026",
+        "revision": 1
+      },
+      "support": "物理環境の合成データ生成や評価に使われるNVIDIAの世界モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-cosmos-predict-2-5",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Cosmos Predict 2.5",
+  "type": "entity"
+}

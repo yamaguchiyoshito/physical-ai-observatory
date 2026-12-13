@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "METI"
+  ],
+  "canonical_name": "経済産業省",
+  "categories": [
+    "market-and-policy"
+  ],
+  "classification": "public",
+  "definition": "AIロボティクス戦略検討会議の開催情報を公表する日本の行政機関。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "会議名・問い合わせ先",
+      "source": {
+        "id": "src-meti-ai-robotics-meeting-1",
+        "revision": 1
+      },
+      "support": "AIロボティクス戦略検討会議の開催情報を公表する日本の行政機関。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-meti",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "経済産業省",
+  "type": "entity"
+}

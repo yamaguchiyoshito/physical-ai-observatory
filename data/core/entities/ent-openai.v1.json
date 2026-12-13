@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "OpenAI",
+  "categories": [
+    "agent-ai"
+  ],
+  "classification": "public",
+  "definition": "AIモデルおよび研究支援ワークスペースを開発・提供する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "Introducing Prism",
+      "source": {
+        "id": "src-openai-prism-20260127",
+        "revision": 1
+      },
+      "support": "AIモデルおよび研究支援ワークスペースを開発・提供する企業。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-openai",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "OpenAI",
+  "type": "entity"
+}

@@ -1,0 +1,24 @@
+{
+  "classification": "public",
+  "context": "Skild AIの発表で使われる表現。一般概念として定義を確定する前に研究上の用例と企業固有の意味を照合する。",
+  "evidence": [
+    {
+      "locator": "The Vision: Omni-Bodied Intelligence",
+      "source": {
+        "id": "src-skild-series-c-20260114",
+        "revision": 1
+      },
+      "support": "同社の機体横断型知能に関する表現。"
+    }
+  ],
+  "id": "can-omni-bodied-intelligence",
+  "possible_matches": [],
+  "proposed_type": "concept",
+  "raw_term": "Omni-Bodied Intelligence",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "candidate",
+  "title": "Omni-Bodied Intelligence",
+  "type": "candidate"
+}

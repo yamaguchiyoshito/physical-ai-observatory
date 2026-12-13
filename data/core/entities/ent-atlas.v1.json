@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "Atlas",
+  "categories": [
+    "robotics",
+    "industrial-adoption"
+  ],
+  "classification": "public",
+  "definition": "Boston Dynamicsの電動ヒューマノイド。2026年1月に製品版を発表。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "製品版発表の冒頭",
+      "source": {
+        "id": "src-boston-dynamics-atlas-20260105",
+        "revision": 1
+      },
+      "support": "Boston Dynamicsの電動ヒューマノイド。2026年1月に製品版を発表。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-atlas",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Atlas",
+  "type": "entity"
+}

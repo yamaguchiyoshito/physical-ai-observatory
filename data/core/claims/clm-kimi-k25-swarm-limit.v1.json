@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "K2.5発表時の上限。後継版や物理ロボットの協調能力ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭のAgent Swarm説明",
+      "source": {
+        "id": "src-kimi-k25-tech",
+        "revision": 1
+      },
+      "support": "Kimi K2.5は最大100サブエージェントによる並列作業をサポートすると発表された。"
+    }
+  ],
+  "id": "clm-kimi-k25-swarm-limit",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Kimi K2.5は最大100サブエージェントによる並列作業をサポートすると発表された。",
+  "status": "verified",
+  "title": "K2.5のサブエージェント規模",
+  "type": "claim"
+}

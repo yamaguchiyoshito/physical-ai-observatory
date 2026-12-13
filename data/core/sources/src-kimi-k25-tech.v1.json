@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-kimi-k25-tech",
+  "notes": "本文に掲載日を確認できなかったためnull。発表日は別の公式ヘルプで確認。",
+  "published_on": null,
+  "publisher": "Moonshot AI",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Kimi K2.5: Visual Agentic Intelligence",
+  "type": "source",
+  "url": "https://www.kimi.com/en/blog/kimi-k2-5"
+}

@@ -1,0 +1,34 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-nvidia-ces-20260105",
+      "revision": 1
+    },
+    {
+      "id": "evt-alpamayo-20260105",
+      "revision": 1
+    },
+    {
+      "id": "evt-atlas-20260105",
+      "revision": 1
+    },
+    {
+      "id": "evt-skild-series-c-20260114",
+      "revision": 1
+    },
+    {
+      "id": "evt-aws-physical-ai-20260127",
+      "revision": 1
+    }
+  ],
+  "id": "ins-202601-physical-ai-stack",
+  "interpretation": "CESとAtlas、Skild AIの発表を横断すると、機体、基盤モデル、学習・評価環境、既存業務への統合という異なる機能に事業機会が現れる。",
+  "limitations": "選択した企業の発表からの解釈であり、業界全体の市場規模や水平分業の成立を実証していない。",
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "1月：開発・評価・実行の責務分離",
+  "type": "insight"
+}

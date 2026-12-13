@@ -1,0 +1,31 @@
+{
+  "classification": "public",
+  "effective_from": null,
+  "effective_until": null,
+  "evidence": [
+    {
+      "locator": "Agent Swarm Capabilities",
+      "source": {
+        "id": "src-kimi-agent-swarm-help",
+        "revision": 1
+      },
+      "support": "Moonshot AIがK2.5を公開。"
+    }
+  ],
+  "id": "rel-kimi-k25-moonshot",
+  "object": {
+    "id": "ent-moonshot-ai",
+    "revision": 1
+  },
+  "recorded_at": "2026-12-13T12:17:03.916508+09:00",
+  "relation_type": "developed_by",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "subject": {
+    "id": "ent-kimi-k2-5",
+    "revision": 1
+  },
+  "title": "Kimi K2.5の開発主体",
+  "type": "relation"
+}

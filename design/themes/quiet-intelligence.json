@@ -1,6 +1,6 @@
 {
   "id": "quiet-intelligence",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "approved-design-foundation",
   "runtime_status": "exploration-migrated",
   "legacy_runtime_tokens": "design/tokens.json",
@@ -36,7 +36,7 @@
     "reader": "active",
     "exploration_layout": "active",
     "decision_layout": "pending",
-    "figure_geometry": "pending",
+    "figure_geometry": "experience-active",
     "accessibility_review": "pending"
   }
 }

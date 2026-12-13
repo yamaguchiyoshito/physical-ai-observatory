@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "spacing_px": {
     "xs": 4,
     "s": 8,
@@ -42,7 +42,18 @@
     "node_radius_px": 6,
     "stroke_px": 1.5,
     "emphasis_stroke_px": 2,
-    "min_rendered_label_px": 14
+    "min_rendered_label_px": 14,
+    "graph_node_width_px": 208,
+    "graph_column_gap_px": 160,
+    "graph_row_gap_px": 112,
+    "edge_clearance_px": 12,
+    "edge_label_padding_px": 8,
+    "edge_label_max_width_px": 152,
+    "arrow_length_px": 8,
+    "chart_label_width_px": 208,
+    "chart_plot_min_width_px": 264,
+    "chart_bar_height_px": 20,
+    "chart_row_gap_px": 24
   },
   "density": {
     "reading": {

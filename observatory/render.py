@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from html import escape as e
 from math import hypot
+from .figure_layout import render_readable_figure
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -27,6 +28,10 @@ def text_lines(lines, x, y, *, size=15, color=None, anchor='start', weight='norm
 
 
 def render_figure(r, *, style=None):
+    # Preserve legacy standalone output. The Experience renderer is a distinct
+    # presentation of the same, already validated Figure IR.
+    if style is not None and 'geometry' in style:
+        return render_readable_figure(r, style)
     # Standalone render retains its legacy palette; Experience supplies tokens.
     ink = style["ink"] if style else COL["ink"]
     edge = style["edge"] if style else "#52665e"

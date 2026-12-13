@@ -1,0 +1,762 @@
+{
+  "model": "GPT-6.2",
+  "notes": "2026-12-13 JST選択的遡及調査。一次発表の検索取得本文、著者プロジェクト資料・要旨の転載、既存Claimに基づく。直接取得の失敗と改訂時点を明示。全探索枠・独立再現・全文検証は未完了。",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-pear-paper",
+      "notes": "初回11/13 UTC（JST 11/14）。直接open失敗。著者要旨のミラー https://borowiecki.dev/abs/2611.18562 でv2（11/20）の要旨と初回投稿メタデータを確認。評価値は調査時点の版でありv1の数値と断定しない。",
+      "published_on": "2026-11-13",
+      "publisher": "Jiaming Tang et al.",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+      "type": "source",
+      "url": "https://arxiv.org/abs/2611.18562"
+    },
+    {
+      "classification": "public",
+      "id": "src-xnova-genbaken-expo",
+      "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。",
+      "published_on": "2026-11-13",
+      "publisher": "XNOVA",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "XNOVA、建設現場向けロボット基盤「現場犬」の展示と提供体制を公表",
+      "type": "source",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000086773.html"
+    },
+    {
+      "classification": "public",
+      "id": "src-ntt-west-kyoto-physical-ai-training",
+      "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。",
+      "published_on": "2026-11-13",
+      "publisher": "NTT西日本",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "NTT西日本がフィジカルAIの発展・振興に向け京都大学と連携を強化",
+      "type": "source",
+      "url": "https://www.ntt-west.co.jp/news/2611/261113a.html"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "事後学習の条件。基盤モデルの事前学習に実演データがないという主張ではない。",
+      "evidence": [
+        {
+          "locator": "調査時点v2 Abstract",
+          "source": {
+            "id": "src-pear-paper",
+            "revision": 1
+          },
+          "support": "PEARは公開重み27B推論モデルを実演なしのシミュレーション強化学習で事後学習し、実機の行動を生成する方式を提案した。"
+        }
+      ],
+      "id": "clm-pear-simulation-rl",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "PEARは公開重み27B推論モデルを実演なしのシミュレーション強化学習で事後学習し、実機の行動を生成する方式を提案した。",
+      "status": "verified",
+      "title": "実演なしの事後学習",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "調査時点のv2要旨。実機とLIBEROは評価環境が異なる。試行分母等の詳細とv1との差は未精査。",
+      "evidence": [
+        {
+          "locator": "v2 Abstract",
+          "source": {
+            "id": "src-pear-paper",
+            "revision": 1
+          },
+          "support": "著者はLIBEROで1.6%から74.4%への改善、学習に使わなかった双腕実機で学習前0%・学習後60%を報告した。"
+        }
+      ],
+      "id": "clm-pear-libero-real",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "著者はLIBEROで1.6%から74.4%への改善、学習に使わなかった双腕実機で学習前0%・学習後60%を報告した。",
+      "status": "verified",
+      "title": "仮想・実機評価の著者報告",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "展示デモ。建設現場の長期自律運用・安全性・省力化実績ではない。",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-xnova-genbaken-expo",
+            "revision": 1
+          },
+          "support": "XNOVAは11月11〜13日の展示会で四足歩行向けナビゲーション現場犬と電動工具を使う双腕機を実演したと公表した。"
+        }
+      ],
+      "id": "clm-xnova-genbaken-demo",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "XNOVAは11月11〜13日の展示会で四足歩行向けナビゲーション現場犬と電動工具を使う双腕機を実演したと公表した。",
+      "status": "verified",
+      "title": "現場向け巡回と施工ロボット",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "計画。契約数、価格確定、提供開始実績は未確認。",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-xnova-genbaken-expo",
+            "revision": 1
+          },
+          "support": "XNOVAは既存機体への後付けまたは機体込みの提供を想定し、2027年1月に一部先行提供、4月に本格提供を予定するとした。"
+        }
+      ],
+      "id": "clm-xnova-genbaken-provision",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "XNOVAは既存機体への後付けまたは機体込みの提供を想定し、2027年1月に一部先行提供、4月に本格提供を予定するとした。",
+      "status": "verified",
+      "title": "建設向け提供計画",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "開発計画。研修実施人数・技能向上・事業効果は未確認。",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-ntt-west-kyoto-physical-ai-training",
+            "revision": 1
+          },
+          "support": "NTT西日本は京都大学成長戦略本部との連携強化とXPACとの共同プログラム開発を発表し、理論・技術動向の学習と実機演習を組み合わせるとした。"
+        }
+      ],
+      "id": "clm-ntt-west-kyoto-training",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "NTT西日本は京都大学成長戦略本部との連携強化とXPACとの共同プログラム開発を発表し、理論・技術動向の学習と実機演習を組み合わせるとした。",
+      "status": "verified",
+      "title": "実機演習を含む人材育成計画",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "PEAR",
+      "categories": [
+        "reinforcement-learning"
+      ],
+      "classification": "public",
+      "definition": "推論モデルのロボット使用能力をシミュレーションで事後学習する基盤。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-pear-paper",
+            "revision": 1
+          },
+          "support": "推論モデルのロボット使用能力をシミュレーションで事後学習する基盤。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-pear-robot-use-rl",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "PEAR",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "XNOVA",
+      "categories": [
+        "construction"
+      ],
+      "classification": "public",
+      "definition": "建設・インフラ向けロボット基盤を開発する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-xnova-genbaken-expo",
+            "revision": 1
+          },
+          "support": "建設・インフラ向けロボット基盤を開発する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-xnova",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "XNOVA",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "現場犬 (GENBA-KEN)",
+      "categories": [
+        "inspection"
+      ],
+      "classification": "public",
+      "definition": "市販の四足機体等へ付加する現場巡回ナビゲーション基盤。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-xnova-genbaken-expo",
+            "revision": 1
+          },
+          "support": "市販の四足機体等へ付加する現場巡回ナビゲーション基盤。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-genbaken",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "現場犬 (GENBA-KEN)",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "NTT West",
+      "categories": [
+        "system-integration"
+      ],
+      "classification": "public",
+      "definition": "電気通信・ICTと施設管理等の社会実装を支援する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-ntt-west-kyoto-physical-ai-training",
+            "revision": 1
+          },
+          "support": "電気通信・ICTと施設管理等の社会実装を支援する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ntt-west",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "NTT West",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Kyoto University",
+      "categories": [
+        "education"
+      ],
+      "classification": "public",
+      "definition": "Physical AI人材育成に関する連携を進める大学。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-ntt-west-kyoto-physical-ai-training",
+            "revision": 1
+          },
+          "support": "Physical AI人材育成に関する連携を進める大学。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-kyoto-university",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Kyoto University",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-pear-simulation-rl",
+          "revision": 1
+        },
+        {
+          "id": "clm-pear-libero-real",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-pear-robot-use-rl",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-13:pear-paper",
+      "event_kind": "research",
+      "id": "evt-pear-paper",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "27Bモデルの事後学習と実機転移の報告。",
+      "title": "PEAR：仮想強化学習によるロボット使用推論",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-xnova-genbaken-demo",
+          "revision": 1
+        },
+        {
+          "id": "clm-xnova-genbaken-provision",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-xnova",
+          "revision": 1
+        },
+        {
+          "id": "ent-genbaken",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-13:xnova-genbaken-expo",
+      "event_kind": "announcement",
+      "id": "evt-xnova-genbaken-expo",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "複数機体対応の巡回基盤と提供予定を公表。",
+      "title": "XNOVA：建設現場向け自律巡回の展示・提供計画",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-ntt-west-kyoto-training",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-ntt-west",
+          "revision": 1
+        },
+        {
+          "id": "ent-kyoto-university",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-13:ntt-west-kyoto-physical-ai-training",
+      "event_kind": "announcement",
+      "id": "evt-ntt-west-kyoto-physical-ai-training",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "座学と実機演習を組み合わせる人材育成プログラムの開発を発表。",
+      "title": "NTT西日本・京都大学：Physical AI人材育成",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-pear-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-xnova-genbaken-expo",
+          "revision": 1
+        },
+        {
+          "id": "evt-ntt-west-kyoto-physical-ai-training",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261113-implementation-capacity",
+      "interpretation": "PEARは仮想経験から行動を獲得する手法、XNOVAは現場への適応と提供方式、NTT西日本等は実機開発を担う人材育成の計画を扱う。",
+      "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "事後学習・現場適応・実装人材という三つの供給能力",
+      "type": "insight"
+    },
+    {
+      "caption": "三つの公表を別々の導入条件として整理した概念図。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "learn",
+          "label": "能力",
+          "relation": "association",
+          "to": "use"
+        },
+        {
+          "from": "field",
+          "label": "適合",
+          "relation": "association",
+          "to": "use"
+        },
+        {
+          "from": "people",
+          "label": "監督",
+          "relation": "association",
+          "to": "use"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261113-adoption-capacity",
+      "message": "学習能力を現場で使うための三つの条件",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "learn",
+          "label": "仮想学習・評価",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "field",
+          "label": "現場固有の適応",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 2,
+          "id": "people",
+          "label": "実機開発・運用人材",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "use",
+          "label": "持続的な業務利用",
+          "role": "insight",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "refs": [
+        {
+          "id": "ins-20261113-implementation-capacity",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "学習能力を現場で使うための三つの条件",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261113-adoption-capacity",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261113-daily-standard",
+      "manifest_id": "run-5d1841e988789cb0e974",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-13",
+        "start": "2026-11-13"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11/13付事象を遡及観測。PEARは11/13 UTC初回投稿だが評価は11/20改訂要旨の調査時点の記述。改訂前から同じ数値だったとは断定しない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-pear-simulation-rl",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pear-libero-real",
+                  "revision": 1
+                }
+              ],
+              "text": "PEARの研究は27Bの推論モデルをロボット使用能力へ適応させるため、実演なしで仮想環境の強化学習を行う。調査時点のv2要旨ではLIBEROで1.6%から74.4%、未学習の双腕実機で学習前0%に対して学習後60%という結果を報告した。仮想と実機の成功率は条件が違うため一つのグラフで順位化しない。事後学習のデータ条件であって基盤モデルの全学習履歴の説明ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-xnova-genbaken-demo",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xnova-genbaken-provision",
+                  "revision": 1
+                }
+              ],
+              "text": "XNOVAは建設現場向け巡回ナビゲーションの現場犬と電動工具を扱う双腕機を展示し、既存の機体への後付けと機体込みの提供方法を説明した。一部の先行導入は2027年1月、本格提供は4月の予定である。会場での動作デモは建設現場の地形・通信・安全条件を含む長期稼働の実証ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ntt-west-kyoto-training",
+                  "revision": 1
+                }
+              ],
+              "text": "NTT西日本は京都大学成長戦略本部との連携を強化し、XPACと共同でPhysical AIの教育プログラムを開発していると発表した。理論の学習と実機演習を組み合わせる構想であり、既に一定数の人材育成や導入効果が達成されたという報告ではない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261113-implementation-capacity",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pear-simulation-rl",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xnova-genbaken-demo",
+                  "revision": 1
+                }
+              ],
+              "text": "仮想環境の強化学習は人がロボットを直接操作して見本を作る作業を減らす可能性を持つ。だが実際の建設現場に投入する際には、現場ごとに異なる配置や障害物、日々の進捗による地図の変化、作業員との共存、通信や停止条件を検証する必要がある。仮想環境で学んだ推論能力と、現場に適合した運用設定を分離して扱えば、課題の失敗が方策の能力不足なのか、環境のモデル化や機体接続の不足なのかを調べられる。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-xnova-genbaken-demo",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xnova-genbaken-provision",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261113-implementation-capacity",
+                  "revision": 1
+                }
+              ],
+              "text": "現場犬のように既存機体へ知能を付加する製品では、機体を製造する能力と現場の要件を動作へ変換する能力を分けて検討できる。機体の移動性能が成立していても、点検地点の定義、撮影・記録、報告先との接続、例外処理が不足すれば仕事としては完結しない。導入者が変更できる設定、提供者が管理するソフトウェア、現場で安全を確認する責任を分け、同じ型の機体を他の現場へ移す場合に何を再設定・再評価するかを記録する。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-ntt-west-kyoto-training",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261113-implementation-capacity",
+                  "revision": 1
+                }
+              ],
+              "text": "人材育成はモデル学習や機体調達とは異なる供給制約に対する投資である。単にAIの使い方を教えるだけではなく、実際のセンサー・制御・学習・業務要件をつなげ、仮想と実機の評価差を確認し、失敗時に安全に復旧できる人材が必要になる。教育の成果は受講者数だけではなく、同一課題を自力で検証できる割合や、現場の条件を正しく試験計画へ変換できるかによって評価したい。これは発表されたカリキュラムの成果ではなく、今後の評価指標の提案である。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "PEARの直接arXiv取得は失敗したため著者要旨のミラーを確認した。原版の全評価条件は未精査。展示・提供計画・教育計画は実績と区別。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-pear-simulation-rl",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pear-libero-real",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xnova-genbaken-provision",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ntt-west-kyoto-training",
+                  "revision": 1
+                }
+              ],
+              "text": "実機試行数、仮想環境の追加学習費用、現場固有の設定と検証工数、対応機体・安全停止、人材教育での自立的な試験実施能力を追う。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-13｜仮想学習・現場適応・実機人材を独立に設計する",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261113-brief",
+      "manifest_id": "run-5d1841e988789cb0e974",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-13",
+        "start": "2026-11-13"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-pear-simulation-rl",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-pear-libero-real",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xnova-genbaken-demo",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ntt-west-kyoto-training",
+                  "revision": 1
+                }
+              ],
+              "text": "PEARは仮想強化学習から実機へ転移を報告。XNOVAは巡回基盤を展示、NTT西日本等は実機演習を含む人材育成を計画。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261113-implementation-capacity",
+                  "revision": 1
+                }
+              ],
+              "text": "学習・現場適応・人材は別の供給能力。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-pear-libero-real",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-xnova-genbaken-provision",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ntt-west-kyoto-training",
+                  "revision": 1
+                }
+              ],
+              "text": "実機評価・導入工数・技能獲得を追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-13｜60秒 Brief：仮想学習・現場適応・実機人材を独立に設計する",
+      "type": "product"
+    }
+  ],
+  "run_id": "run-5d1841e988789cb0e974",
+  "schema_version": "1.0"
+}

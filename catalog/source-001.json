@@ -1,5 +1,14 @@
 [
   {
+    "id": "src-3dtouch-paper",
+    "published_on": "2026-11-18",
+    "publisher": "Xin Zhang et al.",
+    "revision": 1,
+    "status": "verified",
+    "title": "3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation",
+    "url": "https://arxiv.org/abs/2611.23961"
+  },
+  {
     "id": "src-agibot-genie-studio-2",
     "published_on": "2026-10-26",
     "publisher": "AGIBOT",
@@ -115,6 +124,24 @@
     "status": "verified",
     "title": "Boston Dynamics Unveils New Atlas Robot to Revolutionize Industry",
     "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/?trk=public_post_comment-text"
+  },
+  {
+    "id": "src-boston-dynamics-globalfoundries",
+    "published_on": "2026-11-17",
+    "publisher": "Boston Dynamics・GlobalFoundries",
+    "revision": 1,
+    "status": "verified",
+    "title": "Boston Dynamics and GlobalFoundries Expand Robotics Collaboration",
+    "url": "https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/"
+  },
+  {
+    "id": "src-boston-dynamics-stretch-gen2",
+    "published_on": "2026-11-03",
+    "publisher": "Boston Dynamics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Boston Dynamics Launches Next Generation Stretch Robot",
+    "url": "https://bostondynamics.com/news/boston-dynamics-launches-next-generation-stretch-robot/"
   },
   {
     "id": "src-claude-opus-46",
@@ -315,6 +342,24 @@
     "url": "https://investors.gxo.com/news-releases/news-release-details/gxo-and-apptronik-expand-partnership-scale-humanoid-deployment"
   },
   {
+    "id": "src-iris-jilby-unidy",
+    "published_on": "2026-11-16",
+    "publisher": "アイリスオーヤマ",
+    "revision": 1,
+    "status": "verified",
+    "title": "DX清掃ロボットJILBYをホームセンターのユニディ2店舗に納入",
+    "url": "https://www.irisohyama.co.jp/news/2026/?date=1116_2"
+  },
+  {
+    "id": "src-iris-ntt-west-multi-robot",
+    "published_on": "2026-11-16",
+    "publisher": "アイリスオーヤマ・NTT西日本",
+    "revision": 1,
+    "status": "verified",
+    "title": "アイリスオーヤマとNTT西日本：マルチロボティクスプラットフォーム共同実証成果",
+    "url": "https://www.ntt-west.co.jp/news/2611/261116a.html"
+  },
+  {
     "id": "src-isaac-platform-berlin",
     "published_on": "2026-10-21",
     "publisher": "NVIDIA",
@@ -340,6 +385,15 @@
     "status": "verified",
     "title": "NVIDIA Isaac ROS 5.0 Advances Agentic, Open Source Robotics Development",
     "url": "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics/"
+  },
+  {
+    "id": "src-jepa-dots-paper",
+    "published_on": "2026-11-18",
+    "publisher": "Xianhao Pan et al.",
+    "revision": 1,
+    "status": "verified",
+    "title": "JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control",
+    "url": "https://arxiv.org/abs/2611.24062"
   },
   {
     "id": "src-jhrti-kanto-factory",
@@ -484,59 +538,5 @@
     "status": "verified",
     "title": "Introducing Vega",
     "url": "https://www.nianticspatial.com/blog/vega"
-  },
-  {
-    "id": "src-noetra-investors",
-    "published_on": "2026-07-16",
-    "publisher": "Noetra・ソニーグループ等",
-    "revision": 1,
-    "status": "verified",
-    "title": "国産マルチモーダル基盤モデルの開発に向けて本格始動",
-    "url": "https://www.sony.com/ja/SonyInfo/News/Press/202607/26-0716/"
-  },
-  {
-    "id": "src-noetra-nvidia-infrastructure",
-    "published_on": "2026-07-16",
-    "publisher": "NVIDIA",
-    "revision": 1,
-    "status": "verified",
-    "title": "日本政府、産業界のリーダー、NVIDIA が世界初となる国家 AI インフラを始動",
-    "url": "https://blogs.nvidia.co.jp/blog/japan-government-industrial-leaders-and-nvidia-launch-the-worlds-first-national-ai-infrastructure/?trk=public_post_comment-text"
-  },
-  {
-    "id": "src-ntt-physical-control-adapter-20261111",
-    "published_on": "2026-11-11",
-    "publisher": "NTT",
-    "revision": 1,
-    "status": "verified",
-    "title": "ロボットが「動く前に未来を予測」、失敗を回避するフィジカルAI技術を開発",
-    "url": "https://group.ntt/jp/newsrelease/2026/11/11/261111b.html"
-  },
-  {
-    "id": "src-nvidia-alpamayo-20260105",
-    "published_on": "2026-01-05",
-    "publisher": "NVIDIA",
-    "revision": 1,
-    "status": "verified",
-    "title": "Building Autonomous Vehicles That Reason with NVIDIA Alpamayo",
-    "url": "https://developer.nvidia.com/blog/building-autonomous-vehicles-that-reason-with-nvidia-alpamayo/?linkId=100000401196583&ncid=so-link-442337-vt03"
-  },
-  {
-    "id": "src-nvidia-ces-2026",
-    "published_on": "2026-01-05",
-    "publisher": "NVIDIA",
-    "revision": 1,
-    "status": "verified",
-    "title": "NVIDIA Releases New Physical AI Models as Global Partners Unveil Next-Generation Robots",
-    "url": "https://nvidianews.nvidia.com/news/nvidia-releases-new-physical-ai-models-as-global-partners-unveil-next-generation-robots?linkId=100000401170428"
-  },
-  {
-    "id": "src-nvidia-corl-20261109",
-    "published_on": "2026-11-09",
-    "publisher": "NVIDIA",
-    "revision": 1,
-    "status": "verified",
-    "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
-    "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/"
   }
 ]

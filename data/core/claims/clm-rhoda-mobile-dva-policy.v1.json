@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者の特定課題の報告。一般的な移動性能・安全性ではない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-rhoda-mobile-dva",
+        "revision": 1
+      },
+      "support": "Rhodaは動画予測に基づき腕と台車を単一方策で制御するMobile DVAを発表し、新規移動課題を最少15分の追加ロボットデータで学習できたと報告した。"
+    }
+  ],
+  "id": "clm-rhoda-mobile-dva-policy",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Rhodaは動画予測に基づき腕と台車を単一方策で制御するMobile DVAを発表し、新規移動課題を最少15分の追加ロボットデータで学習できたと報告した。",
+  "status": "verified",
+  "title": "移動と操作の統合方策",
+  "type": "claim"
+}

@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-pyrua-datafarm-paper",
+  "notes": "arXiv直接openは失敗。著者論文要旨のHugging Face掲載 https://huggingface.co/papers/2611.05320 と著者資料 https://dagroup-pku.github.io/PyRUA-Lean/docs/papers/datafarm/ の評価表で照合。11/3 UTC初回。",
+  "published_on": "2026-11-03",
+  "publisher": "Kewei Zhang et al.",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.05320"
+}

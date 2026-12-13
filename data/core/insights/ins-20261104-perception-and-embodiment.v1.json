@@ -1,0 +1,22 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-xpeng-groundingpi",
+      "revision": 1
+    },
+    {
+      "id": "evt-pudu-european-summit",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261104-perception-and-embodiment",
+  "interpretation": "物体・位置の認識は複数の身体に再利用できる可能性があるが、運動制約、駆動、接触、作業仕様は機体と用途ごとに検証する必要がある。",
+  "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "知覚の共通化と機体別の実行能力を分ける",
+  "type": "insight"
+}

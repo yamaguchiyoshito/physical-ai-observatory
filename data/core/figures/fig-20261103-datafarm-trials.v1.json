@@ -1,0 +1,40 @@
+{
+  "caption": "著者・企業報告に基づく。同一評価条件内の値であり独立再現ではない。",
+  "classification": "public",
+  "data": [
+    {
+      "label": "既知・遠隔操作",
+      "value": 84
+    },
+    {
+      "label": "既知・DataFarm",
+      "value": 93
+    },
+    {
+      "label": "外観変更・遠隔操作",
+      "value": 46
+    },
+    {
+      "label": "外観変更・DataFarm",
+      "value": 87
+    }
+  ],
+  "evaluation_conditions": "各データ源100学習エピソードで学習したπ0.5、PiPER、5実機タスク×20試行。既知シーンと未見の布・照明を別条件として表示。",
+  "evidence_type": "measured",
+  "figure_kind": "quantitative",
+  "id": "fig-20261103-datafarm-trials",
+  "message": "実機5タスクのデータ源別成功試行数",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "refs": [
+    {
+      "id": "clm-pyrua-datafarm-evaluation",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "実機5タスクのデータ源別成功試行数",
+  "type": "figure",
+  "unit": "成功/100試行"
+}

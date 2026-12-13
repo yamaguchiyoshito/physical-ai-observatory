@@ -1,0 +1,168 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261118-task-dynamics",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261118-visuotactile-geometry",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261118-daily-standard",
+  "manifest_id": "run-7075568cf31aadd7cd48",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-18",
+    "start": "2026-11-18"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "11/18のGenie 4提供開始は既存Event。11/19のAPI提供を重複計上しない。JEPA Dotsと3DTouchは原論文の直接openに失敗したため著者要旨のミラーと初回日付を照合した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-genie-4-project-genie-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-genie-4-project-genie-02",
+              "revision": 1
+            }
+          ],
+          "text": "Googleは対象となるGoogle AI Ultra利用者へProject GenieでGenie 4を順次提供すること、自然言語による世界の変更と音声生成を扱うことを発表した。これは利用体験・提供範囲の変化であり、生成された世界を産業ロボットの物理試験にそのまま利用できるという評価ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-jepa-dots-dual-latent",
+              "revision": 1
+            },
+            {
+              "id": "clm-jepa-dots-libero",
+              "revision": 1
+            }
+          ],
+          "text": "JEPA Dotsは指示に依存するタスク表現と、観測と行動から物理的な結果を予測する表現を分離するモデルである。観測と実行する行動が固定されているなら、指示文だけを変えても予測される物理結果は変わるべきではないという問題設定を持つ。著者は学習済みLIBERO40課題で84.9%を報告した。対象は特定のシミュレーション評価であり、実機や未学習課題での成功率ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-3dtouch-shared-geometry",
+              "revision": 1
+            },
+            {
+              "id": "clm-3dtouch-real-evaluation",
+              "revision": 1
+            }
+          ],
+          "text": "3DTouchは視覚点群と五指の触覚を機体の基準座標にそろえ、力ベクトル、接触位置、手と物体の幾何関係をVLAへ与える方式を提案した。UR7eとXHandを使った5実機作業で対応VLA基準比42ポイント、最良比較方式比20ポイント改善したと報告した。数値は著者の同研究内の差であり、絶対成功率や全機体への適用範囲は要旨から確定できない。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-jepa-dots-dual-latent",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261118-world-state-and-task",
+              "revision": 1
+            }
+          ],
+          "text": "物理AIの世界モデルには、何を実現したいかという目的と、ある行動が現実にどのような変化を起こすかという動力学を区別する課題がある。自然言語によって場面を自由に変える対話的生成は利用体験として有用な場合があるが、物理操作の評価では目的を言い換えただけで物体の質量、摩擦、接触状態が変わってしまっては困る。JEPA Dotsはこの条件を表現の分離によって扱う研究であり、生成世界の映像品質とは異なる評価軸を示す。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-3dtouch-shared-geometry",
+              "revision": 1
+            },
+            {
+              "id": "clm-3dtouch-real-evaluation",
+              "revision": 1
+            }
+          ],
+          "text": "接触を伴う作業では、視覚から直接見えない状態を補う必要がある。指が対象物を隠したり、外観がほぼ同じでも接触位置が変わったりすると、画像だけで次の行動を選ぶことが難しくなる。触覚の値を機体の3D座標に置くことで、何がどの位置でどの方向の力を受けているかを、視覚の幾何情報と対応付けられる可能性がある。しかしセンサーの取り付け・校正・時刻同期がずれると、共有座標そのものが誤差を持つ。センサーの精度、座標変換の精度、方策の修正能力を分けて試験するべきである。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-jepa-dots-dual-latent",
+              "revision": 1
+            },
+            {
+              "id": "clm-3dtouch-shared-geometry",
+              "revision": 1
+            },
+            {
+              "id": "clm-panasonic-t-rex-02",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261118-world-state-and-task",
+              "revision": 1
+            }
+          ],
+          "text": "11月5日のT-Rexも接触の変化に応じる制御を扱っており、触覚を行動選択へ取り込むという研究テーマを時系列で比較できる。比較すべきは異なるタスクの成功率の順位ではなく、入力の表現、制御の更新周期、接触状態の変化に対する応答、実機での評価範囲である。世界モデルの予測と実行中の感覚補正は別の役割を持つので、予測が外れた場合に何を観測して行動を修正するかも設計に含めたい。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "既存Genie Claimと論文要旨の再調査。論文本文・全評価条件、独立再現、長時間物理整合性、安全性は未確認。別研究の性能数値を横断順位にしない。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-jepa-dots-dual-latent",
+              "revision": 1
+            },
+            {
+              "id": "clm-jepa-dots-libero",
+              "revision": 1
+            },
+            {
+              "id": "clm-3dtouch-shared-geometry",
+              "revision": 1
+            },
+            {
+              "id": "clm-3dtouch-real-evaluation",
+              "revision": 1
+            }
+          ],
+          "text": "同じ観測と行動に対する指示変更時の予測差、未知課題での転移、接触センサーの校正・時刻同期、力の推定誤差、実行中の補正と安全停止を確認する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-18｜世界状態・目的・接触情報の表現を分ける",
+  "type": "product"
+}

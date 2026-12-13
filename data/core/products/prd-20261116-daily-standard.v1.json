@@ -1,0 +1,154 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261116-facility-architecture",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261116-daily-standard",
+  "manifest_id": "run-c8aa4cd00e6424bbc792",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-16",
+    "start": "2026-11-16"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "11/16の共同実証・機体導入・店舗事例を別の事象として扱う。同一の実証に関する重複発表は統合し、ugoの機体導入は実証の技術成果とは区別した。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-iris-ntt-west-platform",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-camera-robot",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-heterogeneous",
+              "revision": 1
+            }
+          ],
+          "text": "アイリスオーヤマとNTT西日本は施設の設備情報と異種ロボットを統合管理する共同実証の成果を発表した。カメラや設備の情報をクラウドへ集め、VLMによる状況把握、LLMによる指示、VLAによる動作という構成を説明している。セキュリティカメラ画像の解析を起点に清掃ロボットJILBYへ指示する連携と、JILBY・ugo Novaが情報を共有して作業を分担する技術を検証した。業務全体の省人効果を計測した結果とは区別する。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-iris-jilby-unidy-delivery",
+              "revision": 1
+            },
+            {
+              "id": "clm-ugo-nova-ntt-west-introduction",
+              "revision": 1
+            }
+          ],
+          "text": "同日、アイリスオーヤマはユニディの松戸ときわ平店・菅野店へのJILBY納入を公表した。松戸店の写真についてはデモ機と注記され、菅野店には1台との記載がある。企業が示す清掃業務の事例を、共同実証で試した全機能が商用運用されている証拠としない。ugoもNTT西日本へのNova導入と研究フォーラムでの展示予定を別に公表した。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261116-facility-orchestration",
+              "revision": 1
+            }
+          ],
+          "text": "施設管理では個々のロボットが持つセンサーだけでなく、建物側のカメラ、通路、扉やエレベーターの状態、人の利用状況が作業の可否を決める。単体の清掃方策が優れていても、清掃に適した時間帯を選べなかったり他の設備と動作が競合したりすれば、施設全体の成果は限定される。施設全体の状況認識と、実行先の機体が局所観測に基づいて判断する役割を分けることで、何が共通基盤の責任かを明示できる。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-iris-ntt-west-platform",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-camera-robot",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-heterogeneous",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261116-facility-orchestration",
+              "revision": 1
+            }
+          ],
+          "text": "異種ロボットの連携はAPIを接続することだけでは成立しない。業務の開始・終了条件、担当する物理領域、作業の優先度、他機体に引き継ぐ状態、失敗時の再割当を共有する必要がある。清掃後に別機体が物品を運ぶ例では、清掃完了をどのように判定し、移動可能な領域を誰が保証するかが連携の条件となる。共通基盤が高水準の指示を出す場合も、実機の安全停止、局所制御、通信断時の責任まで共通LLMに委譲する設計でよいとは限らない。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-iris-jilby-unidy-delivery",
+              "revision": 1
+            },
+            {
+              "id": "clm-ugo-nova-ntt-west-introduction",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261116-facility-orchestration",
+              "revision": 1
+            }
+          ],
+          "text": "店舗納入のような事例では、導入した機体の台数、実際に利用した機能、業務上の効果を分けて観測する。例えば清掃ルートの提案が可能でも、人が提案を採用した回数、実際に清掃した面積、品質の維持、例外処理に要する時間が変わらなければ効果を定量化できない。研究実証で成立した連携機能を商用運用に移す際は、施設の既存設備への接続、操作権限、障害時の復旧、保守費用が新しい検証項目になる。実証結果と納入事例を結び付けるためには、どの機能を実際に使用しているかという中間状態を記録する必要がある。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "企業発表の技術成立性・納入状況の確認。全設備の相互運用性、商用化条件、施設管理の削減工数、費用、独立再現は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-iris-ntt-west-platform",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-camera-robot",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-ntt-west-heterogeneous",
+              "revision": 1
+            },
+            {
+              "id": "clm-iris-jilby-unidy-delivery",
+              "revision": 1
+            }
+          ],
+          "text": "設備・機体別の接続条件、業務指示から完了までの所要時間、競合時の再計画、通信断時の停止・復旧、清掃品質、作業者の介入時間、導入機能の実使用率を測る。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-16｜異種ロボットと施設設備を業務として統合する",
+  "type": "product"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "事業戦略。全機体の技能移植や実機性能を独立検証していない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-pudu-european-summit-20261104",
+        "revision": 1
+      },
+      "support": "Puduは11月4日の欧州サミットでPuduFMとPuduAgent OSを軸にAI・ソフト・技能を再利用し、機体のハードと運動制御を用途別に設計する戦略を説明した。"
+    }
+  ],
+  "id": "clm-pudu-one-brain-strategy",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Puduは11月4日の欧州サミットでPuduFMとPuduAgent OSを軸にAI・ソフト・技能を再利用し、機体のハードと運動制御を用途別に設計する戦略を説明した。",
+  "status": "verified",
+  "title": "共通技術基盤と機体別の設計",
+  "type": "claim"
+}

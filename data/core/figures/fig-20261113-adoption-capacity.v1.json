@@ -1,0 +1,70 @@
+{
+  "caption": "三つの公表を別々の導入条件として整理した概念図。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "learn",
+      "label": "能力",
+      "relation": "association",
+      "to": "use"
+    },
+    {
+      "from": "field",
+      "label": "適合",
+      "relation": "association",
+      "to": "use"
+    },
+    {
+      "from": "people",
+      "label": "監督",
+      "relation": "association",
+      "to": "use"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261113-adoption-capacity",
+  "message": "学習能力を現場で使うための三つの条件",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "learn",
+      "label": "仮想学習・評価",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "field",
+      "label": "現場固有の適応",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "people",
+      "label": "実機開発・運用人材",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "use",
+      "label": "持続的な業務利用",
+      "role": "insight",
+      "row": 1
+    }
+  ],
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "refs": [
+    {
+      "id": "ins-20261113-implementation-capacity",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "学習能力を現場で使うための三つの条件",
+  "type": "figure"
+}

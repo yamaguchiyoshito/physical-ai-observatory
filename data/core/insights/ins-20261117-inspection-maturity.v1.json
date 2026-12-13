@@ -1,0 +1,18 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "evt-boston-dynamics-globalfoundries",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261117-inspection-maturity",
+  "interpretation": "Spotでの施設点検の反復実績は対象業務を絞った運用能力を観測する根拠。Atlasの新規作業評価は別の機体・行動・安全条件として扱う。",
+  "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "点検の継続運用と新しい身体による作業の成熟度を分ける",
+  "type": "insight"
+}

@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-ugo-mini-g2-canon-ems",
+  "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。",
+  "published_on": "2026-11-02",
+  "publisher": "ugo",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "キヤノン電子にAIロボット「ugo mini G2」の生産を委託",
+  "type": "source",
+  "url": "https://ugo.plus/information/2026/11/02/canonems/"
+}

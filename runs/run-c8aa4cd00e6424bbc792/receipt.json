@@ -1,0 +1,82 @@
+{
+  "accepted_at": "2026-12-13T19:20:43.740071+09:00",
+  "added": [
+    {
+      "id": "src-iris-ntt-west-multi-robot",
+      "revision": 1
+    },
+    {
+      "id": "src-iris-jilby-unidy",
+      "revision": 1
+    },
+    {
+      "id": "src-ugo-nova-ntt-west",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-ntt-west-platform",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-ntt-west-camera-robot",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-ntt-west-heterogeneous",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-jilby-unidy-delivery",
+      "revision": 1
+    },
+    {
+      "id": "clm-ugo-nova-ntt-west-introduction",
+      "revision": 1
+    },
+    {
+      "id": "ent-iris-ohyama",
+      "revision": 1
+    },
+    {
+      "id": "ent-jilby",
+      "revision": 1
+    },
+    {
+      "id": "ent-ntt-west-multi-robot-platform",
+      "revision": 1
+    },
+    {
+      "id": "evt-iris-ntt-west-multi-robot",
+      "revision": 1
+    },
+    {
+      "id": "evt-iris-jilby-unidy",
+      "revision": 1
+    },
+    {
+      "id": "evt-ugo-nova-ntt-west",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261116-facility-orchestration",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261116-facility-architecture",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261116-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261116-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "d01d2a9d27116a53be95820b6afbc831c8e4b4304202b865e61f97aa777b9570",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-c8aa4cd00e6424bbc792",
+  "warnings": []
+}

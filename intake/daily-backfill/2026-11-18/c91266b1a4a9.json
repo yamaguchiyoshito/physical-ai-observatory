@@ -1,0 +1,716 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "c91266b1a4a9df47ed6d2a17420706faac575520",
+  "model": "GPT-6.2",
+  "notes": "2026-12-13 JST選択的遡及調査。一次発表の検索取得本文、著者プロジェクト資料・要旨の転載、既存Claimに基づく。直接取得の失敗と改訂時点を明示。全探索枠・独立再現・全文検証は未完了。",
+  "period": {
+    "end": "2026-11-18",
+    "start": "2026-11-18"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-jepa-dots-paper",
+      "notes": "直接open失敗。著者要旨のミラー https://searcharxiv.org/abs/2611.24062 と既存再調査台帳で初出・内容を照合。",
+      "published_on": "2026-11-18",
+      "publisher": "Xianhao Pan et al.",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control",
+      "type": "source",
+      "url": "https://arxiv.org/abs/2611.24062"
+    },
+    {
+      "classification": "public",
+      "id": "src-3dtouch-paper",
+      "notes": "直接open失敗。著者要旨・初回メタデータを https://borowiecki.dev/abs/2611.23961 で確認。11/18 UTC。",
+      "published_on": "2026-11-18",
+      "publisher": "Xin Zhang et al.",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation",
+      "type": "source",
+      "url": "https://arxiv.org/abs/2611.23961"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者の研究方法。あらゆる物理条件で予測が正しいことを保証しない。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-jepa-dots-paper",
+            "revision": 1
+          },
+          "support": "JEPA Dotsは言語条件付きのタスク表現と、観測・行動に基づく物理変化の予測表現を分離し、固定された観測と行動に対して指示だけが変わっても予測を不変にする設計を提案した。"
+        }
+      ],
+      "id": "clm-jepa-dots-dual-latent",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "JEPA Dotsは言語条件付きのタスク表現と、観測・行動に基づく物理変化の予測表現を分離し、固定された観測と行動に対して指示だけが変わっても予測を不変にする設計を提案した。",
+      "status": "verified",
+      "title": "指示と物理予測の潜在表現分離",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "学習済み課題のシミュレーション評価。未学習課題、実機、他論文の異なるプロトコルとの比較は別。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-jepa-dots-paper",
+            "revision": 1
+          },
+          "support": "著者は約39.1Mパラメータで学習済みLIBERO40課題の閉ループ評価における総成功率84.9%を報告した。"
+        }
+      ],
+      "id": "clm-jepa-dots-libero",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "著者は約39.1Mパラメータで学習済みLIBERO40課題の閉ループ評価における総成功率84.9%を報告した。",
+      "status": "verified",
+      "title": "学習済みLIBERO課題での評価",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者の方法。触覚センサ・機体校正に依存する。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-3dtouch-paper",
+            "revision": 1
+          },
+          "support": "3DTouchはRGB-Dの点群と五指の触覚位置・力ベクトルを機体の基準座標で表し、物体・手の相対関係をVLAの行動生成へ使う。"
+        }
+      ],
+      "id": "clm-3dtouch-shared-geometry",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "3DTouchはRGB-Dの点群と五指の触覚位置・力ベクトルを機体の基準座標で表し、物体・手の相対関係をVLAの行動生成へ使う。",
+      "status": "verified",
+      "title": "視覚と触覚の共有座標表現",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者報告の同研究内比較。絶対成功率、試行分母、他機体への転移は要旨だけでは確定しない。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-3dtouch-paper",
+            "revision": 1
+          },
+          "support": "著者はUR7eとXHandの実機5作業で平均成功率が対応するVLA基準に対し42ポイント、最良の比較方式に対し20ポイント改善したと報告した。"
+        }
+      ],
+      "id": "clm-3dtouch-real-evaluation",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "著者はUR7eとXHandの実機5作業で平均成功率が対応するVLA基準に対し42ポイント、最良の比較方式に対し20ポイント改善したと報告した。",
+      "status": "verified",
+      "title": "接触操作の比較評価",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "JEPA Dots",
+      "categories": [
+        "world-model"
+      ],
+      "classification": "public",
+      "definition": "タスク条件と物理予測の潜在表現を分離する世界モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-jepa-dots-paper",
+            "revision": 1
+          },
+          "support": "タスク条件と物理予測の潜在表現を分離する世界モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-jepa-dots",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "JEPA Dots",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "3DTouch",
+      "categories": [
+        "tactile-feedback"
+      ],
+      "classification": "public",
+      "definition": "視覚と触覚の共有3D表現をVLAへ利用する操作モデル。",
+      "entity_type": "model",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-3dtouch-paper",
+            "revision": 1
+          },
+          "support": "視覚と触覚の共有3D表現をVLAへ利用する操作モデル。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-3dtouch",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "3DTouch",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-jepa-dots-dual-latent",
+          "revision": 1
+        },
+        {
+          "id": "clm-jepa-dots-libero",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-jepa-dots",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-18:jepa-dots-paper",
+      "event_kind": "research",
+      "id": "evt-jepa-dots-paper",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-18",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "指示で物理結果が変わらない予測構造と閉ループ評価を報告。",
+      "title": "JEPA Dots：タスク表現と物理予測を分ける世界モデル",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-3dtouch-shared-geometry",
+          "revision": 1
+        },
+        {
+          "id": "clm-3dtouch-real-evaluation",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-3dtouch",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-18:3dtouch-paper",
+      "event_kind": "research",
+      "id": "evt-3dtouch-paper",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-18",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "共有座標の触覚と幾何関係をVLAへ組み込む研究。",
+      "title": "3DTouch：視覚・触覚を3D空間で接続する操作モデル",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-genie-4-project-genie",
+          "revision": 1
+        },
+        {
+          "id": "evt-jepa-dots-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-3dtouch-paper",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261118-world-state-and-task",
+      "interpretation": "Genieの対話的世界生成、JEPA Dotsのタスクと動力学の表現分離、3DTouchの接触情報の統合は異なる目的を扱う。目的を変更したことと物理状態が変化したことを区別する。",
+      "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "目的、物理状態、観測の表現を分離する",
+      "type": "insight"
+    },
+    {
+      "caption": "JEPA Dotsの要旨に基づく考え方の説明。ネットワーク構造の正確な再現ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "language",
+          "label": "指示",
+          "relation": "information-flow",
+          "to": "task"
+        },
+        {
+          "from": "obs",
+          "label": "観測",
+          "relation": "information-flow",
+          "to": "dyn"
+        },
+        {
+          "from": "task",
+          "label": "選択",
+          "relation": "information-flow",
+          "to": "action"
+        },
+        {
+          "from": "dyn",
+          "label": "状態",
+          "relation": "information-flow",
+          "to": "predict"
+        },
+        {
+          "from": "action",
+          "label": "固定行動",
+          "relation": "information-flow",
+          "to": "predict"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261118-task-dynamics",
+      "message": "タスクの選択と物理変化の予測を分離する",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "language",
+          "label": "言語の目的",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "obs",
+          "label": "現在の観測",
+          "role": "observation",
+          "row": 2
+        },
+        {
+          "column": 1,
+          "id": "task",
+          "label": "タスク表現",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "dyn",
+          "label": "物理状態の表現",
+          "role": "knowledge",
+          "row": 2
+        },
+        {
+          "column": 2,
+          "id": "action",
+          "label": "候補行動",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 3,
+          "id": "predict",
+          "label": "行動後の状態予測",
+          "role": "knowledge",
+          "row": 2
+        }
+      ],
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "refs": [
+        {
+          "id": "clm-jepa-dots-dual-latent",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "タスクの選択と物理変化の予測を分離する",
+      "type": "figure"
+    },
+    {
+      "caption": "3DTouchの要旨を整理した概念図。個別の制御・校正手順は示さない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "rgbd",
+          "label": "位置",
+          "relation": "information-flow",
+          "to": "frame"
+        },
+        {
+          "from": "touch",
+          "label": "接触",
+          "relation": "information-flow",
+          "to": "frame"
+        },
+        {
+          "from": "frame",
+          "label": "相対関係",
+          "relation": "sequence",
+          "to": "relation"
+        },
+        {
+          "from": "relation",
+          "label": "条件",
+          "relation": "information-flow",
+          "to": "action"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261118-visuotactile-geometry",
+      "message": "視覚・触覚の共有3D座標を行動生成へ使う",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "rgbd",
+          "label": "RGB-D点群",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "touch",
+          "label": "指先の位置・力",
+          "role": "observation",
+          "row": 2
+        },
+        {
+          "column": 1,
+          "id": "frame",
+          "label": "機体基準の3D座標",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 2,
+          "id": "relation",
+          "label": "手と物体の幾何関係",
+          "role": "knowledge",
+          "row": 1
+        },
+        {
+          "column": 3,
+          "id": "action",
+          "label": "VLAの行動生成",
+          "role": "knowledge",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "refs": [
+        {
+          "id": "clm-3dtouch-shared-geometry",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "視覚・触覚の共有3D座標を行動生成へ使う",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261118-task-dynamics",
+          "revision": 1
+        },
+        {
+          "id": "fig-20261118-visuotactile-geometry",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261118-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-18",
+        "start": "2026-11-18"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11/18のGenie 4提供開始は既存Event。11/19のAPI提供を重複計上しない。JEPA Dotsと3DTouchは原論文の直接openに失敗したため著者要旨のミラーと初回日付を照合した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-genie-4-project-genie-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-genie-4-project-genie-02",
+                  "revision": 1
+                }
+              ],
+              "text": "Googleは対象となるGoogle AI Ultra利用者へProject GenieでGenie 4を順次提供すること、自然言語による世界の変更と音声生成を扱うことを発表した。これは利用体験・提供範囲の変化であり、生成された世界を産業ロボットの物理試験にそのまま利用できるという評価ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-jepa-dots-dual-latent",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-jepa-dots-libero",
+                  "revision": 1
+                }
+              ],
+              "text": "JEPA Dotsは指示に依存するタスク表現と、観測と行動から物理的な結果を予測する表現を分離するモデルである。観測と実行する行動が固定されているなら、指示文だけを変えても予測される物理結果は変わるべきではないという問題設定を持つ。著者は学習済みLIBERO40課題で84.9%を報告した。対象は特定のシミュレーション評価であり、実機や未学習課題での成功率ではない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-3dtouch-shared-geometry",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-3dtouch-real-evaluation",
+                  "revision": 1
+                }
+              ],
+              "text": "3DTouchは視覚点群と五指の触覚を機体の基準座標にそろえ、力ベクトル、接触位置、手と物体の幾何関係をVLAへ与える方式を提案した。UR7eとXHandを使った5実機作業で対応VLA基準比42ポイント、最良比較方式比20ポイント改善したと報告した。数値は著者の同研究内の差であり、絶対成功率や全機体への適用範囲は要旨から確定できない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-jepa-dots-dual-latent",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261118-world-state-and-task",
+                  "revision": 1
+                }
+              ],
+              "text": "物理AIの世界モデルには、何を実現したいかという目的と、ある行動が現実にどのような変化を起こすかという動力学を区別する課題がある。自然言語によって場面を自由に変える対話的生成は利用体験として有用な場合があるが、物理操作の評価では目的を言い換えただけで物体の質量、摩擦、接触状態が変わってしまっては困る。JEPA Dotsはこの条件を表現の分離によって扱う研究であり、生成世界の映像品質とは異なる評価軸を示す。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-3dtouch-shared-geometry",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-3dtouch-real-evaluation",
+                  "revision": 1
+                }
+              ],
+              "text": "接触を伴う作業では、視覚から直接見えない状態を補う必要がある。指が対象物を隠したり、外観がほぼ同じでも接触位置が変わったりすると、画像だけで次の行動を選ぶことが難しくなる。触覚の値を機体の3D座標に置くことで、何がどの位置でどの方向の力を受けているかを、視覚の幾何情報と対応付けられる可能性がある。しかしセンサーの取り付け・校正・時刻同期がずれると、共有座標そのものが誤差を持つ。センサーの精度、座標変換の精度、方策の修正能力を分けて試験するべきである。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-jepa-dots-dual-latent",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-3dtouch-shared-geometry",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-panasonic-t-rex-02",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261118-world-state-and-task",
+                  "revision": 1
+                }
+              ],
+              "text": "11月5日のT-Rexも接触の変化に応じる制御を扱っており、触覚を行動選択へ取り込むという研究テーマを時系列で比較できる。比較すべきは異なるタスクの成功率の順位ではなく、入力の表現、制御の更新周期、接触状態の変化に対する応答、実機での評価範囲である。世界モデルの予測と実行中の感覚補正は別の役割を持つので、予測が外れた場合に何を観測して行動を修正するかも設計に含めたい。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "既存Genie Claimと論文要旨の再調査。論文本文・全評価条件、独立再現、長時間物理整合性、安全性は未確認。別研究の性能数値を横断順位にしない。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-jepa-dots-dual-latent",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-jepa-dots-libero",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-3dtouch-shared-geometry",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-3dtouch-real-evaluation",
+                  "revision": 1
+                }
+              ],
+              "text": "同じ観測と行動に対する指示変更時の予測差、未知課題での転移、接触センサーの校正・時刻同期、力の推定誤差、実行中の補正と安全停止を確認する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-18｜世界状態・目的・接触情報の表現を分ける",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261118-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-18",
+        "start": "2026-11-18"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-genie-4-project-genie-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-jepa-dots-dual-latent",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-3dtouch-shared-geometry",
+                  "revision": 1
+                }
+              ],
+              "text": "Genie 4の限定提供、JEPA Dotsの目的と物理予測の分離、3DTouchの共有3D触覚表現を観測。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261118-world-state-and-task",
+                  "revision": 1
+                }
+              ],
+              "text": "目的の変更と物理状態の変化、観測の誤差を分ける。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-jepa-dots-dual-latent",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-3dtouch-shared-geometry",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-3dtouch-real-evaluation",
+                  "revision": 1
+                }
+              ],
+              "text": "予測整合、触覚校正、実機評価を追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-18｜60秒 Brief：世界状態・目的・接触情報の表現を分ける",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

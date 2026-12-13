@@ -1,0 +1,83 @@
+{
+  "caption": "編集上の抽象図。PuduとGroundingPIの製品統合や実装仕様を示さない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "sensor",
+      "label": "状態",
+      "relation": "information-flow",
+      "to": "shared"
+    },
+    {
+      "from": "shared",
+      "label": "用途別",
+      "relation": "association",
+      "to": "a"
+    },
+    {
+      "from": "shared",
+      "label": "用途別",
+      "relation": "association",
+      "to": "b"
+    },
+    {
+      "from": "shared",
+      "label": "用途別",
+      "relation": "association",
+      "to": "c"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261104-shared-intelligence",
+  "message": "共通認識・技能と機体固有の制御",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "sensor",
+      "label": "観測",
+      "role": "observation",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "shared",
+      "label": "共通認識・技能",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 2,
+      "id": "a",
+      "label": "清掃機体の制御",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "b",
+      "label": "搬送機体の制御",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 2,
+      "id": "c",
+      "label": "操作機体の制御",
+      "role": "knowledge",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "refs": [
+    {
+      "id": "ins-20261104-perception-and-embodiment",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "共通認識・技能と機体固有の制御",
+  "type": "figure"
+}

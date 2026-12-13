@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "メーカー累計出荷台数。稼働・継続利用・売上台数の内訳やG2実績ではない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-ugo-mini-g2-canon-ems",
+        "revision": 1
+      },
+      "support": "ugoは従来型mini G1が2025年の発売後およそ1年で累計100台超の出荷に達したと報告した。"
+    }
+  ],
+  "id": "clm-ugo-mini-g1-shipments",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "ugoは従来型mini G1が2025年の発売後およそ1年で累計100台超の出荷に達したと報告した。",
+  "status": "verified",
+  "title": "従来機の累計出荷",
+  "type": "claim"
+}

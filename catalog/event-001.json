@@ -2,6 +2,31 @@
   {
     "claim_refs": [
       {
+        "id": "clm-3dtouch-shared-geometry",
+        "revision": 1
+      },
+      {
+        "id": "clm-3dtouch-real-evaluation",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-3dtouch",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-18:3dtouch-paper",
+    "id": "evt-3dtouch-paper",
+    "occurred_on": null,
+    "published_on": "2026-11-18",
+    "revision": 1,
+    "status": "verified",
+    "title": "3DTouch：視覚・触覚を3D空間で接続する操作モデル"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-agibot-genie-studio-2-01",
         "revision": 1
       },
@@ -548,6 +573,47 @@
     "revision": 1,
     "status": "verified",
     "title": "Black Forest Labsによるmimic robotics買収"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-bd-gf-spot-expansion",
+        "revision": 1
+      },
+      {
+        "id": "clm-bd-gf-singapore-missions",
+        "revision": 1
+      },
+      {
+        "id": "clm-bd-gf-atlas-pilot",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-boston-dynamics",
+        "revision": 1
+      },
+      {
+        "id": "ent-atlas",
+        "revision": 1
+      },
+      {
+        "id": "ent-globalfoundries",
+        "revision": 1
+      },
+      {
+        "id": "ent-boston-dynamics-spot",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-17:boston-dynamics-globalfoundries",
+    "id": "evt-boston-dynamics-globalfoundries",
+    "occurred_on": null,
+    "published_on": "2026-11-17",
+    "revision": 1,
+    "status": "verified",
+    "title": "Boston Dynamics・GlobalFoundries：点検の展開拡大とAtlas試験計画"
   },
   {
     "claim_refs": [
@@ -1365,6 +1431,76 @@
   {
     "claim_refs": [
       {
+        "id": "clm-iris-jilby-unidy-delivery",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-iris-ohyama",
+        "revision": 1
+      },
+      {
+        "id": "ent-jilby",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-16:iris-jilby-unidy",
+    "id": "evt-iris-jilby-unidy",
+    "occurred_on": null,
+    "published_on": "2026-11-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "アイリス：ユニディの清掃ロボット事例"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-iris-ntt-west-platform",
+        "revision": 1
+      },
+      {
+        "id": "clm-iris-ntt-west-camera-robot",
+        "revision": 1
+      },
+      {
+        "id": "clm-iris-ntt-west-heterogeneous",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-iris-ohyama",
+        "revision": 1
+      },
+      {
+        "id": "ent-jilby",
+        "revision": 1
+      },
+      {
+        "id": "ent-ntt-west-multi-robot-platform",
+        "revision": 1
+      },
+      {
+        "id": "ent-ntt-west",
+        "revision": 1
+      },
+      {
+        "id": "ent-ugo-nova",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-16:iris-ntt-west-multi-robot",
+    "id": "evt-iris-ntt-west-multi-robot",
+    "occurred_on": null,
+    "published_on": "2026-11-16",
+    "revision": 1,
+    "status": "verified",
+    "title": "アイリス・NTT西日本：設備・異種ロボットの連携実証"
+  },
+  {
+    "claim_refs": [
+      {
         "id": "clm-isaac-platform-berlin-01",
         "revision": 1
       },
@@ -1492,6 +1628,31 @@
     "revision": 1,
     "status": "verified",
     "title": "Isaac ROS 5.0：エージェント型ロボット開発"
+  },
+  {
+    "claim_refs": [
+      {
+        "id": "clm-jepa-dots-dual-latent",
+        "revision": 1
+      },
+      {
+        "id": "clm-jepa-dots-libero",
+        "revision": 1
+      }
+    ],
+    "entity_refs": [
+      {
+        "id": "ent-jepa-dots",
+        "revision": 1
+      }
+    ],
+    "event_key": "2026-11-18:jepa-dots-paper",
+    "id": "evt-jepa-dots-paper",
+    "occurred_on": null,
+    "published_on": "2026-11-18",
+    "revision": 1,
+    "status": "verified",
+    "title": "JEPA Dots：タスク表現と物理予測を分ける世界モデル"
   },
   {
     "claim_refs": [
@@ -2025,250 +2186,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Niantic Spatial Vega：空間の再構築と自己位置推定"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-noetra-investors-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-noetra-investors-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-sony-group",
-        "revision": 1
-      },
-      {
-        "id": "ent-nec",
-        "revision": 1
-      },
-      {
-        "id": "ent-honda",
-        "revision": 1
-      },
-      {
-        "id": "ent-hirotora-tamba",
-        "revision": 1
-      },
-      {
-        "id": "ent-noetra",
-        "revision": 1
-      },
-      {
-        "id": "ent-softbank",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-07-16:noetra-investors",
-    "id": "evt-noetra-investors",
-    "occurred_on": "2026-07-16",
-    "published_on": "2026-07-16",
-    "revision": 1,
-    "status": "verified",
-    "title": "Noetra：国内44社からの出資を発表"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-noetra-nvidia-infrastructure-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-noetra-nvidia-infrastructure-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-nvidia-dsx",
-        "revision": 1
-      },
-      {
-        "id": "ent-nvidia-vera-rubin",
-        "revision": 1
-      },
-      {
-        "id": "ent-noetra",
-        "revision": 1
-      },
-      {
-        "id": "ent-nvidia",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-07-16:noetra-nvidia-infrastructure",
-    "id": "evt-noetra-nvidia-infrastructure",
-    "occurred_on": "2026-07-16",
-    "published_on": "2026-07-16",
-    "revision": 1,
-    "status": "verified",
-    "title": "NoetraとNVIDIAの計算基盤構築計画"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-ntt-physical-control-adapter-method",
-        "revision": 1
-      },
-      {
-        "id": "clm-ntt-physical-control-adapter-shelf",
-        "revision": 1
-      },
-      {
-        "id": "clm-ntt-physical-control-adapter-deployment",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-ntt",
-        "revision": 1
-      },
-      {
-        "id": "ent-ntt-physical-control-adapter",
-        "revision": 1
-      },
-      {
-        "id": "ent-mujin",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-11-11:ntt-physical-control-adapter",
-    "id": "evt-ntt-physical-control-adapter",
-    "occurred_on": null,
-    "published_on": "2026-11-11",
-    "revision": 1,
-    "status": "verified",
-    "title": "NTT：物理法則を組み込む実行前の行動評価"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-ces-open-models",
-        "revision": 1
-      },
-      {
-        "id": "clm-ces-evaluation",
-        "revision": 1
-      },
-      {
-        "id": "clm-ces-osmo",
-        "revision": 1
-      },
-      {
-        "id": "clm-ces-lerobot",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-nvidia",
-        "revision": 1
-      },
-      {
-        "id": "ent-cosmos-reason-2",
-        "revision": 1
-      },
-      {
-        "id": "ent-cosmos-predict-2-5",
-        "revision": 1
-      },
-      {
-        "id": "ent-cosmos-transfer-2-5",
-        "revision": 1
-      },
-      {
-        "id": "ent-groot-n1-6",
-        "revision": 1
-      },
-      {
-        "id": "ent-isaac-lab-arena",
-        "revision": 1
-      },
-      {
-        "id": "ent-nvidia-osmo",
-        "revision": 1
-      },
-      {
-        "id": "ent-hugging-face",
-        "revision": 1
-      },
-      {
-        "id": "ent-lerobot",
-        "revision": 1
-      },
-      {
-        "id": "ent-jensen-huang",
-        "revision": 1
-      },
-      {
-        "id": "ent-vla",
-        "revision": 1
-      },
-      {
-        "id": "ent-world-model",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-01-05:nvidia-ces-20260105",
-    "id": "evt-nvidia-ces-20260105",
-    "occurred_on": "2026-01-05",
-    "published_on": "2026-01-05",
-    "revision": 1,
-    "status": "verified",
-    "title": "CES：ロボティクス開発基盤の拡充"
-  },
-  {
-    "claim_refs": [
-      {
-        "id": "clm-nvidia-gtc-ecosystem-01",
-        "revision": 1
-      },
-      {
-        "id": "clm-nvidia-gtc-ecosystem-02",
-        "revision": 1
-      }
-    ],
-    "entity_refs": [
-      {
-        "id": "ent-abb-robotics",
-        "revision": 1
-      },
-      {
-        "id": "ent-fanuc",
-        "revision": 1
-      },
-      {
-        "id": "ent-yaskawa",
-        "revision": 1
-      },
-      {
-        "id": "ent-figure-ai",
-        "revision": 1
-      },
-      {
-        "id": "ent-agibot",
-        "revision": 1
-      },
-      {
-        "id": "ent-nvidia",
-        "revision": 1
-      },
-      {
-        "id": "ent-skild-ai",
-        "revision": 1
-      }
-    ],
-    "event_key": "2026-03-16:nvidia-gtc-ecosystem",
-    "id": "evt-nvidia-gtc-ecosystem",
-    "occurred_on": "2026-03-16",
-    "published_on": "2026-03-16",
-    "revision": 1,
-    "status": "verified",
-    "title": "GTC：ロボティクス企業との開発・導入協業"
   }
 ]

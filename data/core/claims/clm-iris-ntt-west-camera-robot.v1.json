@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "共同実証。自律清掃の品質・省力化率は未確認。",
+  "evidence": [
+    {
+      "locator": "共同実証概要",
+      "source": {
+        "id": "src-iris-ntt-west-multi-robot",
+        "revision": 1
+      },
+      "support": "両社はセキュリティカメラ画像のAI解析からJILBYに指示を出す連携の技術的成立性を確認したと発表した。"
+    }
+  ],
+  "id": "clm-iris-ntt-west-camera-robot",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "両社はセキュリティカメラ画像のAI解析からJILBYに指示を出す連携の技術的成立性を確認したと発表した。",
+  "status": "verified",
+  "title": "カメラから清掃ロボットへの指示",
+  "type": "claim"
+}

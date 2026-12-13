@@ -1,0 +1,36 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-pyrua-datafarm-method",
+      "revision": 1
+    },
+    {
+      "id": "clm-pyrua-datafarm-evaluation",
+      "revision": 1
+    },
+    {
+      "id": "clm-pyrua-datafarm-cost",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-pyrua-datafarm",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-03:pyrua-datafarm-paper",
+  "event_kind": "research",
+  "id": "evt-pyrua-datafarm-paper",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-03",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "較正実演から仮想環境・評価・映像データを生成する研究。",
+  "title": "PyRUA-DataFarm：実機向け学習データの合成",
+  "type": "event"
+}

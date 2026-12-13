@@ -1,0 +1,54 @@
+{
+  "accepted_at": "2026-12-13T19:20:45.624517+09:00",
+  "added": [
+    {
+      "id": "src-boston-dynamics-globalfoundries",
+      "revision": 1
+    },
+    {
+      "id": "clm-bd-gf-spot-expansion",
+      "revision": 1
+    },
+    {
+      "id": "clm-bd-gf-singapore-missions",
+      "revision": 1
+    },
+    {
+      "id": "clm-bd-gf-atlas-pilot",
+      "revision": 1
+    },
+    {
+      "id": "ent-globalfoundries",
+      "revision": 1
+    },
+    {
+      "id": "ent-boston-dynamics-spot",
+      "revision": 1
+    },
+    {
+      "id": "evt-boston-dynamics-globalfoundries",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261117-inspection-maturity",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261117-fab-inspection",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261117-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261117-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "ac565dd798b7485564ca7c696b9636f924af5cd52753bb1807d6970aa5643d1c",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-51dff8e796b24ba7292f",
+  "warnings": []
+}

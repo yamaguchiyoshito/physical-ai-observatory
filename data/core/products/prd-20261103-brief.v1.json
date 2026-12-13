@@ -1,0 +1,81 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261103-brief",
+  "manifest_id": "run-0db75495e15f5d0b8d84",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-03",
+    "start": "2026-11-03"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-rhoda-mobile-dva-policy",
+              "revision": 1
+            },
+            {
+              "id": "clm-pyrua-datafarm-evaluation",
+              "revision": 1
+            },
+            {
+              "id": "clm-stretch-gen2-uptime",
+              "revision": 1
+            }
+          ],
+          "text": "Mobile DVAは移動と操作を統合。DataFarmは実機5タスクの比較を報告し、Stretch Gen 2は従来機10万時間超のデータを設計に活用した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261103-design-lifecycle",
+              "revision": 1
+            }
+          ],
+          "text": "経験、方策、機体の改良を独立した反復として管理する。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-pyrua-datafarm-evaluation",
+              "revision": 1
+            },
+            {
+              "id": "clm-pyrua-datafarm-cost",
+              "revision": 1
+            },
+            {
+              "id": "clm-stretch-gen2-uptime",
+              "revision": 1
+            }
+          ],
+          "text": "転移性能、データ単価、停止・復旧、再試験を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-03｜60秒 Brief：学習・機体保守・エンジニアリングを反復する開発",
+  "type": "product"
+}

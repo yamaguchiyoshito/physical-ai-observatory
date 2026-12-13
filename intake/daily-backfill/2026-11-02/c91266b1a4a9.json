@@ -1,0 +1,504 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "c91266b1a4a9df47ed6d2a17420706faac575520",
+  "model": "GPT-6.2",
+  "notes": "2026-12-13 JST選択的遡及調査。一次発表の検索取得本文、著者プロジェクト資料・要旨の転載、既存Claimに基づく。直接取得の失敗と改訂時点を明示。全探索枠・独立再現・全文検証は未完了。",
+  "period": {
+    "end": "2026-11-02",
+    "start": "2026-11-02"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-ugo-mini-g2-canon-ems",
+      "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。",
+      "published_on": "2026-11-02",
+      "publisher": "ugo",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "キヤノン電子にAIロボット「ugo mini G2」の生産を委託",
+      "type": "source",
+      "url": "https://ugo.plus/information/2026/11/02/canonems/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "発表日は11/2。生産開始は月単位。提供・出荷・稼働実績を未確認。",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-ugo-mini-g2-canon-ems",
+            "revision": 1
+          },
+          "support": "ugoはキヤノン電子の美里事業所で2026年10月からugo mini G2をEMSで生産し、11月24日から順次提供する予定と発表した。"
+        }
+      ],
+      "id": "clm-ugo-mini-g2-canon-ems",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "ugoはキヤノン電子の美里事業所で2026年10月からugo mini G2をEMSで生産し、11月24日から順次提供する予定と発表した。",
+      "status": "verified",
+      "title": "生産委託と提供計画",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "commercial-result",
+      "classification": "public",
+      "conditions": "メーカー累計出荷台数。稼働・継続利用・売上台数の内訳やG2実績ではない。",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-ugo-mini-g2-canon-ems",
+            "revision": 1
+          },
+          "support": "ugoは従来型mini G1が2025年の発売後およそ1年で累計100台超の出荷に達したと報告した。"
+        }
+      ],
+      "id": "clm-ugo-mini-g1-shipments",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "ugoは従来型mini G1が2025年の発売後およそ1年で累計100台超の出荷に達したと報告した。",
+      "status": "verified",
+      "title": "従来機の累計出荷",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Canon Electronics",
+      "categories": [
+        "manufacturing"
+      ],
+      "classification": "public",
+      "definition": "精密機器の量産・受託製造を行いugo mini G2の生産を受託する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-ugo-mini-g2-canon-ems",
+            "revision": 1
+          },
+          "support": "精密機器の量産・受託製造を行いugo mini G2の生産を受託する企業。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-canon-electronics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Canon Electronics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "ugo mini G2",
+      "categories": [
+        "inspection"
+      ],
+      "classification": "public",
+      "definition": "設備点検を支援するugoの次世代AIロボット。",
+      "entity_type": "product",
+      "evidence": [
+        {
+          "locator": "発表本文・要旨",
+          "source": {
+            "id": "src-ugo-mini-g2-canon-ems",
+            "revision": 1
+          },
+          "support": "設備点検を支援するugoの次世代AIロボット。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-ugo-mini-g2",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "ugo mini G2",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-ugo-mini-g2-canon-ems",
+          "revision": 1
+        },
+        {
+          "id": "clm-ugo-mini-g1-shipments",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-ugo",
+          "revision": 1
+        },
+        {
+          "id": "ent-canon-electronics",
+          "revision": 1
+        },
+        {
+          "id": "ent-ugo-mini-g2",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-11-02:ugo-mini-g2-canon-ems",
+      "event_kind": "announcement",
+      "id": "evt-ugo-mini-g2-canon-ems",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-11-02",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "10月の生産開始と11/24の提供予定を11/2に公表。",
+      "title": "ugo：点検AIロボットの量産体制をEMSへ拡張",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "evt-airoa-0-paper",
+          "revision": 1
+        },
+        {
+          "id": "evt-ugo-mini-g2-canon-ems",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261102-experience-and-supply",
+      "interpretation": "AIRoA-0の人間実演による経験収集とugoの量産委託は、実機台数に依存する学習データ収集と、導入・検証に必要な機体供給をそれぞれ改善する異なる取り組み。",
+      "limitations": "独立した技術・事業発表を関連付ける編集上の解釈。製品間の相互接続、性能の優劣、実際の費用削減や因果関係を示さない。",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "経験の生産と機体の生産を別の供給制約として扱う",
+      "type": "insight"
+    },
+    {
+      "caption": "二つの事象から構成した設計上の整理。両社の連携構成ではない。",
+      "classification": "public",
+      "edges": [
+        {
+          "from": "human",
+          "label": "実演",
+          "relation": "information-flow",
+          "to": "data"
+        },
+        {
+          "from": "factory",
+          "label": "供給",
+          "relation": "sequence",
+          "to": "hardware"
+        },
+        {
+          "from": "data",
+          "label": "方策",
+          "relation": "association",
+          "to": "field"
+        },
+        {
+          "from": "hardware",
+          "label": "実行",
+          "relation": "association",
+          "to": "field"
+        }
+      ],
+      "evidence_type": "conceptual",
+      "figure_kind": "architecture",
+      "id": "fig-20261102-two-supply-chains",
+      "message": "学習経験と機体の二つの供給経路",
+      "nodes": [
+        {
+          "column": 0,
+          "id": "human",
+          "label": "人の操作記録",
+          "role": "observation",
+          "row": 0
+        },
+        {
+          "column": 1,
+          "id": "data",
+          "label": "学習経験",
+          "role": "knowledge",
+          "row": 0
+        },
+        {
+          "column": 0,
+          "id": "factory",
+          "label": "量産・品質管理",
+          "role": "observation",
+          "row": 2
+        },
+        {
+          "column": 1,
+          "id": "hardware",
+          "label": "機体・保守部品",
+          "role": "knowledge",
+          "row": 2
+        },
+        {
+          "column": 2,
+          "id": "field",
+          "label": "現場検証と運用",
+          "role": "insight",
+          "row": 1
+        }
+      ],
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "refs": [
+        {
+          "id": "ins-20261102-experience-and-supply",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "学習経験と機体の二つの供給経路",
+      "type": "figure"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261102-two-supply-chains",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261102-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-02",
+        "start": "2026-11-02"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "11/2 UTC（JST 11/3）のAIRoA-0論文は既存Claimを参照する。論文の初出と11/6のモデル公開を別事象とし、ugoの10月生産開始と11/2公表も区別した。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-paper-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-paper-02",
+                  "revision": 1
+                }
+              ],
+              "text": "AIRoA-0の研究は、事前学習にも事後学習にも手持ちデバイスで記録した実演を使用し、対象ロボットは評価時に用いる方式を示した。手首付近のカメラから得る観測と連続した行動を対応付けることで、機体の保有台数に依存する従来のデータ収集とは異なる条件で学習を進める。論文の公開は11月2日UTCであり、後続のモデル公開に先行する。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-ugo-mini-g2-canon-ems",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ugo-mini-g1-shipments",
+                  "revision": 1
+                }
+              ],
+              "text": "ugoは点検向けmini G2の生産をキヤノン電子へ委託し、10月に生産を始めたと公表した。11月24日から順次提供する計画である。同社によれば従来機mini G1は発売後約1年で累計出荷100台を超えた。G2の量産・品質管理・部品調達を受託先と分担することで供給体制を拡張する方針だが、新機種の実際の出荷数や稼働状況は確認していない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261102-experience-and-supply",
+                  "revision": 1
+                }
+              ],
+              "text": "ロボット事業を学習モデルの改善だけで説明できない理由は、経験データと物理機体の供給制約が異なる点にある。人が装置を持って実演する方式では、ロボット本体の準備、操作端末への接続、機体ごとの調整を収集のたびに行う必要を減らせる可能性がある。ただし人の操作をそのままロボットの行動に置き換えられるわけではない。視点や把持位置、可動域、対象物への接触条件が変わるため、記録の品質と行動への変換条件を管理する必要がある。一方、量産された機体は実機評価と本番運用の基盤であり、その品質が不安定であれば同じ方策でも失敗条件が変わる。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261102-experience-and-supply",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ugo-mini-g2-canon-ems",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ugo-mini-g1-shipments",
+                  "revision": 1
+                }
+              ],
+              "text": "供給能力を評価する際、設備点検ロボットの出荷台数だけでは現場の利用可能時間を把握できない。出荷、設置、運用開始、点検シナリオの作成、安定稼働を独立した状態とするべきである。例えば量産により調達期間が短くなっても、施設ごとに異なる経路や通信、点検対象の登録に時間を要すれば、導入期間は同じ割合で短縮されない。学習資産の再利用と機体供給の拡大を並行して進めながら、現場設定と再検証という第三の作業を計測する必要がある。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261102-experience-and-supply",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-paper-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ugo-mini-g2-canon-ems",
+                  "revision": 1
+                }
+              ],
+              "text": "開発上は、操作データの収集装置と実行機体の構成を別々に版管理し、どの組合せで学習・評価したかを記録する。量産時の部品変更や校正条件のばらつきがあれば、方策を変更せずに評価結果が変わる可能性がある。先に同一タスク・同一方策で機体差を測定し、次に学習データや追加学習の条件を変更することで、観測された差が経験の不足か機体条件かを判断しやすくなる。これはAIRoAとugoの個別成果を直接つなぐ因果ではなく、両方の供給制約を扱うための設計提案である。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "選択的再調査。AIRoA論文の直接openは失敗したため既存Claimを保持する。ugoは一次発表の検索本文を利用。全探索枠・独立評価は未完了。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "ins-20261102-experience-and-supply",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ugo-mini-g2-canon-ems",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ugo-mini-g1-shipments",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-paper-02",
+                  "revision": 1
+                }
+              ],
+              "text": "収集装置ごとの有効実演時間、機体変換の追加工数、量産品の校正・品質、出荷から稼働までの日数、点検の停止・復旧を個別に追う。11/6のAIRoA公開と後日のG2提供実績は別の観測で照合する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-02｜学習経験と機体供給のボトルネックを分ける",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261102-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-11-02",
+        "start": "2026-11-02"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T19:14:42+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-airoa-0-paper-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ugo-mini-g2-canon-ems",
+                  "revision": 1
+                }
+              ],
+              "text": "AIRoA-0は手持ち実演による学習を報告。ugoはmini G2の生産をキヤノン電子へ委託した。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261102-experience-and-supply",
+                  "revision": 1
+                }
+              ],
+              "text": "経験と機体供給の制約を独立に扱う。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-ugo-mini-g2-canon-ems",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-ugo-mini-g1-shipments",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-airoa-0-paper-02",
+                  "revision": 1
+                }
+              ],
+              "text": "変換工数、校正、出荷から稼働までを追う。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-11-02｜60秒 Brief：学習経験と機体供給のボトルネックを分ける",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

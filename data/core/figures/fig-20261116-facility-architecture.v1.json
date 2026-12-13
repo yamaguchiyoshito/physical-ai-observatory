@@ -1,0 +1,97 @@
+{
+  "caption": "共同発表に基づく概念図。具体的な通信仕様や安全制御の境界は未確認。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "sensor",
+      "label": "施設情報",
+      "relation": "information-flow",
+      "to": "vlm"
+    },
+    {
+      "from": "vlm",
+      "label": "状態",
+      "relation": "information-flow",
+      "to": "llm"
+    },
+    {
+      "from": "llm",
+      "label": "清掃等",
+      "relation": "command-flow",
+      "to": "jilby"
+    },
+    {
+      "from": "llm",
+      "label": "作業等",
+      "relation": "command-flow",
+      "to": "nova"
+    },
+    {
+      "from": "jilby",
+      "label": "情報共有",
+      "relation": "association",
+      "to": "nova"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261116-facility-architecture",
+  "message": "施設全体の観測から異種機体の作業分担へ",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "sensor",
+      "label": "施設カメラ・設備",
+      "role": "observation",
+      "row": 1
+    },
+    {
+      "column": 1,
+      "id": "vlm",
+      "label": "施設状況の認識",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 2,
+      "id": "llm",
+      "label": "業務指示・割当",
+      "role": "knowledge",
+      "row": 1
+    },
+    {
+      "column": 3,
+      "id": "jilby",
+      "label": "JILBY",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "nova",
+      "label": "ugo Nova",
+      "role": "observation",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "refs": [
+    {
+      "id": "clm-iris-ntt-west-platform",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-ntt-west-camera-robot",
+      "revision": 1
+    },
+    {
+      "id": "clm-iris-ntt-west-heterogeneous",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "施設全体の観測から異種機体の作業分担へ",
+  "type": "figure"
+}

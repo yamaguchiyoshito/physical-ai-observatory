@@ -1,0 +1,96 @@
+{
+  "caption": "JEPA Dotsの要旨に基づく考え方の説明。ネットワーク構造の正確な再現ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "language",
+      "label": "指示",
+      "relation": "information-flow",
+      "to": "task"
+    },
+    {
+      "from": "obs",
+      "label": "観測",
+      "relation": "information-flow",
+      "to": "dyn"
+    },
+    {
+      "from": "task",
+      "label": "選択",
+      "relation": "information-flow",
+      "to": "action"
+    },
+    {
+      "from": "dyn",
+      "label": "状態",
+      "relation": "information-flow",
+      "to": "predict"
+    },
+    {
+      "from": "action",
+      "label": "固定行動",
+      "relation": "information-flow",
+      "to": "predict"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261118-task-dynamics",
+  "message": "タスクの選択と物理変化の予測を分離する",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "language",
+      "label": "言語の目的",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 0,
+      "id": "obs",
+      "label": "現在の観測",
+      "role": "observation",
+      "row": 2
+    },
+    {
+      "column": 1,
+      "id": "task",
+      "label": "タスク表現",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "dyn",
+      "label": "物理状態の表現",
+      "role": "knowledge",
+      "row": 2
+    },
+    {
+      "column": 2,
+      "id": "action",
+      "label": "候補行動",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "predict",
+      "label": "行動後の状態予測",
+      "role": "knowledge",
+      "row": 2
+    }
+  ],
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "refs": [
+    {
+      "id": "clm-jepa-dots-dual-latent",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "タスクの選択と物理変化の予測を分離する",
+  "type": "figure"
+}

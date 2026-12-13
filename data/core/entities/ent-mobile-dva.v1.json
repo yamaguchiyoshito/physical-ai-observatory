@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Mobile DVA",
+  "categories": [
+    "world-action-model"
+  ],
+  "classification": "public",
+  "definition": "台車移動と操作を単一方策で扱うRhodaの動画行動モデル。",
+  "entity_type": "model",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-rhoda-mobile-dva",
+        "revision": 1
+      },
+      "support": "台車移動と操作を単一方策で扱うRhodaの動画行動モデル。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-mobile-dva",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Mobile DVA",
+  "type": "entity"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "提供主体の進展報告。無人製造・設計検証の完了・一般的な削減率を意味しない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-openai-physical-engineering",
+        "revision": 1
+      },
+      "support": "OpenAIは機械・電気・システム設計、図面準備、シミュレーション設定、分野間の変更調整をモデルで支援する研究・事例を公表した。"
+    }
+  ],
+  "id": "clm-openai-physical-engineering-scope",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "OpenAIは機械・電気・システム設計、図面準備、シミュレーション設定、分野間の変更調整をモデルで支援する研究・事例を公表した。",
+  "status": "verified",
+  "title": "物理製品設計へのモデル利用",
+  "type": "claim"
+}

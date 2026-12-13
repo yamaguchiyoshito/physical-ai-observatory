@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "π0.5、各データ源100学習エピソード、5課題×20試行/条件。著者評価で独立再現なし。",
+  "evidence": [
+    {
+      "locator": "著者要旨／Results: Real Robot",
+      "source": {
+        "id": "src-pyrua-datafarm-paper",
+        "revision": 1
+      },
+      "support": "著者はPiPERの実機5タスク、各条件100試行で遠隔操作データ学習84成功対DataFarm学習93成功、未経験の布・照明では46対87成功と報告した。"
+    }
+  ],
+  "id": "clm-pyrua-datafarm-evaluation",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者はPiPERの実機5タスク、各条件100試行で遠隔操作データ学習84成功対DataFarm学習93成功、未経験の布・照明では46対87成功と報告した。",
+  "status": "verified",
+  "title": "実機タスクの比較評価",
+  "type": "claim"
+}

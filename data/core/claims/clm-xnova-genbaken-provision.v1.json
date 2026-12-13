@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "計画。契約数、価格確定、提供開始実績は未確認。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-xnova-genbaken-expo",
+        "revision": 1
+      },
+      "support": "XNOVAは既存機体への後付けまたは機体込みの提供を想定し、2027年1月に一部先行提供、4月に本格提供を予定するとした。"
+    }
+  ],
+  "id": "clm-xnova-genbaken-provision",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "XNOVAは既存機体への後付けまたは機体込みの提供を想定し、2027年1月に一部先行提供、4月に本格提供を予定するとした。",
+  "status": "verified",
+  "title": "建設向け提供計画",
+  "type": "claim"
+}

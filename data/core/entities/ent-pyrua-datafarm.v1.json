@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "PyRUA-DataFarm",
+  "categories": [
+    "data-generation"
+  ],
+  "classification": "public",
+  "definition": "実演で較正された仮想環境から行動ラベル付き動画を生産する研究手法。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-pyrua-datafarm-paper",
+        "revision": 1
+      },
+      "support": "実演で較正された仮想環境から行動ラベル付き動画を生産する研究手法。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-pyrua-datafarm",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "PyRUA-DataFarm",
+  "type": "entity"
+}

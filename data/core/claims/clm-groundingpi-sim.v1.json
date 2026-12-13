@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "シミュレーション評価。実機での改善量、配布ファイル・ライセンスは追加確認。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-xpeng-groundingpi",
+        "revision": 1
+      },
+      "support": "発表はGroundingPIによるシミュレーション操作の改善と学習データ効率の向上、コードと重みの公開を説明する。"
+    }
+  ],
+  "id": "clm-groundingpi-sim",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "発表はGroundingPIによるシミュレーション操作の改善と学習データ効率の向上、コードと重みの公開を説明する。",
+  "status": "verified",
+  "title": "操作学習への適用",
+  "type": "claim"
+}

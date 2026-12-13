@@ -90,6 +90,30 @@
     "title": "GR00T 2：対象機体が未経験の50タスク"
   },
   {
+    "id": "fig-20261102-two-supply-chains",
+    "revision": 1,
+    "status": "draft",
+    "title": "学習経験と機体の二つの供給経路"
+  },
+  {
+    "id": "fig-20261103-datafarm-process",
+    "revision": 1,
+    "status": "draft",
+    "title": "較正実演から実機用の学習データを生成する"
+  },
+  {
+    "id": "fig-20261103-datafarm-trials",
+    "revision": 1,
+    "status": "draft",
+    "title": "実機5タスクのデータ源別成功試行数"
+  },
+  {
+    "id": "fig-20261104-shared-intelligence",
+    "revision": 1,
+    "status": "draft",
+    "title": "共通認識・技能と機体固有の制御"
+  },
+  {
     "id": "fig-20261105-control-boundaries",
     "revision": 1,
     "status": "draft",
@@ -148,6 +172,36 @@
     "revision": 1,
     "status": "draft",
     "title": "共同取得した環境と行動の再利用"
+  },
+  {
+    "id": "fig-20261113-adoption-capacity",
+    "revision": 1,
+    "status": "draft",
+    "title": "学習能力を現場で使うための三つの条件"
+  },
+  {
+    "id": "fig-20261116-facility-architecture",
+    "revision": 1,
+    "status": "draft",
+    "title": "施設全体の観測から異種機体の作業分担へ"
+  },
+  {
+    "id": "fig-20261117-fab-inspection",
+    "revision": 1,
+    "status": "draft",
+    "title": "点検記録から保全判断に至る業務境界"
+  },
+  {
+    "id": "fig-20261118-task-dynamics",
+    "revision": 1,
+    "status": "draft",
+    "title": "タスクの選択と物理変化の予測を分離する"
+  },
+  {
+    "id": "fig-20261118-visuotactile-geometry",
+    "revision": 1,
+    "status": "draft",
+    "title": "視覚・触覚の共有3D座標を行動生成へ使う"
   },
   {
     "id": "fig-20261119-infra-loop",

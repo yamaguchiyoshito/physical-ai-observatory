@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-pudu-european-summit-20261104",
+  "notes": "記事掲載11/6、本文11/5の前日開催（11/4）。公表記事と事象日を分ける。",
+  "published_on": "2026-11-06",
+  "publisher": "Pudu Robotics",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Pudu Robotics Unveils One Brain, Multiple Embodiments Strategy",
+  "type": "source",
+  "url": "https://www.pudurobotics.com/en/news/pudu-robotics-european-partner-summit-2026"
+}

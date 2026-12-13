@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Spot",
+  "categories": [
+    "inspection"
+  ],
+  "classification": "public",
+  "definition": "移動しながら点検・観測を行うBoston Dynamicsの四足歩行ロボット。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-boston-dynamics-globalfoundries",
+        "revision": 1
+      },
+      "support": "移動しながら点検・観測を行うBoston Dynamicsの四足歩行ロボット。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-boston-dynamics-spot",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Spot",
+  "type": "entity"
+}

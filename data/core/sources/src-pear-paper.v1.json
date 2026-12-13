@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-pear-paper",
+  "notes": "初回11/13 UTC（JST 11/14）。直接open失敗。著者要旨のミラー https://borowiecki.dev/abs/2611.18562 でv2（11/20）の要旨と初回投稿メタデータを確認。評価値は調査時点の版でありv1の数値と断定しない。",
+  "published_on": "2026-11-13",
+  "publisher": "Jiaming Tang et al.",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+  "type": "source",
+  "url": "https://arxiv.org/abs/2611.18562"
+}

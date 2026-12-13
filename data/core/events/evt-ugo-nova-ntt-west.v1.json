@@ -1,0 +1,36 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-ugo-nova-ntt-west-introduction",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-ugo",
+      "revision": 1
+    },
+    {
+      "id": "ent-ugo-nova",
+      "revision": 1
+    },
+    {
+      "id": "ent-ntt-west",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-11-16:ugo-nova-ntt-west",
+  "event_kind": "deployment",
+  "id": "evt-ugo-nova-ntt-west",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-11-16",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "共同実証に関連する機体導入と展示予定を公表。",
+  "title": "ugo：NTT西日本へのNova導入",
+  "type": "event"
+}

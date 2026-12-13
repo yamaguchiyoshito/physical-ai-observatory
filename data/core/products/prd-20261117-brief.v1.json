@@ -1,0 +1,77 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261117-brief",
+  "manifest_id": "run-51dff8e796b24ba7292f",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-17",
+    "start": "2026-11-17"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-bd-gf-singapore-missions",
+              "revision": 1
+            },
+            {
+              "id": "clm-bd-gf-atlas-pilot",
+              "revision": 1
+            }
+          ],
+          "text": "GlobalFoundriesのシンガポール拠点でSpot2台が9万件超の点検とミッション成功率99%を報告。Atlasは2027年初頭に試験予定。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261117-inspection-maturity",
+              "revision": 1
+            }
+          ],
+          "text": "点検の稼働実績と新機体の操作試験を分ける。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-bd-gf-spot-expansion",
+              "revision": 1
+            },
+            {
+              "id": "clm-bd-gf-singapore-missions",
+              "revision": 1
+            },
+            {
+              "id": "clm-bd-gf-atlas-pilot",
+              "revision": 1
+            }
+          ],
+          "text": "点検品質、復旧、拠点適応、Atlasの評価条件を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-17｜60秒 Brief：半導体工場における点検実績と新機体の試験を分ける",
+  "type": "product"
+}

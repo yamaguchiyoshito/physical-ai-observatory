@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "マルチロボティクスプラットフォーム (NTT West)",
+  "categories": [
+    "multi-robot-coordination"
+  ],
+  "classification": "public",
+  "definition": "施設設備と異種ロボットを統合管理するプラットフォーム。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-iris-ntt-west-multi-robot",
+        "revision": 1
+      },
+      "support": "施設設備と異種ロボットを統合管理するプラットフォーム。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-ntt-west-multi-robot-platform",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "マルチロボティクスプラットフォーム (NTT West)",
+  "type": "entity"
+}

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "技術成立性の検証。全設備・全施設で運用できるという結果ではない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-iris-ntt-west-multi-robot",
+        "revision": 1
+      },
+      "support": "共同実証は施設内情報をクラウドで管理し、VLMで状況を把握、LLMで設備・ロボットへの指示を作り、VLAによる自律行動を検証する構成を示した。"
+    }
+  ],
+  "id": "clm-iris-ntt-west-platform",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "共同実証は施設内情報をクラウドで管理し、VLMで状況を把握、LLMで設備・ロボットへの指示を作り、VLAによる自律行動を検証する構成を示した。",
+  "status": "verified",
+  "title": "施設情報を統合する構成",
+  "type": "claim"
+}

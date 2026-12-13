@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "ugo mini G2",
+  "categories": [
+    "inspection"
+  ],
+  "classification": "public",
+  "definition": "設備点検を支援するugoの次世代AIロボット。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-ugo-mini-g2-canon-ems",
+        "revision": 1
+      },
+      "support": "設備点検を支援するugoの次世代AIロボット。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-ugo-mini-g2",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "ugo mini G2",
+  "type": "entity"
+}

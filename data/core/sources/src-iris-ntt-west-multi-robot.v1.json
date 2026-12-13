@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-iris-ntt-west-multi-robot",
+  "notes": "発表主体の一次資料の検索取得本文を2026-12-13に確認。独立再現・全条件の精査ではない。",
+  "published_on": "2026-11-16",
+  "publisher": "アイリスオーヤマ・NTT西日本",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "アイリスオーヤマとNTT西日本：マルチロボティクスプラットフォーム共同実証成果",
+  "type": "source",
+  "url": "https://www.ntt-west.co.jp/news/2611/261116a.html"
+}

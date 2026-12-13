@@ -1,5 +1,40 @@
 [
   {
+    "claim_kind": "research-result",
+    "id": "clm-foveawam-ontimebench",
+    "revision": 1,
+    "status": "verified",
+    "title": "計算中も場面が変化する評価"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-foveawam-representation",
+    "revision": 1,
+    "status": "verified",
+    "title": "動的操作向けの役割別空間表現"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-franka-fr3-duo-native",
+    "revision": 1,
+    "status": "verified",
+    "title": "学習機体との適合"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-franka-mobile-fr3-duo-plan",
+    "revision": 1,
+    "status": "verified",
+    "title": "移動型機体の提供予定"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-frontia-project-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "FRONTiaプロジェクト名称の公表：主張1"
+  },
+  {
     "claim_kind": "announcement",
     "id": "clm-frontia-project-02",
     "revision": 1,
@@ -210,6 +245,20 @@
     "title": "GR00T 2：世界と行動の同時予測：主張4"
   },
   {
+    "claim_kind": "research-result",
+    "id": "clm-groundingpi-perception",
+    "revision": 1,
+    "status": "verified",
+    "title": "視覚位置特定モデルの評価"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-groundingpi-sim",
+    "revision": 1,
+    "status": "verified",
+    "title": "操作学習への適用"
+  },
+  {
     "claim_kind": "plan",
     "id": "clm-gxo-apptronik-loi",
     "revision": 1,
@@ -222,6 +271,34 @@
     "revision": 1,
     "status": "verified",
     "title": "条件付き展開計画"
+  },
+  {
+    "claim_kind": "deployment",
+    "id": "clm-iris-jilby-unidy-delivery",
+    "revision": 1,
+    "status": "verified",
+    "title": "清掃ロボットの店舗事例"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-iris-ntt-west-camera-robot",
+    "revision": 1,
+    "status": "verified",
+    "title": "カメラから清掃ロボットへの指示"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-iris-ntt-west-heterogeneous",
+    "revision": 1,
+    "status": "verified",
+    "title": "異種ロボット間の情報共有"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-iris-ntt-west-platform",
+    "revision": 1,
+    "status": "verified",
+    "title": "施設情報を統合する構成"
   },
   {
     "claim_kind": "announcement",
@@ -264,6 +341,20 @@
     "revision": 1,
     "status": "verified",
     "title": "Isaac ROS 5.0：エージェント型ロボット開発：主張2"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-jepa-dots-dual-latent",
+    "revision": 1,
+    "status": "verified",
+    "title": "指示と物理予測の潜在表現分離"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-jepa-dots-libero",
+    "revision": 1,
+    "status": "verified",
+    "title": "学習済みLIBERO課題での評価"
   },
   {
     "claim_kind": "deployment",
@@ -327,96 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "実行中の方策との対話"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-lerobot-v070-streaming",
-    "revision": 1,
-    "status": "verified",
-    "title": "学習データの直接利用"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-memories-replay-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "Memories Replay：人間の作業映像のアノテーション：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-memories-replay-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "Memories Replay：人間の作業映像のアノテーション：主張2"
-  },
-  {
-    "claim_kind": "policy",
-    "id": "clm-meti-ai-robotics-strategy-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "日本政府のAIロボティクス戦略の決定：主張1"
-  },
-  {
-    "claim_kind": "policy",
-    "id": "clm-meti-ai-robotics-strategy-revision-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "AIロボティクス戦略の改訂：主張1"
-  },
-  {
-    "claim_kind": "policy",
-    "id": "clm-meti-robotics-strategy-meeting-1",
-    "revision": 1,
-    "status": "verified",
-    "title": "第1回戦略検討会議"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-molmoact-2-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "MolmoAct 2：オープンなロボット基盤モデル：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-molmoact-2-training-assets-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "MolmoAct 2の学習資産公開とLeRobot統合：主張1"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-molmoact-2-training-assets-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "MolmoAct 2の学習資産公開とLeRobot統合：主張2"
-  },
-  {
-    "claim_kind": "deployment",
-    "id": "clm-mujin-green-logistics-cells",
-    "revision": 1,
-    "status": "verified",
-    "title": "自動倉庫とロボットセルの連携"
-  },
-  {
-    "claim_kind": "deployment",
-    "id": "clm-mujin-green-logistics-control",
-    "revision": 1,
-    "status": "verified",
-    "title": "3D認識と動的積み付け"
-  },
-  {
-    "claim_kind": "commercial-result",
-    "id": "clm-mujin-green-logistics-throughput",
-    "revision": 1,
-    "status": "verified",
-    "title": "単体ロボット処理能力"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-mujoco-v400-plasticity",
-    "revision": 1,
-    "status": "verified",
-    "title": "弾塑性変形の状態表現"
   }
 ]

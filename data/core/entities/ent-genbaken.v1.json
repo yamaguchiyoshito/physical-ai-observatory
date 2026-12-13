@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "現場犬 (GENBA-KEN)",
+  "categories": [
+    "inspection"
+  ],
+  "classification": "public",
+  "definition": "市販の四足機体等へ付加する現場巡回ナビゲーション基盤。",
+  "entity_type": "product",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-xnova-genbaken-expo",
+        "revision": 1
+      },
+      "support": "市販の四足機体等へ付加する現場巡回ナビゲーション基盤。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-genbaken",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "現場犬 (GENBA-KEN)",
+  "type": "entity"
+}

@@ -1,0 +1,90 @@
+{
+  "accepted_at": "2026-12-13T19:20:41.892116+09:00",
+  "added": [
+    {
+      "id": "src-pear-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-xnova-genbaken-expo",
+      "revision": 1
+    },
+    {
+      "id": "src-ntt-west-kyoto-physical-ai-training",
+      "revision": 1
+    },
+    {
+      "id": "clm-pear-simulation-rl",
+      "revision": 1
+    },
+    {
+      "id": "clm-pear-libero-real",
+      "revision": 1
+    },
+    {
+      "id": "clm-xnova-genbaken-demo",
+      "revision": 1
+    },
+    {
+      "id": "clm-xnova-genbaken-provision",
+      "revision": 1
+    },
+    {
+      "id": "clm-ntt-west-kyoto-training",
+      "revision": 1
+    },
+    {
+      "id": "ent-pear-robot-use-rl",
+      "revision": 1
+    },
+    {
+      "id": "ent-xnova",
+      "revision": 1
+    },
+    {
+      "id": "ent-genbaken",
+      "revision": 1
+    },
+    {
+      "id": "ent-ntt-west",
+      "revision": 1
+    },
+    {
+      "id": "ent-kyoto-university",
+      "revision": 1
+    },
+    {
+      "id": "evt-pear-paper",
+      "revision": 1
+    },
+    {
+      "id": "evt-xnova-genbaken-expo",
+      "revision": 1
+    },
+    {
+      "id": "evt-ntt-west-kyoto-physical-ai-training",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261113-implementation-capacity",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261113-adoption-capacity",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261113-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261113-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "6faf7a1f6374ab1a20f3b0f96678b08a58ef8b156dcfbde45a819387e55def66",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-5d1841e988789cb0e974",
+  "warnings": []
+}

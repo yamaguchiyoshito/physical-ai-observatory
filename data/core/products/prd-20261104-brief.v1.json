@@ -1,0 +1,73 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261104-brief",
+  "manifest_id": "run-21dccada2b6d36914199",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-11-04",
+    "start": "2026-11-04"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-groundingpi-perception",
+              "revision": 1
+            },
+            {
+              "id": "clm-pudu-one-brain-strategy",
+              "revision": 1
+            }
+          ],
+          "text": "GroundingPIは4Bの視覚認識モデル。Puduは共通知能と用途別機体を組み合わせる戦略を発表した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261104-perception-and-embodiment",
+              "revision": 1
+            }
+          ],
+          "text": "認識の共通化と身体固有の制御は別々に評価する。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-groundingpi-sim",
+              "revision": 1
+            },
+            {
+              "id": "clm-pudu-one-brain-strategy",
+              "revision": 1
+            }
+          ],
+          "text": "誤差許容、技能再利用、機体別回帰を確認。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-11-04｜60秒 Brief：共通知能と用途ごとの身体制約を切り分ける",
+  "type": "product"
+}

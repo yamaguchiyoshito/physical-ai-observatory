@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "著者による認識評価。実機タスク成功率ではない。",
+  "evidence": [
+    {
+      "locator": "発表本文・要旨",
+      "source": {
+        "id": "src-xpeng-groundingpi",
+        "revision": 1
+      },
+      "support": "XPENG等の研究チームは4BのGroundingPIを発表し、34の認識ベンチマークの平均スコア73.68と報告した。"
+    }
+  ],
+  "id": "clm-groundingpi-perception",
+  "recorded_at": "2026-12-13T19:14:42+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "XPENG等の研究チームは4BのGroundingPIを発表し、34の認識ベンチマークの平均スコア73.68と報告した。",
+  "status": "verified",
+  "title": "視覚位置特定モデルの評価",
+  "type": "claim"
+}

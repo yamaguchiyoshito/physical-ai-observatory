@@ -1,0 +1,100 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "b8bcd071a8bd6eeb4b1fa87beafa57ef111921ab",
+  "model": "GPT-6.2",
+  "notes": "PR #24編集原稿を入力として再調査。選択的遡及観測であり30探索枠全消化・独立再現は未実施。DEC-01正本化中の編集候補。正式提出直前にmainを再固定し重複・版を再確認する。 開催予定は確認、開催結果は未確認。限定形式。 PR #39統合後のmainへ再固定。",
+  "period": {
+    "end": "2026-12-12",
+    "start": "2026-12-12"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-robopad-neurips-2026-program",
+      "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 パリ現地12月12日の開催予定・暫定プログラム。初回公開日と実施結果は未確認。",
+      "published_on": null,
+      "publisher": "RoboPAD organizers",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "RoboPAD: Post-Training Adaptation of Robot Foundation Models",
+      "type": "source",
+      "url": "https://robotpad2026.github.io/"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261212-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-12",
+        "start": "2026-12-12"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [
+                {
+                  "id": "src-robopad-neurips-2026-program",
+                  "revision": 1
+                }
+              ],
+              "text": "12月12日を対象にNeurIPS 2026のRoboPAD公式プログラム、競技関連資料、当日付の研究・企業発表を選択的に再探索した。RoboPADはパリ現地12月12日の日程として事後学習・環境適応・記憶・実機評価・安全性を扱う予定を示す。しかし実施報告、発表資料、当日公表された評価結果を確認できていない。FMC³の競技成績に関する12日付二次報道は11日の企業発表、Comauの報道は10日の公式発表に対応するため別の新規事象に数えない。次はワークショップの実施記録、採択論文の版と公開日、評価結果、データ公開を確認する。開催予定と当日発生事象を混同しない。全検索枠の消化は未実施。"
+            }
+          ],
+          "heading": "観測範囲と根拠の不足"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12-12｜観測範囲と根拠の不足：基盤モデルの事後学習研究",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261212-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-12",
+        "start": "2026-12-12"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [
+                {
+                  "id": "src-robopad-neurips-2026-program",
+                  "revision": 1
+                }
+              ],
+              "text": "RoboPADの12月12日開催予定と研究テーマを確認したが、実施後の結果・新規研究成果は確認できなかった。11日以前の発表の二次報道は再登録しない。実施記録・論文・評価データの公開を追う。"
+            }
+          ],
+          "heading": "観測範囲と根拠の不足"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12-12｜60秒 Brief：開催予定と新規研究結果を区別",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

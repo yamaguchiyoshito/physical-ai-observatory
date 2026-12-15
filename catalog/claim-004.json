@@ -1,5 +1,68 @@
 [
   {
+    "claim_kind": "deployment",
+    "id": "clm-mujin-green-logistics-control",
+    "revision": 1,
+    "status": "verified",
+    "title": "3D認識と動的積み付け"
+  },
+  {
+    "claim_kind": "commercial-result",
+    "id": "clm-mujin-green-logistics-throughput",
+    "revision": 1,
+    "status": "verified",
+    "title": "単体ロボット処理能力"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-mujoco-v400-plasticity",
+    "revision": 1,
+    "status": "verified",
+    "title": "弾塑性変形の状態表現"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-mujoco-v400-python",
+    "revision": 1,
+    "status": "verified",
+    "title": "Python配布構成の分割"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-mujoco-v400-speculative-contact",
+    "revision": 1,
+    "status": "verified",
+    "title": "高速移動物体の接触表現"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-mujoco-v401-regression",
+    "revision": 1,
+    "status": "verified",
+    "title": "物理エンジンの回帰修正"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-nedo-multimodal-call-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル開発事業の公募：主張1"
+  },
+  {
+    "claim_kind": "policy",
+    "id": "clm-nedo-multimodal-selection-01",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル事業の採択：主張1"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-nedo-multimodal-selection-02",
+    "revision": 1,
+    "status": "verified",
+    "title": "国産マルチモーダル基盤モデル事業の採択：主張2"
+  },
+  {
     "claim_kind": "research-result",
     "id": "clm-neso-compute",
     "revision": 1,
@@ -75,6 +138,13 @@
     "revision": 1,
     "status": "verified",
     "title": "Niantic Spatial Vega：空間の再構築と自己位置推定：主張3"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-noble-machines-moby-design",
+    "revision": 1,
+    "status": "verified",
+    "title": "Mobyの開発方針"
   },
   {
     "claim_kind": "announcement",
@@ -197,6 +267,55 @@
   },
   {
     "claim_kind": "research-result",
+    "id": "clm-opensauce-adaptation-resources",
+    "revision": 1,
+    "status": "verified",
+    "title": "適応時間とトークン使用量"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-opensauce-skill-mcp",
+    "revision": 1,
+    "status": "verified",
+    "title": "技能と環境インターフェースの分離"
+  },
+  {
+    "claim_kind": "research-result",
+    "id": "clm-opensauce-transfer-success",
+    "revision": 1,
+    "status": "verified",
+    "title": "技能再利用時の評価成功率"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-oxa-nexsys-architecture",
+    "revision": 1,
+    "status": "verified",
+    "title": "運用基盤と継続検証"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-oxa-nexsys-availability",
+    "revision": 1,
+    "status": "verified",
+    "title": "提供と現場展開"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-oxa-nexsys-certificate",
+    "revision": 1,
+    "status": "verified",
+    "title": "特定機械に対する型式審査"
+  },
+  {
+    "claim_kind": "announcement",
+    "id": "clm-panasonic-noble-machines-investment",
+    "revision": 1,
+    "status": "verified",
+    "title": "産業用ヒューマノイド企業への出資"
+  },
+  {
+    "claim_kind": "research-result",
     "id": "clm-panasonic-t-rex-01",
     "revision": 1,
     "status": "verified",
@@ -299,124 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Pi API beta：基盤モデルの学習・推論サービス：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-mem-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "MEM：ロボットの長期・短期記憶：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-mem-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "MEM：ロボットの長期・短期記憶：主張2"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-rlt-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "RL Tokens：精密操作の高速な追加学習：主張1"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pi-rlt-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "RL Tokens：精密操作の高速な追加学習：主張2"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-plamo-semground-01",
-    "revision": 1,
-    "status": "verified",
-    "title": "PFN・PFR：PLaMo-SemGround共同開発：主張1"
-  },
-  {
-    "claim_kind": "plan",
-    "id": "clm-plamo-semground-02",
-    "revision": 1,
-    "status": "verified",
-    "title": "PFN・PFR：PLaMo-SemGround共同開発：主張2"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-prism-release",
-    "revision": 1,
-    "status": "verified",
-    "title": "Prism提供開始"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-project-genie-release",
-    "revision": 1,
-    "status": "verified",
-    "title": "Project Genie提供開始"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-project-genie-worlds",
-    "revision": 1,
-    "status": "verified",
-    "title": "インタラクティブ環境の生成"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-pudu-one-brain-strategy",
-    "revision": 1,
-    "status": "verified",
-    "title": "共通技術基盤と機体別の設計"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-pudu-six-product-lines",
-    "revision": 1,
-    "status": "verified",
-    "title": "用途別の製品群"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pyrua-datafarm-cost",
-    "revision": 1,
-    "status": "verified",
-    "title": "合成データ生産費用の報告"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pyrua-datafarm-evaluation",
-    "revision": 1,
-    "status": "verified",
-    "title": "実機タスクの比較評価"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-pyrua-datafarm-method",
-    "revision": 1,
-    "status": "verified",
-    "title": "実演から合成データ生産工程を構成"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-regharness-governance",
-    "revision": 1,
-    "status": "verified",
-    "title": "実行中の採否と技能更新を分離する"
-  },
-  {
-    "claim_kind": "research-result",
-    "id": "clm-regharness-libero-pro",
-    "revision": 1,
-    "status": "verified",
-    "title": "対にしたLIBERO-PRO評価"
-  },
-  {
-    "claim_kind": "announcement",
-    "id": "clm-renesas-rzt2n-design",
-    "revision": 1,
-    "status": "verified",
-    "title": "制御装置の実装構成"
   }
 ]

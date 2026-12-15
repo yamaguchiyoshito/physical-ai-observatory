@@ -1,6 +1,106 @@
 [
   {
     "aliases": [],
+    "canonical_name": "Serve Robotics",
+    "entity_type": "organization",
+    "id": "ent-serve-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Serve Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Serve Shared-Space Foundation Model",
+    "entity_type": "model",
+    "id": "ent-serve-shared-space-foundation-model",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Serve Shared-Space Foundation Model"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Sharpa",
+    "entity_type": "organization",
+    "id": "ent-sharpa",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Sharpa"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "青木俊介",
+    "entity_type": "person",
+    "id": "ent-shunsuke-aoki",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "青木俊介"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Skild AI",
+    "entity_type": "organization",
+    "id": "ent-skild-ai",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild AI"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Skild Brain",
+    "entity_type": "model",
+    "id": "ent-skild-brain",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Skild Brain"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Slip Robotics",
+    "entity_type": "organization",
+    "id": "ent-slip-robotics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Slip Robotics"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "SoftBank",
+    "entity_type": "organization",
+    "id": "ent-softbank",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "SoftBank"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "SOMPO Holdings",
+    "entity_type": "organization",
+    "id": "ent-sompo-holdings",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "SOMPO Holdings"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "ソニーグループ",
+    "entity_type": "organization",
+    "id": "ent-sony-group",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "ソニーグループ"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Stretch Gen 2",
     "entity_type": "product",
     "id": "ent-stretch-gen2",
@@ -364,6 +464,16 @@
     "revision": 1,
     "status": "verified",
     "title": "World-Action Model"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "World Mechanics",
+    "entity_type": "organization",
+    "id": "ent-world-mechanics",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "World Mechanics"
   },
   {
     "aliases": [],

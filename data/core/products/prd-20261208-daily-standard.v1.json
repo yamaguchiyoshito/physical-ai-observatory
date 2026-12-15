@@ -1,0 +1,165 @@
+{
+  "classification": "public",
+  "figure_refs": [
+    {
+      "id": "fig-20261208-data-assurance",
+      "revision": 1
+    }
+  ],
+  "id": "prd-20261208-daily-standard",
+  "manifest_id": "run-d8e9fb651673729cc6d9",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-08",
+    "start": "2026-12-08"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-niantic-vega-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-niantic-vega-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-niantic-vega-03",
+              "revision": 1
+            }
+          ],
+          "text": "Niantic SpatialのVegaは実寸スケールの3D再構築と機械の自己位置推定を支援する。既存正本によれば、HorizonGSの5大規模シーンを単一RTX PRO 6000で評価した研究比較ではVega one-shotが平均約35分、Spirula（500k反復）が約9時間23分だった。一般の全環境での速度保証ではなく、発表時は早期アクセス、一般提供は2027年1月の予定である。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-memories-replay-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-memories-replay-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-mecka-series-c-amount",
+              "revision": 1
+            },
+            {
+              "id": "clm-mecka-series-c-data-business",
+              "revision": 1
+            }
+          ],
+          "text": "Memories Replayは一人称映像を5種類の視覚モデルで索引化する仕組みとして発表され、データのライセンス提供とモデルアクセス申請が案内された。Meckaは12月8日に1億2600万ドルのSeries Cと14億ドルの評価額を公式ニュースに掲載した。データ供給層への資本投入として観測できるが、データ品質や収益性の証明ではない。"
+        },
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-oxa-nexsys-certificate",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-architecture",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-availability",
+              "revision": 1
+            }
+          ],
+          "text": "Oxaは自律移動用NexSysの最初のターミナルトラクター型式がEU機械規則2023/1230に基づくTÜV SÜDの型式審査証明を取得したと発表した。機器、運転ソフトウェア、フリート管理、検証用ツールチェーンを統合する。提供は2027年1月20日の予定であり、証明は特定の統合機械を対象にする。"
+        }
+      ],
+      "heading": "重要な変化"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-niantic-vega-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-memories-replay-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-memories-replay-02",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261208-data-and-assurance",
+              "revision": 1
+            }
+          ],
+          "text": "空間を再構築する工程と人の経験を学習可能な形式へ変換する工程では、保持すべき情報が異なる。前者には座標系、距離、精度、取得時点があり、後者には行動と観測の同期、作業条件、注釈品質、利用許諾がある。収集量だけを増やしても、学習や再評価に利用できる資産量が比例して増えるとは限らない。空間が更新された場合に既存の地図やモデルの利用条件が変わることも検証対象になる。"
+        },
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "clm-oxa-nexsys-certificate",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-architecture",
+              "revision": 1
+            },
+            {
+              "id": "ins-20261208-data-and-assurance",
+              "revision": 1
+            }
+          ],
+          "text": "安全関連機能の保証には、学習済みモデルの精度に加え、センサー、機器、制御ソフトウェア、障害時の状態、サイバーセキュリティ、運用条件が関係する。機械としての責任を定義してから変更の影響範囲と再検証条件を設定する必要がある。Oxaの例は統合機械と継続検証の責任境界を考える材料であり、データ提供事業が同じ責任を担うわけではない。"
+        }
+      ],
+      "heading": "技術構造と意味"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [],
+          "text": "既存Vega・Memories ReplayとOxa・Meckaの公式本文を照合した。証明書原本、データ契約・権利、独立した実機効果は未確認。"
+        },
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-niantic-vega-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-memories-replay-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-certificate",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-architecture",
+              "revision": 1
+            }
+          ],
+          "text": "空間精度と更新条件、映像注釈の監査、データ利用権、対象機械と用途、モデル・ソフト変更時の再検証項目を個別に確認する。"
+        }
+      ],
+      "heading": "限界と次の観測"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-08｜実世界のデータ資産と安全保証を異なる工程として設計する",
+  "type": "product"
+}

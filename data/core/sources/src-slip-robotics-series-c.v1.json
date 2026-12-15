@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-slip-robotics-series-c",
+  "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 ",
+  "published_on": "2026-12-10",
+  "publisher": "Slip Robotics",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "Slip Robotics Raises $60 Million to Make Moving the Heaviest Loads Simple",
+  "type": "source",
+  "url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million"
+}

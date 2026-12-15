@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "企業の計画。実行済みの量産・増員・導入効果ではない。",
+  "evidence": [
+    {
+      "locator": "The Series C is focused on scaling",
+      "source": {
+        "id": "src-slip-robotics-series-c",
+        "revision": 1
+      },
+      "support": "生産と導入支援の計画。"
+    }
+  ],
+  "id": "clm-slip-robotics-expansion-plan",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Slip Roboticsは調達資金を生産拠点・能力、導入・現場支援チーム、重量物の対象拡張に充てると説明した。",
+  "status": "verified",
+  "title": "生産・保守・適用範囲の拡張",
+  "type": "claim"
+}

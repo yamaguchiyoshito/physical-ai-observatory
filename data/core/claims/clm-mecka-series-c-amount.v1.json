@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業発表の資金調達額と評価額。収益性やデータ品質の証明ではない。",
+  "evidence": [
+    {
+      "locator": "2026-12-08 Series C item",
+      "source": {
+        "id": "src-mecka-series-c",
+        "revision": 1
+      },
+      "support": "調達額、評価額、主導投資家。"
+    }
+  ],
+  "id": "clm-mecka-series-c-amount",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Meckaは12月8日にLightspeed主導の1億2600万米ドルのSeries Cと14億米ドルの評価額を公式ニュース索引に掲載した。",
+  "status": "verified",
+  "title": "MeckaのシリーズC",
+  "type": "claim"
+}

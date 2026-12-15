@@ -1,0 +1,89 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261211-brief",
+  "manifest_id": "run-b4c9e76ad2af34e780f6",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-11",
+    "start": "2026-12-11"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-far-1-navigation-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-tmobile-partnership-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-tmobile-partnership-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-fmc3-robosyn-simulation",
+              "revision": 1
+            },
+            {
+              "id": "clm-fmc3-robosyn-real",
+              "revision": 1
+            }
+          ],
+          "text": "FAR-1 NavigationはRxR-CE英語で82.6%。Serve・T-Mobileは初期1700台を対象に提携。FMC³は競技で808/1000の仮想試行、156/200の実機成功を報告した。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261211-autonomy-and-validation",
+              "revision": 1
+            }
+          ],
+          "text": "移動・通信・接触操作の評価条件を混同しない。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-serve-tmobile-partnership-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-fmc3-robosyn-real",
+              "revision": 1
+            },
+            {
+              "id": "clm-robosynchallenge-task-scope",
+              "revision": 1
+            }
+          ],
+          "text": "切断時の停止、遠隔介入、実機の精度と復帰を確認する。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-11｜60秒 Brief：移動と操作の実機評価",
+  "type": "product"
+}

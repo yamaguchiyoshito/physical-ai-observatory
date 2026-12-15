@@ -1,0 +1,36 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-opensauce-skill-mcp",
+      "revision": 1
+    },
+    {
+      "id": "clm-opensauce-transfer-success",
+      "revision": 1
+    },
+    {
+      "id": "clm-opensauce-adaptation-resources",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-opensauce",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-12-10:opensauce",
+  "event_kind": "research",
+  "id": "evt-opensauce",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-12-10",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "タスク技能と環境MCPを分ける方式および転移比較を報告。",
+  "title": "OpenSauce：明示的なロボット技能の環境間再利用",
+  "type": "event"
+}

@@ -468,6 +468,16 @@
     "title": "Cognex Corporation"
   },
   {
+    "aliases": [],
+    "canonical_name": "Comau",
+    "entity_type": "organization",
+    "id": "ent-comau",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Comau"
+  },
+  {
     "aliases": [
       "構成的汎化"
     ],
@@ -610,17 +620,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Dexterous robotic hand"
-  },
-  {
-    "aliases": [
-      "デジタルツイン"
-    ],
-    "canonical_name": "Digital twin",
-    "entity_type": "technology",
-    "id": "ent-digital-twin",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Digital twin"
   }
 ]

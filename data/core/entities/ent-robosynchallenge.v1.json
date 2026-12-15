@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "RoboSynChallenge",
+  "categories": [
+    "benchmark",
+    "manipulation"
+  ],
+  "classification": "public",
+  "definition": "少数の実演・合成データを用いた操作学習を標準化した実機等で評価する競技。",
+  "entity_type": "benchmark",
+  "evidence": [
+    {
+      "locator": "Official benchmark",
+      "source": {
+        "id": "src-robosynchallenge-official",
+        "revision": 1
+      },
+      "support": "競技名と対象。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-robosynchallenge",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "RoboSynChallenge",
+  "type": "entity"
+}

@@ -1,6 +1,56 @@
 [
   {
     "aliases": [],
+    "canonical_name": "NTT",
+    "entity_type": "organization",
+    "id": "ent-ntt",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NTT"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Physical control adapter (NTT)",
+    "entity_type": "technology",
+    "id": "ent-ntt-physical-control-adapter",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Physical control adapter (NTT)"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "NTT West",
+    "entity_type": "organization",
+    "id": "ent-ntt-west",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NTT West"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "マルチロボティクスプラットフォーム (NTT West)",
+    "entity_type": "product",
+    "id": "ent-ntt-west-multi-robot-platform",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "マルチロボティクスプラットフォーム (NTT West)"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "NVIDIA",
+    "entity_type": "organization",
+    "id": "ent-nvidia",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "NVIDIA"
+  },
+  {
+    "aliases": [],
     "canonical_name": "NVIDIA DSX",
     "entity_type": "product",
     "id": "ent-nvidia-dsx",
@@ -70,6 +120,36 @@
     "revision": 1,
     "status": "verified",
     "title": "Prism"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "OpenSauce",
+    "entity_type": "technology",
+    "id": "ent-opensauce",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "OpenSauce"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Oxa",
+    "entity_type": "organization",
+    "id": "ent-oxa",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Oxa"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Oxa NexSys",
+    "entity_type": "product",
+    "id": "ent-oxa-nexsys",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Oxa NexSys"
   },
   {
     "aliases": [
@@ -394,6 +474,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "RoboSynChallenge",
+    "entity_type": "benchmark",
+    "id": "ent-robosynchallenge",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "RoboSynChallenge"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Robotec.ai",
     "entity_type": "organization",
     "id": "ent-robotec-ai",
@@ -533,95 +623,5 @@
     "revision": 1,
     "status": "verified",
     "title": "SenseNova-RoboRSI-27B"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Serve Robotics",
-    "entity_type": "organization",
-    "id": "ent-serve-robotics",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Serve Robotics"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Serve Shared-Space Foundation Model",
-    "entity_type": "model",
-    "id": "ent-serve-shared-space-foundation-model",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Serve Shared-Space Foundation Model"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Sharpa",
-    "entity_type": "organization",
-    "id": "ent-sharpa",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Sharpa"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "青木俊介",
-    "entity_type": "person",
-    "id": "ent-shunsuke-aoki",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "青木俊介"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Skild AI",
-    "entity_type": "organization",
-    "id": "ent-skild-ai",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Skild AI"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Skild Brain",
-    "entity_type": "model",
-    "id": "ent-skild-brain",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Skild Brain"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "SoftBank",
-    "entity_type": "organization",
-    "id": "ent-softbank",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "SoftBank"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "SOMPO Holdings",
-    "entity_type": "organization",
-    "id": "ent-sompo-holdings",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "SOMPO Holdings"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "ソニーグループ",
-    "entity_type": "organization",
-    "id": "ent-sony-group",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "ソニーグループ"
   }
 ]

@@ -1,0 +1,23 @@
+{
+  "claim_kind": "other",
+  "classification": "public",
+  "conditions": "主催者の競技仕様。参加企業の個別成績はこの資料から確定しない。",
+  "evidence": [
+    {
+      "locator": "Official benchmark / Ten tasks",
+      "source": {
+        "id": "src-robosynchallenge-official",
+        "revision": 1
+      },
+      "support": "10タスク、3評価指標。"
+    }
+  ],
+  "id": "clm-robosynchallenge-task-scope",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "RoboSynChallengeの主催者資料は10種類の操作タスクを設定し、成功率、行動ステップ数、推論時間を評価項目として掲げる。",
+  "status": "verified",
+  "title": "評価対象と指標",
+  "type": "claim"
+}

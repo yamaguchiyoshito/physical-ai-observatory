@@ -1,0 +1,22 @@
+{
+  "accepted_at": "2026-12-13T22:43:06.341431+09:00",
+  "added": [
+    {
+      "id": "src-robopad-neurips-2026-program",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261212-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261212-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "450f8e20b09a23d66363b39bf2f85625778ca2d416323135dc5e22a674dddcad",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-cd73360731bd6e645ff3",
+  "warnings": []
+}

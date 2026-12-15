@@ -1,0 +1,23 @@
+{
+  "claim_kind": "other",
+  "classification": "public",
+  "conditions": "公式サイトの事業説明。供給契約量・データ権利・品質は未確認。",
+  "evidence": [
+    {
+      "locator": "ニュース索引リード",
+      "source": {
+        "id": "src-mecka-series-c",
+        "revision": 1
+      },
+      "support": "データと展開への位置付け。"
+    }
+  ],
+  "id": "clm-mecka-series-c-data-business",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Meckaは自らをPhysical AIのデータおよび展開を担う事業層に位置付けている。",
+  "status": "verified",
+  "title": "物理AIデータ供給への位置付け",
+  "type": "claim"
+}

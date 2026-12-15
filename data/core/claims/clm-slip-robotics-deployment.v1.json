@@ -1,0 +1,23 @@
+{
+  "claim_kind": "commercial-result",
+  "classification": "public",
+  "conditions": "企業による累積値。機体ごとの稼働率・原価・安全指標は未確認。",
+  "evidence": [
+    {
+      "locator": "商用現場の説明",
+      "source": {
+        "id": "src-slip-robotics-series-c",
+        "revision": 1
+      },
+      "support": "貨物重量の累積値。"
+    }
+  ],
+  "id": "clm-slip-robotics-deployment",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Slip Roboticsは2023年以降の稼働現場で17億ポンド超の貨物を自律搬送したと報告した。",
+  "status": "verified",
+  "title": "重量物搬送の累積実績",
+  "type": "claim"
+}

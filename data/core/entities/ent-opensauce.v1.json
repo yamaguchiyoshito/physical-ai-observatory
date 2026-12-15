@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "canonical_name": "OpenSauce",
+  "categories": [
+    "robot-learning",
+    "skill-reuse"
+  ],
+  "classification": "public",
+  "definition": "環境非依存のロボット技能と環境MCPを分けて再利用する研究・共有基盤。",
+  "entity_type": "technology",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-opensauce-paper",
+        "revision": 1
+      },
+      "support": "方式の名称と構造。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-opensauce",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "OpenSauce",
+  "type": "entity"
+}

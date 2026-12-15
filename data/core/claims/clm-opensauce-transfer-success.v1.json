@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "各転移設定内の著者評価。任意環境・タスクの一般成功率ではなく、設定間で分母は異なる。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-opensauce-paper",
+        "revision": 1
+      },
+      "support": "3転移設定での比較値。"
+    }
+  ],
+  "id": "clm-opensauce-transfer-success",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "著者は8仮想環境・2実機構成で、ゼロからの開発との比較でsim-to-sim 41.1%から93.3%、sim-to-real 30.0%から89.4%、real-to-real 30.0%から94.4%の平均テスト成功率を報告した。",
+  "status": "verified",
+  "title": "技能再利用時の評価成功率",
+  "type": "claim"
+}

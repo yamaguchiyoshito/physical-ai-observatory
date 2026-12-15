@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業による特徴説明。全環境への適合や性能の第三者測定ではない。",
+  "evidence": [
+    {
+      "locator": "Noble Machines紹介とCEOコメント",
+      "source": {
+        "id": "src-panasonic-noble-machines-investment",
+        "revision": 1
+      },
+      "support": "開発する製品と重点領域。"
+    }
+  ],
+  "id": "clm-noble-machines-moby-design",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "Noble MachinesはMobyシリーズを開発し、全身協調制御、不整地・階段への対応、重量物の取扱いを重視すると発表された。",
+  "status": "verified",
+  "title": "Mobyの開発方針",
+  "type": "claim"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Comau",
+  "categories": [
+    "industrial-automation"
+  ],
+  "classification": "public",
+  "definition": "産業用自動化・ロボット統合企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "About Comau",
+      "source": {
+        "id": "src-comau-eurofmx-grail-20261210",
+        "revision": 1
+      },
+      "support": "発表主体と領域。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-comau",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Comau",
+  "type": "entity"
+}

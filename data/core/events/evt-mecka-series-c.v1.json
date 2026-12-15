@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-mecka-series-c-amount",
+      "revision": 1
+    },
+    {
+      "id": "clm-mecka-series-c-data-business",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-mecka",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-12-08:mecka-series-c",
+  "event_kind": "funding",
+  "id": "evt-mecka-series-c",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-12-08",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "資金調達を公式ニュースで公表した。",
+  "title": "Mecka：Physical AIデータ事業のSeries C",
+  "type": "event"
+}

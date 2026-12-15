@@ -1,0 +1,85 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261209-brief",
+  "manifest_id": "run-de64f06f74b7c8cf427a",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-09",
+    "start": "2026-12-09"
+  },
+  "profile": "brief",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "fact",
+          "refs": [
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-world-mechanics-preseed",
+              "revision": 1
+            },
+            {
+              "id": "clm-panasonic-noble-machines-investment",
+              "revision": 1
+            }
+          ],
+          "text": "富士通はPhysical OS V1.0を発表し、協調タスクの自社評価で81.3%→98.3%を報告。World Mechanicsは3000万ドルを調達。パナソニックはNoble Machinesに出資。"
+        }
+      ],
+      "heading": "重要な差分"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "analysis",
+          "refs": [
+            {
+              "id": "ins-20261209-orchestration-observability",
+              "revision": 1
+            }
+          ],
+          "text": "作業割当、機体の制御、安全、モデル失敗の理解は別々の責任である。"
+        }
+      ],
+      "heading": "なぜ重要か"
+    },
+    {
+      "blocks": [
+        {
+          "kind": "action",
+          "refs": [
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            },
+            {
+              "id": "clm-world-mechanics-interpretability",
+              "revision": 1
+            }
+          ],
+          "text": "異機種での完遂率、停止・復旧、変更時の検証を追う。"
+        }
+      ],
+      "heading": "追跡事項"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-09｜60秒 Brief：複数機体と失敗理解",
+  "type": "product"
+}

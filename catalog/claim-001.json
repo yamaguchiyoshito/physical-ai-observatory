@@ -385,6 +385,20 @@
     "title": "ロボット知覚への事業拡張"
   },
   {
+    "claim_kind": "plan",
+    "id": "clm-comau-eurofmx-pilot",
+    "revision": 1,
+    "status": "verified",
+    "title": "電池製造のレーザー溶接研究"
+  },
+  {
+    "claim_kind": "plan",
+    "id": "clm-comau-grail-pilot",
+    "revision": 1,
+    "status": "verified",
+    "title": "構内物流と未知物体操作の研究"
+  },
+  {
     "claim_kind": "announcement",
     "id": "clm-cosmos-3-launch-01",
     "revision": 1,
@@ -404,19 +418,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Cosmos 3の正式発表：主張3"
-  },
-  {
-    "claim_kind": "other",
-    "id": "clm-counterpoint-humanoid-q3-shares",
-    "revision": 1,
-    "status": "verified",
-    "title": "Q3出荷の推計シェア"
-  },
-  {
-    "claim_kind": "other",
-    "id": "clm-counterpoint-humanoid-q3-shipments",
-    "revision": 1,
-    "status": "verified",
-    "title": "ヒューマノイド出荷の推計"
   }
 ]

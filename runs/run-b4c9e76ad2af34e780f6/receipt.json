@@ -1,0 +1,62 @@
+{
+  "accepted_at": "2026-12-13T22:43:03.988704+09:00",
+  "added": [
+    {
+      "id": "src-fmc3-robosyn-challenge",
+      "revision": 1
+    },
+    {
+      "id": "src-robosynchallenge-official",
+      "revision": 1
+    },
+    {
+      "id": "clm-fmc3-robosyn-rank",
+      "revision": 1
+    },
+    {
+      "id": "clm-fmc3-robosyn-simulation",
+      "revision": 1
+    },
+    {
+      "id": "clm-fmc3-robosyn-real",
+      "revision": 1
+    },
+    {
+      "id": "clm-robosynchallenge-task-scope",
+      "revision": 1
+    },
+    {
+      "id": "ent-fmc3-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-robosynchallenge",
+      "revision": 1
+    },
+    {
+      "id": "evt-fmc3-robosyn-challenge",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261211-autonomy-and-validation",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261211-edge-network-boundary",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261211-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261211-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "efb1560f01a2c31a803225e5ed7ec3f936d500d0b7e2431443cc458299185137",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-b4c9e76ad2af34e780f6",
+  "warnings": []
+}

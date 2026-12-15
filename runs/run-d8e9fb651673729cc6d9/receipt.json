@@ -1,0 +1,74 @@
+{
+  "accepted_at": "2026-12-13T22:42:57.052970+09:00",
+  "added": [
+    {
+      "id": "src-oxa-nexsys",
+      "revision": 1
+    },
+    {
+      "id": "src-mecka-series-c",
+      "revision": 1
+    },
+    {
+      "id": "clm-oxa-nexsys-certificate",
+      "revision": 1
+    },
+    {
+      "id": "clm-oxa-nexsys-architecture",
+      "revision": 1
+    },
+    {
+      "id": "clm-oxa-nexsys-availability",
+      "revision": 1
+    },
+    {
+      "id": "clm-mecka-series-c-amount",
+      "revision": 1
+    },
+    {
+      "id": "clm-mecka-series-c-data-business",
+      "revision": 1
+    },
+    {
+      "id": "ent-oxa",
+      "revision": 1
+    },
+    {
+      "id": "ent-oxa-nexsys",
+      "revision": 1
+    },
+    {
+      "id": "ent-mecka",
+      "revision": 1
+    },
+    {
+      "id": "evt-oxa-nexsys",
+      "revision": 1
+    },
+    {
+      "id": "evt-mecka-series-c",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261208-data-and-assurance",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261208-data-assurance",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261208-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261208-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "fdb25eee0dcb3743d37ae2f4bafeac7d4fc7cfdecad42ae39eeb9b1677e0f403",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-d8e9fb651673729cc6d9",
+  "warnings": []
+}

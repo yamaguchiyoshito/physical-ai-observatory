@@ -451,6 +451,116 @@
     "title": "2026-12-07｜世界モデル・試験環境・介護実証を異なる検証層として捉える"
   },
   {
+    "id": "prd-20261208-brief",
+    "period": {
+      "end": "2026-12-08",
+      "start": "2026-12-08"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-08｜60秒 Brief：データ資産と完成機械の安全"
+  },
+  {
+    "id": "prd-20261208-daily-standard",
+    "period": {
+      "end": "2026-12-08",
+      "start": "2026-12-08"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-08｜実世界のデータ資産と安全保証を異なる工程として設計する"
+  },
+  {
+    "id": "prd-20261209-brief",
+    "period": {
+      "end": "2026-12-09",
+      "start": "2026-12-09"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-09｜60秒 Brief：複数機体と失敗理解"
+  },
+  {
+    "id": "prd-20261209-daily-standard",
+    "period": {
+      "end": "2026-12-09",
+      "start": "2026-12-09"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-09｜Physical OSとモデルの失敗理解、実装への資本配分"
+  },
+  {
+    "id": "prd-20261210-brief",
+    "period": {
+      "end": "2026-12-10",
+      "start": "2026-12-10"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-10｜60秒 Brief：ロボット技能と環境の分離"
+  },
+  {
+    "id": "prd-20261210-daily-standard",
+    "period": {
+      "end": "2026-12-10",
+      "start": "2026-12-10"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-10｜技能の再利用、実行時の資源、現場での検証を分ける"
+  },
+  {
+    "id": "prd-20261211-brief",
+    "period": {
+      "end": "2026-12-11",
+      "start": "2026-12-11"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-11｜60秒 Brief：移動と操作の実機評価"
+  },
+  {
+    "id": "prd-20261211-daily-standard",
+    "period": {
+      "end": "2026-12-11",
+      "start": "2026-12-11"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-11｜移動、通信、双腕操作の評価境界を分ける"
+  },
+  {
+    "id": "prd-20261212-brief",
+    "period": {
+      "end": "2026-12-12",
+      "start": "2026-12-12"
+    },
+    "profile": "brief",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-12｜60秒 Brief：開催予定と新規研究結果を区別"
+  },
+  {
+    "id": "prd-20261212-daily-standard",
+    "period": {
+      "end": "2026-12-12",
+      "start": "2026-12-12"
+    },
+    "profile": "daily-standard",
+    "revision": 1,
+    "status": "draft",
+    "title": "2026-12-12｜観測範囲と根拠の不足：基盤モデルの事後学習研究"
+  },
+  {
     "id": "prd-special-20261213-experience-academy",
     "period": {
       "end": "2026-12-13",

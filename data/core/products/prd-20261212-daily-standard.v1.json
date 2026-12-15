@@ -1,0 +1,35 @@
+{
+  "classification": "public",
+  "figure_refs": [],
+  "id": "prd-20261212-daily-standard",
+  "manifest_id": "run-cd73360731bd6e645ff3",
+  "model": "GPT-6.2",
+  "period": {
+    "end": "2026-12-12",
+    "start": "2026-12-12"
+  },
+  "profile": "daily-standard",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "kind": "context",
+          "refs": [
+            {
+              "id": "src-robopad-neurips-2026-program",
+              "revision": 1
+            }
+          ],
+          "text": "12月12日を対象にNeurIPS 2026のRoboPAD公式プログラム、競技関連資料、当日付の研究・企業発表を選択的に再探索した。RoboPADはパリ現地12月12日の日程として事後学習・環境適応・記憶・実機評価・安全性を扱う予定を示す。しかし実施報告、発表資料、当日公表された評価結果を確認できていない。FMC³の競技成績に関する12日付二次報道は11日の企業発表、Comauの報道は10日の公式発表に対応するため別の新規事象に数えない。次はワークショップの実施記録、採択論文の版と公開日、評価結果、データ公開を確認する。開催予定と当日発生事象を混同しない。全検索枠の消化は未実施。"
+        }
+      ],
+      "heading": "観測範囲と根拠の不足"
+    }
+  ],
+  "status": "draft",
+  "title": "2026-12-12｜観測範囲と根拠の不足：基盤モデルの事後学習研究",
+  "type": "product"
+}

@@ -1,0 +1,16 @@
+{
+  "classification": "public",
+  "id": "src-panasonic-noble-machines-investment",
+  "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 ",
+  "published_on": "2026-12-09",
+  "publisher": "パナソニック",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "retrieved_on": "2026-12-13",
+  "revision": 1,
+  "schema_version": "1.0",
+  "source_kind": "primary",
+  "status": "verified",
+  "title": "米国のヒューマノイドロボット開発企業Noble Machinesへ出資",
+  "type": "source",
+  "url": "https://news.panasonic.com/jp/press/jn261209-1"
+}

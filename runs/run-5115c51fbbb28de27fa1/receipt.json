@@ -1,0 +1,114 @@
+{
+  "accepted_at": "2026-12-13T22:43:01.616682+09:00",
+  "added": [
+    {
+      "id": "src-slip-robotics-series-c",
+      "revision": 1
+    },
+    {
+      "id": "src-opensauce-paper",
+      "revision": 1
+    },
+    {
+      "id": "src-micron-automotive-lpddr6",
+      "revision": 1
+    },
+    {
+      "id": "src-comau-eurofmx-grail-20261210",
+      "revision": 1
+    },
+    {
+      "id": "clm-slip-robotics-series-c",
+      "revision": 1
+    },
+    {
+      "id": "clm-slip-robotics-deployment",
+      "revision": 1
+    },
+    {
+      "id": "clm-slip-robotics-expansion-plan",
+      "revision": 1
+    },
+    {
+      "id": "clm-opensauce-skill-mcp",
+      "revision": 1
+    },
+    {
+      "id": "clm-opensauce-transfer-success",
+      "revision": 1
+    },
+    {
+      "id": "clm-opensauce-adaptation-resources",
+      "revision": 1
+    },
+    {
+      "id": "clm-micron-lpddr6-sampling",
+      "revision": 1
+    },
+    {
+      "id": "clm-micron-lpddr6-bandwidth",
+      "revision": 1
+    },
+    {
+      "id": "clm-comau-eurofmx-pilot",
+      "revision": 1
+    },
+    {
+      "id": "clm-comau-grail-pilot",
+      "revision": 1
+    },
+    {
+      "id": "ent-slip-robotics",
+      "revision": 1
+    },
+    {
+      "id": "ent-opensauce",
+      "revision": 1
+    },
+    {
+      "id": "ent-micron-technology",
+      "revision": 1
+    },
+    {
+      "id": "ent-comau",
+      "revision": 1
+    },
+    {
+      "id": "evt-slip-robotics-series-c",
+      "revision": 1
+    },
+    {
+      "id": "evt-opensauce",
+      "revision": 1
+    },
+    {
+      "id": "evt-micron-automotive-lpddr6-sampling",
+      "revision": 1
+    },
+    {
+      "id": "evt-comau-eurofmx-grail-20261210",
+      "revision": 1
+    },
+    {
+      "id": "ins-20261210-skill-resource-boundaries",
+      "revision": 1
+    },
+    {
+      "id": "fig-20261210-opensauce-real-transfer",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261210-daily-standard",
+      "revision": 1
+    },
+    {
+      "id": "prd-20261210-brief",
+      "revision": 1
+    }
+  ],
+  "bundle_digest": "39a8e14e3bff2948be75dee228d65686ea3d30c452f0156feb70725bb82f9f72",
+  "model": "GPT-6.2",
+  "publication": "not-published",
+  "run_id": "run-5115c51fbbb28de27fa1",
+  "warnings": []
+}

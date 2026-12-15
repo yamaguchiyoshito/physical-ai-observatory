@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "特定の統合機械・構成に関する企業発表と同記事内の認証機関コメント。あらゆるAIモデルや用途の認証ではない。",
+  "evidence": [
+    {
+      "locator": "冒頭およびTÜV SÜD担当者コメント",
+      "source": {
+        "id": "src-oxa-nexsys",
+        "revision": 1
+      },
+      "support": "自律移動機械の型式審査証明、知覚と衝突回避を含む安全機能。"
+    }
+  ],
+  "id": "clm-oxa-nexsys-certificate",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "OxaはNexSysの最初のターミナルトラクター型式がEU機械規則2023/1230に基づきTÜV SÜDの型式審査証明を取得したと発表した。",
+  "status": "verified",
+  "title": "特定機械に対する型式審査",
+  "type": "claim"
+}

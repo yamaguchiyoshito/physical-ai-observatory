@@ -1,0 +1,951 @@
+{
+  "as_of": "2026-12-13",
+  "base_commit": "b8bcd071a8bd6eeb4b1fa87beafa57ef111921ab",
+  "model": "GPT-6.2",
+  "notes": "PR #24編集原稿を入力として再調査。選択的遡及観測であり30探索枠全消化・独立再現は未実施。DEC-01正本化中の編集候補。正式提出直前にmainを再固定し重複・版を再確認する。 OpenSauceの要旨を原典検索結果で再照合。Comauの12/10公式発表を追加。 PR #39統合後のmainへ再固定。",
+  "period": {
+    "end": "2026-12-10",
+    "start": "2026-12-10"
+  },
+  "period_type": "daily-backfill",
+  "records": [
+    {
+      "classification": "public",
+      "id": "src-slip-robotics-series-c",
+      "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 ",
+      "published_on": "2026-12-10",
+      "publisher": "Slip Robotics",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Slip Robotics Raises $60 Million to Make Moving the Heaviest Loads Simple",
+      "type": "source",
+      "url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million"
+    },
+    {
+      "classification": "public",
+      "id": "src-opensauce-paper",
+      "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 原典arXivの検索結果に表示された著者要旨。初回投稿12月10日16:48:52 UTC、JSTでは11日。",
+      "published_on": "2026-12-10",
+      "publisher": "Peiyan Li et al.",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "type": "source",
+      "url": "https://arxiv.org/abs/2612.17072"
+    },
+    {
+      "classification": "public",
+      "id": "src-micron-automotive-lpddr6",
+      "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 米東部標準時21:01、JSTでは11日。",
+      "published_on": "2026-12-10",
+      "publisher": "Micron Technology",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge",
+      "type": "source",
+      "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-first-ship-automotive-grade-lpddr6-accelerating-ai"
+    },
+    {
+      "classification": "public",
+      "id": "src-comau-eurofmx-grail-20261210",
+      "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 12月12日の二次報道より先の公式発表。",
+      "published_on": "2026-12-10",
+      "publisher": "Comau",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "retrieved_on": "2026-12-13",
+      "revision": 1,
+      "schema_version": "1.0",
+      "source_kind": "primary",
+      "status": "verified",
+      "title": "Comau advances industrial AI for battery manufacturing and intralogistics",
+      "type": "source",
+      "url": "https://www.comau.com/en/2026/12/10/comau-advances-industrial-ai-for-battery-manufacturing-and-intralogistics/"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "企業発表。資本調達と売上・利益は異なる。",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-slip-robotics-series-c",
+            "revision": 1
+          },
+          "support": "今回および累計の調達額。"
+        }
+      ],
+      "id": "clm-slip-robotics-series-c",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Slip Roboticsは6000万米ドルのSeries Cと累計1億500万米ドルの資金調達を公表した。",
+      "status": "verified",
+      "title": "物流ロボット企業のSeries C",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "commercial-result",
+      "classification": "public",
+      "conditions": "企業による累積値。機体ごとの稼働率・原価・安全指標は未確認。",
+      "evidence": [
+        {
+          "locator": "商用現場の説明",
+          "source": {
+            "id": "src-slip-robotics-series-c",
+            "revision": 1
+          },
+          "support": "貨物重量の累積値。"
+        }
+      ],
+      "id": "clm-slip-robotics-deployment",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Slip Roboticsは2023年以降の稼働現場で17億ポンド超の貨物を自律搬送したと報告した。",
+      "status": "verified",
+      "title": "重量物搬送の累積実績",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "企業の計画。実行済みの量産・増員・導入効果ではない。",
+      "evidence": [
+        {
+          "locator": "The Series C is focused on scaling",
+          "source": {
+            "id": "src-slip-robotics-series-c",
+            "revision": 1
+          },
+          "support": "生産と導入支援の計画。"
+        }
+      ],
+      "id": "clm-slip-robotics-expansion-plan",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Slip Roboticsは調達資金を生産拠点・能力、導入・現場支援チーム、重量物の対象拡張に充てると説明した。",
+      "status": "verified",
+      "title": "生産・保守・適用範囲の拡張",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "著者の研究方法。環境MCPは機体や環境の能力を記述する接続層であり、リアルタイム制御や安全認証の保証ではない。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-opensauce-paper",
+            "revision": 1
+          },
+          "support": "task skillsとenvironment MCPの分離。"
+        }
+      ],
+      "id": "clm-opensauce-skill-mcp",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "OpenSauceは開発エージェントの経験をプラットフォーム非依存の技能へ抽出し、対象環境のMCPインターフェースと組み合わせて適応する方式を提案した。",
+      "status": "verified",
+      "title": "技能と環境インターフェースの分離",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "各転移設定内の著者評価。任意環境・タスクの一般成功率ではなく、設定間で分母は異なる。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-opensauce-paper",
+            "revision": 1
+          },
+          "support": "3転移設定での比較値。"
+        }
+      ],
+      "id": "clm-opensauce-transfer-success",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "著者は8仮想環境・2実機構成で、ゼロからの開発との比較でsim-to-sim 41.1%から93.3%、sim-to-real 30.0%から89.4%、real-to-real 30.0%から94.4%の平均テスト成功率を報告した。",
+      "status": "verified",
+      "title": "技能再利用時の評価成功率",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "research-result",
+      "classification": "public",
+      "conditions": "論文の実験設定における適応工程の比較。運用総原価や訓練全工程の削減ではない。",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-opensauce-paper",
+            "revision": 1
+          },
+          "support": "適応時間・トークンの範囲。"
+        }
+      ],
+      "id": "clm-opensauce-adaptation-resources",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "OpenSauceの著者はゼロから開発する比較に対し適応時間33.5〜46.5%、トークン使用量29.8〜47.7%の削減を報告した。",
+      "status": "verified",
+      "title": "適応時間とトークン使用量",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "サンプルによる評価段階。一般量産・ロボット実装実績ではない。",
+      "evidence": [
+        {
+          "locator": "冒頭とサンプル提供の説明",
+          "source": {
+            "id": "src-micron-automotive-lpddr6",
+            "revision": 1
+          },
+          "support": "車載グレードLPDDR6サンプル。"
+        }
+      ],
+      "id": "clm-micron-lpddr6-sampling",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Micronは車載グレードLPDDR6の選定顧客向けサンプル提供を開始したと12月10日米東部時間に発表した。",
+      "status": "verified",
+      "title": "車載LPDDR6のサンプル提供",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "announcement",
+      "classification": "public",
+      "conditions": "ベンダーの構成比較。実際のロボットの推論・制御速度や消費電力の測定ではない。",
+      "evidence": [
+        {
+          "locator": "Automotive LPDDR6 bandwidth paragraph",
+          "source": {
+            "id": "src-micron-automotive-lpddr6",
+            "revision": 1
+          },
+          "support": "約80%増と2TB/s超。"
+        }
+      ],
+      "id": "clm-micron-lpddr6-bandwidth",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "Micronは比較可能なLPDDR5X構成比で約80%多い帯域、2TB/s超のシステムメモリ帯域を説明した。",
+      "status": "verified",
+      "title": "メモリ帯域の説明",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "研究開発・検証計画。溶接品質や工数の削減効果は未確認。",
+      "evidence": [
+        {
+          "locator": "euroFMX paragraph",
+          "source": {
+            "id": "src-comau-eurofmx-grail-20261210",
+            "revision": 1
+          },
+          "support": "溶接の産業パイロット。"
+        }
+      ],
+      "id": "clm-comau-eurofmx-pilot",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "ComauはEU資金によるeuroFMXで電池セルのバスバー溶接の分析・最適化に向け産業パイロットを開発すると公表した。",
+      "status": "verified",
+      "title": "電池製造のレーザー溶接研究",
+      "type": "claim"
+    },
+    {
+      "claim_kind": "plan",
+      "classification": "public",
+      "conditions": "研究開発計画。既存の12月2日発表に関連する。実稼働の効果ではない。",
+      "evidence": [
+        {
+          "locator": "GRAIL paragraph",
+          "source": {
+            "id": "src-comau-eurofmx-grail-20261210",
+            "revision": 1
+          },
+          "support": "柔軟な構内物流と安全な移動の試験。"
+        }
+      ],
+      "id": "clm-comau-grail-pilot",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "statement": "ComauはGRAILの産業パイロットで柔軟な構内物流、キッティング、未知物体の把持と動的環境の移動を検証すると説明した。",
+      "status": "verified",
+      "title": "構内物流と未知物体操作の研究",
+      "type": "claim"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Slip Robotics",
+      "categories": [
+        "logistics"
+      ],
+      "classification": "public",
+      "definition": "重量物の物流工程を自動化する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-slip-robotics-series-c",
+            "revision": 1
+          },
+          "support": "企業と事業領域。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-slip-robotics",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Slip Robotics",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "OpenSauce",
+      "categories": [
+        "robot-learning",
+        "skill-reuse"
+      ],
+      "classification": "public",
+      "definition": "環境非依存のロボット技能と環境MCPを分けて再利用する研究・共有基盤。",
+      "entity_type": "technology",
+      "evidence": [
+        {
+          "locator": "Abstract",
+          "source": {
+            "id": "src-opensauce-paper",
+            "revision": 1
+          },
+          "support": "方式の名称と構造。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-opensauce",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "OpenSauce",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Micron Technology",
+      "categories": [
+        "semiconductors"
+      ],
+      "classification": "public",
+      "definition": "メモリ・ストレージ技術を開発する企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "冒頭",
+          "source": {
+            "id": "src-micron-automotive-lpddr6",
+            "revision": 1
+          },
+          "support": "発表主体。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-micron-technology",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Micron Technology",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "canonical_name": "Comau",
+      "categories": [
+        "industrial-automation"
+      ],
+      "classification": "public",
+      "definition": "産業用自動化・ロボット統合企業。",
+      "entity_type": "organization",
+      "evidence": [
+        {
+          "locator": "About Comau",
+          "source": {
+            "id": "src-comau-eurofmx-grail-20261210",
+            "revision": 1
+          },
+          "support": "発表主体と領域。"
+        }
+      ],
+      "first_observed_on": "2026-12-13",
+      "id": "ent-comau",
+      "identity_uris": [],
+      "last_reviewed_on": "2026-12-13",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "title": "Comau",
+      "type": "entity"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-slip-robotics-series-c",
+          "revision": 1
+        },
+        {
+          "id": "clm-slip-robotics-deployment",
+          "revision": 1
+        },
+        {
+          "id": "clm-slip-robotics-expansion-plan",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-slip-robotics",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-10:slip-robotics-series-c",
+      "event_kind": "funding",
+      "id": "evt-slip-robotics-series-c",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-12-10",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "調達と生産・導入支援拡大方針を公表。",
+      "title": "Slip Robotics：物流運用の拡張とSeries C",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-opensauce-skill-mcp",
+          "revision": 1
+        },
+        {
+          "id": "clm-opensauce-transfer-success",
+          "revision": 1
+        },
+        {
+          "id": "clm-opensauce-adaptation-resources",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-opensauce",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-10:opensauce",
+      "event_kind": "research",
+      "id": "evt-opensauce",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-12-10",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "タスク技能と環境MCPを分ける方式および転移比較を報告。",
+      "title": "OpenSauce：明示的なロボット技能の環境間再利用",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-micron-lpddr6-sampling",
+          "revision": 1
+        },
+        {
+          "id": "clm-micron-lpddr6-bandwidth",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-micron-technology",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-10:micron-automotive-lpddr6-sampling",
+      "event_kind": "release",
+      "id": "evt-micron-automotive-lpddr6-sampling",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-12-10",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "選定顧客へのサンプル提供を発表。",
+      "title": "Micron：車載LPDDR6のサンプル提供",
+      "type": "event"
+    },
+    {
+      "claim_refs": [
+        {
+          "id": "clm-comau-eurofmx-pilot",
+          "revision": 1
+        },
+        {
+          "id": "clm-comau-grail-pilot",
+          "revision": 1
+        }
+      ],
+      "classification": "public",
+      "entity_refs": [
+        {
+          "id": "ent-comau",
+          "revision": 1
+        }
+      ],
+      "event_key": "2026-12-10:comau-eurofmx-grail-20261210",
+      "event_kind": "announcement",
+      "id": "evt-comau-eurofmx-grail-20261210",
+      "observed_on": "2026-12-13",
+      "occurred_on": null,
+      "published_on": "2026-12-10",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "verified",
+      "summary": "二つのEU研究プロジェクトへの参画と検証対象を説明。",
+      "title": "Comau：製造・構内物流のEU研究パイロット",
+      "type": "event"
+    },
+    {
+      "classification": "public",
+      "evidence_refs": [
+        {
+          "id": "clm-bfl-mimic-acquisition-01",
+          "revision": 1
+        },
+        {
+          "id": "clm-bfl-mimic-acquisition-02",
+          "revision": 1
+        },
+        {
+          "id": "clm-opensauce-skill-mcp",
+          "revision": 1
+        },
+        {
+          "id": "clm-opensauce-transfer-success",
+          "revision": 1
+        },
+        {
+          "id": "clm-opensauce-adaptation-resources",
+          "revision": 1
+        },
+        {
+          "id": "clm-micron-lpddr6-sampling",
+          "revision": 1
+        },
+        {
+          "id": "clm-micron-lpddr6-bandwidth",
+          "revision": 1
+        },
+        {
+          "id": "clm-comau-eurofmx-pilot",
+          "revision": 1
+        },
+        {
+          "id": "clm-comau-grail-pilot",
+          "revision": 1
+        },
+        {
+          "id": "clm-slip-robotics-expansion-plan",
+          "revision": 1
+        }
+      ],
+      "id": "ins-20261210-skill-resource-boundaries",
+      "interpretation": "学習済み重みに閉じず技能記述を再利用する方法は開発経験の移植を試みる。移植後は機体・環境インターフェース、実行時の計算資源、現場の業務品質と運用条件を検証する必要がある。",
+      "limitations": "技能再利用を任意の安全関連制御へ適用できるとは限らない。製造・物流の計画は結果と区別。",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "開発経験の資産化と実行資源・現場条件を分離する",
+      "type": "insight"
+    },
+    {
+      "caption": "著者のreal-to-real比較。ほかの設定や製造現場の成功率ではない。",
+      "classification": "public",
+      "data": [
+        {
+          "label": "ゼロから開発",
+          "value": 30
+        },
+        {
+          "label": "技能を再利用",
+          "value": 94.4
+        }
+      ],
+      "evaluation_conditions": "論文要旨のreal-to-real平均テスト成功率。ゼロから開発した比較と技能利用。",
+      "evidence_type": "measured",
+      "figure_kind": "quantitative",
+      "id": "fig-20261210-opensauce-real-transfer",
+      "message": "実機から実機への転移設定で明示的技能を利用した場合の比較。",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "refs": [
+        {
+          "id": "clm-opensauce-transfer-success",
+          "revision": 1
+        }
+      ],
+      "revision": 1,
+      "schema_version": "1.0",
+      "status": "draft",
+      "title": "実機間の技能転移成功率",
+      "type": "figure",
+      "unit": "%"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [
+        {
+          "id": "fig-20261210-opensauce-real-transfer",
+          "revision": 1
+        }
+      ],
+      "id": "prd-20261210-daily-standard",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-10",
+        "start": "2026-12-10"
+      },
+      "profile": "daily-standard",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-opensauce-skill-mcp",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-opensauce-transfer-success",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-opensauce-adaptation-resources",
+                  "revision": 1
+                }
+              ],
+              "text": "OpenSauceはロボット開発を担当したコーディングエージェントの経験を明示的なタスク技能として抽出し、新しい環境のMCPインターフェースと組み合わせる研究である。8仮想環境と2実機構成でゼロからの開発と比較し、sim-to-sim 41.1→93.3%、sim-to-real 30.0→89.4%、real-to-real 30.0→94.4%の平均テスト成功率を報告した。適応時間33.5〜46.5%、トークン使用量29.8〜47.7%の削減も著者評価に限定される。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-bfl-mimic-acquisition-01",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-bfl-mimic-acquisition-02",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-micron-lpddr6-sampling",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-micron-lpddr6-bandwidth",
+                  "revision": 1
+                }
+              ],
+              "text": "Black Forest Labsはmimic roboticsの買収を発表し、統合ロボットシステムとFLUX世界・行動モデルの提供を構想する。Micronは車載LPDDR6の選定顧客向けサンプル提供を発表し、比較可能なLPDDR5X構成比で約80%の帯域増と2TB/s超のシステム帯域を説明した。サンプルは量産や実機性能を示さない。"
+            },
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-slip-robotics-series-c",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-slip-robotics-deployment",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-slip-robotics-expansion-plan",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-comau-eurofmx-pilot",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-comau-grail-pilot",
+                  "revision": 1
+                }
+              ],
+              "text": "Slip Roboticsは6000万ドルのSeries C、累計1億500万ドル調達を公表し、2023年以降の貨物搬送量17億ポンド超を自社報告した。ComauはEUのeuroFMXで電池のレーザー溶接、GRAILで構内物流と未知物体の操作を検証する産業パイロットを説明した。研究計画や累積値から導入効果を推計しない。"
+            }
+          ],
+          "heading": "重要な変化"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-opensauce-skill-mcp",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-opensauce-transfer-success",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-opensauce-adaptation-resources",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261210-skill-resource-boundaries",
+                  "revision": 1
+                }
+              ],
+              "text": "技能を環境非依存の記述へ抽出し、対象機体に依存する操作をインターフェースに分ける考えは、従来のモデル再学習を補完する可能性がある。再利用するのはコードそのものだけでなく、タスクの成立条件、失敗時の調整、検証手順を含む開発経験である。ただし技能の記述が正しくても、対象機体のセンサー、座標、力、制御周期が異なれば実行プログラムの検証が必要となる。MCPの存在は安全な制御周期を保証しない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-micron-lpddr6-sampling",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-micron-lpddr6-bandwidth",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-opensauce-adaptation-resources",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261210-skill-resource-boundaries",
+                  "revision": 1
+                }
+              ],
+              "text": "実機の反応速度はモデルの推論だけでは決まらず、データ転送、メモリ、センサーの周期、エッジ側の電力・熱条件などに依存する。帯域の向上は必要条件の一つになり得るが、実際の遅延や連続動作時間を別途測る必要がある。適応のコストを減らす技術と、実行に使う資源の増減を同じ指標で比較しない。"
+            },
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "clm-slip-robotics-deployment",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-slip-robotics-expansion-plan",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-comau-eurofmx-pilot",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-comau-grail-pilot",
+                  "revision": 1
+                },
+                {
+                  "id": "ins-20261210-skill-resource-boundaries",
+                  "revision": 1
+                }
+              ],
+              "text": "現場の実証では、溶接の品質や構内物流の例外処理といった業務固有の評価が不可欠である。物流の累積重量は使われた量を表す一方、導入準備や保守の負担が不明では採算を判断できない。モデル・技能・機体・業務の変更を別々に管理し、どこまで資産化すれば次の環境で再利用できるかを測る。"
+            }
+          ],
+          "heading": "技術構造と意味"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "context",
+              "refs": [],
+              "text": "OpenSauceは原典検索結果の著者要旨で確認した。論文初回投稿はUTC 12月10日、Micronは米東部12月10日であり、ともにJSTでは11日。Comauは公式発表日を採用。独立再現、工場での実運用費・安全結果は未確認。"
+            },
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-opensauce-transfer-success",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-opensauce-adaptation-resources",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-micron-lpddr6-bandwidth",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-comau-eurofmx-pilot",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-comau-grail-pilot",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-slip-robotics-expansion-plan",
+                  "revision": 1
+                }
+              ],
+              "text": "技能の再利用工数、対象環境アダプタ作成、制御遅延・メモリ消費・熱、安全停止、現場品質と保守負担を別々に記録する。"
+            }
+          ],
+          "heading": "限界と次の観測"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12-10｜技能の再利用、実行時の資源、現場での検証を分ける",
+      "type": "product"
+    },
+    {
+      "classification": "public",
+      "figure_refs": [],
+      "id": "prd-20261210-brief",
+      "manifest_id": "run-00000000000000000000",
+      "model": "GPT-6.2",
+      "period": {
+        "end": "2026-12-10",
+        "start": "2026-12-10"
+      },
+      "profile": "brief",
+      "recorded_at": "2026-12-13T21:32:25+09:00",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sections": [
+        {
+          "blocks": [
+            {
+              "kind": "fact",
+              "refs": [
+                {
+                  "id": "clm-opensauce-transfer-success",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-micron-lpddr6-sampling",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-slip-robotics-series-c",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-comau-eurofmx-pilot",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-comau-grail-pilot",
+                  "revision": 1
+                }
+              ],
+              "text": "OpenSauceは実機間転移の成功率30.0→94.4%を著者実験で報告。Micronは車載LPDDR6のサンプル提供。Slip Roboticsは6000万ドル調達、Comauは製造・構内物流の研究実証を説明した。"
+            }
+          ],
+          "heading": "重要な差分"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "analysis",
+              "refs": [
+                {
+                  "id": "ins-20261210-skill-resource-boundaries",
+                  "revision": 1
+                }
+              ],
+              "text": "技能再利用の開発費、実行資源、現場品質を別に評価する。"
+            }
+          ],
+          "heading": "なぜ重要か"
+        },
+        {
+          "blocks": [
+            {
+              "kind": "action",
+              "refs": [
+                {
+                  "id": "clm-opensauce-adaptation-resources",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-micron-lpddr6-bandwidth",
+                  "revision": 1
+                },
+                {
+                  "id": "clm-comau-grail-pilot",
+                  "revision": 1
+                }
+              ],
+              "text": "適応人時、遅延・熱、安全と業務品質を測る。"
+            }
+          ],
+          "heading": "追跡事項"
+        }
+      ],
+      "status": "draft",
+      "title": "2026-12-10｜60秒 Brief：ロボット技能と環境の分離",
+      "type": "product"
+    }
+  ],
+  "schema_version": "1.0"
+}

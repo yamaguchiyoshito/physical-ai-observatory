@@ -1,0 +1,23 @@
+{
+  "claim_kind": "plan",
+  "classification": "public",
+  "conditions": "創業者の研究方針。安全認証や実証済み精度を意味しない。",
+  "evidence": [
+    {
+      "locator": "Interpretability as a New Engineering Discipline",
+      "source": {
+        "id": "src-world-mechanics-preseed",
+        "revision": 1
+      },
+      "support": "モデル内部と失敗の理解を重視。"
+    }
+  ],
+  "id": "clm-world-mechanics-interpretability",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "World Mechanicsは物理世界で動くモデルの内部計算・失敗要因を調べる解釈可能性の工学的研究を事業の方向として説明した。",
+  "status": "verified",
+  "title": "物理環境での解釈可能性研究",
+  "type": "claim"
+}

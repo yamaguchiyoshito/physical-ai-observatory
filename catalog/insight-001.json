@@ -310,5 +310,29 @@
     "revision": 1,
     "status": "draft",
     "title": "物理AIの検証を世界表現・試験環境・業務の三層に分ける"
+  },
+  {
+    "id": "ins-20261208-data-and-assurance",
+    "revision": 1,
+    "status": "draft",
+    "title": "学習資産の供給と安全保証の責任を分ける"
+  },
+  {
+    "id": "ins-20261209-orchestration-observability",
+    "revision": 1,
+    "status": "draft",
+    "title": "協調制御とモデルの可観測性を別の開発責任にする"
+  },
+  {
+    "id": "ins-20261210-skill-resource-boundaries",
+    "revision": 1,
+    "status": "draft",
+    "title": "開発経験の資産化と実行資源・現場条件を分離する"
+  },
+  {
+    "id": "ins-20261211-autonomy-and-validation",
+    "revision": 1,
+    "status": "draft",
+    "title": "移動・操作・通信で別々の失敗境界を持つ"
   }
 ]

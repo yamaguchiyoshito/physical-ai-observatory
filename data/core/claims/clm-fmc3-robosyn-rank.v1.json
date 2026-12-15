@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "参加企業による報告。主催者の順位表による独立照合は未完了。",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-fmc3-robosyn-challenge",
+        "revision": 1
+      },
+      "support": "両評価で首位と報告。"
+    }
+  ],
+  "id": "clm-fmc3-robosyn-rank",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "FMC³ Roboticsはfmc3-no1チームがRoboSynChallengeのシミュレーション評価と実機最終評価の両方で首位になったと発表した。",
+  "status": "verified",
+  "title": "両部門の首位報告",
+  "type": "claim"
+}

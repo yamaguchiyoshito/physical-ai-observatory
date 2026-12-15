@@ -1,0 +1,2916 @@
+{
+  "schema_version": "1.0",
+  "base_commit": "b8bcd071a8bd6eeb4b1fa87beafa57ef111921ab",
+  "period_type": "daily-backfill-batch",
+  "period": {
+    "start": "2026-12-08",
+    "end": "2026-12-12"
+  },
+  "as_of": "2026-12-13",
+  "packets": [
+    {
+      "schema_version": "1.0",
+      "base_commit": "b8bcd071a8bd6eeb4b1fa87beafa57ef111921ab",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-12-08",
+        "end": "2026-12-08"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-oxa-nexsys",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Oxa Launches Oxa NexSys",
+          "type": "source",
+          "status": "verified",
+          "url": "https://oxa.tech/news-and-insights/oxa-launches-oxa-nexsys/",
+          "source_kind": "primary",
+          "published_on": "2026-12-08",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Oxa",
+          "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 型式審査の範囲は企業発表及び同記事内のTÜV SÜDコメントから確認。証明書原本未確認。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-mecka-series-c",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Mecka — Series C announcement",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.mecka.ai/news",
+          "source_kind": "primary",
+          "published_on": "2026-12-08",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Mecka",
+          "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 公式ニュース索引の12月8日掲載項目。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-oxa-nexsys-certificate",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "特定機械に対する型式審査",
+          "type": "claim",
+          "status": "verified",
+          "statement": "OxaはNexSysの最初のターミナルトラクター型式がEU機械規則2023/1230に基づきTÜV SÜDの型式審査証明を取得したと発表した。",
+          "conditions": "特定の統合機械・構成に関する企業発表と同記事内の認証機関コメント。あらゆるAIモデルや用途の認証ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-oxa-nexsys",
+                "revision": 1
+              },
+              "locator": "冒頭およびTÜV SÜD担当者コメント",
+              "support": "自律移動機械の型式審査証明、知覚と衝突回避を含む安全機能。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-oxa-nexsys-architecture",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "運用基盤と継続検証",
+          "type": "claim",
+          "status": "verified",
+          "statement": "OxaはNexSysをセンサー・エッジ機器、運転ソフトウェア、フリート管理、開発・継続検証用ツールチェーンの四つの構成として説明した。",
+          "conditions": "製品構成の説明。各機能の全条件での効果の独立測定なし。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-oxa-nexsys",
+                "revision": 1
+              },
+              "locator": "Introducing Oxa NexSys",
+              "support": "Ware、Driver、Hub、Foundryの4構成。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-oxa-nexsys-availability",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "提供と現場展開",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Oxaは認証対象型式を2027年1月20日から提供予定とし、Dubai向けに出荷中であると説明した。",
+          "conditions": "提供予定と企業報告の出荷。現場の導入・商用稼働実績とは区別。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-oxa-nexsys",
+                "revision": 1
+              },
+              "locator": "冒頭の提供予定とDubaiへの出荷",
+              "support": "2027年1月20日と出荷先。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-mecka-series-c-amount",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "MeckaのシリーズC",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Meckaは12月8日にLightspeed主導の1億2600万米ドルのSeries Cと14億米ドルの評価額を公式ニュース索引に掲載した。",
+          "conditions": "企業発表の資金調達額と評価額。収益性やデータ品質の証明ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-mecka-series-c",
+                "revision": 1
+              },
+              "locator": "2026-12-08 Series C item",
+              "support": "調達額、評価額、主導投資家。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-mecka-series-c-data-business",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "物理AIデータ供給への位置付け",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Meckaは自らをPhysical AIのデータおよび展開を担う事業層に位置付けている。",
+          "conditions": "公式サイトの事業説明。供給契約量・データ権利・品質は未確認。",
+          "claim_kind": "other",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-mecka-series-c",
+                "revision": 1
+              },
+              "locator": "ニュース索引リード",
+              "support": "データと展開への位置付け。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-oxa",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Oxa",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Oxa",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "産業用車両の自律移動技術を開発する企業。",
+          "identity_uris": [],
+          "categories": [
+            "autonomous-vehicles"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-oxa-nexsys",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "発表主体。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-oxa-nexsys",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Oxa NexSys",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Oxa NexSys",
+          "entity_type": "product",
+          "aliases": [],
+          "definition": "産業用移動機械向けの統合自律化プラットフォーム。",
+          "identity_uris": [],
+          "categories": [
+            "industrial-autonomy",
+            "safety"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-oxa-nexsys",
+                "revision": 1
+              },
+              "locator": "Introducing Oxa NexSys",
+              "support": "製品名と対象。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-mecka",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Mecka",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Mecka",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "Physical AI向けデータ・展開事業を扱う企業。",
+          "identity_uris": [],
+          "categories": [
+            "robot-data"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-mecka-series-c",
+                "revision": 1
+              },
+              "locator": "ニュース索引",
+              "support": "発表主体と事業領域。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-oxa-nexsys",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Oxa NexSys：自律移動機械の安全型式審査と提供計画",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-08:oxa-nexsys",
+          "event_kind": "release",
+          "occurred_on": null,
+          "published_on": "2026-12-08",
+          "observed_on": "2026-12-13",
+          "summary": "特定ターミナルトラクター型式の証明取得と統合自律化製品を公表した。",
+          "claim_refs": [
+            {
+              "id": "clm-oxa-nexsys-certificate",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-architecture",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-availability",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-oxa",
+              "revision": 1
+            },
+            {
+              "id": "ent-oxa-nexsys",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-mecka-series-c",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Mecka：Physical AIデータ事業のSeries C",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-08:mecka-series-c",
+          "event_kind": "funding",
+          "occurred_on": null,
+          "published_on": "2026-12-08",
+          "observed_on": "2026-12-13",
+          "summary": "資金調達を公式ニュースで公表した。",
+          "claim_refs": [
+            {
+              "id": "clm-mecka-series-c-amount",
+              "revision": 1
+            },
+            {
+              "id": "clm-mecka-series-c-data-business",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-mecka",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261208-data-and-assurance",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "学習資産の供給と安全保証の責任を分ける",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "実寸空間の表現、経験映像の索引、データ供給、完成機械の安全適合は異なる工程である。学習データの量・品質を高めても、対象機械の安全機能や運用境界の検証は別に必要となる。",
+          "evidence_refs": [
+            {
+              "id": "clm-niantic-vega-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-niantic-vega-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-memories-replay-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-memories-replay-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-certificate",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-architecture",
+              "revision": 1
+            },
+            {
+              "id": "clm-mecka-series-c-amount",
+              "revision": 1
+            },
+            {
+              "id": "clm-mecka-series-c-data-business",
+              "revision": 1
+            }
+          ],
+          "limitations": "各社間の取引・連携を推定しない。証明書の詳細と独立評価は未確認。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261208-data-assurance",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "学習資産と機械の適合検証",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "データ資産の整備から完成機械の検証まで、異なる責任を区別する。",
+          "caption": "四つの公開事例から構成した概念上の工程。特定の企業間連携や適合保証を示す図ではない。",
+          "refs": [
+            {
+              "id": "clm-niantic-vega-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-memories-replay-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-certificate",
+              "revision": 1
+            },
+            {
+              "id": "clm-oxa-nexsys-architecture",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "n0",
+              "label": "空間・経験の記録",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "n1",
+              "label": "学習用の構造化",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "n2",
+              "label": "機体・制御の統合",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "n3",
+              "label": "適合・運用の検証",
+              "column": 3,
+              "row": 0,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "n0",
+              "to": "n1",
+              "relation": "sequence",
+              "label": "工程"
+            },
+            {
+              "from": "n1",
+              "to": "n2",
+              "relation": "sequence",
+              "label": "工程"
+            },
+            {
+              "from": "n2",
+              "to": "n3",
+              "relation": "sequence",
+              "label": "工程"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261208-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "2026-12-08｜実世界のデータ資産と安全保証を異なる工程として設計する",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-12-08",
+            "end": "2026-12-08"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "Niantic SpatialのVegaは実寸スケールの3D再構築と機械の自己位置推定を支援する。既存正本によれば、HorizonGSの5大規模シーンを単一RTX PRO 6000で評価した研究比較ではVega one-shotが平均約35分、Spirula（500k反復）が約9時間23分だった。一般の全環境での速度保証ではなく、発表時は早期アクセス、一般提供は2027年1月の予定である。",
+                  "refs": [
+                    {
+                      "id": "clm-niantic-vega-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-niantic-vega-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-niantic-vega-03",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Memories Replayは一人称映像を5種類の視覚モデルで索引化する仕組みとして発表され、データのライセンス提供とモデルアクセス申請が案内された。Meckaは12月8日に1億2600万ドルのSeries Cと14億ドルの評価額を公式ニュースに掲載した。データ供給層への資本投入として観測できるが、データ品質や収益性の証明ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-memories-replay-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-memories-replay-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mecka-series-c-amount",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mecka-series-c-data-business",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Oxaは自律移動用NexSysの最初のターミナルトラクター型式がEU機械規則2023/1230に基づくTÜV SÜDの型式審査証明を取得したと発表した。機器、運転ソフトウェア、フリート管理、検証用ツールチェーンを統合する。提供は2027年1月20日の予定であり、証明は特定の統合機械を対象にする。",
+                  "refs": [
+                    {
+                      "id": "clm-oxa-nexsys-certificate",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-oxa-nexsys-architecture",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-oxa-nexsys-availability",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "空間を再構築する工程と人の経験を学習可能な形式へ変換する工程では、保持すべき情報が異なる。前者には座標系、距離、精度、取得時点があり、後者には行動と観測の同期、作業条件、注釈品質、利用許諾がある。収集量だけを増やしても、学習や再評価に利用できる資産量が比例して増えるとは限らない。空間が更新された場合に既存の地図やモデルの利用条件が変わることも検証対象になる。",
+                  "refs": [
+                    {
+                      "id": "clm-niantic-vega-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-memories-replay-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-memories-replay-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261208-data-and-assurance",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "安全関連機能の保証には、学習済みモデルの精度に加え、センサー、機器、制御ソフトウェア、障害時の状態、サイバーセキュリティ、運用条件が関係する。機械としての責任を定義してから変更の影響範囲と再検証条件を設定する必要がある。Oxaの例は統合機械と継続検証の責任境界を考える材料であり、データ提供事業が同じ責任を担うわけではない。",
+                  "refs": [
+                    {
+                      "id": "clm-oxa-nexsys-certificate",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-oxa-nexsys-architecture",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261208-data-and-assurance",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "既存Vega・Memories ReplayとOxa・Meckaの公式本文を照合した。証明書原本、データ契約・権利、独立した実機効果は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "空間精度と更新条件、映像注釈の監査、データ利用権、対象機械と用途、モデル・ソフト変更時の再検証項目を個別に確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-niantic-vega-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-memories-replay-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-oxa-nexsys-certificate",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-oxa-nexsys-architecture",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261208-data-assurance",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261208-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "2026-12-08｜60秒 Brief：データ資産と完成機械の安全",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-12-08",
+            "end": "2026-12-08"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "Vegaは実寸3D再構築、Memories Replayは一人称映像の索引化を扱う。Meckaは1億2600万ドル調達を掲載。Oxaは特定のターミナルトラクター型式の安全関連型式審査証明を公表。",
+                  "refs": [
+                    {
+                      "id": "clm-niantic-vega-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-memories-replay-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-mecka-series-c-amount",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-oxa-nexsys-certificate",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "データ供給と機械の安全保証は異なる責任である。",
+                  "refs": [
+                    {
+                      "id": "ins-20261208-data-and-assurance",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "取得・利用権、適用範囲、変更後の再検証を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-memories-replay-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-oxa-nexsys-certificate",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-oxa-nexsys-architecture",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "PR #24編集原稿を入力として再調査。選択的遡及観測であり30探索枠全消化・独立再現は未実施。DEC-01正本化中の編集候補。正式提出直前にmainを再固定し重複・版を再確認する。 PR #39統合後のmainへ再固定。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "b8bcd071a8bd6eeb4b1fa87beafa57ef111921ab",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-12-09",
+        "end": "2026-12-09"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-world-mechanics-preseed",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Letter from our CEO",
+          "type": "source",
+          "status": "verified",
+          "url": "https://worldmechanics.ai/blog/letter-from-our-ceo/",
+          "source_kind": "primary",
+          "published_on": "2026-12-09",
+          "retrieved_on": "2026-12-13",
+          "publisher": "World Mechanics",
+          "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 "
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-panasonic-noble-machines-investment",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "米国のヒューマノイドロボット開発企業Noble Machinesへ出資",
+          "type": "source",
+          "status": "verified",
+          "url": "https://news.panasonic.com/jp/press/jn261209-1",
+          "source_kind": "primary",
+          "published_on": "2026-12-09",
+          "retrieved_on": "2026-12-13",
+          "publisher": "パナソニック",
+          "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 "
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-world-mechanics-preseed",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "解釈可能性領域のプレシード調達",
+          "type": "claim",
+          "status": "verified",
+          "statement": "World MechanicsはAndreessen Horowitz主導の3000万米ドルのプレシード調達を公表した。",
+          "conditions": "企業代表者の発表。具体的な技術効果・売上の裏付けではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-world-mechanics-preseed",
+                "revision": 1
+              },
+              "locator": "The Case for Interpretability in the Physical World",
+              "support": "調達額と主導投資家。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-world-mechanics-interpretability",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "物理環境での解釈可能性研究",
+          "type": "claim",
+          "status": "verified",
+          "statement": "World Mechanicsは物理世界で動くモデルの内部計算・失敗要因を調べる解釈可能性の工学的研究を事業の方向として説明した。",
+          "conditions": "創業者の研究方針。安全認証や実証済み精度を意味しない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-world-mechanics-preseed",
+                "revision": 1
+              },
+              "locator": "Interpretability as a New Engineering Discipline",
+              "support": "モデル内部と失敗の理解を重視。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-panasonic-noble-machines-investment",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "産業用ヒューマノイド企業への出資",
+          "type": "claim",
+          "status": "verified",
+          "statement": "パナソニックはSBIインベストメントと共同運営するCVCファンドを通じNoble Machinesへ出資したと発表した。",
+          "conditions": "出資額は発表に記載なし。購入契約、共同製品、実稼働成果は未確認。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-panasonic-noble-machines-investment",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "CVC経由の出資。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-noble-machines-moby-design",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Mobyの開発方針",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Noble MachinesはMobyシリーズを開発し、全身協調制御、不整地・階段への対応、重量物の取扱いを重視すると発表された。",
+          "conditions": "企業による特徴説明。全環境への適合や性能の第三者測定ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-panasonic-noble-machines-investment",
+                "revision": 1
+              },
+              "locator": "Noble Machines紹介とCEOコメント",
+              "support": "開発する製品と重点領域。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-world-mechanics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "World Mechanics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "World Mechanics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "物理世界で使われるモデルの解釈可能性を研究する企業。",
+          "identity_uris": [],
+          "categories": [
+            "interpretability",
+            "physical-ai"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-world-mechanics-preseed",
+                "revision": 1
+              },
+              "locator": "CEO letter",
+              "support": "社名と研究方針。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-noble-machines",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Noble Machines",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Noble Machines",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "産業用ヒューマノイドMobyを開発する企業。",
+          "identity_uris": [],
+          "categories": [
+            "humanoid",
+            "industrial-robotics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-panasonic-noble-machines-investment",
+                "revision": 1
+              },
+              "locator": "企業概要",
+              "support": "社名と事業。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-world-mechanics-preseed",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "World Mechanics：解釈可能性研究への資本",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-09:world-mechanics-preseed",
+          "event_kind": "funding",
+          "occurred_on": null,
+          "published_on": "2026-12-09",
+          "observed_on": "2026-12-13",
+          "summary": "プレシード調達と物理AIの解釈可能性に関する研究方針を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-world-mechanics-preseed",
+              "revision": 1
+            },
+            {
+              "id": "clm-world-mechanics-interpretability",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-world-mechanics",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-panasonic-noble-machines-investment",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "パナソニック：Noble Machinesへの出資",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-09:panasonic-noble-machines-investment",
+          "event_kind": "funding",
+          "occurred_on": null,
+          "published_on": "2026-12-09",
+          "observed_on": "2026-12-13",
+          "summary": "CVC経由の出資を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-panasonic-noble-machines-investment",
+              "revision": 1
+            },
+            {
+              "id": "clm-noble-machines-moby-design",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-noble-machines",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261209-orchestration-observability",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "協調制御とモデルの可観測性を別の開発責任にする",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "上位の作業割当・順序生成、機体の制御、モデル内部の失敗理解、現場での復旧は別の検証対象である。共通OSによる接続と、原因を説明できる仕組みの両方が必要になる可能性がある。",
+          "evidence_refs": [
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-03",
+              "revision": 1
+            },
+            {
+              "id": "clm-fujitsu-kozuchi-physical-os-04",
+              "revision": 1
+            },
+            {
+              "id": "clm-world-mechanics-interpretability",
+              "revision": 1
+            },
+            {
+              "id": "clm-noble-machines-moby-design",
+              "revision": 1
+            }
+          ],
+          "limitations": "富士通の個別評価と他社投資を同じ性能指標で比較しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261209-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "2026-12-09｜Physical OSとモデルの失敗理解、実装への資本配分",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-12-09",
+            "end": "2026-12-09"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "富士通は行動・空間知能、複数機体の協調制御、セキュリティを組み合わせたKozuchi Physical OS V1.0の開発を発表した。π0.5による物体把持・移動の自社比較では動作時間を基に平均2.4倍の高速化、別の協調タスク評価では従来技術81.3%から98.3%の完遂率を報告した。いずれも特定評価であり工場稼働の実績ではない。実環境での検証は今後の方針である。",
+                  "refs": [
+                    {
+                      "id": "clm-fujitsu-kozuchi-physical-os-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fujitsu-kozuchi-physical-os-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fujitsu-kozuchi-physical-os-03",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fujitsu-kozuchi-physical-os-04",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "World Mechanicsは3000万ドルのプレシード調達を公表し、物理環境で用いられるモデルが何を表現し、なぜ失敗するかを理解する研究方針を示した。パナソニックはCVCを通じて産業用ヒューマノイドのNoble Machinesへ出資したと発表した。出資額・導入契約は資料に記載されていない。Mobyの開発は全身協調や重量物の扱いを重視する。",
+                  "refs": [
+                    {
+                      "id": "clm-world-mechanics-preseed",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-world-mechanics-interpretability",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-panasonic-noble-machines-investment",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-noble-machines-moby-design",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "複数のロボットで作業を分担すると、単体の成功率だけでは業務の完遂率を説明できない。限られた移動経路や設備の競合、タスクの前後関係、作業物の状態、障害を検知して再割当する工程がある。上位のオーケストレーションは各機体がいつ何をするかを調整するが、低位の機体制御や独立した安全停止の責任まで置き換えるとは限らない。上位制御の変更と機体追加を分け、再試験の範囲を測る必要がある。",
+                  "refs": [
+                    {
+                      "id": "clm-fujitsu-kozuchi-physical-os-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fujitsu-kozuchi-physical-os-03",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261209-orchestration-observability",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "失敗が起きたとき、入力の観測、計画、機体の制御、環境状態、モデルの内部表現のどの層に原因があるかを切り分けられれば、再学習や修正の対象を限定できる可能性がある。解釈可能性への投資はこの問題を独立した研究課題として捉える動きだが、資金調達から検証工数や事故の削減を推定できない。製造現場の投資についても、機体性能・業務適合・保守の三つを別々に評価すべきである。",
+                  "refs": [
+                    {
+                      "id": "clm-world-mechanics-interpretability",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-panasonic-noble-machines-investment",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-noble-machines-moby-design",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261209-orchestration-observability",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "既存富士通Claim・Figと企業の出資発表を利用した。共通条件の評価プロトコル、実機の安全性、投資契約詳細は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "異機種混在時のタスク割当・停止・復帰、機体追加時の試験範囲、失敗原因の追跡時間、物理的な運用制約を記録する。",
+                  "refs": [
+                    {
+                      "id": "clm-fujitsu-kozuchi-physical-os-03",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fujitsu-kozuchi-physical-os-04",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-world-mechanics-interpretability",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-noble-machines-moby-design",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-202612-fujitsu-coordination-evaluation",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261209-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "2026-12-09｜60秒 Brief：複数機体と失敗理解",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-12-09",
+            "end": "2026-12-09"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "富士通はPhysical OS V1.0を発表し、協調タスクの自社評価で81.3%→98.3%を報告。World Mechanicsは3000万ドルを調達。パナソニックはNoble Machinesに出資。",
+                  "refs": [
+                    {
+                      "id": "clm-fujitsu-kozuchi-physical-os-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fujitsu-kozuchi-physical-os-03",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-world-mechanics-preseed",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-panasonic-noble-machines-investment",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "作業割当、機体の制御、安全、モデル失敗の理解は別々の責任である。",
+                  "refs": [
+                    {
+                      "id": "ins-20261209-orchestration-observability",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "異機種での完遂率、停止・復旧、変更時の検証を追う。",
+                  "refs": [
+                    {
+                      "id": "clm-fujitsu-kozuchi-physical-os-03",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fujitsu-kozuchi-physical-os-04",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-world-mechanics-interpretability",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "PR #24編集原稿を入力として再調査。選択的遡及観測であり30探索枠全消化・独立再現は未実施。DEC-01正本化中の編集候補。正式提出直前にmainを再固定し重複・版を再確認する。 PR #39統合後のmainへ再固定。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "b8bcd071a8bd6eeb4b1fa87beafa57ef111921ab",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-12-10",
+        "end": "2026-12-10"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-slip-robotics-series-c",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Slip Robotics Raises $60 Million to Make Moving the Heaviest Loads Simple",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million",
+          "source_kind": "primary",
+          "published_on": "2026-12-10",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Slip Robotics",
+          "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 "
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-opensauce-paper",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+          "type": "source",
+          "status": "verified",
+          "url": "https://arxiv.org/abs/2612.17072",
+          "source_kind": "primary",
+          "published_on": "2026-12-10",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Peiyan Li et al.",
+          "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 原典arXivの検索結果に表示された著者要旨。初回投稿12月10日16:48:52 UTC、JSTでは11日。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-micron-automotive-lpddr6",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge",
+          "type": "source",
+          "status": "verified",
+          "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-first-ship-automotive-grade-lpddr6-accelerating-ai",
+          "source_kind": "primary",
+          "published_on": "2026-12-10",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Micron Technology",
+          "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 米東部標準時21:01、JSTでは11日。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-comau-eurofmx-grail-20261210",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Comau advances industrial AI for battery manufacturing and intralogistics",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.comau.com/en/2026/12/10/comau-advances-industrial-ai-for-battery-manufacturing-and-intralogistics/",
+          "source_kind": "primary",
+          "published_on": "2026-12-10",
+          "retrieved_on": "2026-12-13",
+          "publisher": "Comau",
+          "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 12月12日の二次報道より先の公式発表。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-slip-robotics-series-c",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "物流ロボット企業のSeries C",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Slip Roboticsは6000万米ドルのSeries Cと累計1億500万米ドルの資金調達を公表した。",
+          "conditions": "企業発表。資本調達と売上・利益は異なる。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-slip-robotics-series-c",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "今回および累計の調達額。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-slip-robotics-deployment",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "重量物搬送の累積実績",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Slip Roboticsは2023年以降の稼働現場で17億ポンド超の貨物を自律搬送したと報告した。",
+          "conditions": "企業による累積値。機体ごとの稼働率・原価・安全指標は未確認。",
+          "claim_kind": "commercial-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-slip-robotics-series-c",
+                "revision": 1
+              },
+              "locator": "商用現場の説明",
+              "support": "貨物重量の累積値。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-slip-robotics-expansion-plan",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "生産・保守・適用範囲の拡張",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Slip Roboticsは調達資金を生産拠点・能力、導入・現場支援チーム、重量物の対象拡張に充てると説明した。",
+          "conditions": "企業の計画。実行済みの量産・増員・導入効果ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-slip-robotics-series-c",
+                "revision": 1
+              },
+              "locator": "The Series C is focused on scaling",
+              "support": "生産と導入支援の計画。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-opensauce-skill-mcp",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "技能と環境インターフェースの分離",
+          "type": "claim",
+          "status": "verified",
+          "statement": "OpenSauceは開発エージェントの経験をプラットフォーム非依存の技能へ抽出し、対象環境のMCPインターフェースと組み合わせて適応する方式を提案した。",
+          "conditions": "著者の研究方法。環境MCPは機体や環境の能力を記述する接続層であり、リアルタイム制御や安全認証の保証ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-opensauce-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "task skillsとenvironment MCPの分離。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-opensauce-transfer-success",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "技能再利用時の評価成功率",
+          "type": "claim",
+          "status": "verified",
+          "statement": "著者は8仮想環境・2実機構成で、ゼロからの開発との比較でsim-to-sim 41.1%から93.3%、sim-to-real 30.0%から89.4%、real-to-real 30.0%から94.4%の平均テスト成功率を報告した。",
+          "conditions": "各転移設定内の著者評価。任意環境・タスクの一般成功率ではなく、設定間で分母は異なる。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-opensauce-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "3転移設定での比較値。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-opensauce-adaptation-resources",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "適応時間とトークン使用量",
+          "type": "claim",
+          "status": "verified",
+          "statement": "OpenSauceの著者はゼロから開発する比較に対し適応時間33.5〜46.5%、トークン使用量29.8〜47.7%の削減を報告した。",
+          "conditions": "論文の実験設定における適応工程の比較。運用総原価や訓練全工程の削減ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-opensauce-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "適応時間・トークンの範囲。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-micron-lpddr6-sampling",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "車載LPDDR6のサンプル提供",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Micronは車載グレードLPDDR6の選定顧客向けサンプル提供を開始したと12月10日米東部時間に発表した。",
+          "conditions": "サンプルによる評価段階。一般量産・ロボット実装実績ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-micron-automotive-lpddr6",
+                "revision": 1
+              },
+              "locator": "冒頭とサンプル提供の説明",
+              "support": "車載グレードLPDDR6サンプル。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-micron-lpddr6-bandwidth",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "メモリ帯域の説明",
+          "type": "claim",
+          "status": "verified",
+          "statement": "Micronは比較可能なLPDDR5X構成比で約80%多い帯域、2TB/s超のシステムメモリ帯域を説明した。",
+          "conditions": "ベンダーの構成比較。実際のロボットの推論・制御速度や消費電力の測定ではない。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-micron-automotive-lpddr6",
+                "revision": 1
+              },
+              "locator": "Automotive LPDDR6 bandwidth paragraph",
+              "support": "約80%増と2TB/s超。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-comau-eurofmx-pilot",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "電池製造のレーザー溶接研究",
+          "type": "claim",
+          "status": "verified",
+          "statement": "ComauはEU資金によるeuroFMXで電池セルのバスバー溶接の分析・最適化に向け産業パイロットを開発すると公表した。",
+          "conditions": "研究開発・検証計画。溶接品質や工数の削減効果は未確認。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-comau-eurofmx-grail-20261210",
+                "revision": 1
+              },
+              "locator": "euroFMX paragraph",
+              "support": "溶接の産業パイロット。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-comau-grail-pilot",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "構内物流と未知物体操作の研究",
+          "type": "claim",
+          "status": "verified",
+          "statement": "ComauはGRAILの産業パイロットで柔軟な構内物流、キッティング、未知物体の把持と動的環境の移動を検証すると説明した。",
+          "conditions": "研究開発計画。既存の12月2日発表に関連する。実稼働の効果ではない。",
+          "claim_kind": "plan",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-comau-eurofmx-grail-20261210",
+                "revision": 1
+              },
+              "locator": "GRAIL paragraph",
+              "support": "柔軟な構内物流と安全な移動の試験。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-slip-robotics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Slip Robotics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Slip Robotics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "重量物の物流工程を自動化する企業。",
+          "identity_uris": [],
+          "categories": [
+            "logistics"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-slip-robotics-series-c",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "企業と事業領域。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-opensauce",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "OpenSauce",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "OpenSauce",
+          "entity_type": "technology",
+          "aliases": [],
+          "definition": "環境非依存のロボット技能と環境MCPを分けて再利用する研究・共有基盤。",
+          "identity_uris": [],
+          "categories": [
+            "robot-learning",
+            "skill-reuse"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-opensauce-paper",
+                "revision": 1
+              },
+              "locator": "Abstract",
+              "support": "方式の名称と構造。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-micron-technology",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Micron Technology",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Micron Technology",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "メモリ・ストレージ技術を開発する企業。",
+          "identity_uris": [],
+          "categories": [
+            "semiconductors"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-micron-automotive-lpddr6",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "発表主体。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-comau",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Comau",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "Comau",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "産業用自動化・ロボット統合企業。",
+          "identity_uris": [],
+          "categories": [
+            "industrial-automation"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-comau-eurofmx-grail-20261210",
+                "revision": 1
+              },
+              "locator": "About Comau",
+              "support": "発表主体と領域。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-slip-robotics-series-c",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Slip Robotics：物流運用の拡張とSeries C",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-10:slip-robotics-series-c",
+          "event_kind": "funding",
+          "occurred_on": null,
+          "published_on": "2026-12-10",
+          "observed_on": "2026-12-13",
+          "summary": "調達と生産・導入支援拡大方針を公表。",
+          "claim_refs": [
+            {
+              "id": "clm-slip-robotics-series-c",
+              "revision": 1
+            },
+            {
+              "id": "clm-slip-robotics-deployment",
+              "revision": 1
+            },
+            {
+              "id": "clm-slip-robotics-expansion-plan",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-slip-robotics",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-opensauce",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "OpenSauce：明示的なロボット技能の環境間再利用",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-10:opensauce",
+          "event_kind": "research",
+          "occurred_on": null,
+          "published_on": "2026-12-10",
+          "observed_on": "2026-12-13",
+          "summary": "タスク技能と環境MCPを分ける方式および転移比較を報告。",
+          "claim_refs": [
+            {
+              "id": "clm-opensauce-skill-mcp",
+              "revision": 1
+            },
+            {
+              "id": "clm-opensauce-transfer-success",
+              "revision": 1
+            },
+            {
+              "id": "clm-opensauce-adaptation-resources",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-opensauce",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-micron-automotive-lpddr6-sampling",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Micron：車載LPDDR6のサンプル提供",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-10:micron-automotive-lpddr6-sampling",
+          "event_kind": "release",
+          "occurred_on": null,
+          "published_on": "2026-12-10",
+          "observed_on": "2026-12-13",
+          "summary": "選定顧客へのサンプル提供を発表。",
+          "claim_refs": [
+            {
+              "id": "clm-micron-lpddr6-sampling",
+              "revision": 1
+            },
+            {
+              "id": "clm-micron-lpddr6-bandwidth",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-micron-technology",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-comau-eurofmx-grail-20261210",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Comau：製造・構内物流のEU研究パイロット",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-10:comau-eurofmx-grail-20261210",
+          "event_kind": "announcement",
+          "occurred_on": null,
+          "published_on": "2026-12-10",
+          "observed_on": "2026-12-13",
+          "summary": "二つのEU研究プロジェクトへの参画と検証対象を説明。",
+          "claim_refs": [
+            {
+              "id": "clm-comau-eurofmx-pilot",
+              "revision": 1
+            },
+            {
+              "id": "clm-comau-grail-pilot",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-comau",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261210-skill-resource-boundaries",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "開発経験の資産化と実行資源・現場条件を分離する",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "学習済み重みに閉じず技能記述を再利用する方法は開発経験の移植を試みる。移植後は機体・環境インターフェース、実行時の計算資源、現場の業務品質と運用条件を検証する必要がある。",
+          "evidence_refs": [
+            {
+              "id": "clm-bfl-mimic-acquisition-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-bfl-mimic-acquisition-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-opensauce-skill-mcp",
+              "revision": 1
+            },
+            {
+              "id": "clm-opensauce-transfer-success",
+              "revision": 1
+            },
+            {
+              "id": "clm-opensauce-adaptation-resources",
+              "revision": 1
+            },
+            {
+              "id": "clm-micron-lpddr6-sampling",
+              "revision": 1
+            },
+            {
+              "id": "clm-micron-lpddr6-bandwidth",
+              "revision": 1
+            },
+            {
+              "id": "clm-comau-eurofmx-pilot",
+              "revision": 1
+            },
+            {
+              "id": "clm-comau-grail-pilot",
+              "revision": 1
+            },
+            {
+              "id": "clm-slip-robotics-expansion-plan",
+              "revision": 1
+            }
+          ],
+          "limitations": "技能再利用を任意の安全関連制御へ適用できるとは限らない。製造・物流の計画は結果と区別。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261210-opensauce-real-transfer",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "実機間の技能転移成功率",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "quantitative",
+          "evidence_type": "measured",
+          "message": "実機から実機への転移設定で明示的技能を利用した場合の比較。",
+          "caption": "著者のreal-to-real比較。ほかの設定や製造現場の成功率ではない。",
+          "refs": [
+            {
+              "id": "clm-opensauce-transfer-success",
+              "revision": 1
+            }
+          ],
+          "unit": "%",
+          "evaluation_conditions": "論文要旨のreal-to-real平均テスト成功率。ゼロから開発した比較と技能利用。",
+          "data": [
+            {
+              "label": "ゼロから開発",
+              "value": 30
+            },
+            {
+              "label": "技能を再利用",
+              "value": 94.4
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261210-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "2026-12-10｜技能の再利用、実行時の資源、現場での検証を分ける",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-12-10",
+            "end": "2026-12-10"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "OpenSauceはロボット開発を担当したコーディングエージェントの経験を明示的なタスク技能として抽出し、新しい環境のMCPインターフェースと組み合わせる研究である。8仮想環境と2実機構成でゼロからの開発と比較し、sim-to-sim 41.1→93.3%、sim-to-real 30.0→89.4%、real-to-real 30.0→94.4%の平均テスト成功率を報告した。適応時間33.5〜46.5%、トークン使用量29.8〜47.7%の削減も著者評価に限定される。",
+                  "refs": [
+                    {
+                      "id": "clm-opensauce-skill-mcp",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-opensauce-transfer-success",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-opensauce-adaptation-resources",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Black Forest Labsはmimic roboticsの買収を発表し、統合ロボットシステムとFLUX世界・行動モデルの提供を構想する。Micronは車載LPDDR6の選定顧客向けサンプル提供を発表し、比較可能なLPDDR5X構成比で約80%の帯域増と2TB/s超のシステム帯域を説明した。サンプルは量産や実機性能を示さない。",
+                  "refs": [
+                    {
+                      "id": "clm-bfl-mimic-acquisition-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-bfl-mimic-acquisition-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-micron-lpddr6-sampling",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-micron-lpddr6-bandwidth",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "Slip Roboticsは6000万ドルのSeries C、累計1億500万ドル調達を公表し、2023年以降の貨物搬送量17億ポンド超を自社報告した。ComauはEUのeuroFMXで電池のレーザー溶接、GRAILで構内物流と未知物体の操作を検証する産業パイロットを説明した。研究計画や累積値から導入効果を推計しない。",
+                  "refs": [
+                    {
+                      "id": "clm-slip-robotics-series-c",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-slip-robotics-deployment",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-slip-robotics-expansion-plan",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-comau-eurofmx-pilot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-comau-grail-pilot",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "技能を環境非依存の記述へ抽出し、対象機体に依存する操作をインターフェースに分ける考えは、従来のモデル再学習を補完する可能性がある。再利用するのはコードそのものだけでなく、タスクの成立条件、失敗時の調整、検証手順を含む開発経験である。ただし技能の記述が正しくても、対象機体のセンサー、座標、力、制御周期が異なれば実行プログラムの検証が必要となる。MCPの存在は安全な制御周期を保証しない。",
+                  "refs": [
+                    {
+                      "id": "clm-opensauce-skill-mcp",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-opensauce-transfer-success",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-opensauce-adaptation-resources",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261210-skill-resource-boundaries",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "実機の反応速度はモデルの推論だけでは決まらず、データ転送、メモリ、センサーの周期、エッジ側の電力・熱条件などに依存する。帯域の向上は必要条件の一つになり得るが、実際の遅延や連続動作時間を別途測る必要がある。適応のコストを減らす技術と、実行に使う資源の増減を同じ指標で比較しない。",
+                  "refs": [
+                    {
+                      "id": "clm-micron-lpddr6-sampling",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-micron-lpddr6-bandwidth",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-opensauce-adaptation-resources",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261210-skill-resource-boundaries",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "現場の実証では、溶接の品質や構内物流の例外処理といった業務固有の評価が不可欠である。物流の累積重量は使われた量を表す一方、導入準備や保守の負担が不明では採算を判断できない。モデル・技能・機体・業務の変更を別々に管理し、どこまで資産化すれば次の環境で再利用できるかを測る。",
+                  "refs": [
+                    {
+                      "id": "clm-slip-robotics-deployment",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-slip-robotics-expansion-plan",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-comau-eurofmx-pilot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-comau-grail-pilot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261210-skill-resource-boundaries",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "OpenSauceは原典検索結果の著者要旨で確認した。論文初回投稿はUTC 12月10日、Micronは米東部12月10日であり、ともにJSTでは11日。Comauは公式発表日を採用。独立再現、工場での実運用費・安全結果は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "技能の再利用工数、対象環境アダプタ作成、制御遅延・メモリ消費・熱、安全停止、現場品質と保守負担を別々に記録する。",
+                  "refs": [
+                    {
+                      "id": "clm-opensauce-transfer-success",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-opensauce-adaptation-resources",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-micron-lpddr6-bandwidth",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-comau-eurofmx-pilot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-comau-grail-pilot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-slip-robotics-expansion-plan",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261210-opensauce-real-transfer",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261210-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "2026-12-10｜60秒 Brief：ロボット技能と環境の分離",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-12-10",
+            "end": "2026-12-10"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "OpenSauceは実機間転移の成功率30.0→94.4%を著者実験で報告。Micronは車載LPDDR6のサンプル提供。Slip Roboticsは6000万ドル調達、Comauは製造・構内物流の研究実証を説明した。",
+                  "refs": [
+                    {
+                      "id": "clm-opensauce-transfer-success",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-micron-lpddr6-sampling",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-slip-robotics-series-c",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-comau-eurofmx-pilot",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-comau-grail-pilot",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "技能再利用の開発費、実行資源、現場品質を別に評価する。",
+                  "refs": [
+                    {
+                      "id": "ins-20261210-skill-resource-boundaries",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "適応人時、遅延・熱、安全と業務品質を測る。",
+                  "refs": [
+                    {
+                      "id": "clm-opensauce-adaptation-resources",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-micron-lpddr6-bandwidth",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-comau-grail-pilot",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "PR #24編集原稿を入力として再調査。選択的遡及観測であり30探索枠全消化・独立再現は未実施。DEC-01正本化中の編集候補。正式提出直前にmainを再固定し重複・版を再確認する。 OpenSauceの要旨を原典検索結果で再照合。Comauの12/10公式発表を追加。 PR #39統合後のmainへ再固定。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "b8bcd071a8bd6eeb4b1fa87beafa57ef111921ab",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-12-11",
+        "end": "2026-12-11"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-fmc3-robosyn-challenge",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "Celebrating First Prize at NeurIPS 2026's RoboSynChallenge!",
+          "type": "source",
+          "status": "verified",
+          "url": "https://www.fmc3-robotics.ai/News/show?id=39",
+          "source_kind": "primary",
+          "published_on": "2026-12-11",
+          "retrieved_on": "2026-12-13",
+          "publisher": "FMC³ Robotics",
+          "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 企業の12月11日発表。12月12日以降の報道を新規イベントにしない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "src-robosynchallenge-official",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "RoboSynChallenge official benchmark",
+          "type": "source",
+          "status": "verified",
+          "url": "https://robosyn-bench.net/",
+          "source_kind": "primary",
+          "published_on": null,
+          "retrieved_on": "2026-12-13",
+          "publisher": "RoboSynChallenge organizers",
+          "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 公式ベンチマークの対象・評価方式を確認。順位表の独立照合は未完了。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-fmc3-robosyn-rank",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "両部門の首位報告",
+          "type": "claim",
+          "status": "verified",
+          "statement": "FMC³ Roboticsはfmc3-no1チームがRoboSynChallengeのシミュレーション評価と実機最終評価の両方で首位になったと発表した。",
+          "conditions": "参加企業による報告。主催者の順位表による独立照合は未完了。",
+          "claim_kind": "announcement",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-fmc3-robosyn-challenge",
+                "revision": 1
+              },
+              "locator": "冒頭",
+              "support": "両評価で首位と報告。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-fmc3-robosyn-simulation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "シミュレーション試行数",
+          "type": "claim",
+          "status": "verified",
+          "statement": "FMC³ Roboticsは10双腕操作タスクのシミュレーション評価で1000試行中808試行成功と報告した。",
+          "conditions": "競技条件内の企業報告。実機の成功率とは別。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-fmc3-robosyn-challenge",
+                "revision": 1
+              },
+              "locator": "results",
+              "support": "808/1000。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-fmc3-robosyn-real",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "実機試行数",
+          "type": "claim",
+          "status": "verified",
+          "statement": "FMC³ Roboticsは主催者の標準化実機での最終評価で200試行中156試行成功と報告した。",
+          "conditions": "競技の10タスク・標準化した実機での企業報告。工場での稼働率ではない。",
+          "claim_kind": "research-result",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-fmc3-robosyn-challenge",
+                "revision": 1
+              },
+              "locator": "results",
+              "support": "156/200。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "clm-robosynchallenge-task-scope",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "評価対象と指標",
+          "type": "claim",
+          "status": "verified",
+          "statement": "RoboSynChallengeの主催者資料は10種類の操作タスクを設定し、成功率、行動ステップ数、推論時間を評価項目として掲げる。",
+          "conditions": "主催者の競技仕様。参加企業の個別成績はこの資料から確定しない。",
+          "claim_kind": "other",
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robosynchallenge-official",
+                "revision": 1
+              },
+              "locator": "Official benchmark / Ten tasks",
+              "support": "10タスク、3評価指標。"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-fmc3-robotics",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "FMC³ Robotics",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "FMC³ Robotics",
+          "entity_type": "organization",
+          "aliases": [],
+          "definition": "産業向けの身体知能・ロボット学習技術を開発する企業。",
+          "identity_uris": [],
+          "categories": [
+            "industrial-robotics",
+            "robot-learning"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-fmc3-robosyn-challenge",
+                "revision": 1
+              },
+              "locator": "企業発表本文",
+              "support": "名称と領域。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ent-robosynchallenge",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "RoboSynChallenge",
+          "type": "entity",
+          "status": "verified",
+          "canonical_name": "RoboSynChallenge",
+          "entity_type": "benchmark",
+          "aliases": [],
+          "definition": "少数の実演・合成データを用いた操作学習を標準化した実機等で評価する競技。",
+          "identity_uris": [],
+          "categories": [
+            "benchmark",
+            "manipulation"
+          ],
+          "evidence": [
+            {
+              "source": {
+                "id": "src-robosynchallenge-official",
+                "revision": 1
+              },
+              "locator": "Official benchmark",
+              "support": "競技名と対象。"
+            }
+          ],
+          "first_observed_on": "2026-12-13",
+          "last_reviewed_on": "2026-12-13"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "evt-fmc3-robosyn-challenge",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "FMC³ Robotics：RoboSynChallengeの両部門首位報告",
+          "type": "event",
+          "status": "verified",
+          "event_key": "2026-12-11:fmc3-robosyn-challenge",
+          "event_kind": "announcement",
+          "occurred_on": null,
+          "published_on": "2026-12-11",
+          "observed_on": "2026-12-13",
+          "summary": "競技の試行数と首位を参加企業が公表した。",
+          "claim_refs": [
+            {
+              "id": "clm-fmc3-robosyn-rank",
+              "revision": 1
+            },
+            {
+              "id": "clm-fmc3-robosyn-simulation",
+              "revision": 1
+            },
+            {
+              "id": "clm-fmc3-robosyn-real",
+              "revision": 1
+            },
+            {
+              "id": "clm-robosynchallenge-task-scope",
+              "revision": 1
+            }
+          ],
+          "entity_refs": [
+            {
+              "id": "ent-fmc3-robotics",
+              "revision": 1
+            },
+            {
+              "id": "ent-robosynchallenge",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "ins-20261211-autonomy-and-validation",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "移動・操作・通信で別々の失敗境界を持つ",
+          "type": "insight",
+          "status": "draft",
+          "interpretation": "移動モデル、実環境の通信支援、接触を含む操作評価は異なる性能・責任境界を持つ。タスク成功だけでなく安全な停止・復旧、ネットワーク依存、接触条件を測る必要がある。",
+          "evidence_refs": [
+            {
+              "id": "clm-far-1-navigation-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-far-1-navigation-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-tmobile-partnership-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-tmobile-partnership-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-fmc3-robosyn-simulation",
+              "revision": 1
+            },
+            {
+              "id": "clm-fmc3-robosyn-real",
+              "revision": 1
+            },
+            {
+              "id": "clm-robosynchallenge-task-scope",
+              "revision": 1
+            }
+          ],
+          "limitations": "競技成績と配送の運用指標を同じ尺度で評価しない。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "fig-20261211-edge-network-boundary",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "機体内制御と通信側支援の検証境界",
+          "type": "figure",
+          "status": "draft",
+          "figure_kind": "architecture",
+          "evidence_type": "conceptual",
+          "message": "通信・計算の補完と機体内の安全動作を異なる責任として検証する。",
+          "caption": "配送・研究事例に基づく一般化した概念図。Serveの実装構成を示さない。",
+          "refs": [
+            {
+              "id": "clm-serve-tmobile-partnership-01",
+              "revision": 1
+            },
+            {
+              "id": "clm-serve-tmobile-partnership-02",
+              "revision": 1
+            },
+            {
+              "id": "clm-far-1-navigation-01",
+              "revision": 1
+            }
+          ],
+          "nodes": [
+            {
+              "id": "n0",
+              "label": "機体の観測",
+              "column": 0,
+              "row": 0,
+              "role": "observation"
+            },
+            {
+              "id": "n1",
+              "label": "通信・計算支援",
+              "column": 1,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "n2",
+              "label": "機体の動作",
+              "column": 2,
+              "row": 0,
+              "role": "knowledge"
+            },
+            {
+              "id": "n3",
+              "label": "停止・復旧の評価",
+              "column": 3,
+              "row": 0,
+              "role": "insight"
+            }
+          ],
+          "edges": [
+            {
+              "from": "n0",
+              "to": "n1",
+              "relation": "sequence",
+              "label": "工程"
+            },
+            {
+              "from": "n1",
+              "to": "n2",
+              "relation": "sequence",
+              "label": "工程"
+            },
+            {
+              "from": "n2",
+              "to": "n3",
+              "relation": "sequence",
+              "label": "工程"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261211-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "2026-12-11｜移動、通信、双腕操作の評価境界を分ける",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-12-11",
+            "end": "2026-12-11"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な変化",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "FAR-1 Navigationは座標・画像・物体・人物追跡・言語指示の5種類の移動タスクを対象に10ベンチマークで評価し、RxR-CE英語条件で82.6%の成功率を報告した。これは研究評価であり実都市の配送達成率や事故率ではない。Serve RoboticsとT-Mobileは5G Advancedと分散AI計算の複数年提携を発表した。初期対象の1700台は契約上の接続予定であり、接続・稼働済みの台数ではない。",
+                  "refs": [
+                    {
+                      "id": "clm-far-1-navigation-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-far-1-navigation-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-tmobile-partnership-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-tmobile-partnership-02",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "fact",
+                  "text": "FMC³ Roboticsは12月11日、RoboSynChallengeのシミュレーションと実機最終評価の両部門で首位と発表した。10種類の双腕操作について808/1000試行、主催者の標準化実機では156/200試行の成功を報告した。主催者資料から競技のタスク・評価指標を確認したが順位表は独立照合できていない。競技成績は量産現場での稼働率を示さない。",
+                  "refs": [
+                    {
+                      "id": "clm-fmc3-robosyn-rank",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fmc3-robosyn-simulation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fmc3-robosyn-real",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robosynchallenge-task-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "技術構造と意味",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "ナビゲーションでは行動の失敗は到達できないことだけでなく、人や障害物と安全な距離を保てないこと、停止後に進路を再設定できないことにも現れる。複数の入力形式で目標を指定できるモデルは用途の幅を広げるが、環境の変化や観測できない状態への対処を別途評価する必要がある。配送の通信支援が利用できないときに、機体が安全な状態へ遷移できる設計を確かめることも重要である。",
+                  "refs": [
+                    {
+                      "id": "clm-far-1-navigation-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-far-1-navigation-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-tmobile-partnership-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261211-autonomy-and-validation",
+                      "revision": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "analysis",
+                  "text": "双腕操作は視覚と行動の対応に加えて、物体を支えながら他方の腕で操作するなど接触・把持の協調が必要になる。標準化された実機で比較することは、異なる方法の評価条件を揃える一つの手段になるが、実生産では物体の形状・重量、公差、設備条件、工程の速度と品質を変えた検証が必要になる。成功率の数値は移動、シミュレーション、実機操作ごとに分母を保持する。",
+                  "refs": [
+                    {
+                      "id": "clm-fmc3-robosyn-simulation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fmc3-robosyn-real",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robosynchallenge-task-scope",
+                      "revision": 1
+                    },
+                    {
+                      "id": "ins-20261211-autonomy-and-validation",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "限界と次の観測",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "既存ナビゲーション・通信提携の正本を再利用し、FMC³の企業発表と主催者ベンチマーク仕様を確認した。競技順位の独立確認、配送現場の切断・事故・人時指標は未確認。",
+                  "refs": []
+                },
+                {
+                  "kind": "action",
+                  "text": "移動のタスク分割、通信切断時の安全状態、遠隔介入の時間、双腕操作の公差・復旧・サイクル時間をそれぞれ追跡する。",
+                  "refs": [
+                    {
+                      "id": "clm-far-1-navigation-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-tmobile-partnership-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-tmobile-partnership-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fmc3-robosyn-real",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robosynchallenge-task-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": [
+            {
+              "id": "fig-20261211-edge-network-boundary",
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261211-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "2026-12-11｜60秒 Brief：移動と操作の実機評価",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-12-11",
+            "end": "2026-12-11"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "重要な差分",
+              "blocks": [
+                {
+                  "kind": "fact",
+                  "text": "FAR-1 NavigationはRxR-CE英語で82.6%。Serve・T-Mobileは初期1700台を対象に提携。FMC³は競技で808/1000の仮想試行、156/200の実機成功を報告した。",
+                  "refs": [
+                    {
+                      "id": "clm-far-1-navigation-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-tmobile-partnership-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-serve-tmobile-partnership-02",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fmc3-robosyn-simulation",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fmc3-robosyn-real",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "なぜ重要か",
+              "blocks": [
+                {
+                  "kind": "analysis",
+                  "text": "移動・通信・接触操作の評価条件を混同しない。",
+                  "refs": [
+                    {
+                      "id": "ins-20261211-autonomy-and-validation",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "追跡事項",
+              "blocks": [
+                {
+                  "kind": "action",
+                  "text": "切断時の停止、遠隔介入、実機の精度と復帰を確認する。",
+                  "refs": [
+                    {
+                      "id": "clm-serve-tmobile-partnership-01",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-fmc3-robosyn-real",
+                      "revision": 1
+                    },
+                    {
+                      "id": "clm-robosynchallenge-task-scope",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "PR #24編集原稿を入力として再調査。選択的遡及観測であり30探索枠全消化・独立再現は未実施。DEC-01正本化中の編集候補。正式提出直前にmainを再固定し重複・版を再確認する。 PR #39統合後のmainへ再固定。"
+    },
+    {
+      "schema_version": "1.0",
+      "base_commit": "b8bcd071a8bd6eeb4b1fa87beafa57ef111921ab",
+      "period_type": "daily-backfill",
+      "period": {
+        "start": "2026-12-12",
+        "end": "2026-12-12"
+      },
+      "as_of": "2026-12-13",
+      "model": "GPT-6.2",
+      "records": [
+        {
+          "schema_version": "1.0",
+          "id": "src-robopad-neurips-2026-program",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "RoboPAD: Post-Training Adaptation of Robot Foundation Models",
+          "type": "source",
+          "status": "verified",
+          "url": "https://robotpad2026.github.io/",
+          "source_kind": "primary",
+          "published_on": null,
+          "retrieved_on": "2026-12-13",
+          "publisher": "RoboPAD organizers",
+          "notes": "2026-12-13 JSTの検索結果に表示された一次資料本文または著者要旨を照合。直接再取得・独立再現は未確認。 パリ現地12月12日の開催予定・暫定プログラム。初回公開日と実施結果は未確認。"
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261212-daily-standard",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "2026-12-12｜観測範囲と根拠の不足：基盤モデルの事後学習研究",
+          "type": "product",
+          "status": "draft",
+          "profile": "daily-standard",
+          "period": {
+            "start": "2026-12-12",
+            "end": "2026-12-12"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "観測範囲と根拠の不足",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "12月12日を対象にNeurIPS 2026のRoboPAD公式プログラム、競技関連資料、当日付の研究・企業発表を選択的に再探索した。RoboPADはパリ現地12月12日の日程として事後学習・環境適応・記憶・実機評価・安全性を扱う予定を示す。しかし実施報告、発表資料、当日公表された評価結果を確認できていない。FMC³の競技成績に関する12日付二次報道は11日の企業発表、Comauの報道は10日の公式発表に対応するため別の新規事象に数えない。次はワークショップの実施記録、採択論文の版と公開日、評価結果、データ公開を確認する。開催予定と当日発生事象を混同しない。全検索枠の消化は未実施。",
+                  "refs": [
+                    {
+                      "id": "src-robopad-neurips-2026-program",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        },
+        {
+          "schema_version": "1.0",
+          "id": "prd-20261212-brief",
+          "revision": 1,
+          "recorded_at": "2026-12-13T21:32:25+09:00",
+          "classification": "public",
+          "title": "2026-12-12｜60秒 Brief：開催予定と新規研究結果を区別",
+          "type": "product",
+          "status": "draft",
+          "profile": "brief",
+          "period": {
+            "start": "2026-12-12",
+            "end": "2026-12-12"
+          },
+          "manifest_id": "run-00000000000000000000",
+          "model": "GPT-6.2",
+          "sections": [
+            {
+              "heading": "観測範囲と根拠の不足",
+              "blocks": [
+                {
+                  "kind": "context",
+                  "text": "RoboPADの12月12日開催予定と研究テーマを確認したが、実施後の結果・新規研究成果は確認できなかった。11日以前の発表の二次報道は再登録しない。実施記録・論文・評価データの公開を追う。",
+                  "refs": [
+                    {
+                      "id": "src-robopad-neurips-2026-program",
+                      "revision": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "figure_refs": []
+        }
+      ],
+      "notes": "PR #24編集原稿を入力として再調査。選択的遡及観測であり30探索枠全消化・独立再現は未実施。DEC-01正本化中の編集候補。正式提出直前にmainを再固定し重複・版を再確認する。 開催予定は確認、開催結果は未確認。限定形式。 PR #39統合後のmainへ再固定。"
+    }
+  ],
+  "notes": "DEC-02編集候補。PR #24の原稿、既存の6事象、再照合した一次情報を使用。12/12は開催予定のみで限定形式。12/10のComau公式発表を追加。出典URLを識別URIに転用しない。正式提出前にDEC-01統合後のmain SHA・参照・重複を確認し、base_commitを全子で更新する。正本化・承認・公開は未実施。 DEC-01（PR #39）統合後のmainに固定。DEC-01の候補IDと出典URLとの重複なし。編集候補の保存元: 70502ee6072479be59cc2d0bdd7055700d19ca30。"
+}

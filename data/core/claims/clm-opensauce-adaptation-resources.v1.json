@@ -1,0 +1,23 @@
+{
+  "claim_kind": "research-result",
+  "classification": "public",
+  "conditions": "論文の実験設定における適応工程の比較。運用総原価や訓練全工程の削減ではない。",
+  "evidence": [
+    {
+      "locator": "Abstract",
+      "source": {
+        "id": "src-opensauce-paper",
+        "revision": 1
+      },
+      "support": "適応時間・トークンの範囲。"
+    }
+  ],
+  "id": "clm-opensauce-adaptation-resources",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "OpenSauceの著者はゼロから開発する比較に対し適応時間33.5〜46.5%、トークン使用量29.8〜47.7%の削減を報告した。",
+  "status": "verified",
+  "title": "適応時間とトークン使用量",
+  "type": "claim"
+}

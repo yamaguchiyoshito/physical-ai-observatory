@@ -180,6 +180,15 @@
     "url": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm"
   },
   {
+    "id": "src-comau-eurofmx-grail-20261210",
+    "published_on": "2026-12-10",
+    "publisher": "Comau",
+    "revision": 1,
+    "status": "verified",
+    "title": "Comau advances industrial AI for battery manufacturing and intralogistics",
+    "url": "https://www.comau.com/en/2026/12/10/comau-advances-industrial-ai-for-battery-manufacturing-and-intralogistics/"
+  },
+  {
     "id": "src-cosmos-3-launch",
     "published_on": "2026-06-02",
     "publisher": "NVIDIA",
@@ -277,6 +286,15 @@
     "status": "verified",
     "title": "Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models",
     "url": "https://arxiv.org/abs/2611.33722"
+  },
+  {
+    "id": "src-fmc3-robosyn-challenge",
+    "published_on": "2026-12-11",
+    "publisher": "FMC³ Robotics",
+    "revision": 1,
+    "status": "verified",
+    "title": "Celebrating First Prize at NeurIPS 2026's RoboSynChallenge!",
+    "url": "https://www.fmc3-robotics.ai/News/show?id=39"
   },
   {
     "id": "src-forcesteed-leivor-release",
@@ -520,23 +538,5 @@
     "status": "verified",
     "title": "NVIDIA Isaac ROS 5.0 Advances Agentic, Open Source Robotics Development",
     "url": "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics/"
-  },
-  {
-    "id": "src-jepa-dots-paper",
-    "published_on": "2026-11-18",
-    "publisher": "Xianhao Pan et al.",
-    "revision": 1,
-    "status": "verified",
-    "title": "JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control",
-    "url": "https://arxiv.org/abs/2611.24062"
-  },
-  {
-    "id": "src-jhrti-kanto-factory",
-    "published_on": "2026-08-26",
-    "publisher": "J-HRTI",
-    "revision": 1,
-    "status": "verified",
-    "title": "J-HRTI関東データファクトリーの稼働開始",
-    "url": "https://j-hrti.com/pr-20260826-df/"
   }
 ]

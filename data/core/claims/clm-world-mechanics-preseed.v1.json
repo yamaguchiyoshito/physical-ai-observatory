@@ -1,0 +1,23 @@
+{
+  "claim_kind": "announcement",
+  "classification": "public",
+  "conditions": "企業代表者の発表。具体的な技術効果・売上の裏付けではない。",
+  "evidence": [
+    {
+      "locator": "The Case for Interpretability in the Physical World",
+      "source": {
+        "id": "src-world-mechanics-preseed",
+        "revision": 1
+      },
+      "support": "調達額と主導投資家。"
+    }
+  ],
+  "id": "clm-world-mechanics-preseed",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "statement": "World MechanicsはAndreessen Horowitz主導の3000万米ドルのプレシード調達を公表した。",
+  "status": "verified",
+  "title": "解釈可能性領域のプレシード調達",
+  "type": "claim"
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "canonical_name": "Oxa",
+  "categories": [
+    "autonomous-vehicles"
+  ],
+  "classification": "public",
+  "definition": "産業用車両の自律移動技術を開発する企業。",
+  "entity_type": "organization",
+  "evidence": [
+    {
+      "locator": "冒頭",
+      "source": {
+        "id": "src-oxa-nexsys",
+        "revision": 1
+      },
+      "support": "発表主体。"
+    }
+  ],
+  "first_observed_on": "2026-12-13",
+  "id": "ent-oxa",
+  "identity_uris": [],
+  "last_reviewed_on": "2026-12-13",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "title": "Oxa",
+  "type": "entity"
+}

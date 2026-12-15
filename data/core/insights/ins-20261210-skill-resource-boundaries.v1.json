@@ -1,0 +1,54 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "clm-bfl-mimic-acquisition-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-bfl-mimic-acquisition-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-opensauce-skill-mcp",
+      "revision": 1
+    },
+    {
+      "id": "clm-opensauce-transfer-success",
+      "revision": 1
+    },
+    {
+      "id": "clm-opensauce-adaptation-resources",
+      "revision": 1
+    },
+    {
+      "id": "clm-micron-lpddr6-sampling",
+      "revision": 1
+    },
+    {
+      "id": "clm-micron-lpddr6-bandwidth",
+      "revision": 1
+    },
+    {
+      "id": "clm-comau-eurofmx-pilot",
+      "revision": 1
+    },
+    {
+      "id": "clm-comau-grail-pilot",
+      "revision": 1
+    },
+    {
+      "id": "clm-slip-robotics-expansion-plan",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261210-skill-resource-boundaries",
+  "interpretation": "学習済み重みに閉じず技能記述を再利用する方法は開発経験の移植を試みる。移植後は機体・環境インターフェース、実行時の計算資源、現場の業務品質と運用条件を検証する必要がある。",
+  "limitations": "技能再利用を任意の安全関連制御へ適用できるとは限らない。製造・物流の計画は結果と区別。",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "開発経験の資産化と実行資源・現場条件を分離する",
+  "type": "insight"
+}

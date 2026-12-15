@@ -1,0 +1,46 @@
+{
+  "classification": "public",
+  "evidence_refs": [
+    {
+      "id": "clm-niantic-vega-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-niantic-vega-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-memories-replay-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-memories-replay-02",
+      "revision": 1
+    },
+    {
+      "id": "clm-oxa-nexsys-certificate",
+      "revision": 1
+    },
+    {
+      "id": "clm-oxa-nexsys-architecture",
+      "revision": 1
+    },
+    {
+      "id": "clm-mecka-series-c-amount",
+      "revision": 1
+    },
+    {
+      "id": "clm-mecka-series-c-data-business",
+      "revision": 1
+    }
+  ],
+  "id": "ins-20261208-data-and-assurance",
+  "interpretation": "実寸空間の表現、経験映像の索引、データ供給、完成機械の安全適合は異なる工程である。学習データの量・品質を高めても、対象機械の安全機能や運用境界の検証は別に必要となる。",
+  "limitations": "各社間の取引・連携を推定しない。証明書の詳細と独立評価は未確認。",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "学習資産の供給と安全保証の責任を分ける",
+  "type": "insight"
+}

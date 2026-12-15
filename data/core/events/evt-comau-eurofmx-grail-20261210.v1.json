@@ -1,0 +1,32 @@
+{
+  "claim_refs": [
+    {
+      "id": "clm-comau-eurofmx-pilot",
+      "revision": 1
+    },
+    {
+      "id": "clm-comau-grail-pilot",
+      "revision": 1
+    }
+  ],
+  "classification": "public",
+  "entity_refs": [
+    {
+      "id": "ent-comau",
+      "revision": 1
+    }
+  ],
+  "event_key": "2026-12-10:comau-eurofmx-grail-20261210",
+  "event_kind": "announcement",
+  "id": "evt-comau-eurofmx-grail-20261210",
+  "observed_on": "2026-12-13",
+  "occurred_on": null,
+  "published_on": "2026-12-10",
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "verified",
+  "summary": "二つのEU研究プロジェクトへの参画と検証対象を説明。",
+  "title": "Comau：製造・構内物流のEU研究パイロット",
+  "type": "event"
+}

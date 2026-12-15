@@ -1,0 +1,82 @@
+{
+  "caption": "四つの公開事例から構成した概念上の工程。特定の企業間連携や適合保証を示す図ではない。",
+  "classification": "public",
+  "edges": [
+    {
+      "from": "n0",
+      "label": "工程",
+      "relation": "sequence",
+      "to": "n1"
+    },
+    {
+      "from": "n1",
+      "label": "工程",
+      "relation": "sequence",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "label": "工程",
+      "relation": "sequence",
+      "to": "n3"
+    }
+  ],
+  "evidence_type": "conceptual",
+  "figure_kind": "architecture",
+  "id": "fig-20261208-data-assurance",
+  "message": "データ資産の整備から完成機械の検証まで、異なる責任を区別する。",
+  "nodes": [
+    {
+      "column": 0,
+      "id": "n0",
+      "label": "空間・経験の記録",
+      "role": "observation",
+      "row": 0
+    },
+    {
+      "column": 1,
+      "id": "n1",
+      "label": "学習用の構造化",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 2,
+      "id": "n2",
+      "label": "機体・制御の統合",
+      "role": "knowledge",
+      "row": 0
+    },
+    {
+      "column": 3,
+      "id": "n3",
+      "label": "適合・運用の検証",
+      "role": "insight",
+      "row": 0
+    }
+  ],
+  "recorded_at": "2026-12-13T21:32:25+09:00",
+  "refs": [
+    {
+      "id": "clm-niantic-vega-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-memories-replay-01",
+      "revision": 1
+    },
+    {
+      "id": "clm-oxa-nexsys-certificate",
+      "revision": 1
+    },
+    {
+      "id": "clm-oxa-nexsys-architecture",
+      "revision": 1
+    }
+  ],
+  "revision": 1,
+  "schema_version": "1.0",
+  "status": "draft",
+  "title": "学習資産と機械の適合検証",
+  "type": "figure"
+}

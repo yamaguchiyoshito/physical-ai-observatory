@@ -1,6 +1,26 @@
 [
   {
     "aliases": [],
+    "canonical_name": "HorizonGS",
+    "entity_type": "benchmark",
+    "id": "ent-horizongs-benchmark",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "HorizonGS"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Hugging Face",
+    "entity_type": "organization",
+    "id": "ent-hugging-face",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Hugging Face"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Human-1M",
     "entity_type": "dataset",
     "id": "ent-human-1m",
@@ -345,6 +365,16 @@
   },
   {
     "aliases": [],
+    "canonical_name": "Mecka",
+    "entity_type": "organization",
+    "id": "ent-mecka",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Mecka"
+  },
+  {
+    "aliases": [],
     "canonical_name": "Action0",
     "entity_type": "model",
     "id": "ent-memories-action0",
@@ -404,6 +434,16 @@
     "revision": 1,
     "status": "verified",
     "title": "Michał Niezgoda"
+  },
+  {
+    "aliases": [],
+    "canonical_name": "Micron Technology",
+    "entity_type": "organization",
+    "id": "ent-micron-technology",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Micron Technology"
   },
   {
     "aliases": [],
@@ -556,6 +596,16 @@
     "title": "Niantic Spatial"
   },
   {
+    "aliases": [],
+    "canonical_name": "Noble Machines",
+    "entity_type": "organization",
+    "id": "ent-noble-machines",
+    "identity_uris": [],
+    "revision": 1,
+    "status": "verified",
+    "title": "Noble Machines"
+  },
+  {
     "aliases": [
       "Noetra株式会社",
       "ノエトラ"
@@ -567,55 +617,5 @@
     "revision": 1,
     "status": "verified",
     "title": "Noetra"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "NTT",
-    "entity_type": "organization",
-    "id": "ent-ntt",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "NTT"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "Physical control adapter (NTT)",
-    "entity_type": "technology",
-    "id": "ent-ntt-physical-control-adapter",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "Physical control adapter (NTT)"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "NTT West",
-    "entity_type": "organization",
-    "id": "ent-ntt-west",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "NTT West"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "マルチロボティクスプラットフォーム (NTT West)",
-    "entity_type": "product",
-    "id": "ent-ntt-west-multi-robot-platform",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "マルチロボティクスプラットフォーム (NTT West)"
-  },
-  {
-    "aliases": [],
-    "canonical_name": "NVIDIA",
-    "entity_type": "organization",
-    "id": "ent-nvidia",
-    "identity_uris": [],
-    "revision": 1,
-    "status": "verified",
-    "title": "NVIDIA"
   }
 ]
